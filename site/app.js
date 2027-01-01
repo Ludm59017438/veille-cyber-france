@@ -186,7 +186,7 @@ function chiffres(c) {
     const dernier = mois.at(-1);
     tuile(2, 'Violations déclarées', nomMois(dernier[0], { month: 'long' }), nombre(dernier[1]), mois.map((m) => m[1]), 'notifications à la CNIL', '#chiffres');
     for (const [id, titre, d] of [['cnil-secteurs', 'Par secteur, sur la même période', c.cnil.secteurs], ['cnil-causes', 'Par origine', c.cnil.causes]]) {
-      if (d?.length) { $(id).hidden = false; $(id).append(el('h3', {}, titre)); lignes($(id), d.slice(0, 6)); }
+      if (d?.length) { $(id).hidden = false; $(id).append(el('h3', {}, titre)); lignes($(id), d.slice(0, id === 'cnil-causes' ? 5 : 7)); }
     }
     barres($('cnil-barres'), mois.map(([m, n]) => ({ nom: nomMois(m, { month: 'short' }), n })), 200, 'Notifications par mois');
   }
@@ -248,6 +248,7 @@ const charger = (nom) => fetch(`data/${nom}.json`, { cache: 'no-cache' }).then((
 $('q').addEventListener('input', (e) => { Object.assign(vue, { q: e.target.value, tout: false }); dessiner(); });
 $('plus').addEventListener('click', () => { vue.tout = true; dessiner(); });
 $('lieu-choisi').addEventListener('click', () => { vue.lieu = vue.jour = ''; dessiner(); });
+const arrivees = [
 charger('incidents').then((d) => {
   incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.resume, ...i.articles.map((a) => a.titre)].join(' ')) }));
   const mois = incidents.filter((i) => age(i.date) < 30);
@@ -255,7 +256,9 @@ charger('incidents').then((d) => {
   dessiner(); analyse();
   let largeur = $('carte').clientWidth;
   new ResizeObserver(() => { const l = $('carte').clientWidth; if (l !== largeur) { largeur = l; dessinerCarte(); } }).observe($('carte'));
-}).catch(() => { $('liste').textContent = 'Les incidents ne se chargent pas. Rechargez la page dans quelques minutes.'; });
-charger('chiffres').then(chiffres).catch(() => {});
+}).catch(() => { $('liste').textContent = 'Les incidents ne se chargent pas. Rechargez la page dans quelques minutes.'; }),
+charger('chiffres').then(chiffres).catch(() => {})];
+// Les graphiques allongent la page : on rejoint la section demandée une fois qu'ils sont là.
+Promise.all(arrivees).then(() => { const c = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (c) c.scrollIntoView({ behavior: 'instant' }); });
 charger('actualites').then((d) => (d.articles.length ? fil(d.articles) : ($('actualites').hidden = true))).catch(() => { $('actualites').hidden = true; });
 charger('etat').then(etat).catch(() => { $('sources').hidden = true; });
