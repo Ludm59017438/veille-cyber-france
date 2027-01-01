@@ -8,6 +8,26 @@ Les données, mises à jour deux fois par heure, n'ont pas de numéro de version
 
 Les versions 1.0.0 à 1.5.0 ont été reconstituées le 1er janvier 2027 à partir de l'historique du dépôt. Elles datent toutes de ce jour, celui de la mise en ligne.
 
+## 1.7.1 - 2027-01-01
+
+Contrôle de qualité : chaque chiffre affiché correspond maintenant à ce qu'on obtient en cliquant dessus.
+
+### Corrigé
+
+- L'histogramme de l'accueil était le même sur 30 et 90 jours. Sur 90 jours, il montre maintenant une barre par semaine, et la somme des barres est toujours le total affiché.
+- Un clic sur un secteur ou un département lançait une recherche dans le texte, qui donnait un autre nombre que celui annoncé. Il filtre maintenant exactement les incidents comptés.
+- « Une attaque, plusieurs victimes » portait sur 60 jours sans le dire et coupait la liste à six noms. La période est écrite (90 jours), et chaque prestataire et chaque victime mène à sa page.
+- Dans les fuites depuis 2024, le mois en cours est plus pâle et signalé comme incomplet.
+- Un incident daté par erreur de décembre 2027 était compté sans être visible. Les dates à venir sont corrigées.
+- Huit doublons réunis, dont l'Antai, la Commission de la carte de presse, le cadastre et les Eaux de l'Est.
+- Environ 140 organismes sans secteur, ou rangés dans le mauvais, sont reclassés : VINCI Autoroutes n'est plus une banque.
+- Une probabilité d'exploitation de 99,9 % s'affichait « 100 % ».
+- Sur téléphone, la dernière date sous l'histogramme n'est plus coupée.
+
+### Retiré
+
+- Zapier, société étrangère sans lien cité avec la France.
+
 ## 1.7.0 - 2027-01-01
 
 « Suis-je concerné ? » passe en tête et aide à écrire à l'organisme.
