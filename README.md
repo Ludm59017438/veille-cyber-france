@@ -1,12 +1,12 @@
 # Veille cyber France
 
-Les cyberattaques et fuites de données signalées en France : qui, où, quand, et quand on le sait, comment. Le site se met à jour tout seul, environ toutes les 30 minutes, sans serveur ni abonnement.
+Les cyberattaques et fuites de données signalées en France : qui, où, quand, et quand on le sait, comment. Disponible en français et en [anglais](https://ludm59017438.github.io/veille-cyber-france/en/index.html). Le site se met à jour tout seul, environ toutes les 30 minutes, sans serveur ni abonnement.
 
 **Site : https://ludm59017438.github.io/veille-cyber-france/**
 
 | Page | Contenu |
 |---|---|
-| Accueil | Chiffres clés, carte, incidents récents, secteurs, méthodes d'attaque, statistiques, actualité |
+| Accueil | Chiffres clés, carte, incidents récents, secteurs, méthodes d'attaque, attaquants, statistiques, actualité |
 | [Registre](https://ludm59017438.github.io/veille-cyber-france/registre.html) | Tous les incidents depuis 2024, avec recherche et export pour Excel |
 | [Failles](https://ludm59017438.github.io/veille-cyber-france/failles.html) | Les failles logicielles exploitées par des pirates, leur gravité, et les fuites françaises qui s'y rattachent |
 | [À propos](https://ludm59017438.github.io/veille-cyber-france/a-propos.html) | La méthode, les limites et les crédits, pour les visiteurs |
@@ -44,6 +44,6 @@ python3 -m http.server -d site
 
 ## Crédits
 
-Inspiré de [Swiss Cyber Watch](https://github.com/Bluewal/swiss-cyber-watch), de Lucien Pannatier. Fiches de fuites : [Bonjour la fuite](https://framagit.org/aeris/bonjour-la-fuite), d'aeris et ses contributeurs, licence MIT (texte dans `collecte/LICENCE-bonjour-la-fuite.txt`). Failles : catalogue KEV de la CISA (CC0), programme CVE, EPSS de FIRST. Chiffres : CNIL (Licence Ouverte 2.0), Ransomware.live, Cloudflare Radar (CC BY-NC 4.0). Carte : [svg-maps](https://www.npmjs.com/package/@svg-maps/france.departments), CC BY 4.0, simplifiée et recolorée. Positions des villes : [GeoNames](https://www.geonames.org), CC BY 4.0. Code sous licence MIT.
+Inspiré de [Swiss Cyber Watch](https://github.com/Bluewal/swiss-cyber-watch), de Lucien Pannatier. Fiches de fuites : [Bonjour la fuite](https://framagit.org/aeris/bonjour-la-fuite), d'aeris et ses contributeurs, licence MIT (texte dans `collecte/LICENCE-bonjour-la-fuite.txt`). Failles : catalogue KEV de la CISA (CC0), programme CVE, EPSS de FIRST. Techniques : ATT&CK®, © 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation. Comptes touchés : [Have I Been Pwned](https://haveibeenpwned.com), CC BY 4.0. Alertes du NCSC : Open Government Licence v3. Chiffres : CNIL (Licence Ouverte 2.0), [Ransomware.live](https://www.ransomware.live), Cloudflare Radar (CC BY-NC 4.0). Carte : [svg-maps](https://www.npmjs.com/package/@svg-maps/france.departments), CC BY 4.0, simplifiée et recolorée. Positions des villes : [GeoNames](https://www.geonames.org), CC BY 4.0. Code sous licence MIT.
 
 Ransomware.live et Cloudflare Radar n'autorisent qu'un usage non commercial : le site doit rester sans publicité ni vente.
