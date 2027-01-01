@@ -988,7 +988,8 @@
      "titre": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "siege": {
@@ -1016,7 +1017,8 @@
      "titre": "Keepcool : Cyberattaque chez Keepcool : les clients des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Keepcool : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -1052,7 +1054,8 @@
      "titre": "IAdvize : Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -1068,7 +1071,8 @@
      "titre": "SYNLAB France : Cyberattaque chez SYNLAB : des données médicales et bancaires dérobées, les patients alertés du risque de chantage",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/synlab-piratage-laboratoires-donnees-sante-securite-sociale-my9tcm322wqp2b0s47p",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -1084,7 +1088,8 @@
      "titre": "Monoprix : Cyberattaque chez Monoprix : les données personnelles des clients potentiellement compromises",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque chez Monoprix : les données personnelles des clients potentiellement dérobées",
@@ -1152,7 +1157,8 @@
      "titre": "Plombier.in : Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     }
    ],
    "attaquants": [
@@ -19236,7 +19242,8 @@
      "titre": "Waltio : données touchées : Adresse mail, Rapport fiscal 2024, Solde bancaire",
      "source": "Bonjour la fuite",
      "url": "https://www.waltio.com/fr/blog/actualite/security-notice-23-01/",
-     "date": "2026-01-23"
+     "date": "2026-01-23",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -19322,7 +19329,8 @@
      "titre": "France Éducation International : données touchées : Nom, prénom, Ville de naissance et pays de naissance, Date de naissance, Nationalité…",
      "source": "Bonjour la fuite",
      "url": "https://www.france-education-international.fr/actualites/incident-sur-la-plateforme-gael-diplomes-delf-dalf",
-     "date": "2026-01-20"
+     "date": "2026-01-20",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -19353,7 +19361,8 @@
      "titre": "DCE Conseil : données touchées : Prisons, Installations techniques, Bases militaires (844Go de données)",
      "source": "Bonjour la fuite",
      "url": "https://www.01net.com/actualites/fuite-donnees-devoile-plans-plusieurs-prisons-base-militaire-francaise.html",
-     "date": "2026-01-19"
+     "date": "2026-01-19",
+     "lu": 0
     }
    ]
   },
@@ -19411,7 +19420,8 @@
      "titre": "URSSAF : données touchées : Nom, prénom, Date de naissance, SIRET employeur, Date d’embauche (12 millions de salarié·es)",
      "source": "Bonjour la fuite",
      "url": "https://www.20minutes.fr/faits_divers/4196942-20260119-urssaf-victime-acces-frauduleux-donnees-12-millions-salaries-potentiellement-concernes",
-     "date": "2026-01-19"
+     "date": "2026-01-19",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -19482,7 +19492,8 @@
      "titre": "Agro Paris Tech : données touchées : Nom, prénom, Photo d’identité, Numéro de Sécurité Sociale, Fiche de renseignement…",
      "source": "Bonjour la fuite",
      "url": "https://www.agroparistech.fr/cyberattaque-foire-aux-questions",
-     "date": "2026-01-15"
+     "date": "2026-01-15",
+     "lu": 1
     }
    ],
    "lieu": "Paris",
@@ -19508,7 +19519,8 @@
      "titre": "Fédération Française de Montagne Escalade : données touchées : Nom, prénom, Date de naissance, Coordonnées, Type de licence…",
      "source": "Bonjour la fuite",
      "url": "https://www.ffme.fr/la-ffme-victime-dun-acte-de-cyber-malveillance/",
-     "date": "2026-01-15"
+     "date": "2026-01-15",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -19575,7 +19587,8 @@
      "titre": "Service Public : données touchées : Données d’identification, Pièces justificatives (70 000 dossiers, 160 000 fichiers)",
      "source": "Bonjour la fuite",
      "url": "https://www.journaldugeek.com/2026/01/19/cyberattaque-sur-hubee-letat-reconnait-une-fuite-de-donnees-sensibles/",
-     "date": "2026-01-15"
+     "date": "2026-01-15",
+     "lu": 0
     }
    ],
    "via": "HubEE",
@@ -19697,13 +19710,15 @@
      "titre": "Instagram : données touchées : Nom d’utilisateurs, Adresse postale, Adresse mail, Numéro de téléphone (17.5 millions de comptes)",
      "source": "Bonjour la fuite",
      "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html",
-     "date": "2026-01-12"
+     "date": "2026-01-12",
+     "lu": 0
     },
     {
      "titre": "Instagram : 6 215 150 comptes recensés",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Instagram",
-     "date": "2026-01-11"
+     "date": "2026-01-11",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -19711,7 +19726,16 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "personnes": 6215150
+   "personnes": 6215150,
+   "methodes": [
+    {
+     "nom": "Aspiration de données",
+     "pirate": false,
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Instagram",
+     "technique": null
+    }
+   ]
   },
   {
    "id": "20260112-monlogicielmedical-com",
@@ -19783,7 +19807,8 @@
      "titre": "Relais Colis : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://www.01net.com/actualites/nouvelle-fuite-de-donnees-chez-relais-colis-infos-personnelles-compromises.html",
-     "date": "2026-02-10"
+     "date": "2026-02-10",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -19955,7 +19980,8 @@
      "titre": "Ledger : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.leparisien.fr/faits-divers/cryptomonnaies-des-clients-de-lentreprise-legder-victimes-dune-fuite-de-leurs-donnees-personnelles-07-01-2026-WSK45MAFQZENPOLJU3PXYYNKX4.php",
-     "date": "2026-01-07"
+     "date": "2026-01-07",
+     "lu": 0
     }
    ],
    "via": "Global-e",
@@ -20013,7 +20039,8 @@
      "titre": "Office Français de l’Immigration et de l’intégration : données touchées : Nom, prénom, Adresse postale, Numéro de téléphone, Date de naissance… (2.1 millions de personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.lemonde.fr/pixels/article/2026/01/05/l-office-francais-de-l-immigration-et-de-l-integration-victime-d-une-fuite-de-donnees_6660632_4408996.html",
-     "date": "2026-01-05"
+     "date": "2026-01-05",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -20168,7 +20195,8 @@
      "titre": "École de management de Grenoble : données touchées : Nom, prénom, Adresse email, Adresse postale, Numére de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.grenoble-em.com/actualites/information-relative-a-la-securite-de-vos-donnees",
-     "date": "2025-12-29"
+     "date": "2025-12-29",
+     "lu": 0
     }
    ],
    "lieu": "Grenoble",
@@ -20372,14 +20400,22 @@
      "titre": "ENI : données touchées : Nom, prénom, Adresse email, Type de profil, Raison sociale… (89 463 clients)",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-593956-l-energeticien-eni-confirme-avoir-subi-une-cyberattaque-en-france-des-milliers-de-clients-exposes.html",
-     "date": "2025-12-27"
+     "date": "2025-12-27",
+     "lu": 1
     }
    ],
    "donnees": [
     "E-mail",
     "Nom et prénom"
    ],
-   "personnes": 89463
+   "personnes": 89463,
+   "attaquants": [
+    {
+     "nom": "Lapsus$",
+     "source": "Bonjour la fuite",
+     "url": "https://www.clubic.com/actualite-593956-l-energeticien-eni-confirme-avoir-subi-une-cyberattaque-en-france-des-milliers-de-clients-exposes.html"
+    }
+   ]
   },
   {
    "id": "20251227-hellowork",
@@ -20446,7 +20482,8 @@
      "titre": "Commune de Lens : données touchées : probable ransomware",
      "source": "Bonjour la fuite",
      "url": "https://www.francebleu.fr/infos/faits-divers-justice/la-ville-de-lens-victime-d-un-piratage-informatique-1926814",
-     "date": "2025-12-26"
+     "date": "2025-12-26",
+     "lu": 0
     }
    ],
    "lieu": "Lens",
@@ -20626,7 +20663,8 @@
      "titre": "Altitude Infra : données touchées : Infrastructures réseau, Fichier partenaires, Données opérationnelles, Tickets support… (5.76Go, 3.8 millions de clients)",
      "source": "Bonjour la fuite",
      "url": "https://botcrawl.com/altitude-infra-data-breach-exposes-5-76-gb-of-french-fiber-infrastructure-files/",
-     "date": "2025-12-22"
+     "date": "2025-12-22",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -20721,7 +20759,8 @@
      "titre": "Ministère des Sports : données touchées : Nom, prénom, Date de naissance, Genre, Adresse courriel… (3.5 millions de foyers)",
      "source": "Bonjour la fuite",
      "url": "https://www.lindependant.fr/2025/12/19/nouvelle-cyberattaque-des-services-de-letat-35-millions-de-foyers-concernes-par-une-fuite-de-donnees-au-ministere-des-sports-13121276.php",
-     "date": "2025-12-19"
+     "date": "2025-12-19",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -20822,7 +20861,8 @@
      "titre": "PornHub : données touchées : historique de navigation",
      "source": "Bonjour la fuite",
      "url": "https://help.pornhub.com/hc/en-us/articles/47334442459283-Important-Message-From-Pornhub",
-     "date": "2025-12-16"
+     "date": "2025-12-16",
+     "lu": 0
     }
    ]
   },
@@ -20839,13 +20879,15 @@
      "titre": "SoundCloud : données touchées : email, profil public (20% des utilisateurs, 30 millions de profils)",
      "source": "Bonjour la fuite",
      "url": "https://soundcloud.com/playbook-articles/protecting-our-users-and-our-service",
-     "date": "2025-12-16"
+     "date": "2025-12-16",
+     "lu": 1
     },
     {
      "titre": "SoundCloud : 29 815 722 comptes recensés",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/SoundCloud",
-     "date": "2026-01-27"
+     "date": "2026-01-27",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -20866,7 +20908,8 @@
      "titre": "Ministère de l'Intérieur : données touchées : « un certain nombre de fichiers »",
      "source": "Bonjour la fuite",
      "url": "https://www.rtl.fr/actu/justice-faits-divers/un-assaillant-a-pu-penetrer-sur-un-certain-nombre-de-fichiers-sur-rtl-laurent-nu-ez-confirme-une-attaque-informatique-au-ministere-de-l-interieur-7900577003",
-     "date": "2025-12-13"
+     "date": "2025-12-13",
+     "lu": 1
     }
    ],
    "siege": {
@@ -20933,7 +20976,8 @@
      "titre": "Fédération Française de Cyclisme : données touchées : nom, prénom, date de naissance, nationalité, adresse postale… (1 million d’adhérents)",
      "source": "Bonjour la fuite",
      "url": "https://structures.ffc.fr/incident-securite-informatique/",
-     "date": "2025-12-10"
+     "date": "2025-12-10",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -20958,7 +21002,8 @@
      "titre": "Résidence du Parc (Champdeniers-Saint-Denis) : données touchées : ransomware",
      "source": "Bonjour la fuite",
      "url": "https://www.lanouvellerepublique.fr/deux-sevres/commune/champdeniers-saint-denis/une-demande-de-rancon-de-5-millions-de-dollars-une-maison-de-retraite-des-deux-sevres-visee-par-un-pirate-informatique-1765387940",
-     "date": "2025-12-10"
+     "date": "2025-12-10",
+     "lu": 0
     }
    ],
    "methodes": [
@@ -21151,7 +21196,8 @@
      "titre": "Leroy Merlin : données touchées : nom, prénom, numéro de téléphone, adresse email, adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.leroymerlin.fr/faq-incident-donnees-clients/",
-     "date": "2025-12-02"
+     "date": "2025-12-02",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -21180,7 +21226,8 @@
      "titre": "France Travail : données touchées : nom, prénom, date de naissance, numéro de sécurité sociale, identifiant France Travail (1.6 millions de jeunes)",
      "source": "Bonjour la fuite",
      "url": "https://www.francetravail.org/accueil/communiques/2025/le-reseau-des-missions-locales-et-france-travail-appellent-a-la-vigilance-apres-un-acte-de-cyber-malveillance.html?type=article",
-     "date": "2025-12-01"
+     "date": "2025-12-01",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -21192,7 +21239,16 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "methodes": [
+    {
+     "nom": "Identifiants volés",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.francetravail.org/accueil/communiques/2025/le-reseau-des-missions-locales-et-france-travail-appellent-a-la-vigilance-apres-un-acte-de-cyber-malveillance.html?type=article",
+     "technique": "T1078"
+    }
+   ]
   },
   {
    "id": "20251128-la-centrale-du-financement",
@@ -21224,7 +21280,8 @@
      "titre": "Fédération Française de Foot : données touchées : nom, prénom, genre, date et lieu de naissance, nationalité, adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.fff.fr/article/15831-communique-du-26-novembre-relatif-au-vol-de-donnees.html",
-     "date": "2025-11-27"
+     "date": "2025-11-27",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -21257,7 +21314,8 @@
      "titre": "La Rochelle : données touchées : nom, prénom, email, numéro de téléphone, heure, date et lieu de rendez-vous…",
      "source": "Bonjour la fuite",
      "url": "https://www.sudouest.fr/charente-maritime/la-rochelle/fuite-de-donnees-chez-synbird-la-rochelle-touchee-comme-1-300-communes-de-france-26875312.php",
-     "date": "2025-11-27"
+     "date": "2025-11-27",
+     "lu": 0
     }
    ],
    "lieu": "La Rochelle",
@@ -21429,7 +21487,8 @@
      "titre": "Itelis : données touchées : nom, prénom, date de naissance, numéro de sécurité sociale, dossier de remboursement (5 millions de patients)",
      "source": "Bonjour la fuite",
      "url": "https://www.bfmtv.com/tech/cybersecurite/la-plateforme-itelis-a-ete-victime-d-un-piratage-les-donnees-privees-d-utilisateurs-liees-aux-remboursements-de-frais-d-optique-ont-ete-derobees-attention-aux-campagnes-de-phishing_AV-202511240584.html",
-     "date": "2025-11-25"
+     "date": "2025-11-25",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -21579,7 +21638,8 @@
      "titre": "Mairie de Quimper : données touchées : nom, prénom, code postal, adresse email, numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://www.letelegramme.fr/finistere/quimper-29000/cartes-didentite-passeports-la-ville-de-quimper-cible-dune-cyberattaque-des-milliers-de-donnees-piratees-6931248.php",
-     "date": "2025-11-24"
+     "date": "2025-11-24",
+     "lu": 0
     }
    ],
    "lieu": "Quimper",
@@ -21704,7 +21764,8 @@
      "titre": "Michelin : données touchées : ransomware, données d’entreprise",
      "source": "Bonjour la fuite",
      "url": "https://botcrawl.com/michelin-data-breach/",
-     "date": "2025-11-21"
+     "date": "2025-11-21",
+     "lu": 1
     }
    ],
    "siege": {
@@ -21717,9 +21778,21 @@
      "nom": "clop",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "nom": "Cl0p",
+     "source": "Bonjour la fuite",
+     "url": "https://botcrawl.com/michelin-data-breach/"
     }
    ],
    "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://botcrawl.com/michelin-data-breach/",
+     "technique": "T1190"
+    },
     {
      "nom": "Rançongiciel",
      "pirate": true,
@@ -21766,7 +21839,8 @@
      "titre": "Suzuki : données touchées : Nom, prénom, Adresse email, Adresse postale, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://www.suzuki.fr/securite-donnees-personnelles",
-     "date": "2025-11-20"
+     "date": "2025-11-20",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -21825,7 +21899,8 @@
      "titre": "Resana : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.numerama.com/cyberguerre/2120401-chantage-en-cours-sur-des-agents-et-fonctionnaires-de-letat-francais-des-hackers-ont-exfiltre-des-donnees-dune-plateforme-interministerielle.html",
-     "date": "2025-11-18"
+     "date": "2025-11-18",
+     "lu": 0
     }
    ]
   },
@@ -21842,7 +21917,8 @@
      "titre": "Synbird : données touchées : nom, prénom, email, numéro de téléphone, heure, date et lieu de rendez-vous",
      "source": "Bonjour la fuite",
      "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/vol-massif-de-donnees-en-bretagne-au-moins-cinq-communes-touchees-l-enquete-s-accelere-voici-ce-que-l-on-sait-3252205.html",
-     "date": "2025-11-18"
+     "date": "2025-11-18",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -21864,19 +21940,30 @@
      "titre": "Eurofiber : données touchées : données sensibles d’infrastructures réseau, accès VPN, credentials, code source… (3 600 entreprises (BPCE, Auchan, CGI, Thales, SFR, Orange…))",
      "source": "Bonjour la fuite",
      "url": "https://socradar.io/eurofiber-breach-critical-infrastructure-data-europe/",
-     "date": "2025-11-17"
+     "date": "2025-11-17",
+     "lu": 1
     },
     {
      "titre": "Eurofiber : 10 003 comptes recensés",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Eurofiber",
-     "date": "2025-11-20"
+     "date": "2025-11-20",
+     "lu": 1
     }
    ],
    "donnees": [
     "E-mail"
    ],
-   "personnes": 10003
+   "personnes": 10003,
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://socradar.io/eurofiber-breach-critical-infrastructure-data-europe/",
+     "technique": "T1190"
+    }
+   ]
   },
   {
    "id": "20251117-mairie-de-brest",
@@ -21928,7 +22015,8 @@
      "titre": "Pajemploi : données touchées : nom, prénom, numéro de sécurité sociale, adresse postale, date et lieu de naissance… (1.2 millions de personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.urssaf.fr/accueil/actualites/pajemploi-vol-de-donnees.html",
-     "date": "2025-11-17"
+     "date": "2025-11-17",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -21970,7 +22058,8 @@
      "titre": "Fédération Française de Cardiologie : données touchées : nom, prénom, adresse postale, adresse email, numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/211477/fuite-de-donnees-a-la-federation-francaise-de-cardiologie-y-compris-des-mots-de-passe/",
-     "date": "2025-11-11"
+     "date": "2025-11-11",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22069,7 +22158,8 @@
      "titre": "Fédération Française de Tir : données touchées : n° de licence, état civil, adresse postale, email…",
      "source": "Bonjour la fuite",
      "url": "https://www.fftir.org/communication-relative-a-un-incident-de-securite/",
-     "date": "2025-10-23"
+     "date": "2025-10-23",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22123,7 +22213,8 @@
      "titre": "Centre hospitalier intercommunal de Haute-Comté : données touchées : Ransomware",
      "source": "Bonjour la fuite",
      "url": "https://www.pleinair.net/actualites/item/17199-pontarlier-cyberattaque-le-centre-hospitalier-intercommunal-de-haute-comte-contraint-de-couper-son-systeme-informatique",
-     "date": "2025-10-19"
+     "date": "2025-10-19",
+     "lu": 1
     }
    ],
    "methodes": [
@@ -22172,7 +22263,8 @@
      "titre": "Agence Régionale de Santé des Hauts-de-France : données touchées : Nom de naissance, nom d’usage, prénom(s), Sexe, Date et lieu de naissance, Adresse email, numéro de téléphone, adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://info.inea.fr/",
-     "date": "2025-10-14"
+     "date": "2025-10-14",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -22197,11 +22289,28 @@
      "titre": "Lycées des Hauts-de-France : données touchées : pièces d'identité d'élèves, CV, relevés de notes",
      "source": "Bonjour la fuite",
      "url": "https://www.hautsdefrance.fr/incident-de-cybersecurite-dans-plusieurs-lycees-de-la-region-hauts-de-france/",
-     "date": "2025-10-12"
+     "date": "2025-10-12",
+     "lu": 1
     }
    ],
    "donnees": [
     "Nom et prénom"
+   ],
+   "attaquants": [
+    {
+     "nom": "Qilin",
+     "source": "Bonjour la fuite",
+     "url": "https://www.hautsdefrance.fr/incident-de-cybersecurite-dans-plusieurs-lycees-de-la-region-hauts-de-france/"
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Rançongiciel",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.hautsdefrance.fr/incident-de-cybersecurite-dans-plusieurs-lycees-de-la-region-hauts-de-france/",
+     "technique": "T1486"
+    }
    ]
   },
   {
@@ -22217,7 +22326,8 @@
      "titre": "Discord : données touchées : nom, pseudo, informations de paiement, 4 derniers chiffres de la carte bancaire, historique des transactions…",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/203013/discord-reconnait-une-fuite-de-donnees-personnelles-et-de-documents-internes/",
-     "date": "2025-10-04"
+     "date": "2025-10-04",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22251,7 +22361,8 @@
      "titre": "France Travail : données touchées : données d’authentification en clair, état civil, adresse, n° de téléphone, email, carte d’identité… (16 479 personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.francebleu.fr/infos/faits-divers-justice/le-site-de-france-travail-victime-d-une-cyberattaque-lundi-des-donnees-ont-ete-extraites-9504464",
-     "date": "2025-10-29"
+     "date": "2025-10-29",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -22288,7 +22399,8 @@
      "titre": "La Nef : données touchées : adresse mail",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/201451/la-banque-cooperative-la-nef-alerte-ses-clients-au-sujet-dune-fuite-dadresses-email/",
-     "date": "2025-09-25"
+     "date": "2025-09-25",
+     "lu": 1
     }
    ]
   },
@@ -22347,7 +22459,8 @@
      "titre": "Fédération Française de Tennis de Table : données touchées : numéro de licence, nom, prénom, genre, date et lieu de naissance, nationalité…",
      "source": "Bonjour la fuite",
      "url": "https://www.fftt.com/site/actualites/2025-09-19/communique-cyberattaque-et-vol-de-donnees",
-     "date": "2025-09-19"
+     "date": "2025-09-19",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22371,7 +22484,8 @@
      "titre": "Clarins : données touchées : données de contact (100 000+ clients)",
      "source": "Bonjour la fuite",
      "url": "https://www.usine-digitale.fr/article/clarins-victime-d-une-cyberattaque-les-donnees-personnelles-des-clients-exposees.N2237935",
-     "date": "2025-09-18"
+     "date": "2025-09-18",
+     "lu": 0
     }
    ],
    "siege": {
@@ -22439,7 +22553,8 @@
      "titre": "Syma Mobile : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse mail…",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-577542-alerte-cybersecurite-des-bases-de-donnees-d-alain-afflelou-de-syma-mobile-et-du-snu-mises-en-vente-sur-le-dark-web.html",
-     "date": "2025-09-03"
+     "date": "2025-09-03",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22485,7 +22600,8 @@
      "titre": "France Link Interactive : données touchées : ransomware (20Go)",
      "source": "Bonjour la fuite",
      "url": "https://status.francelink.net/rapport-dincident-cyberattaque-du-28-07-2025/",
-     "date": "2025-08-13"
+     "date": "2025-08-13",
+     "lu": 0
     }
    ],
    "methodes": [
@@ -22511,7 +22627,8 @@
      "titre": "Google : fuite de données (2,25 millions)",
      "source": "Bonjour la fuite",
      "url": "https://www.01net.com/actualites/fuite-donnees-chez-google-255-millions-dinformations-piratees.html",
-     "date": "2025-08-13"
+     "date": "2025-08-13",
+     "lu": 0
     }
    ],
    "personnes": 2250000
@@ -22632,7 +22749,8 @@
      "titre": "Bouygues Telecom : 5 685 771 comptes recensés",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/BouyguesTelecom",
-     "date": "2025-09-24"
+     "date": "2025-09-24",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -22702,7 +22820,8 @@
      "titre": "Orange : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://newsroom.orange.com/le-groupe-orange-annonce-avoir-depose-plainte-lundi-28-juillet-pour-atteinte-a-un-de-ses-systemes-dinformation?lang=fra",
-     "date": "2025-07-25"
+     "date": "2025-07-25",
+     "lu": 1
     }
    ],
    "siege": {
@@ -22792,7 +22911,8 @@
      "titre": "Centre National de la Fonction Publique Territoriale : données touchées : pièce d’identité, IBAN, carte vitale, contrat de travail… (34 000 personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cnfpt.fr/nous-connaitre/nos-formateurs-formatrices/incident-cybersecurite/national",
-     "date": "2025-07-11"
+     "date": "2025-07-11",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -22821,7 +22941,8 @@
      "titre": "Louis Vuitton : données touchées : nom, prénom, genre, pays, numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/brief_article/fuite-de-donnees-chez-louis-vuitton-la-france-est-aussi-concernee/",
-     "date": "2025-07-11"
+     "date": "2025-07-11",
+     "lu": 1
     }
    ],
    "donnees": [

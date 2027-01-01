@@ -907,8 +907,8 @@
  },
  "methodes": {
   "incidents": 762,
-  "avec": 171,
-  "articles_lus": 144,
+  "avec": 172,
+  "articles_lus": 178,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -934,6 +934,11 @@
     "nom": "Site défiguré",
     "n": 2,
     "technique": "T1491.002"
+   },
+   {
+    "nom": "Aspiration de données",
+    "n": 1,
+    "technique": null
    }
   ]
  },

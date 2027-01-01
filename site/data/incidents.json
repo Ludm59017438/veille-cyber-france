@@ -988,7 +988,8 @@
      "titre": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "siege": {
@@ -1016,7 +1017,8 @@
      "titre": "Keepcool : Cyberattaque chez Keepcool : les clients des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Keepcool : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -1052,7 +1054,8 @@
      "titre": "IAdvize : Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -1068,7 +1071,8 @@
      "titre": "SYNLAB France : Cyberattaque chez SYNLAB : des données médicales et bancaires dérobées, les patients alertés du risque de chantage",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/synlab-piratage-laboratoires-donnees-sante-securite-sociale-my9tcm322wqp2b0s47p",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -1084,7 +1088,8 @@
      "titre": "Monoprix : Cyberattaque chez Monoprix : les données personnelles des clients potentiellement compromises",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque chez Monoprix : les données personnelles des clients potentiellement dérobées",
@@ -1152,7 +1157,8 @@
      "titre": "Plombier.in : Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     }
    ],
    "attaquants": [
