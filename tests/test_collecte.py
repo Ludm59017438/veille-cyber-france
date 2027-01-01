@@ -105,6 +105,14 @@ class Donnees(unittest.TestCase):
         with self.assertRaises(ValueError):
             c.cnil_par_mois("Date;Secteur\n" + "n/a;x\n" * 1200)
 
+    def test_cnil_lignes_entre_guillemets(self):
+        texte = ("Extraction (nota : le 1er incident;;;\r\n" + '"Date de réception ;Secteur d\'activité de l\'organisme;Causes de l\'incident;""Données""";;;\r\n'
+                 + '"2026-05;Santé;Vol;""Etat civil (ex : nom; prénom)""";;;\r\n' * 1100 + '"2026-06;Finance;Perte;x";;;\r\n' * 300)
+        d = {}
+        self.assertEqual(c.cnil_par_mois(texte, d), {"2026-05": 1100, "2026-06": 300})
+        self.assertEqual(d["secteurs"], [{"nom": "Santé", "n": 1100}, {"nom": "Finance", "n": 300}])
+        self.assertEqual(d["causes"][0]["nom"], "Vol")
+
     def test_rancongiciels_sans_nom(self):
         r = c.totaux_rancongiciels([{"post_title": "SECRET SA", "website": "secret.fr", "group_name": "g", "discovered": "2026-12-29T07:26:20.491500+00:00"}], T0)
         self.assertNotIn("secret", json.dumps(r).lower())
