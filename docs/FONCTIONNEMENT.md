@@ -175,6 +175,8 @@ Les noms anglais viennent de `site/langue.js`, pour ne pas traduire deux fois. L
 
 Dans les bilans, la comparaison avec les mois passés n'utilise que Bonjour la fuite : le site lit une cinquantaine de sources de plus depuis décembre 2026, et comparer les totaux serait trompeur.
 
+**Le menu** est écrit à deux endroits : dans chaque page de `site/` et `site/en/`, et dans la fonction `page()` de `collecte/pages.py` pour les pages fabriquées. Un test vérifie que les deux sont identiques.
+
 ## Les sanctions de la CNIL
 
 `collecte/sanctions.json` contient les amendes vérifiées sur cnil.fr. Une nouvelle amende annoncée par le flux de la CNIL s'ajoute seule à la liste, sans lien avec un incident. Pour la relier, copiez-la dans ce fichier avec l'identifiant de l'incident, visible dans l'adresse de sa page.
