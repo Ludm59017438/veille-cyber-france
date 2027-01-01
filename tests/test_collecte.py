@@ -333,6 +333,15 @@ class Nouveautes(unittest.TestCase):
         self.assertIsNone(alerte.message_sources({"A": "2027-01-04T00:00:00+00:00"}, t))
         self.assertIn("- A x", alerte.message_sources({"A@x": "2027-01-01T00:00:00+00:00"}, t))
 
+    def test_versions(self):
+        sys.path.insert(0, str(c.ICI.parent / "outils"))
+        import versions
+        l = versions.lire(versions.CHANGELOG.read_text(encoding="utf-8"))
+        numeros = [tuple(map(int, v["numero"].split("."))) for v in l]
+        self.assertEqual(numeros, sorted(set(numeros), reverse=True))      # de la plus récente à la plus ancienne, sans doublon
+        self.assertEqual(c.version_du_site(), l[0]["numero"])
+        self.assertTrue(all(v["notes"] and "<!--" not in v["notes"] and len(v["titre"]) < 120 for v in l))
+
 
 if __name__ == "__main__":
     unittest.main()
