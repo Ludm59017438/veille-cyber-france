@@ -16,7 +16,7 @@
 <header class="bande nuit tete">
   <div class="large">
     <a class="nom" href="index.html">Veille cyber France</a>
-    <nav aria-label="Menu"><a href="concerne.html">Am I affected?</a><a href="#journal">Incidents</a><a href="#analyse">Analysis</a><a href="#chiffres">Figures</a><a href="#actualites">News</a><a href="failles.html">Vulnerabilities</a><a href="registre.html">Register</a><a href="bilans.html">Monthly reports</a><a href="a-propos.html">About</a></nav>
+    <nav aria-label="Menu"><a href="concerne.html">Am I affected?</a><a href="#journal">Incidents</a><a href="#analyse">Analysis</a><a href="#chiffres">Figures</a><a href="#actualites">News</a><a href="attaquants.html">Attackers</a><a href="failles.html">Vulnerabilities</a><a href="registre.html">Register</a><a href="bilans.html">Reports</a><a href="a-propos.html">About</a></nav>
     <div class="langues"><a href="../index.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div>
   </div>
 </header>
@@ -98,15 +98,26 @@
   </div>
 </section>
 
+<section id="attaquants" class="bande lavande" hidden>
+  <div class="large">
+    <h2>The most active attackers</h2>
+    <p id="attaquants-texte" class="intro"></p>
+    <div class="colonnes ecart">
+      <div><h3>Most victims</h3><div id="attaquants-actifs" class="lignes"></div></div>
+      <div><h3>Most people affected</h3><div id="attaquants-gros" class="lignes"></div><p id="attaquants-volumes" class="note"></p></div>
+    </div>
+    <p class="note">These names and figures come from claims or articles. Attackers may lie or inflate their figures. Claimed victims: <a href="https://www.ransomware.live">Ransomware.live</a>.</p>
+    <p><a class="bouton" href="attaquants.html">See all attackers</a></p>
+  </div>
+</section>
+
 <section id="methodes" class="bande" hidden>
   <div class="large">
     <h2>How they got in</h2>
     <p id="methodes-texte" class="intro"></p>
     <div class="colonnes ecart">
       <div><h3>Methods named, over a year</h3><div id="methodes-barres" class="lignes"></div>
-        <p class="note">An incident can involve several. Organisations rarely say how the attacker got in. The code, such as T1190, is the matching technique in <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, inferred from the method.</p>
-        <div id="attaquants" hidden><h3>Most named attackers, over a year</h3><ul id="attaquants-liste" class="liees"></ul>
-        <p class="note">These names come from claims or articles. An attacker may lie or take credit for someone else's attack.</p></div></div>
+        <p class="note">An incident can involve several. Organisations rarely say how the attacker got in. The code, such as T1190, is the matching technique in <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, inferred from the method.</p></div>
       <div><h3>Breaches linked to a known vulnerability</h3><ul id="failles-liees" class="liees"></ul>
         <h3>Latest exploited vulnerabilities worldwide</h3><ul id="failles-recentes" class="liees"></ul>
         <p id="failles-texte" class="note"></p>
