@@ -16,7 +16,7 @@
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
   "verifie": "2027-01-01",
-  "version": 8,
+  "version": 10,
   "colonnes": [
    "Date de réception de la notification",
    "Secteur d'activité de l'organisme concerné",
@@ -136,11 +136,7 @@
     "n": 1280
    },
    {
-    "nom": "économiques",
-    "n": 1262
-   },
-   {
-    "nom": "Données relatives à des informations financières",
+    "nom": "Données relatives à des informations financières , économiques",
     "n": 1262
    },
    {
@@ -150,6 +146,10 @@
    {
     "nom": "Documents officiels",
     "n": 484
+   },
+   {
+    "nom": "Les données concernées ne sont pas connues pour le moment",
+    "n": 430
    }
   ]
  },
