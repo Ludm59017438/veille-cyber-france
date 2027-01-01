@@ -8,6 +8,18 @@ Les données, mises à jour deux fois par heure, n'ont pas de numéro de version
 
 Les versions 1.0.0 à 1.5.0 ont été reconstituées le 1er janvier 2027 à partir de l'historique du dépôt. Elles datent toutes de ce jour, celui de la mise en ligne.
 
+## 1.7.0 - 2027-01-01
+
+« Suis-je concerné ? » passe en tête et aide à écrire à l'organisme.
+
+### Ajouté
+- Un courrier prêt à envoyer, pour demander à un organisme si vos données font partie d'une fuite. Il se remplit dans le navigateur et rien n'est envoyé au site.
+- Le contact du délégué à la protection des données, d'après la liste de la CNIL. Seules les adresses de service sont montrées, et seulement quand l'organisme est reconnu sans doute.
+- Un bouton vers ce courrier sur chaque page d'incident.
+
+### Modifié
+- L'accueil s'ouvre sur la recherche « Un service que vous utilisez a-t-il été piraté ? ».
+
 ## 1.6.0 - 2027-01-01
 
 Le site a un historique de ses versions.
