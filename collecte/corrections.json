@@ -1,7 +1,34 @@
 {
- "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes.",
- "retirer": [],
- "modifier": {},
+ "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes. 'detacher' : adresse d'un article rangé chez la mauvaise victime, puis le bon organisme. 'fusionner' : listes d'identifiants d'incidents à réunir, le premier est gardé.",
+ "retirer": [
+  "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+ ],
+ "modifier": {
+  "https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/": {
+   "statut": "Confirmé",
+   "via": "Basware"
+  },
+  "france-titres-ants-2026-12-31": {
+   "statut": "Confirmé"
+  }
+ },
+ "detacher": {
+  "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149": {
+   "organisme": "Un grand cabinet d'avocats",
+   "lieu": "Paris",
+   "secteur": "Industrie et services"
+  }
+ },
+ "fusionner": [
+  [
+   "jeunes-sapeurs-pompiers-de-suippes-2026-12-31",
+   "marne-2026-12-31"
+  ],
+  [
+   "campus-france-2026-12-28",
+   "france-alumni-2026-12-29"
+  ]
+ ],
  "cascades": [
   {
    "prestataire": "Prestataire de stationnement",

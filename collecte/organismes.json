@@ -76,7 +76,14 @@
     ["Interflora", "Commerce", []]
   ],
   "_aide_noms": "Secteur et siège des noms exacts ci-dessous. Ils ne servent pas à repérer un organisme dans un titre de presse.",
+  "prestataires": {"Softway Madical": "Softway Medical", "Mon Club": "MonClub"},
   "noms": {
+    "JCDecaux": ["Industrie et services", "Neuilly-sur-Seine"],
+    "CEVA Logistics": ["Transport", "Marseille"],
+    "Magnolia": ["Banque et assurance", null],
+    "Novencia": ["Numérique", "Paris"],
+    "Plombier.in": ["Industrie et services", null],
+    "Deboisec": ["Commerce", null],
     "Alltricks": ["Commerce", "Châteaufort"],
     "Nuxe": ["Commerce", "Paris"],
     "Darjeeling": ["Commerce", null],

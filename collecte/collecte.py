@@ -9,6 +9,7 @@ import email.utils
 import functools
 import html
 import io
+import ipaddress
 import json
 import os
 import re
@@ -22,13 +23,14 @@ import urllib.robotparser
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
-from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 import attaquants  # noqa: E402  (collecte/attaquants.py)
 import failles  # noqa: E402  (collecte/failles.py)
+import annuaire  # noqa: E402  (collecte/annuaire.py)
+import pages  # noqa: E402  (collecte/pages.py)
 
 DATA = ICI.parent / "site" / "data"
 PARIS = ZoneInfo("Europe/Paris")
@@ -59,9 +61,35 @@ def ecrire(chemin, donnees):
     tmp.replace(chemin)
 
 
+def adresse_permise(url):
+    """Seulement le web public : un flux piégé ne doit pas nous envoyer lire une adresse interne."""
+    u = urllib.parse.urlsplit(url)
+    hote = (u.hostname or "").lower()
+    if u.scheme not in ("http", "https") or "." not in hote and ":" not in hote or hote.endswith((".local", ".internal", ".localhost")):
+        return False
+    try:
+        return ipaddress.ip_address(hote).is_global
+    except ValueError:
+        return not re.fullmatch(r"[\d.x]+", hote)      # 2130706433 ou 0x7f.1 : des adresses déguisées
+
+
+class Redirection(urllib.request.HTTPRedirectHandler):
+    """Ne suit une redirection que vers le web public, et jamais en emportant une clé."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not adresse_permise(newurl) or req.has_header("X-api-key") or req.has_header("Authorization"):
+            raise ValueError("redirection refusée")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_ouvrir = urllib.request.build_opener(Redirection).open
+
+
 def telecharger(url, limite=8_000_000, entetes=None):
+    if not adresse_permise(url):
+        raise ValueError("adresse refusée")
     req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "*/*", **(entetes or {})})
-    with urllib.request.urlopen(req, timeout=30) as rep:
+    with _ouvrir(req, timeout=30) as rep:
         if (entetes or {}).get("Accept") == "text/html" and rep.headers.get("tdm-reservation") == "1":
             raise ValueError("fouille de textes refusée par le site")
         corps = rep.read(limite + 1)
@@ -177,7 +205,7 @@ FRANCE = re.compile(r"\bfrance\b|francais|\.fr\b|\bministere\b|prefecture|\bchu\
 
 NON_CONFIRME = re.compile(r"(?:aucune?|pas|non|sans)\b[^.:;]{0,45}confirm\w*|a confirmer|confirmer\b")
 CONFIRME = re.compile(r"confirm|reconnai|\balerte(?:nt)? (?:ses|les)|\binform\w+ (?:ses|les)|previen\w+|avertit|\bannonce")
-REVENDIQUE = re.compile(r"revendi[qc]|affirme|pretend|\baurait|\bseraient?\b|pourrait|presum|mis en vente|a vendre")
+REVENDIQUE = re.compile(r"revendi[qc]|affirme|pretend|\baurai(?:en)?t\b|\bserai(?:en)?t\b|pourrai(?:en)?t|presum|mis en vente|met en vente|a vendre|menacent? de (?:divulguer|publier|diffuser)")
 
 SECTEURS = [
     ("Santé", r"hopital|hospitali|\bchu\b|clinique|sante\b|medica|laboratoire|pharma|ophtalmo|dentaire|patients"),
@@ -207,6 +235,8 @@ class Reperes:
         self.codes = lieux.get("codes", {})
         self.sans_tiret = {k.replace("'", "-").replace(" ", "-"): v for k, v in self.lieux.items()}
         self.deps = {plat(n): {"nom": n, "x": x, "y": y, "pop": 0, "dep": ""} for n, (x, y) in lieux["departements"].items()}
+        # Un même prestataire écrit de plusieurs façons
+        self.prestataires = {cle_organisme(a).replace(" ", ""): n for a, n in organismes.get("prestataires", {}).items()}
         self.organismes = []
         self.noms_exacts = organismes.get("noms", {})
         self.noms = {plat(n): v for n, v in organismes.get("noms", {}).items()}
@@ -218,6 +248,11 @@ class Reperes:
                 texte = a if court else plat(a)
                 self.organismes.append((re.compile(r"(?<![\w-])" + re.escape(texte) + r"(?![\w-])"), court, nom, secteur, len(a)))
         self.organismes.sort(key=lambda o: -o[4])
+
+    def commune(self, nom):
+        """« NEUILLY-SUR-SEINE », « MARSEILLE 13EME », « PARIS 17 » : l'écriture de l'annuaire des entreprises."""
+        cle = re.sub(r" \d+(?:er|e|eme)?(?: arrondissement)?$", "", plat(nom)).replace("'", "-").replace(" ", "-")
+        return self.sans_tiret.get(cle) or self.sans_tiret.get(re.sub(r"^st(e?)-", r"saint\1-", cle))
 
     def organisme(self, texte, entier=False):
         """entier : le texte est déjà un nom ; « GEODIS, groupe SNCF » n'est pas la SNCF."""
@@ -317,6 +352,9 @@ def trouver_organisme(titre, rep, titre_organisme=False):
     t = re.sub(r"^\[[^\]]*\]\s*", "", titre.replace("’", "'"))
     avant, sep, suite = t.partition(" :")
     nom = None
+    anonyme = re.match(r"\s*(Une? [^:,;(«!?]{4,60}?)(?=,|;|\s+" + VERBES + ")", suite) if sep and plat(avant) in {**rep.lieux, **rep.deps} else None
+    if anonyme:      # « Paris : un grand cabinet d'avocats, … victime » : la victime n'est pas la ville
+        return nettoyer_organisme(anonyme.group(1)), None
     if sep and plat(avant).strip("«» ") in VAGUES:
         t, sep = suite.strip(), ""
     if sep and len(avant) <= 70 and not CYBER.search(plat(avant)) and not re.search(r"donnees|identite|securite", plat(avant)):
@@ -351,10 +389,18 @@ def cle_organisme(nom):
 
 def cle_incident(organisme, lieu):
     """Ce qui identifie la victime : son nom, sinon la ville citée."""
-    return cle_organisme(organisme) or cle_organisme(lieu)
+    return (cle_organisme(organisme) or cle_organisme(lieu)).replace(" ", "")      # « FamilyWall » et « Family Wall »
 
 
-STATUT_SOURCE = {"confirmed": "Confirmé", "claimed": "Revendiqué", "unconfirmed": "Revendiqué", "credible": "Signalé"}
+# FrenchBreaches écrit « Revendication crédible, non confirmée » pour credible, « Fuite confirmée chez un prestataire » pour potential_provider.
+STATUT_SOURCE = {"confirmed": "Confirmé", "potential_provider": "Confirmé", "claimed": "Revendiqué", "unconfirmed": "Revendiqué", "credible": "Revendiqué"}
+
+
+def statut_des_titres(i):
+    """Un « Signalé » dont un titre dit « revendiqué » ou « confirme » était mal classé."""
+    if i["statut"] == "Signalé":
+        i["statut"] = max((statut(a["titre"]) for a in i["articles"] if a["source"] not in ("Bonjour la fuite", "Have I Been Pwned") and a.get("langue") != "en"),
+                          key=FORCE.get, default="Signalé")
 
 
 def statut(titre):
@@ -596,18 +642,94 @@ def enrichir(i, rep):
         i["dep"] = rep.deps[cle]["nom"] if cle in rep.deps and cle != "paris" else rep.codes.get(v["dep"]) if v else None
     elif rep.sieges.get(plat(i.get("organisme") or "")):      # aucune ville citée : on place l'organisme à son siège, et on le dit
         v = rep.sieges[plat(i["organisme"])]
-        i["siege"] = {"lieu": v["nom"], "x": v["x"], "y": v["y"]}
+        i["siege"] = {"lieu": v["nom"], "x": v["x"], "y": v["y"], "dep": rep.codes.get(v["dep"])}
     if i.get("lieu"):
         i.pop("siege", None)
     n = personnes(titres)
     if n and n > i.get("personnes", 0):
         i["personnes"] = n
+    if i.get("via"):
+        i["via"] = rep.prestataires.get(cle_organisme(i["via"]).replace(" ", ""), i["via"])
     if not i.get("via"):
         for a in i["articles"]:
             v = prestataire(a["titre"], i.get("organisme"))
             if v:
                 i["via"] = v
                 break
+
+
+def reunir(a, b):
+    """Verse l'incident b dans a. L'ancien identifiant est gardé : son lien continue de marcher."""
+    vus = {x["url"] for x in a["articles"]}
+    a["articles"] += [x for x in b["articles"] if x["url"] not in vus]
+    a["date"], a["dernier"] = min(a["date"], b["date"]), max(a["dernier"], b["dernier"])
+    if FORCE[b["statut"]] > FORCE[a["statut"]]:
+        a["statut"] = b["statut"]
+    if a["secteur"] == "Autre":
+        a["secteur"] = b["secteur"]
+    if b.get("personnes", 0) > a.get("personnes", 0):
+        a["personnes"] = b["personnes"]
+    if b.get("donnees"):
+        a["donnees"] = [t for t, _ in DONNEES if t in {*a.get("donnees", []), *b["donnees"]}]
+    for k, nom in (("methodes", "nom"), ("cves", "cve"), ("attaquants", "nom")):
+        for x in b.get(k, []):
+            if not any(y[nom] == x[nom] for y in a.setdefault(k, [])):
+                a[k].append(x)
+        if not a.get(k):
+            a.pop(k, None)
+    refs = [*a.get("refs", []), *filter(None, [b.get("ref")]), *b.get("refs", [])]
+    if refs:
+        a["refs"] = list(dict.fromkeys(refs))
+    for k in ("via", "lieu", "x", "y", "dep", "resume"):
+        if k in b and (k not in ("x", "y", "dep") or a.get("lieu") == b.get("lieu")):
+            a.setdefault(k, b[k])
+    a["anciens"] = list(dict.fromkeys([*a.get("anciens", []), b["id"], *b.get("anciens", [])]))
+
+
+def fusionner(incidents, corrections):
+    """Réunit les doublons : même nom à une espace ou un accent près, ou paire désignée dans corrections.json."""
+    retires, par_id = set(), {i["id"]: i for i in incidents}
+    for garde, *autres in corrections.get("fusionner", []):
+        for autre in autres:
+            if garde in par_id and autre in par_id:
+                reunir(par_id[garde], par_id.pop(autre))
+                retires.add(autre)
+    groupes = {}
+    for i in incidents:
+        if i["id"] not in retires and cle_organisme(i.get("organisme")):
+            groupes.setdefault(cle_incident(i["organisme"], None), []).append(i)
+    for groupe in groupes.values():
+        groupe.sort(key=lambda i: i["date"])
+        a = groupe[0]
+        for b in groupe[1:]:
+            if (date_de(b["date"]) - date_de(a["date"])).days <= MEME_INCIDENT:
+                if len(b["articles"]) > len(a["articles"]):
+                    a, b = b, a
+                reunir(a, b)
+                retires.add(b["id"])
+            else:
+                a = b
+    incidents[:] = [i for i in incidents if i["id"] not in retires]
+    return len(retires)
+
+
+def detacher(incidents, corrections, rep):
+    """Un article rangé chez la mauvaise victime ouvre son propre incident. corrections.json : "detacher": {adresse: {organisme, lieu…}}"""
+    for url, c in corrections.get("detacher", {}).items():
+        i = next((i for i in incidents if any(a["url"] == url for a in i["articles"])), None)
+        if not i or i["organisme"] == c["organisme"] or len(i["articles"]) < 2:
+            continue
+        a = next(a for a in i["articles"] if a["url"] == url)
+        i["articles"].remove(a)
+        for k in ("methodes", "attaquants", "cves"):
+            if k in i:
+                i[k] = [m for m in i[k] if m.get("url") != url]
+        i["date"] = min(x["date"] for x in i["articles"])
+        nouveau = {"id": re.sub(r"[^a-z0-9]+", "-", plat(c["organisme"]))[:50].strip("-") + "-" + a["date"], "date": a["date"], "dernier": a["date"] + "T12:00:00+00:00",
+                   "organisme": c["organisme"], "secteur": c.get("secteur", "Autre"), "statut": c.get("statut", statut(a["titre"])), "articles": [a]}
+        if c.get("lieu") and rep.lieux.get(plat(c["lieu"])):
+            poser_lieu(nouveau, rep.lieux[plat(c["lieu"])])
+        incidents.append(nouveau)
 
 
 def corriger(incidents, corrections, rep):
@@ -820,8 +942,8 @@ def maj_radar(chiffres, maintenant, charger=telecharger):
 FUITE_DEPOT = "https://framagit.org/aeris/bonjour-la-fuite.git"
 FUITE_SITE = "https://bonjourlafuite.eu.org/"
 DONNEES = [
-    ("E-mail", r"e-?mail|courriel|adresse electronique"), ("Nom et prénom", r"\bnoms?\b|prenom|identite\b|etat civil"),
-    ("Téléphone", r"telephon|mobile"), ("Adresse postale", r"adresses? postale|\badresses?\b(?! (?:e-?mail|mail|ip|electronique))|code postal"),
+    ("E-mail", r"e-?mail|emafil|adresse de messagerie|courriel|adresse electronique"), ("Nom et prénom", r"\bnoms?\b|prenom|identite\b|etat civil"),
+    ("Téléphone", r"telephon|mobile"), ("Adresse postale", r"adresses? postale|\badresses?\b(?! (?:e-?mai?l?|emaf|e?-?mails?|mail|ip|electronique|de (?:messagerie|courriel)))|code postal"),
     ("Date de naissance", r"naissance|\bage\b"), ("IBAN ou carte bancaire", r"\biban\b|\brib\b|banca|carte de paiement|mandat"),
     ("Mot de passe", r"mots? de passe|password"), ("Pièce d'identité", r"piece d'identite|carte d'identite|\bcni\b|passeport|permis de conduire|titre de sejour"),
     ("Numéro de sécurité sociale", r"securite sociale|\bnir\b"), ("Santé", r"sante\b(?!.*securite)|medica|ordonnance|patholog|handicap"),
@@ -865,10 +987,12 @@ def types_de_donnees(liste):
 def telecharger_fuites(dossier):
     """Copie seulement les fiches, pas les images."""
     def git(*a):
-        subprocess.run(["git", *a], check=True, capture_output=True, timeout=180)
+        subprocess.run(["git", "-c", "core.symlinks=false", "-c", "core.hooksPath=/dev/null", *a], check=True, capture_output=True, timeout=180,
+                       env={"PATH": os.environ.get("PATH", ""), "HOME": dossier, "GIT_TERMINAL_PROMPT": "0"})      # sans nos clés
     git("clone", "--depth", "1", "--filter=blob:none", "--sparse", FUITE_DEPOT, dossier)
     git("-C", dossier, "sparse-checkout", "set", "leaks")
-    return {f.stem: f.read_text(encoding="utf-8") for f in sorted(Path(dossier, "leaks").glob("*.yml"))}
+    return {f.stem: f.read_text(encoding="utf-8") for f in sorted(Path(dossier, "leaks").glob("*.yml"))
+            if not f.is_symlink() and f.stat().st_size < 200_000}
 
 
 def integrer_fuites(incidents, fiches, rep):
@@ -963,22 +1087,10 @@ def bilan_fuites(incidents, maintenant):
         a, m = (a + 1, 1) if m == 12 else (a, m + 1)
     return {"mois": {k: mois[k] for k in suite}, "total": len(base), "sur_un_an": len(recents), "avec_donnees": len(avec),
             "types": [{"nom": t, "n": n} for t, n in types.most_common()],
-            "records": [{"nom": i.get("organisme") or i.get("lieu"), "n": i["personnes"], "date": i["date"], "statut": i["statut"], "url": i["articles"][0]["url"]} for i in records]}
+            "records": [{"nom": i.get("organisme") or i.get("lieu"), "n": i["personnes"], "date": i["date"], "statut": i["statut"], "id": i["id"], "url": i["articles"][0]["url"]} for i in records]}
 
 
 # ---------- Programme ----------
-
-def flux_sortant(incidents, chemin, adresse):
-    lignes = []
-    for i in incidents[:50]:
-        a = i["articles"][0]
-        titre = (i.get("organisme") + " : " if i.get("organisme") else "") + (i.get("resume") or a["titre"])
-        lignes.append(f"<item><title>{escape(titre)}</title><link>{escape(a['url'])}</link><guid isPermaLink=\"false\">{escape(i['id'])}</guid>"
-                      f"<pubDate>{email.utils.format_datetime(date_de(i['dernier']))}</pubDate><description>{escape(i['statut'] + ', ' + a['source'])}</description></item>")
-    Path(chemin).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Veille cyber France</title>'
-                            f"<link>{escape(adresse)}</link><description>Incidents cyber signalés en France</description><language>fr</language>"
-                            + "".join(lignes) + "</channel></rss>\n", encoding="utf-8")
-
 
 def tableur(incidents, chemin):
     """Le registre en CSV, lisible par Excel (point-virgule, accents)."""
@@ -996,6 +1108,56 @@ def tableur(incidents, chemin):
     Path(chemin).write_text(sortie.getvalue(), encoding="utf-8-sig", newline="")
 
 
+REPRIS = ("registre", "chiffres", "actualites", "failles", "annuaire")
+
+
+def reprendre(adresse, charger=telecharger):
+    """Repart des données en ligne si elles sont plus récentes que celles du dépôt, qui ne sont enregistrées qu'une fois par jour."""
+    jeton = os.environ.get("GITHUB_RUN_ID", "0")
+    lus = {}
+    try:
+        for nom in REPRIS:
+            lus[nom] = json.loads(charger(f"{adresse}data/{nom}.json?reprise={jeton}", limite=30_000_000))
+    except Exception as e:
+        print("données en ligne illisibles, on garde celles du dépôt :", type(e).__name__)
+        return False
+    ici = lire(DATA / "registre.json", {"incidents": []})
+    la = lus["registre"]
+    if not isinstance(la.get("incidents"), list) or (la.get("maj") or "") <= (ici.get("maj") or "") or len(la["incidents"]) < 0.9 * len(ici["incidents"]):
+        return False
+    for nom, donnees in lus.items():
+        ecrire(DATA / f"{nom}.json", donnees)
+    print("données reprises du site en ligne :", la["maj"])
+    return True
+
+
+SANCTION = re.compile(r"sanction (?:de |d'un |d'une amende de )?(?:pres de )?([\d ,.]*)\s?(millions?|milliers)? ?(?:d'euros|euros)")
+
+
+def maj_sanctions(chiffres, fil, incidents):
+    """Les amendes de la CNIL pour un défaut de sécurité : la liste vérifiée, plus celles que son flux annonce."""
+    connues = lire(ICI / "sanctions.json", {"sanctions": []})["sanctions"]
+    trouvees = {s["url"]: s for s in chiffres.get("sanctions", []) if s.get("auto")}
+    for a in fil.values():
+        p = plat(a["titre"])
+        m, nom = SANCTION.search(p), re.search(r"l['’]encontre d(?:e la société |e l['’]|es sociétés |e la |e |u |['’])([^.]+)$", a["titre"])
+        if a["source"].startswith("CNIL") and m and nom and re.search(r"violation de donnees|securite", p):
+            montant = float((m.group(1).replace(" ", "").replace(",", ".") or "1")) * {"m": 1e6}.get((m.group(2) or " ")[0], 1)
+            trouvees[a["url"]] = {"organisme": nom.group(1).strip(), "date": a["date"][:10], "montant": int(montant), "url": a["url"], "auto": True}
+    deja = {s["url"] for s in connues}
+    liste = connues + [s for u, s in trouvees.items() if u not in deja]
+    par_id = {x: i for i in incidents for x in (i["id"], *i.get("anciens", []))}
+    for i in incidents:
+        i.pop("sanction", None)
+    for s in liste:
+        cibles = [par_id[x] for x in s.get("incidents", []) if x in par_id]
+        for i in cibles:
+            i["sanction"] = {k: s[k] for k in ("date", "montant", "url")}
+            i["statut"] = "Confirmé"      # la décision de la CNIL établit la fuite
+        s["pages"] = [i["id"] for i in cibles]
+    chiffres["sanctions"] = sorted(liste, key=lambda s: s["date"], reverse=True)
+
+
 def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     maintenant = maintenant or dt.datetime.now(UTC)
     config = lire(ICI / "sources.json", {})
@@ -1004,6 +1166,8 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     # Le registre garde tout ; incidents.json n'est que sa partie récente, pour la page d'accueil.
     incidents = lire(DATA / "registre.json", None) or lire(DATA / "incidents.json", {"incidents": []})
     incidents = incidents["incidents"]
+    detacher(incidents, corrections, rep)
+    print("doublons réunis :", fusionner(incidents, corrections))
     # Sources retirées, parce que leurs conditions l'exigent : tout ce qui en venait disparaît aussi.
     retirees = set(config.get("retirees", []))
     for i in incidents:
@@ -1039,6 +1203,9 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
             for a in sorted(articles, key=lambda a: a["date"]):
                 age = maintenant - a["date"]
                 if s.get("titre_organisme") and a["url"] in connus:
+                    dit = STATUT_SOURCE.get(a.get("categorie"))
+                    if dit and FORCE[dit] > FORCE[connus[a["url"]]["statut"]]:      # la source a tranché depuis
+                        connus[a["url"]]["statut"] = dit
                     v = prestataire(a["titre"], connus[a["url"]].get("organisme"))
                     if v:
                         connus[a["url"]].setdefault("via", v)
@@ -1140,8 +1307,16 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
 
     limite = (maintenant - dt.timedelta(days=GARDE_JOURS)).date().isoformat()
     incidents = [i for i in corriger(incidents, corrections, rep) if i["date"] >= limite]
+    fusionner(incidents, corrections)
+    repertoire = lire(DATA / "annuaire.json", {})
+    try:
+        print("noms cherchés dans l'annuaire :", annuaire.completer(repertoire, incidents, rep, maintenant, charger, cle_organisme))
+    except Exception as e:      # un complément, qui ne doit pas bloquer la mise à jour
+        print("annuaire des entreprises :", type(e).__name__, e)
     for i in incidents:
         enrichir(i, rep)
+        statut_des_titres(i)
+        annuaire.poser(i, repertoire, rep, cle_organisme)
         failles.methodes_des_titres(i)
         attaquants.des_titres(i, noms_groupes)
         for m in i.get("methodes", []):
@@ -1150,6 +1325,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     incidents.sort(key=lambda i: (i["date"], i["dernier"]), reverse=True)
     if incidents:
         chiffres.setdefault("fuites", {}).update(bilan_fuites(incidents, maintenant))
+    maj_sanctions(chiffres, fil, incidents)
     chiffres["methodes"] = failles.bilan(incidents, maintenant)
     for m in chiffres["methodes"]["methodes"]:
         m["technique"] = attaquants.TECHNIQUES.get(m["nom"])
@@ -1161,11 +1337,12 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         "sur_30_jours": sum((f.get("ajout") or "") >= mois_passe for f in connues.values()),
         "recentes": [f for f in base.get("failles", []) if f.get("ajout")][:12],
         "citees": {c["cve"]: connues[c["cve"]] for i in incidents for c in i.get("cves", []) if c["cve"] in connues},
-        "liees": [{"nom": i.get("organisme") or i.get("lieu"), "date": i["date"], "cves": i["cves"], "pirate": next((m["pirate"] for m in i.get("methodes", []) if m["nom"] == "Faille logicielle"), False)}
+        "liees": [{"nom": i.get("organisme") or i.get("lieu"), "id": i["id"], "date": i["date"], "cves": i["cves"], "pirate": next((m["pirate"] for m in i.get("methodes", []) if m["nom"] == "Faille logicielle"), False)}
                   for i in incidents if i.get("cves")][:30]}
     ecrire(DATA / "failles.json", base)
     debut = (maintenant - dt.timedelta(days=ACCUEIL_JOURS)).date().isoformat()
-    ecrire(DATA / "registre.json", {"incidents": incidents})
+    ecrire(DATA / "annuaire.json", repertoire)
+    ecrire(DATA / "registre.json", {"maj": etat["maj"], "incidents": incidents})
     ecrire(DATA / "incidents.json", {"incidents": [i for i in incidents if i["date"] >= debut]})
     recents = (maintenant - dt.timedelta(days=30)).isoformat()
     uniques = {plat(a["titre"]): a for a in fil.values()}      # un même article repris par plusieurs journaux d'un groupe
@@ -1173,10 +1350,13 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     anglais = [a for a in fil if a.get("langue") == "en"][:90]      # le fil reste d'abord français
     ecrire(DATA / "actualites.json", {"articles": [a for a in fil if a.get("langue") != "en" or a in anglais][:290]})
     tableur(incidents, DATA / "incidents.csv")
+    # Depuis quand chaque source est en panne : sert à l'alerte (.github/workflows).
+    depuis = chiffres.get("pannes", {})
+    chiffres["pannes"] = {l["nom"]: depuis.get(l["nom"], etat["maj"]) for l in etat["sources"] if not l["ok"]}
     ecrire(DATA / "chiffres.json", chiffres)
     ecrire(DATA / "etat.json", etat)
     proprio, _, nom = DEPOT.partition("/")
-    flux_sortant(incidents, DATA.parent / "feed.xml", f"https://{proprio.lower()}.github.io/{nom}/" if nom else "https://example.org/")
+    pages.ecrire(DATA.parent, incidents, chiffres, f"https://{proprio.lower()}.github.io/{nom}/" if nom else "https://example.org/", DEPOT, maintenant, sorted({d["nom"] for d in rep.deps.values()}))
     pannes = sum(not s["ok"] for s in etat["sources"])
     print(f"{len(incidents)} incidents, {pannes} source(s) en panne")
     if pannes == len(etat["sources"]):
@@ -1184,4 +1364,6 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
 
 
 if __name__ == "__main__":
+    if os.environ.get("SITE_EN_LIGNE"):
+        reprendre(os.environ["SITE_EN_LIGNE"])
     principal()

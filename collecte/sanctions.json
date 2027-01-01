@@ -1,0 +1,11 @@
+{
+ "_aide": "Amendes de la CNIL pour un défaut de sécurité ou après une fuite, vérifiées sur cnil.fr. 'incidents' : identifiants du registre concernés. Une amende annoncée ensuite par le flux de la CNIL s'ajoute toute seule ; copiez-la ici pour la relier à un incident. Ne nommez jamais un organisme que la CNIL a choisi de ne pas nommer.",
+ "sanctions": [
+  {"organisme": "Hôpital privé de la Loire", "date": "2026-07-21", "montant": 500000, "url": "https://www.cnil.fr/fr/sanction-hopital-prive-loire", "incidents": ["20250621-hopital-prive-de-la-loire"]},
+  {"organisme": "France Travail", "date": "2026-01-22", "montant": 5000000, "url": "https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail", "incidents": ["20240308-france-travail"]},
+  {"organisme": "Free Mobile", "date": "2026-01-08", "montant": 27000000, "url": "https://www.cnil.fr/fr/sanction-free-2026", "incidents": ["20241025-free-mobile"]},
+  {"organisme": "Free", "date": "2026-01-08", "montant": 15000000, "url": "https://www.cnil.fr/fr/sanction-free-2026", "incidents": ["20241025-free"]},
+  {"organisme": "Nexpublica France", "date": "2025-12-22", "montant": 1700000, "url": "https://www.cnil.fr/fr/securite-des-donnees-sanction-de-1-700-000-euros-lencontre-de-la-societe-nexpublica-france"},
+  {"organisme": "Mobius Solutions, ancien prestataire de Deezer", "date": "2025-12-11", "montant": 1000000, "url": "https://www.cnil.fr/fr/violation-de-donnees-sanction-dun-million-deuros-lencontre-de-la-societe-mobius-solutions-ltd"}
+ ]
+}
