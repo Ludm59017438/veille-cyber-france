@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="failles.html">Failles</a><a href="a-propos.html">À propos</a></nav></div></header>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="failles.html">Failles</a><a href="a-propos.html">À propos</a></nav><div class="langues"><strong>FR</strong><a href="en/registre.html" hreflang="en" lang="en" title="English version">EN</a></div></div></header>
 <main class="bande"><div class="large">
 <h1>Le registre</h1>
 <p class="intro">Tous les incidents relevés depuis 2024. Ceux d'avant décembre 2026 viennent de <a href="https://bonjourlafuite.eu.org">Bonjour la fuite</a>. <span id="total"></span></p>
@@ -17,14 +17,17 @@
   <label>Rechercher<input id="rq" type="search" placeholder="Ville, organisme, méthode, prestataire" autocomplete="off"></label>
   <label class="petit">Année<select id="annee"><option value="">Toutes</option></select></label>
   <label class="petit">Statut<select id="etat"><option value="">Tous</option><option>Confirmé</option><option>Revendiqué</option><option>Signalé</option></select></label>
+  <label class="petit">Technique<select id="technique"><option value="">Toutes</option></select></label>
+  <label class="petit">Attaquant<select id="attaquant"><option value="">Tous</option></select></label>
   <a class="bouton" href="data/incidents.csv" download>Télécharger pour Excel (CSV)</a>
 </div>
 <div class="defile"><table class="reg">
-<thead><tr><th scope="col">Date</th><th scope="col">Organisme</th><th scope="col">Ce qui est signalé</th><th scope="col">Données touchées</th><th scope="col">Méthode</th><th scope="col">Lieu</th><th scope="col">Secteur</th><th scope="col">Statut</th></tr></thead>
+<thead><tr><th scope="col">Date</th><th scope="col">Organisme</th><th scope="col">Ce qui est signalé</th><th scope="col">Données touchées</th><th scope="col">Attaquant</th><th scope="col">Méthode</th><th scope="col">Lieu</th><th scope="col">Secteur</th><th scope="col">Statut</th></tr></thead>
 <tbody id="lignes"><tr><td>Chargement…</td></tr></tbody>
 </table></div>
 <button id="suite" type="button" class="plus" hidden></button>
 </div></main>
+<script src="langue.js"></script>
 <script src="registre.js"></script>
 </body>
 </html>

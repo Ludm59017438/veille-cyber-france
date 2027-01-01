@@ -8,6 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="en/index.html">
 <link rel="alternate" type="application/rss+xml" title="Incidents" href="feed.xml">
 </head>
 <body>
@@ -19,9 +20,11 @@
       <a href="#analyse">Analyse</a>
       <a href="#chiffres">Chiffres</a>
       <a href="#actualites">Actualités</a>
-      <a href="failles.html">Failles</a><a href="registre.html">Registre</a>
+      <a href="failles.html">Failles</a>
+      <a href="registre.html">Registre</a>
       <a href="a-propos.html">À propos</a>
     </nav>
+    <div class="langues"><strong>FR</strong><a href="en/index.html" hreflang="en" lang="en" title="English version">EN</a></div>
   </div>
 </header>
 
@@ -101,7 +104,9 @@
     <p id="methodes-texte" class="intro"></p>
     <div class="colonnes ecart">
       <div><h3>Méthodes citées, sur un an</h3><div id="methodes-barres" class="lignes"></div>
-        <p class="note">Un incident peut en cumuler plusieurs. Les organismes disent rarement comment l'attaquant est entré.</p></div>
+        <p class="note">Un incident peut en cumuler plusieurs. Les organismes disent rarement comment l'attaquant est entré. Le code, comme T1190, est la technique correspondante du référentiel <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, déduite de la méthode.</p>
+        <div id="attaquants" hidden><h3>Attaquants les plus cités, sur un an</h3><ul id="attaquants-liste" class="liees"></ul>
+        <p class="note">Ces noms viennent de revendications ou d'articles. Un pirate peut mentir ou s'attribuer l'attaque d'un autre.</p></div></div>
       <div><h3>Fuites reliées à une faille connue</h3><ul id="failles-liees" class="liees"></ul>
         <h3>Dernières failles exploitées dans le monde</h3><ul id="failles-recentes" class="liees"></ul>
         <p id="failles-texte" class="note"></p>
@@ -134,7 +139,7 @@
       <p id="rancon-texte"></p>
       <div id="rancon-semaines" class="barres fines"></div>
       <div id="rancon-groupes" class="lignes"></div>
-      <p class="note">Ce sont des revendications de criminels, souvent fausses. Le nom des victimes n'est pas repris dans ces totaux. En orange : plus du double d'une semaine habituelle. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
+      <p class="note">Ce sont des revendications de criminels, souvent fausses. Les techniques habituelles décrivent le groupe, pas chaque attaque. Le nom des victimes n'est pas repris dans ces totaux. En orange : plus du double d'une semaine habituelle. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
     </div>
   </div>
   </div>
@@ -143,7 +148,7 @@
 <section id="actualites" class="bande">
   <div class="large">
     <h2>Le fil de l'actualité cyber</h2>
-    <p class="intro">Alertes officielles, enquêtes, failles et études : tout ce qui n'est pas un incident français.</p>
+    <p class="intro">Alertes officielles, enquêtes, failles et études, en français et en anglais : tout ce qui n'est pas un incident français.</p>
     <div id="rubriques" class="filtres" role="group" aria-label="Rubrique"></div>
     <ul id="fil" class="fil"></ul>
     <button id="fil-plus" type="button" class="plus" hidden></button>
@@ -166,6 +171,7 @@
     <p>Inspiré de <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée.</p>
   </div>
 </footer>
+<script src="langue.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

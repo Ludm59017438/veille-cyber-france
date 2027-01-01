@@ -135,3 +135,6 @@ h3{margin:0 0 14px;font-size:20px;font-weight:800}
 @media(max-width:480px){article{grid-template-columns:minmax(0,1fr)}.fines>div:nth-child(even) span{visibility:hidden}.barres{gap:6px}.fines{gap:3px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 html{overflow-x:clip}
+.langues{display:flex;gap:2px;font-size:15px;margin-left:auto}.langues>*{min-width:36px;min-height:32px;display:flex;align-items:center;justify-content:center;border-radius:4px}.langues strong{background:#fff;color:var(--nuit)}.langues a{color:inherit}
+.attack{font-size:.85em;white-space:nowrap}.habitudes{margin:4px 0 0;font-size:14px;color:var(--gris)}.lignes div .habitudes{display:block}
+.origine{color:var(--gris);font-size:15px}#attaquants{margin-top:32px}

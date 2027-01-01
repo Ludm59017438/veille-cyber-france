@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a></nav></div></header>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a></nav><div class="langues"><strong>FR</strong><a href="en/a-propos.html" hreflang="en" lang="en" title="English version">EN</a></div></div></header>
 <main class="bande"><div class="large"><div class="texte">
 <h1>À propos</h1>
 <p>Ce site réunit les cyberattaques et fuites de données signalées en France. Chaque incident renvoie vers les articles qui en parlent.</p>
@@ -30,6 +30,14 @@
 <p>Il écarte les phrases de conseil et les hypothèses. « Selon le pirate » signale une méthode que seul l'attaquant affirme. La plupart des organismes ne disent pas comment ils ont été piratés : l'absence de méthode ne veut rien dire.</p>
 <p>Une faille est « citée » quand l'article donne son numéro. Elle est « rapprochée » quand il nomme seulement le logiciel et qu'une faille de ce logiciel figure au catalogue des failles exploitées. Un rapprochement est une piste, pas une preuve.</p>
 
+<h2>Les attaquants et les techniques</h2>
+<p>Le site rapporte le nom d'un pirate ou d'un groupe quand un article ou <a href="https://www.ransomware.live">Ransomware.live</a> le donne, toujours avec sa source. Ce n'est pas une preuve : un pirate peut mentir ou s'attribuer l'attaque d'un autre. Seuls les pseudonymes et les noms de groupes sont repris, jamais l'identité d'une personne.</p>
+<p>Ransomware.live sert seulement à compléter des incidents déjà rapportés ailleurs. Les organismes qu'un groupe est seul à citer ne sont pas ajoutés.</p>
+<p>Les codes comme T1190 viennent du référentiel <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>. Ils sont déduits de la méthode signalée, sans analyse technique de l'attaque.</p>
+
+<h2>Français et anglais</h2>
+<p>Les titres des articles français restent en français dans la version anglaise, avec une phrase en anglais construite à partir des données. Les sources en anglais ne créent un incident que si l'article cite la France et un organisme connu du site.</p>
+
 <h2>Ce que montre la carte</h2>
 <p>Un point plein marque la ville citée par les sources. Un point creux marque le siège de l'organisme, quand aucune ville n'est citée : l'attaque a pu avoir lieu ailleurs. Ces sièges ne comptent pas dans le classement des départements.</p>
 
@@ -41,14 +49,15 @@
 <p>Un organisme mal nommé, une ville fausse, un incident à retirer ? <a id="lien-erreur" href="https://github.com">Écrivez-nous sur GitHub</a>, avec le nom de l'incident et ce qu'il faut corriger.</p>
 
 <h2>Vie privée</h2>
-<p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
+<p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Le choix de la langue est gardé dans votre navigateur, et n'est envoyé nulle part. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
 
 <h2>Mentions légales</h2>
 <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 
 <h2>Crédits</h2>
-<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. Fiches de fuites : <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, licence MIT. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Failles : <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">catalogue KEV de la CISA</a>, CC0, <a href="https://www.cve.org">programme CVE</a> et <a href="https://www.first.org/epss">EPSS de FIRST</a> ; ces organismes ne cautionnent pas ce site. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
+<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. ATT&amp;CK® : <span lang="en">© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Nombre de comptes : <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. Alertes britanniques : NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Fiches de fuites : <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, licence MIT. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Failles : <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">catalogue KEV de la CISA</a>, CC0, <a href="https://www.cve.org">programme CVE</a> et <a href="https://www.first.org/epss">EPSS de FIRST</a> ; ces organismes ne cautionnent pas ce site. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
 </div></div></main>
+<script src="langue.js"></script>
 <script src="a-propos.js"></script>
 </body>
 </html>
