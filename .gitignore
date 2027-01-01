@@ -2,3 +2,4 @@ __pycache__/
 *.tmp
 site/data/etat.json
 site/feed.xml
+site/data/incidents.csv
