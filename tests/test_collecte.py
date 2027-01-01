@@ -30,6 +30,15 @@ class Tri(unittest.TestCase):
             with self.subTest(titre):
                 self.assertEqual(voir(titre), attendu)
 
+    def test_source_de_noms(self):
+        src = {"nom": "S", "titre_organisme": True}
+        voir = lambda t, cat: c.analyser({"titre": t, "chapo": "Une fuite touche des clients français", "categorie": cat}, src, REP)
+        self.assertEqual(voir("Fitness Park (Via Resamania)", "confirmed")["statut"], "Confirmé")
+        self.assertEqual(voir("Ville de Bourges", "credible")["statut"], "Signalé")
+        self.assertIsNone(voir("Ville de Bourges", "false"))
+        self.assertEqual(voir("GEODIS - Groupe SNCF (via Basware)", "confirmed")["organisme"], "GEODIS - Groupe SNCF")
+        self.assertEqual(voir("Hôtel 37 Lodge (Courbevoie, Paris La Défense)", "")["lieu"]["nom"], "Courbevoie")
+
     def test_hors_sujet(self):
         for titre in ("Crypto.com, 2,9 millions d'adresses électroniques à vendre",
                       "Gemini : du code de Google dérobé lors d'une cyberattaque",
@@ -60,7 +69,7 @@ class Donnees(unittest.TestCase):
             c.lire_flux(b'<!DOCTYPE r [<!ENTITY a "b">]><rss/>')
 
     def test_cnil(self):
-        for d in ("2026-05", "15/05/2026", "05/2026", "2026-05-15"):
+        for d in ("2026-05", "15/05/2026", "05/2026", "2026-05-15", "mai 2026", "15/05/2026 10:22"):
             self.assertEqual(c.cnil_par_mois("Date de réception;Secteur\n" + f"{d};x\n" * 1200), {"2026-05": 1200})
         with self.assertRaises(ValueError):
             c.cnil_par_mois("Date;Secteur\n" + "n/a;x\n" * 1200)
