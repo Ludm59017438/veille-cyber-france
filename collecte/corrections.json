@@ -1,0 +1,47 @@
+{
+ "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes.",
+ "retirer": [],
+ "modifier": {},
+ "cascades": [
+  {
+   "prestataire": "Prestataire de stationnement",
+   "detail": "Attaqué les 20 et 21 décembre",
+   "victimes": [
+    {
+     "nom": "Versailles",
+     "date": "2026-12-23"
+    },
+    {
+     "nom": "Dijon",
+     "date": "2026-12-24"
+    },
+    {
+     "nom": "Lyon",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": {
+    "nom": "Cyberiris",
+    "url": "https://cyberiris.fr/blog/cyberattaques-france-fin-decembre-2026/"
+   }
+  },
+  {
+   "prestataire": "Isoskèle, filiale de La Poste",
+   "detail": "Un client alerté dès le 16 décembre",
+   "victimes": [
+    {
+     "nom": "Seine-Saint-Denis",
+     "date": "2026-12-23"
+    },
+    {
+     "nom": "Aéroport de Nice",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": {
+    "nom": "Vernam",
+    "url": "https://vernam.fr/isoskele"
+   }
+  }
+ ]
+}
