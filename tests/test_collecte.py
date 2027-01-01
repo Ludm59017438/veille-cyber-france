@@ -381,5 +381,29 @@ class Nouveautes(unittest.TestCase):
                 c.DATA = avant
 
 
+class Qualite(unittest.TestCase):
+    def test_dates_a_venir(self):
+        self.assertEqual(c.date_passee("2026-12-31", "2027-01-01"), "2026-12-31")
+        self.assertEqual(c.date_passee("2027-01-02", "2027-01-01"), "2027-01-01")      # décalage horaire
+        self.assertEqual(c.date_passee("2027-12-28", "2027-01-01"), "2026-12-28")      # faute d'année dans la source
+        self.assertEqual(c.date_passee("2028-02-29", "2027-06-01"), "2027-02-28")
+
+    def test_societe_des(self):
+        self.assertEqual(c.cle_incident("Société des eaux de l’est", None), c.cle_incident("Eaux de l'Est", None))
+        self.assertNotEqual(c.cle_incident("Société générale", None), c.cle_incident("Générale", None))
+
+    def test_pages_des_prestataires(self):
+        """langue.js et pages.py doivent donner le même nom de fichier."""
+        import shutil, subprocess
+        if not shutil.which("node"):
+            self.skipTest("node absent")
+        code = (c.DATA.parent / "langue.js").read_text(encoding="utf-8")
+        ligne = next(l for l in code.splitlines() if l.startswith("const pagePrestataire"))
+        noms = ["Isoskèle", "Essilor / BBGR", "Direction du Numérique (DINUM)", "L’œil & Cie", "x" * 90]
+        js = "const EN=false,BASE='';" + ligne + "console.log(JSON.stringify(" + json.dumps(noms) + ".map(pagePrestataire)))"
+        r = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(r, [f"prestataire/{c.pages.cle(n)}.html" for n in noms])
+
+
 if __name__ == "__main__":
     unittest.main()
