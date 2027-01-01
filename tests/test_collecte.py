@@ -362,6 +362,7 @@ class Nouveautes(unittest.TestCase):
         self.assertEqual((n, base["noms"]["Nexity"]["url"], "url" in base["noms"]["Fédération Française de Tir"]), (4, "https://nexity.fr/contact", False))
         c.dpo.maj(base, incidents, {}, {}, T0 + dt.timedelta(hours=1), charger, c.cle_organisme, c.plat)      # pas de second téléchargement
         self.assertEqual(len(lus), 2)
+        self.assertIsNone(c.dpo.adresse_web("https://urlr.me/abc"))
         for nominative in ("jean.dupont@x.fr", "marie.dpo@x.fr", "secretariat35@x.fr", "dpo@x", "dpo@x.fr?bcc=y"):
             self.assertFalse(c.dpo.generique(nominative, "X", c.plat), nominative)
 
