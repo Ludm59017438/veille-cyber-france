@@ -32,6 +32,7 @@ jobs:
       - name: Lire les sources
         env:
           RANSOMWARE_LIVE_TOKEN: ${{ secrets.RANSOMWARE_LIVE_TOKEN }}   # facultatif
+          RADAR_API_TOKEN: ${{ secrets.RADAR_API_TOKEN }}               # attaques web, lecture seule
         run: python3 collecte/collecte.py
 
       - name: Enregistrer les nouveautés
