@@ -388,6 +388,18 @@ class Qualite(unittest.TestCase):
         self.assertEqual(c.date_passee("2027-12-28", "2027-01-01"), "2026-12-28")      # faute d'année dans la source
         self.assertEqual(c.date_passee("2028-02-29", "2027-06-01"), "2027-02-28")
 
+    def test_meme_menu_partout(self):
+        import re
+        lire = lambda t: re.findall(r'<a href="(?:\.\./)*(?:index\.html)?([^"]*)"[^>]*>([^<]*)</a>', re.search(r"<nav.*?</nav>", t, re.S)[0])
+        site = c.DATA.parent
+        mots = c.pages.lire_langue(site)
+        for en in (False, True):
+            attendu = lire(c.pages.page(c.pages.Langue(en, *mots), "incident/x.html", "", "", "", "https://x/"))
+            self.assertEqual(len(attendu), 9)
+            for n in ("index", "concerne", "registre", "failles", "a-propos"):
+                with self.subTest(n, en=en):
+                    self.assertEqual(lire((site / ("en" if en else "") / f"{n}.html").read_text(encoding="utf-8")), attendu)
+
     def test_societe_des(self):
         self.assertEqual(c.cle_incident("Société des eaux de l’est", None), c.cle_incident("Eaux de l'Est", None))
         self.assertNotEqual(c.cle_incident("Société générale", None), c.cle_incident("Générale", None))
