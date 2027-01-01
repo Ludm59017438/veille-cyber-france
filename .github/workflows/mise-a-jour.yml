@@ -25,6 +25,8 @@ jobs:
       url: ${{ steps.pages.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main      # toujours la dernière version, même si ce lancement a attendu
 
       - name: Vérifier le tri
         run: python3 -m unittest discover -s tests
@@ -42,8 +44,10 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Nouvelles données"
-            git pull --rebase
-            git push
+            for essai in 1 2 3; do
+              git pull --rebase --autostash && git push && break
+              sleep 5
+            done
           fi
 
       - uses: actions/configure-pages@v6
