@@ -116,6 +116,33 @@ class Donnees(unittest.TestCase):
         self.assertEqual(d["secteurs"], [{"nom": "Santé", "n": 1100}, {"nom": "Finance", "n": 300}])
         self.assertEqual(d["causes"][0]["nom"], "Vol")
 
+    def test_methodes(self):
+        f = c.failles
+        kev = [{"cve": "CVE-2022-43939", "produit": "Pentaho Business Analytics (BA) Server", "ajout": "2025-03-03"}, {"cve": "CVE-2026-1", "produit": "Exchange Server", "ajout": "2026-12-01"}]
+        m, p = f.chercher_methodes("Le pirate affirme avoir exploité deux vulnérabilités datant de 2022 affectant Pentaho, une solution informatique.")
+        self.assertEqual((m, f.rapprocher(p[0], kev, "2027-01-01")), ({"Faille logicielle": True}, ["CVE-2022-43939"]))
+        for t in ("Ces données présentent un risque d'hameçonnage et de fraude.", "Méfiez-vous des messages qui exploitent une faille de votre téléphone.",
+                  "Aucune faille n'a été exploitée selon l'entreprise.", "Des mots de passe ont été dérobés après l'attaque du 12 mars."):
+            self.assertEqual(f.chercher_methodes(t)[0], {}, t)
+        self.assertEqual(f.chercher_methodes("Le vol a eu lieu via le compte compromis d'un agent.")[0], {"Identifiants volés": False})
+
+    def test_lecture_respectueuse(self):
+        f = c.failles
+        page = "<title>Ixina piratée</title><nav><p>Une faille exploitée ailleurs, sans rapport.</p></nav><p>L'attaquant a exploité la faille CVE-2026-12345 du site.</p>".encode()
+        def charger(u, limite=0, entetes=None):
+            if "tdmrep" in u:
+                return b'[{"location":"/*","tdm-reservation":1}]' if "reserve" in u else (_ for _ in ()).throw(OSError())
+            return page
+        lot = [{"date": "2026-12-30", "organisme": "Ixina", "articles": [{"titre": "x", "source": s, "url": u}]} for s, u in (("A", "https://a.fr/1"), ("B", "https://reserve.fr/1"))]
+        f.lire_articles(lot, {}, T0, charger, lambda u, ch: True, lambda u: 0, dormir=lambda s: None)
+        self.assertEqual([x["cve"] for x in lot[0]["cves"]], ["CVE-2026-12345"])
+        self.assertNotIn("methodes", lot[1])      # le site réserve ses droits : rien n'est lu
+
+    def test_score(self):
+        fiche = {"containers": {"cna": {"metrics": [{"cvssV3_1": {"baseScore": 9}}]}, "adp": [{"metrics": [{"cvssV4_0": {"baseScore": 8.7}}]}]}}
+        self.assertEqual(c.failles.score_de(fiche), (8.7, "4.0"))
+        self.assertEqual(c.failles.score_de({}), (None, None))
+
     def test_bonjour_la_fuite(self):
         fiches = {
             "20241025-free": "---\nprocessor: Free\norganization_type: private_company\ndate: 2024-10-25\nvolume: 5,1 millions de personnes\ndata:\n- nom, prénom\n- IBAN\nlinks:\n- text: Source\n  href: https://a.fr/x\n- text: Source\n  href: \"/img/free.png\"\n",
