@@ -44,6 +44,24 @@ class Tri(unittest.TestCase):
                          "des données clients dérobées après le piratage de Neoteem")
         self.assertEqual(c.premiere_phrase("Cyberattaque chez Canal+ : Le groupe confirme. Suite"), "Cyberattaque chez Canal+ : Le groupe confirme")
 
+    def test_prestataire(self):
+        for titre, organisme, attendu in (("Fitness Park (via Resamania)", "Fitness Park", "Resamania"),
+                                          ("Alumni INSA Lyon (Via Eudonet / NetAnswer)", "Alumni INSA Lyon", "Eudonet"),
+                                          ("Incident de sécurité chez iPaidThat : la Caisse d’Épargne alerte", "Caisse d'épargne", "iPaidThat"),
+                                          ("Cyberattaque chez Monoprix : les données", "Monoprix", None),
+                                          ("ENAC : piratage de son prestataire de recrutement", "ENAC", None)):
+            with self.subTest(titre):
+                self.assertEqual(c.prestataire(titre, organisme), attendu)
+
+    def test_personnes(self):
+        self.assertEqual(c.personnes("environ 36 000 personnes"), 36000)
+        self.assertEqual(c.personnes("près de 4 millions d'usagers"), 4_000_000)
+        self.assertIsNone(c.personnes("35 millions d'enregistrements"))
+
+    def test_rubrique(self):
+        self.assertEqual(c.rubrique({"titre": "Deux hackers interpellés à Lille"}, AUTRE), "Justice")
+        self.assertIsNone(c.rubrique({"titre": "Cinq applications pour le Nouvel An"}, AUTRE))
+
     def test_hors_sujet(self):
         for titre in ("Crypto.com, 2,9 millions d'adresses électroniques à vendre",
                       "Gemini : du code de Google dérobé lors d'une cyberattaque",
