@@ -777,8 +777,8 @@
  },
  "methodes": {
   "incidents": 757,
-  "avec": 164,
-  "articles_lus": 72,
+  "avec": 161,
+  "articles_lus": 37,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -786,15 +786,15 @@
    },
    {
     "nom": "Rançongiciel",
-    "n": 13
+    "n": 12
    },
    {
     "nom": "Faille logicielle",
-    "n": 3
+    "n": 2
    },
    {
     "nom": "Site défiguré",
-    "n": 3
+    "n": 2
    }
   ]
  },
