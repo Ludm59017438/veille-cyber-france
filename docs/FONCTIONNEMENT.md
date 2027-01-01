@@ -8,6 +8,7 @@
 - [Le français et l'anglais](#le-français-et-langlais)
 - [Les pages fabriquées](#les-pages-fabriquées)
 - [Les sanctions de la CNIL](#les-sanctions-de-la-cnil)
+- [Les contacts et le courrier](#les-contacts-et-le-courrier)
 - [Les fichiers](#les-fichiers)
 - [Corriger le tri](#corriger-le-tri)
 - [Ajouter ou retirer une source](#ajouter-ou-retirer-une-source)
@@ -53,6 +54,7 @@ Le site est fait de pages simples, sans base de données, sans cookie et sans ap
 | Have I Been Pwned | Nombre de comptes touchés, pour des incidents déjà connus | Une fois par jour |
 | CERT-FR | Alerte du bandeau et rubrique « Alertes » | Chaque passage |
 | Annuaire public des entreprises | Siège et secteur, quand aucune source ne les donne | 120 noms par passage, une fois par nom |
+| CNIL, liste des délégués à la protection des données (data.gouv.fr) | Contact à qui écrire après une fuite | Une fois par semaine, ou le lendemain d'un nouvel organisme |
 | CNIL, son flux d'actualité | Amendes liées à la sécurité, si l'organisme est nommé | Chaque passage |
 | CNIL, sur data.gouv.fr | Violations déclarées : mois, secteurs, données, ampleur, origine | Une vérification par jour, publication en retard de trois mois au moins |
 | Ransomware.live | Nombre de revendications, groupe derrière un incident déjà connu, techniques habituelles des groupes | 2 heures |
@@ -175,6 +177,27 @@ Dans les bilans, la comparaison avec les mois passés n'utilise que Bonjour la f
 
 Règle à tenir : ne jamais nommer un organisme que la CNIL a choisi de ne pas nommer, même si la presse le fait.
 
+## Les contacts et le courrier
+
+`collecte/dpo.py` lit la liste des délégués à la protection des données (DPO) publiée par la CNIL et garde, dans `site/data/dpo.json`, le contact des organismes du registre. Dans le doute, il ne garde rien :
+
+- **Adresse de service seulement.** `dpo@`, `rgpd@` ou `donnees-personnelles@` passent, `prenom.nom@` jamais. La CNIL rappelle que réutiliser une adresse personnelle engage nos propres obligations RGPD.
+- **Un second indice en plus du nom.** Même SIREN, nom présent dans l'adresse du site ou de la messagerie, ou nom long et unique. Sans cela, « Laforêt » renverrait vers une boucherie.
+- **Aucun choix au hasard.** Deux contacts possibles : aucun n'est montré.
+
+Pour corriger ou retirer un contact, ajoutez dans `collecte/corrections.json` :
+
+```json
+"dpo": {
+  "Nom affiché sur le site": {"nom": "NOM OFFICIEL", "ville": "PARIS", "mail": "dpo@exemple.fr"},
+  "Organisme mal relié": null
+}
+```
+
+Pour tout rechercher de nouveau après un changement de règle, augmentez `VERSION` dans `dpo.py`.
+
+Le courrier est dans `site/concerne.js`. Il reste en français sur la version anglaise, car il s'adresse à un organisme français. Ce que le visiteur tape ne quitte pas son navigateur : même le nom cherché depuis l'accueil passe après le `#` de l'adresse, que le navigateur n'envoie pas.
+
 ## Les fichiers
 
 | Fichier | Rôle |
@@ -184,6 +207,7 @@ Règle à tenir : ne jamais nommer un organisme que la CNIL a choisi de ne pas n
 | `collecte/attaquants.py` | Noms des attaquants, techniques MITRE, Ransomware.live |
 | `collecte/pages.py` | Pages d'incident, de prestataire, bilans, flux RSS |
 | `collecte/annuaire.py` | Siège et secteur, par l'annuaire des entreprises |
+| `collecte/dpo.py` | Contacts des délégués à la protection des données |
 | `collecte/sanctions.json` | Amendes de la CNIL |
 | `collecte/sources.json` | Liste des flux lus et des sources retirées |
 | `collecte/organismes.json` | Organismes connus, leur secteur et leur siège |
@@ -199,6 +223,7 @@ Règle à tenir : ne jamais nommer un organisme que la CNIL a choisi de ne pas n
 | `site/data/failles.json` | Base des failles |
 | `site/data/incidents.csv` | Le registre pour Excel |
 | `site/data/annuaire.json` | Noms déjà cherchés dans l'annuaire |
+| `site/data/dpo.json` | Contacts retenus |
 | `site/conseils.json` | Conseils selon les données touchées |
 | `outils/alerte.py` | Ouvre et ferme les tickets d'alerte |
 | `outils/jour.py` | Dit si la copie du jour reste à faire |
