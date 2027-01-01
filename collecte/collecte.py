@@ -616,6 +616,26 @@ def personnes(texte):
     return max(trouves, default=None)
 
 
+LIGNES = re.compile(r"(\d{1,3}(?: \d{3})+|\d+(?:[.,]\d+)?)\s*(milliards?|millions?|milliers)?\s*(?:de |d['’])?(?:enregistrements|lignes|donnees|amendes|numeros de telephone)\b")
+POIDS = re.compile(r"(\d+(?: \d{3})*(?:[.,]\d+)?)\s?\+?\s?(go|gb|to|tb)\b")
+
+
+def volume(textes):
+    """Le plus grand volume annoncé, hors nombre de personnes : {"lignes": 120000000, "go": 1.69}. Vide si rien n'est dit."""
+    lignes, go = [], []
+    for texte in textes:
+        p = plat(texte)
+        for n, unite in LIGNES.findall(p):
+            v = float(n.replace(" ", "").replace(",", ".")) * (1e9 if unite.startswith("milliard") else 1e6 if unite.startswith("million") else 1e3 if unite else 1)
+            if v >= 1000 and not (not unite and 1990 <= v <= 2100):
+                lignes.append(round(v))
+        for n, unite in POIDS.findall(p):
+            v = float(n.replace(" ", "").replace(",", ".")) * (1000 if unite[0] == "t" else 1)
+            if 0 < v <= 100_000:
+                go.append(v)
+    return {**({"lignes": max(lignes)} if lignes else {}), **({"go": max(go)} if go else {})}
+
+
 def prestataire(titre, organisme):
     """« Fitness Park (via Resamania) », « piratage de son prestataire Basware », « cyberattaque chez Resamania »."""
     t = titre.replace("’", "'")
@@ -650,6 +670,11 @@ def enrichir(i, rep):
     n = personnes(titres)
     if n and n > i.get("personnes", 0):
         i["personnes"] = n
+    v = volume([a["titre"] for a in i["articles"] if a.get("langue") != "en"])
+    if v:
+        i["volume"] = v
+    else:
+        i.pop("volume", None)
     if i.get("via"):
         i["via"] = rep.prestataires.get(cle_organisme(i["via"]).replace(" ", ""), i["via"])
     if not i.get("via"):
@@ -875,7 +900,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
 
 def totaux_rancongiciels(victimes, maintenant):
     """Ne garde que des nombres. Le nom des victimes n'est jamais écrit : ce sont des menaces, souvent fausses."""
-    groupes, secteurs, semaines, annee, trente = Counter(), Counter(), Counter(), 0, 0
+    groupes, groupes_an, secteurs, semaines, annee, trente = Counter(), Counter(), Counter(), Counter(), 0, 0
     lundi = maintenant.date() - dt.timedelta(days=maintenant.weekday())
     for v in victimes:
         quand = date_de(str(v.get("discovered") or v.get("published") or ""))
@@ -884,6 +909,8 @@ def totaux_rancongiciels(victimes, maintenant):
         j = quand.date()
         annee += j.year == maintenant.year
         trente += (maintenant.date() - j).days < 30
+        if (maintenant.date() - j).days < 365:
+            groupes_an[str(v.get("group_name") or v.get("group") or "inconnu")[:40]] += 1
         if (maintenant.date() - j).days < 90:
             groupes[str(v.get("group_name") or v.get("group") or "inconnu")[:40]] += 1
             activite = propre(str(v.get("activity") or v.get("sector") or ""), 40)
@@ -894,6 +921,7 @@ def totaux_rancongiciels(victimes, maintenant):
             semaines[n] += 1
     return {"annee": maintenant.year, "total_annee": annee, "total_90j": sum(groupes.values()), "total_30j": trente,
             "groupes_90j": [{"nom": g, "n": n} for g, n in groupes.most_common(6)],
+            "groupes_an": [{"nom": g, "n": n} for g, n in groupes_an.most_common(30)],
             "secteurs_90j": [{"nom": g, "n": n} for g, n in secteurs.most_common(6)],
             "semaines": [{"lundi": (lundi - dt.timedelta(weeks=n)).isoformat(), "n": semaines[n]} for n in range(12, -1, -1)]}
 
@@ -901,7 +929,7 @@ def totaux_rancongiciels(victimes, maintenant):
 def maj_rancongiciels(chiffres, maintenant, charger=telecharger, incidents=()):
     avant = date_de(chiffres.get("rancongiciels", {}).get("maj"))
     jeton = os.environ.get("RANSOMWARE_LIVE_TOKEN", "").strip()
-    complet = not jeton or any("techniques" in g for g in chiffres.get("rancongiciels", {}).get("groupes_90j", []))
+    complet = "groupes_an" in chiffres.get("rancongiciels", {}) and (not jeton or any("techniques" in g for g in chiffres.get("rancongiciels", {}).get("groupes_90j", [])))
     if avant and maintenant - avant < dt.timedelta(hours=2) and complet:
         return
     if jeton:
@@ -1358,6 +1386,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         annuaire.poser(i, repertoire, rep, cle_organisme)
         failles.methodes_des_titres(i)
         attaquants.des_titres(i, noms_groupes)
+        attaquants.unifier(i)
         for m in i.get("methodes", []):
             m["technique"] = attaquants.TECHNIQUES.get(m["nom"])
     incidents = corriger(incidents, corrections, rep)
@@ -1368,7 +1397,9 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     chiffres["methodes"] = failles.bilan(incidents, maintenant)
     for m in chiffres["methodes"]["methodes"]:
         m["technique"] = attaquants.TECHNIQUES.get(m["nom"])
-    chiffres["attaquants"] = attaquants.bilan(incidents, (maintenant - dt.timedelta(days=365)).date().isoformat())
+    un_an = (maintenant - dt.timedelta(days=365)).date().isoformat()
+    chiffres["attaquants"] = attaquants.bilan(incidents, (maintenant - dt.timedelta(days=365)).date().isoformat(), chiffres.get("rancongiciels", {}).get("groupes_an", []))
+    chiffres["attaquants_connus"] = {"avec": sum(bool(i.get("attaquants")) and i["date"] >= un_an for i in incidents), "incidents": sum(i["date"] >= un_an for i in incidents)}
     mois_passe = (maintenant - dt.timedelta(days=30)).date().isoformat()
     connues = {f["cve"]: f for f in base.get("failles", [])}
     chiffres["failles"] = {

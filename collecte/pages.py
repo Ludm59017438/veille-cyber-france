@@ -15,6 +15,8 @@ import urllib.parse
 from collections import Counter
 from pathlib import Path
 
+import attaquants
+
 MOIS_FR = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 MOIS_EN = "January February March April May June July August September October November December".split()
 SECTEURS = ["Santé", "Éducation", "Collectivité", "État", "Immobilier", "Banque et assurance", "Sport et associations", "Transport", "Médias", "Commerce", "Numérique", "Industrie et services"]
@@ -57,6 +59,21 @@ class Langue:
         a, m = map(int, ym.split("-"))
         return f"{(MOIS_EN if self.en else MOIS_FR)[m - 1]} {a}"
 
+    def grand(self, v):
+        """13 300 000 : « 13,3 millions ». Exact en dessous du million."""
+        if v < 1_000_000:
+            return self.n(v)
+        x, mot = (v / 1e9, "billion" if self.en else "milliard") if v >= 1e9 else (v / 1e6, "million")
+        texte = f"{x:.1f}".rstrip("0").rstrip(".")
+        return f"{texte} {mot}" if self.en else f"{texte.replace('.', ',')} {mot}{'s' if x >= 2 else ''}"
+
+    def lignes(self, v):
+        return self.grand(v) + (" records" if self.en else (" de" if v >= 1_000_000 else "") + " lignes de données")
+
+    def poids(self, go):
+        x, unite = (go / 1000, "T") if go >= 1000 else (go, "G")
+        return f"{x:.1f}".rstrip("0").rstrip(".").replace(".", "." if self.en else ",") + " " + unite + ("B" if self.en else "o")
+
     def euros(self, v):
         if v >= 1_000_000:
             x = f"{v / 1e6:.1f}".rstrip("0").rstrip(".")
@@ -82,9 +99,9 @@ def page(L, chemin, titre, description, corps, adresse, barres=False):
     autre = racine + chemin if L.en else ici + "en/" + chemin
     # Le même menu que dans les pages de site/. Une page d'incident relève du registre, un bilan des bilans.
     nav = [("concerne.html", L.t("Suis-je concerné ?", "Am I affected?")), ("index.html#journal", "Incidents"), ("index.html#analyse", L.t("Analyse", "Analysis")),
-           ("index.html#chiffres", L.t("Chiffres", "Figures")), ("index.html#actualites", L.t("Actualités", "News")), ("failles.html", L.t("Failles", "Vulnerabilities")),
-           ("registre.html", L.t("Registre", "Register")), ("bilans.html", L.t("Bilans", "Monthly reports")), ("a-propos.html", L.t("À propos", "About"))]
-    rubrique = {"incident": "registre.html", "bilan": "bilans.html"}.get(chemin.split("/")[0])
+           ("index.html#chiffres", L.t("Chiffres", "Figures")), ("index.html#actualites", L.t("Actualités", "News")), ("attaquants.html", L.t("Attaquants", "Attackers")), ("failles.html", L.t("Failles", "Vulnerabilities")),
+           ("registre.html", L.t("Registre", "Register")), ("bilans.html", L.t("Bilans", "Reports")), ("a-propos.html", L.t("À propos", "About"))]
+    rubrique = {"incident": "registre.html", "bilan": "bilans.html", "attaquant": "attaquants.html"}.get(chemin.split("/")[0])
     marque = lambda u: ' aria-current="page"' if u == chemin else ' aria-current="true"' if u == rubrique else ""
     langues = (f'<a href="{h(autre)}" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong>' if L.en
                else f'<strong>FR</strong><a href="{h(autre)}" hreflang="en" lang="en" title="English version">EN</a>')
@@ -170,6 +187,8 @@ def page_incident(i, L, par_nom, prestataires, tous_conseils, adresse, depot):
     elif siege:
         faits.append((L.t("Siège", "Headquarters"), h(siege["lieu"]) + (L.t(", d'après l'annuaire des entreprises, rapproché par le nom", ", from the French company directory, matched by name") if siege.get("annuaire") else "")))
     faits.append((L.t("Personnes", "People affected"), L.n(i["personnes"]) if i.get("personnes") else ""))
+    v = i.get("volume", {})
+    faits.append((L.t("Volume annoncé", "Claimed volume"), h(", ".join(([L.lignes(v["lignes"])] if v.get("lignes") else []) + ([L.poids(v["go"])] if v.get("go") else [])))))
     faits.append((L.t("Données touchées", "Data involved"), h(", ".join(L.mot(d) for d in i.get("donnees", [])))))
     if i.get("via"):
         n = len(prestataires.get(cle(i["via"]), []))
@@ -177,7 +196,7 @@ def page_incident(i, L, par_nom, prestataires, tous_conseils, adresse, depot):
                       + (L.t(f", {n} victimes connues", f", {n} known victims") if n > 1 else "")))
     faits.append((L.t("Méthode", "Method"), methodes(i, L)))
     faits.append((L.t("Failles", "Vulnerabilities"), "<br>".join(lien(c["cve"], "https://www.cve.org/CVERecord?id=" + c["cve"]) + (L.t(" (rapprochée)", " (possible match)") if c["lien"] != "citée" else "") for c in i.get("cves", []))))
-    faits.append((L.t("Attribué à", "Attributed to"), "<br>".join(h(a["nom"]) + L.t(", selon ", ", according to ") + lien(a["source"], a["url"]) for a in i.get("attaquants", []))))
+    faits.append((L.t("Attribué à", "Attributed to"), "<br>".join(lien_attaquant(a["nom"], "../") + L.t(", selon ", ", according to ") + lien(a["source"], a["url"]) for a in i.get("attaquants", []))))
     if i.get("sanction"):
         s = i["sanction"]
         faits.append((L.t("Sanction de la CNIL", "Fine by the data regulator"), lien(L.euros(s["montant"]), s["url"]) + L.t(" le ", " on ") + L.jour(s["date"])))
@@ -205,6 +224,66 @@ def page_incident(i, L, par_nom, prestataires, tous_conseils, adresse, depot):
 {suite}
 <p class="note">{L.t("Ce site rapporte ce que publient ses sources, sans le vérifier.", "This site reports what its sources publish, without verifying it.")}{' ' + lien(L.t('Signaler une erreur', 'Report a mistake'), erreur) if erreur else ''}</p></div>"""
     return page(L, f"incident/{i['id']}.html", titre, resume(i, L), corps, adresse)
+
+
+def lien_attaquant(nom, vers):
+    return f'<a href="{vers}attaquant/{attaquants.cle_attaquant(nom)}.html">{h(nom)}</a>'
+
+
+AVIS_ATTAQUANT = ("Ces noms et ces volumes viennent de revendications ou d'articles. Un pirate peut mentir, gonfler ses chiffres ou s'attribuer l'attaque d'un autre. Seuls des pseudonymes et des noms de groupes sont repris, jamais l'identité d'une personne.",
+                  "These names and volumes come from claims or articles. Attackers may lie, inflate their figures or take credit for someone else's attack. Only pseudonyms and group names are used, never a person's identity.")
+
+
+def page_attaquant(nom, liste, L, adresse, rang, techniques):
+    """La fiche d'un attaquant : tout ce que le registre lui attribue depuis 2024."""
+    r, k = attaquants.resume(liste), attaquants.cle_attaquant(nom)
+    s = "s" if r["n"] > 1 else ""
+    texte = L.t(f"{r['n']} incident{s} attribué{s} à cet attaquant dans le registre depuis 2024.", f"{r['n']} incident{s} attributed to this attacker in the register since 2024.")
+    premier = min(i["date"] for i in liste)
+    compter = lambda valeurs: ", ".join(f"{L.mot(v)} ({n})" for v, n in Counter(valeurs).most_common(5))
+    faits = [(L.t("Personnes touchées", "People affected"), h(L.grand(r["personnes"]) + L.t(", selon les annonces", ", as reported")) if r.get("personnes") else L.t("Aucun nombre annoncé", "No figure reported")),
+             (L.t("Volume annoncé", "Claimed volume"), h(", ".join(([L.lignes(r["lignes"])] if r.get("lignes") else []) + ([L.poids(r["go"])] if r.get("go") else [])))),
+             (L.t("Victimes revendiquées en un an", "Victims claimed in a year"), (L.n(rang["revendiquees"]) + L.t(" en France, d'après ", " in France, according to ") + lien("Ransomware.live", "https://www.ransomware.live/group/" + k)) if rang.get("revendiquees") else ""),
+             (L.t("Activité connue", "Known activity"), h(L.jour(premier) if premier == r["dernier"] else L.t(f"du {L.jour(premier)} au {L.jour(r['dernier'])}", f"{L.jour(premier)} to {L.jour(r['dernier'])}"))),
+             (L.t("Secteurs visés", "Sectors targeted"), h(compter(i["secteur"] for i in liste if i["secteur"] != "Autre"))),
+             (L.t("Méthodes citées", "Methods reported"), h(compter(m["nom"] for i in liste for m in i.get("methodes", [])))),
+             (L.t("Données volées", "Data taken"), h(compter(d for i in liste for d in i.get("donnees", [])))),
+             (L.t("Techniques habituelles du groupe", "Usual techniques of this group"), ", ".join(lien(x["nom"] or x["id"], "https://attack.mitre.org/techniques/" + x["id"].replace(".", "/") + "/") for x in techniques[:6]))]
+    corps = f"""<div class="texte"><p class="fil-ariane"><a href="../attaquants.html">{L.t('Attaquants', 'Attackers')}</a></p>
+<h1>{h(nom)}</h1><p class="intro">{h(texte)}</p>
+<dl class="faits">{''.join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in faits if b)}</dl>
+<h2>{L.t('Incidents attribués', 'Attributed incidents')}</h2>{liste_incidents(liste, L, '../incident/')}
+<p class="note">{h(L.t(*AVIS_ATTAQUANT))}</p></div>"""
+    return page(L, f"attaquant/{k}.html", nom + L.t(" : attaques en France", ": attacks in France"), texte, corps, adresse)
+
+
+def page_attaquants(lignes, connus, L, adresse):
+    nom = lambda x, vers="": lien_attaquant(x["nom"], vers) if x["fiche"] else lien(x["nom"], x["url"])
+
+    def classement(l, valeur, texte):
+        haut = max((valeur(x) for x in l), default=1)
+        return '<div class="lignes">' + "".join(f'<div><div><span>{nom(x)}</span><strong>{h(texte(x))}</strong></div><i style="width:{valeur(x) / haut * 100:.1f}%"></i></div>' for x in l) + "</div>"
+    gros = attaquants.plus_gros(lignes)
+    avec = [x for x in gros if x.get("personnes")][:10]
+    sans = [x for x in gros if not x.get("personnes")][:8]
+    vol = lambda x: ", ".join(([L.lignes(x["lignes"])] if x.get("lignes") else []) + ([L.poids(x["go"])] if x.get("go") else []))
+    cellules = lambda x: [f'<th scope="row">{nom(x)}</th>'] + [f'<td data-t="{h(t)}">{v}</td>' for t, v in (
+        (L.t("Victimes", "Victims"), L.n(x["n"])), (L.t("Dans le registre", "In the register"), L.n(x["registre"]) if x["registre"] else ""), (L.t("Personnes", "People"), h(L.grand(x["personnes"])) if x.get("personnes") else ""),
+        (L.t("Volume", "Volume"), h(vol(x))), (L.t("Dernier incident", "Latest incident"), h(L.jour(x["dernier"])) if x.get("dernier") else ""))]
+    titres = [L.t("Attaquant", "Attacker"), L.t("Victimes", "Victims"), L.t("Dans le registre", "In the register"), L.t("Personnes", "People"), L.t("Volume annoncé", "Claimed volume"), L.t("Dernier incident", "Latest incident")]
+    corps = f"""<h1>{L.t('Les attaquants les plus actifs', 'The most active attackers')}</h1>
+<p class="intro">{L.t(f"En France, sur douze mois. Un attaquant est nommé pour {L.n(connus.get('avec', 0))} des {L.n(connus.get('incidents', 0))} incidents du registre : ce classement montre ceux qui se font connaître, pas tous ceux qui attaquent.",
+                      f"In France, over twelve months. An attacker is named for {L.n(connus.get('avec', 0))} of the {L.n(connus.get('incidents', 0))} incidents in the register, so this ranking shows those who make themselves known, not everyone who attacks.")}</p>
+<div class="colonnes ecart">
+<div><h2>{L.t('Le plus de victimes', 'Most victims')}</h2>{classement(lignes[:10], lambda x: x["n"], lambda x: L.n(x["n"]))}
+<p class="note">{L.t("Victimes françaises revendiquées sur", "French victims claimed on")} {lien("Ransomware.live", "https://www.ransomware.live")}{L.t(", ou incidents du registre si leur nombre est plus grand. Une revendication n'est pas une preuve.", ", or incidents in the register when that number is higher. A claim is not proof.")}</p></div>
+<div><h2>{L.t('Le plus de personnes touchées', 'Most people affected')}</h2>{classement(avec, lambda x: x["personnes"], lambda x: L.grand(x["personnes"])) if avec else ''}
+<p class="note">{L.t("Somme des nombres de personnes annoncés, souvent par le pirate lui-même.", "Sum of the numbers of people reported, often by the attackers themselves.")}</p>
+{f"<h3>{L.t('Sans nombre de personnes, mais avec un volume annoncé', 'No number of people, but a claimed volume')}</h3><ul class='liees'>" + ''.join(f'<li><strong>{nom(x)}</strong>, {h(vol(x))}</li>' for x in sans) + '</ul>' if sans else ''}</div></div>
+<h2 class="apres">{L.t('Tous les attaquants connus', 'All known attackers')}</h2>
+<div class="defile"><table class="reg att"><thead><tr>{''.join(f'<th scope="col">{h(t)}</th>' for t in titres)}</tr></thead><tbody>{''.join('<tr>' + ''.join(cellules(x)) + '</tr>' for x in lignes)}</tbody></table></div>
+<p class="note">{h(L.t(*AVIS_ATTAQUANT))} {L.t("Une case vide veut dire que le chiffre n'est pas connu, pas qu'il est nul. Une ligne de données n'est pas une personne : une même personne peut en occuper plusieurs.", "An empty cell means the figure is unknown, not zero. A record is not a person: one person may account for several records.")}</p>"""
+    return page(L, "attaquants.html", L.t("Les attaquants les plus actifs en France", "The most active attackers in France"), L.t("Pirates et groupes qui touchent le plus de victimes et de personnes en France, sur douze mois.", "Attackers and groups with the most victims and people affected in France, over twelve months."), corps, adresse, barres=True)
 
 
 def liste_incidents(liste, L, vers):
@@ -277,7 +356,7 @@ def page_bilan(ym, par_mois, sanctions, L, adresse, maintenant):
             f'<li><a href="../prestataire/{cle(p)}.html">{h(L.mot(p))}</a>, {n} ' + L.t("victime" + ("s" if n > 1 else ""), "victim" + ("s" if n > 1 else "")) + "</li>" for p, n in presta.most_common(8)) + "</ul></div>")
     noms = Counter(a["nom"] for i in liste for a in i.get("attaquants", []))
     if noms:
-        blocs.append(f"<div><h2>{L.t('Attaquants cités', 'Attackers named')}</h2><ul class=\"liees\">" + "".join(f"<li>{h(n)}, {c} incident{'s' if c > 1 else ''}</li>" for n, c in noms.most_common(8)) + "</ul></div>")
+        blocs.append(f"<div><h2>{L.t('Attaquants cités', 'Attackers named')}</h2><ul class=\"liees\">" + "".join(f"<li>{lien_attaquant(n, '../')}, {c} incident{'s' if c > 1 else ''}</li>" for n, c in noms.most_common(8)) + "</ul></div>")
     du_mois = [s for s in sanctions if s["date"][:7] == ym]
     if du_mois:
         blocs.append(f"<div><h2>{L.t('Sanctions de la CNIL', 'Fines by the data regulator')}</h2>{liste_sanctions(du_mois, L, '../incident/')}</div>")
@@ -319,11 +398,11 @@ def ecrire(site, incidents, chiffres, adresse, depot, maintenant, departements):
     tous_conseils = json.loads((site / "conseils.json").read_text(encoding="utf-8"))["conseils"]
     langues = [Langue(False, mots, attack), Langue(True, mots, attack)]
     for base in (site, site / "en"):
-        for d in ("incident", "prestataire", "bilan"):
+        for d in ("incident", "prestataire", "bilan", "attaquant"):
             shutil.rmtree(base / d, ignore_errors=True)
             (base / d).mkdir(parents=True)
     shutil.rmtree(site / "flux", ignore_errors=True)
-    par_nom, prestataires, par_mois = {}, {}, {}
+    par_nom, prestataires, par_mois, par_attaquant = {}, {}, {}, {}
     for i in incidents:
         if not re.fullmatch(r"[\w-]{1,90}", i["id"], re.A):      # l'identifiant devient un nom de fichier
             raise ValueError("identifiant d'incident inattendu : " + i["id"][:40])
@@ -331,6 +410,8 @@ def ecrire(site, incidents, chiffres, adresse, depot, maintenant, departements):
             par_nom.setdefault(cle(i["organisme"]), []).append(i)
         if i.get("via"):
             prestataires.setdefault(cle(i["via"]), []).append(i)
+        for a in i.get("attaquants", []):
+            par_attaquant.setdefault(attaquants.cle_attaquant(a["nom"]), (a["nom"], []))[1].append(i)
         if i["date"][:7] >= DEBUT_BILANS:
             par_mois.setdefault(i["date"][:7], []).append(i)
     sanctions = chiffres.get("sanctions", [])
@@ -346,6 +427,11 @@ def ecrire(site, incidents, chiffres, adresse, depot, maintenant, departements):
         for l in classes:
             nom = l[0]["via"]
             (base / "prestataire" / f"{cle(nom)}.html").write_text(page_prestataire(nom, l, par_nom.get(cle(nom), []), L, adresse), encoding="utf-8")
+        rangs = {x["cle"]: x for x in chiffres.get("attaquants", []) if x.get("cle")}
+        habitudes = {attaquants.cle_attaquant(g["nom"]): g.get("techniques") or [] for g in chiffres.get("rancongiciels", {}).get("groupes_90j", [])}
+        for k, (nom, l) in par_attaquant.items():
+            (base / "attaquant" / f"{k}.html").write_text(page_attaquant(nom, l, L, adresse, rangs.get(k, {}), habitudes.get(k, [])), encoding="utf-8")
+        (base / "attaquants.html").write_text(page_attaquants(list(rangs.values()), chiffres.get("attaquants_connus", {}), L, adresse), encoding="utf-8")
         for ym in par_mois:
             (base / "bilan" / f"{ym}.html").write_text(page_bilan(ym, par_mois, sanctions, L, adresse, maintenant), encoding="utf-8")
 

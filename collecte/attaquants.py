@@ -52,12 +52,39 @@ def chercher(texte, liste, annee=None):
     return trouves
 
 
+# Le même groupe écrit de plusieurs façons, et quelques noms plus lisibles.
+ALIAS = {"cl0p": "clop", "lockbit3": "lockbit", "lockbit30": "lockbit", "lockbit5": "lockbit", "incransomware": "incransom"}
+LISIBLES = {"thegentlemen": "The Gentlemen", "direwolf": "Dire Wolf"}
+
+
+def cle_attaquant(nom):
+    """« clop » et « Cl0p », « spacebears » et « Space Bears » : un seul attaquant."""
+    k = re.sub(r"[^a-z0-9]", "", plat(nom))
+    return ALIAS.get(k, k)
+
+
+LISIBLES.update({cle_attaquant(n): n for n in reversed(CONNUS)})
+
+
+def nom_lisible(nom):
+    return LISIBLES.get(cle_attaquant(nom), nom)
+
+
 def ajouter(i, noms, source, url):
     for nom in noms:
-        if not any(plat(a["nom"]) == plat(nom) for a in i.setdefault("attaquants", [])):
-            i["attaquants"].append({"nom": nom, "source": source, "url": url})
+        if cle_attaquant(nom) and not any(cle_attaquant(a["nom"]) == cle_attaquant(nom) for a in i.setdefault("attaquants", [])):
+            i["attaquants"].append({"nom": nom_lisible(nom), "source": source, "url": url})
     if not i.get("attaquants"):
         i.pop("attaquants", None)
+
+
+def unifier(i):
+    """Les noms gardés avant cette règle : une seule écriture, un seul exemplaire par incident."""
+    vus = {}
+    for a in i.get("attaquants", []):
+        vus.setdefault(cle_attaquant(a["nom"]), {**a, "nom": nom_lisible(a["nom"])})
+    if vus:
+        i["attaquants"] = list(vus.values())
 
 
 def des_titres(i, liste):
@@ -110,12 +137,47 @@ def techniques_du_groupe(fiche):
     return sorted(sortie, key=lambda s: not s["entree"])
 
 
-def bilan(incidents, depuis):
+def resume(incidents):
+    """Ce que le registre dit d'un attaquant. Un volume inconnu reste absent : il ne vaut pas zéro."""
+    r = {"n": len(incidents), "dernier": max(i["date"] for i in incidents)}
+    somme = sum(i.get("personnes", 0) for i in incidents)
+    if somme:
+        r["personnes"] = somme
+    for k in ("lignes", "go"):
+        v = sum(i.get("volume", {}).get(k, 0) for i in incidents)
+        if v:
+            r[k] = round(v, 1) if k == "go" else v
+    return r
+
+
+def bilan(incidents, depuis, groupes_an=()):
+    """Les attaquants sur un an. groupes_an : le nombre de victimes que chaque groupe revendique sur Ransomware.live, sans leurs noms.
+
+    Les deux comptes se recoupent : on garde le plus grand, jamais leur somme.
+    """
     compte = {}
-    for i in incidents:
+    for i in sorted(incidents, key=lambda i: i["date"], reverse=True):
         if i["date"] >= depuis:
             for a in i.get("attaquants", []):
-                compte.setdefault(plat(a["nom"]), [a["nom"], []])[1].append(i)
-    return [{"nom": nom, "n": len(l), "victimes": [{"nom": i.get("organisme") or i.get("lieu"), "date": i["date"]} for i in l[:5]],
-             "source": next(a for a in l[0]["attaquants"] if plat(a["nom"]) == plat(nom))["source"], "url": next(a for a in l[0]["attaquants"] if plat(a["nom"]) == plat(nom))["url"]}
-            for nom, l in sorted(compte.values(), key=lambda x: -len(x[1]))[:12]]
+                compte.setdefault(cle_attaquant(a["nom"]), (a, []))[1].append(i)
+    lignes = []
+    for k, (a, l) in compte.items():
+        r = resume(l)
+        lignes.append({"cle": k, "nom": nom_lisible(a["nom"]), "fiche": True, **r, "registre": r["n"], "victimes": [{"nom": i.get("organisme") or i.get("lieu"), "date": i["date"], "id": i["id"]} for i in l[:5]], "source": a["source"], "url": a["url"]})
+    par_cle = {x["cle"]: x for x in lignes}
+    for g in groupes_an:
+        k = cle_attaquant(g["nom"])
+        if not k or k in ("inconnu", "unknown"):
+            continue
+        if k not in par_cle:
+            par_cle[k] = {"cle": k, "nom": nom_lisible(g["nom"]), "fiche": False, "n": 0, "registre": 0, "victimes": [], "source": "Ransomware.live", "url": "https://www.ransomware.live/group/" + urllib.parse.quote(g["nom"].lower())}
+            lignes.append(par_cle[k])
+        x = par_cle[k]
+        x["revendiquees"] = x.get("revendiquees", 0) + g["n"]
+        x["n"] = max(x["registre"], x["revendiquees"])
+    return sorted(lignes, key=lambda x: (-x["n"], -x.get("personnes", 0), x["nom"].lower()))
+
+
+def plus_gros(lignes):
+    """Classement par volume. Personnes et lignes de données ne se comparent pas : les personnes d'abord, puis les lignes, puis le poids."""
+    return sorted((x for x in lignes if x.get("personnes") or x.get("lignes") or x.get("go")), key=lambda x: (-x.get("personnes", 0), -x.get("lignes", 0), -x.get("go", 0)))
