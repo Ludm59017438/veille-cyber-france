@@ -39,6 +39,11 @@ class Tri(unittest.TestCase):
         self.assertEqual(voir("GEODIS - Groupe SNCF (via Basware)", "confirmed")["organisme"], "GEODIS - Groupe SNCF")
         self.assertEqual(voir("Hôtel 37 Lodge (Courbevoie, Paris La Défense)", "")["lieu"]["nom"], "Courbevoie")
 
+    def test_premiere_phrase(self):
+        self.assertEqual(c.premiere_phrase("Régie Janin : des données clients dérobées après le piratage de Neoteem La cyberattaque contre Neoteem", "Régie Janin"),
+                         "des données clients dérobées après le piratage de Neoteem")
+        self.assertEqual(c.premiere_phrase("Cyberattaque chez Canal+ : Le groupe confirme. Suite"), "Cyberattaque chez Canal+ : Le groupe confirme")
+
     def test_hors_sujet(self):
         for titre in ("Crypto.com, 2,9 millions d'adresses électroniques à vendre",
                       "Gemini : du code de Google dérobé lors d'une cyberattaque",
