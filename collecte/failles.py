@@ -268,7 +268,7 @@ def partager(titre, morceaux, organisme, nommes):
     return {qui: "\n".join(p) for qui, p in parts.items()}
 
 
-VERSION_LECTURE = 2      # à augmenter pour relire tous les articles quand les règles changent
+VERSION_LECTURE = 3      # à augmenter pour relire tous les articles quand les règles changent
 
 
 def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=lambda t: [], dormir=time.sleep, horloge=time.monotonic):
@@ -311,6 +311,8 @@ def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=
             a["lu"] = 1
             for qui, texte in partager(page.titre, page.morceaux, i.get("organisme") or i.get("lieu"), nommes).items():
                 cible = i
+                if qui and not NUMERO.search(texte):      # une victime voisine n'est complétée que si l'article nomme la faille
+                    continue
                 if qui:
                     proches = [x for x in incidents if x.get("organisme") == qui and abs((dt.date.fromisoformat(x["date"]) - dt.date.fromisoformat(i["date"])).days) <= 15]
                     cible = proches[0] if proches else None
