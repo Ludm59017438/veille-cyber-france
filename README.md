@@ -23,6 +23,8 @@ Les cyberattaques et fuites de données signalées en France : qui, où, quand, 
 
 Tout est expliqué dans **[docs/FONCTIONNEMENT.md](docs/FONCTIONNEMENT.md)** : les sources, les règles de tri, les fichiers, les pannes, les clés, la sécurité. Pour signaler une faille : [SECURITY.md](SECURITY.md).
 
+Les nouveautés de chaque version sont dans [CHANGELOG.md](CHANGELOG.md) et sur la page [Releases](https://github.com/Ludm59017438/veille-cyber-france/releases).
+
 ## Corriger une erreur
 
 Ouvrez `collecte/corrections.json` sur GitHub, cliquez sur le crayon, modifiez, puis **Commit changes**. Le site suit en quelques minutes.
