@@ -30,7 +30,7 @@
   <div class="large">
     <p id="alerte" class="alerte" hidden><strong>Alerte CERT-FR</strong> <a></a></p>
     <h1>Qui a été piraté en France, où et quand</h1>
-    <p class="doux chapo">Les incidents signalés par la presse, reliés à leurs sources. <span id="maj"></span></p>
+    <p class="doux chapo">Les incidents signalés par la presse et les sites spécialisés, reliés à leurs sources. <span id="maj"></span></p>
     <div id="tuiles" class="tuiles"></div>
 
     <div class="deux">
@@ -40,7 +40,7 @@
           <div id="points"></div>
           <div class="idf"><div id="loupe" class="loupe"><img src="france.svg" alt=""><div id="points-idf"></div></div>Île-de-France</div>
         </div>
-        <p class="legende doux"><span class="neuf">7 derniers jours</span><span class="vieux">Plus ancien</span><span id="sans-lieu"></span></p>
+        <p class="legende doux"><span class="neuf">7 derniers jours</span><span class="vieux">Plus ancien</span><span class="siege">Siège de l'organisme, faute de ville citée</span><span id="sans-lieu"></span></p>
       </div>
 
       <div class="journal">
@@ -68,8 +68,21 @@
     <div class="trois">
       <div><h3>Secteurs</h3><div id="secteurs" class="lignes"></div></div>
       <div><h3>Départements</h3><div id="departements" class="lignes"></div><p id="dep-note" class="note"></p></div>
-      <div><h3>Plus grosses fuites</h3><ol id="fuites" class="fuites"></ol><p class="note">Seulement quand un titre annonce un nombre de personnes, qui peut venir du pirate.</p></div>
+      <div><h3>Plus grosses fuites</h3><ol id="fuites" class="fuites"></ol><p class="note">Seulement quand une source annonce un nombre de personnes, qui peut venir du pirate.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="recensement" class="bande lavande" hidden>
+  <div class="large">
+    <h2>Les fuites de données depuis 2024</h2>
+    <p id="recens-texte" class="intro"></p>
+    <div id="recens-mois" class="fil-barres mois"></div>
+    <div class="colonnes ecart sous">
+      <div><h3>Ce qui a fuité, sur un an</h3><div id="recens-types" class="lignes"></div><p class="note">Part des fuites où chaque donnée est citée.</p></div>
+      <div><h3>Les plus grosses, sur un an</h3><ol id="recens-records" class="fuites"></ol></div>
+    </div>
+    <p class="note">D'après <a href="https://bonjourlafuite.eu.org">Bonjour la fuite</a>, recensement tenu à la main par aeris et ses contributeurs, complété par nos sources. Une hausse peut aussi venir d'un recensement plus complet.</p>
   </div>
 </section>
 
@@ -96,6 +109,8 @@
       <p id="cnil-texte"></p>
       <div id="cnil-barres" class="barres"></div>
       <div id="cnil-secteurs" class="lignes sous" hidden></div>
+      <div id="cnil-types" class="lignes sous" hidden></div>
+      <div id="cnil-ampleur" class="lignes sous" hidden></div>
       <div id="cnil-causes" class="lignes sous" hidden></div>
       <p class="note">La CNIL publie ces chiffres avec au moins trois mois de retard. Une seule attaque peut donner des milliers de déclarations. Source : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL, data.gouv.fr</a>, Licence Ouverte 2.0</p>
     </div>

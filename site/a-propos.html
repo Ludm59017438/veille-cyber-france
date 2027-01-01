@@ -17,14 +17,19 @@
 <h2>Comment les incidents sont choisis</h2>
 <p>Un programme lit environ toutes les 30 minutes les flux d'actualité des sites listés en bas de l'accueil, quand ils acceptent les robots. Il garde les titres qui annoncent une attaque ou une fuite touchant la France, repère l'organisme et la ville quand le titre les donne, puis réunit les articles sur un même organisme. Il ne lit que le titre et la présentation fournis par le flux, jamais l'article entier.</p>
 <p>Ce tri suit des règles simples, sans intelligence artificielle. Il peut oublier un incident, se tromper de ville ou en réunir deux. Les incidents de décembre 2026 ont été choisis à la main au lancement du site.</p>
+<p>Le site reprend aussi les fiches de <a href="https://bonjourlafuite.eu.org">Bonjour la fuite</a>, un recensement tenu à la main par aeris et ses contributeurs. Il y trouve l'historique depuis 2024, les données touchées et les sous-traitants en cause. Les fuites que ce recensement juge douteuses sont écartées.</p>
 
 <h2>Ce que veulent dire les statuts</h2>
 <p><strong>Confirmé</strong> : un titre indique que l'organisme a reconnu l'incident ou prévenu les personnes concernées.<br>
 <strong>Revendiqué</strong> : un pirate affirme être l'auteur de l'attaque. Ce n'est pas une preuve.<br>
-<strong>Signalé</strong> : un article en parle, sans que le titre permette de trancher.</p>
+<strong>Signalé</strong> : une source en parle, sans qu'on puisse trancher.</p>
+<p>Une fiche de Bonjour la fuite est « confirmée » si elle montre une capture, en général le message envoyé par l'organisme à ses clients, « revendiquée » si elle parle d'un pirate ou d'un rançongiciel, « signalée » si elle ne renvoie qu'à un article.</p>
+
+<h2>Ce que montre la carte</h2>
+<p>Un point plein marque la ville citée par les sources. Un point creux marque le siège de l'organisme, quand aucune ville n'est citée : l'attaque a pu avoir lieu ailleurs. Ces sièges ne comptent pas dans le classement des départements.</p>
 
 <h2>D'où viennent les graphiques</h2>
-<p>Les secteurs, départements, prestataires et nombres de personnes sont déduits des titres d'articles. Ils montrent ce que la presse raconte, pas l'ensemble des attaques. Un nombre annoncé par un pirate peut être exagéré.</p>
+<p>Les secteurs, départements, prestataires et nombres de personnes sont déduits des titres d'articles. Ils montrent ce que ces sources racontent, pas l'ensemble des attaques. Un nombre annoncé par un pirate peut être exagéré.</p>
 <p>« Inhabituel » veut dire plus du double du niveau médian, sur 13 semaines pour les rançongiciels et sur 90 jours pour les attaques web.</p>
 
 <h2 id="erreur">Signaler une erreur</h2>
@@ -34,11 +39,10 @@
 <p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
 
 <h2>Mentions légales</h2>
-<p>Éditeur : à compléter avant d'annoncer le site.<br>
-Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 
 <h2>Crédits</h2>
-<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
+<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. Fiches de fuites : <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, licence MIT. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
 </div></div></main>
 <script src="a-propos.js"></script>
 </body>

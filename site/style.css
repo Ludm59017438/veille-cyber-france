@@ -43,6 +43,7 @@ a.tuile:hover{background:#0f1550;color:#fff}
 .point span{width:13px;height:13px;border-radius:50%;background:#fff;color:var(--encre);box-shadow:0 0 0 2px var(--nuit);font-size:13px;font-weight:800;line-height:20px}
 .point.groupe span{width:20px;height:20px}
 .point.neuf span{background:var(--corail)}
+.point.siege span{background:var(--nuit);color:#fff;border:2px solid #fff;line-height:16px}.point.siege.neuf span{border-color:var(--corail)}
 .point[aria-pressed=true] span{box-shadow:0 0 0 4px #ffd9a0}
 .nom-lieu{position:absolute;font-size:13px;font-weight:500;line-height:1;white-space:nowrap;pointer-events:none;transform:translateY(-50%)}
 .idf{position:absolute;left:0;bottom:3%;width:23%;text-align:center;font-size:13px}
@@ -52,6 +53,8 @@ a.tuile:hover{background:#0f1550;color:#fff}
 .legende{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0;font-size:14px}
 .legende .neuf::before,.legende .vieux::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--corail);margin-right:8px;vertical-align:-2px}
 .legende .vieux::before{background:#fff}
+.legende .siege::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;border:2px solid #fff;margin-right:8px;vertical-align:-2px}
+.donnees{display:block}
 
 .journal{background:#fff;color:var(--encre);border-radius:6px;padding:20px clamp(16px,2vw,26px)}
 .filtres,.filtres div{display:flex;flex-wrap:wrap;gap:6px}.filtres{gap:10px}
@@ -85,7 +88,7 @@ h3{margin:0 0 14px;font-size:20px;font-weight:800}
 .lignes button{display:block;width:100%;padding:3px 0;border:0;background:none;text-align:left;color:inherit}
 .lignes button:hover span{text-decoration:underline}
 .lignes span.rang{display:flex;justify-content:space-between;gap:12px}
-.sous{margin-top:28px}.sous h3{font-size:17px;margin-bottom:2px}
+.sous{margin-top:28px}.sous h3{font-size:17px;margin-bottom:8px}
 .fuites{list-style:none;margin:0;padding:0}.fuites li{padding:9px 0;border-top:1px solid var(--trait)}.fuites li:first-child{border:0;padding-top:0}
 .fuites b{display:block;font-size:26px;line-height:1.15;font-weight:800}
 .radar{margin-bottom:60px}
@@ -102,6 +105,7 @@ h3{margin:0 0 14px;font-size:20px;font-weight:800}
 .reg{width:100%;border-collapse:collapse;font-size:15px}.reg th,.reg td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--trait)}
 .reg thead th{font-size:14px;color:var(--gris);font-weight:500}.defile{overflow-x:auto}.reg time{white-space:nowrap}
 .outils{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:20px 0}.outils label{flex:1 1 300px;font-size:14px}
+.outils label.petit{flex:0 1 140px}.outils select{display:block;width:100%;min-height:44px;padding:8px;border:1px solid #7480b8;border-radius:4px;font:inherit;font-size:16px;margin-top:4px;background:#fff;color:var(--encre)}
 .outils input{display:block;width:100%;min-height:44px;padding:8px 12px;border:1px solid #7480b8;border-radius:4px;font-size:16px;margin-top:4px;background:#fff;color:var(--encre)}
 .bouton{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:4px;background:var(--bleu);color:#fff;font-weight:700;text-decoration:none}.bouton:hover{background:var(--encre);color:#fff}
 @media(max-width:700px){.reg thead{display:none}.reg tr{display:block;padding:12px 0;border-bottom:1px solid var(--trait)}.reg td,.reg th{display:block;border:0;padding:1px 0}.reg td:empty{display:none}}

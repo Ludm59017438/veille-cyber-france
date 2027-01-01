@@ -14,6 +14,7 @@ const jourDe = (s) => { const [a, m, j] = s.split('-').map(Number); return new D
 const court = (s) => jourDe(s).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
 const nombre = (n) => n.toLocaleString('fr-FR');
 const age = (s) => Math.round((new Date().setHours(0, 0, 0, 0) - jourDe(s)) / 864e5);
+const lieuDe = (i) => i.lieu || i.siege?.lieu;
 const nomDe = (i) => i.organisme || i.lieu || 'Organisme non précisé';
 
 const vue = { jours: 30, statut: 'Tous', q: '', lieu: '', jour: '', tout: false };
@@ -22,7 +23,7 @@ let incidents = [];
 function filtrer(avecLieu, avecJour = true) {
   const q = plat(vue.q.trim());
   return incidents.filter((i) => age(i.date) < vue.jours && (!avecJour || !vue.jour || i.date === vue.jour) && (vue.statut === 'Tous' || i.statut === vue.statut)
-    && (!avecLieu || !vue.lieu || i.lieu === vue.lieu) && (!q || i.cherche.includes(q)));
+    && (!avecLieu || !vue.lieu || lieuDe(i) === vue.lieu) && (!q || i.cherche.includes(q)));
 }
 
 function choisir(cible, options, cle) {
@@ -42,9 +43,10 @@ function sansNom(titre, nom) {
 }
 
 function fiche(i) {
-  const details = [i.lieu, i.secteur !== 'Autre' ? i.secteur : null].filter(Boolean).join(' · ');
+  const details = [i.lieu || (i.siege && `siège à ${i.siege.lieu}`), i.secteur !== 'Autre' ? i.secteur : null].filter(Boolean).join(' · ');
   const p = el('p', { class: 'detail' }, details ? details + ' · ' : '', i.personnes ? el('span', { class: 'chiffre-pers' }, nombre(i.personnes) + ' personnes') : null, i.personnes ? ' · ' : '');
   const vus = new Set();
+  if (i.donnees) p.prepend(el('span', { class: 'donnees' }, 'Données : ' + i.donnees.join(', ').toLowerCase().replace('iban', 'IBAN')));
   i.articles.filter((a) => !vus.has(a.source) && vus.add(a.source)).forEach((a, n) => p.append(n ? ', ' : '', lien(a.source, a.url)));
   return el('article', {}, el('time', { datetime: i.date }, court(i.date)), el('div', {},
     el('div', { class: 'ligne-titre' }, el('h3', {}, nomDe(i)), el('span', { class: 'statut ' + plat(i.statut) }, i.statut)),
@@ -57,10 +59,11 @@ const dansLoupe = (l) => Math.hypot((l.x - 50.9) / 3, (l.y - 25.75) / 3.15) < 0.
 function dessinerCarte() {
   const lieux = new Map();
   for (const i of filtrer(false)) {
-    if (i.x === undefined) continue;
-    const l = lieux.get(i.lieu) || { nom: i.lieu, x: i.x, y: i.y, n: 0, neuf: false };
-    l.n++; l.neuf = l.neuf || age(i.date) < 7;
-    lieux.set(i.lieu, l);
+    const ou = i.x !== undefined ? i : i.siege, nom = lieuDe(i);
+    if (!ou) continue;
+    const l = lieux.get(nom) || { nom, x: ou.x, y: ou.y, n: 0, neuf: false, siege: true };
+    l.n++; l.neuf = l.neuf || age(i.date) < 7; l.siege = l.siege && !i.lieu;
+    lieux.set(nom, l);
   }
   const carte = $('carte'), L = carte.clientWidth, H = carte.clientHeight;
   const points = [], loupe = [], noms = [];
@@ -68,8 +71,8 @@ function dessinerCarte() {
   const liste = [...lieux.values()].sort((a, b) => b.neuf - a.neuf || b.n - a.n);
   for (const l of liste) {
     const dedans = dansLoupe(l);
-    l.bouton = el('button', { type: 'button', class: 'point' + (l.neuf ? ' neuf' : '') + (l.n > 1 ? ' groupe' : ''), title: l.nom,
-      'aria-label': `${l.nom}, ${l.n} incident${l.n > 1 ? 's' : ''}`, 'aria-pressed': vue.lieu === l.nom,
+    l.bouton = el('button', { type: 'button', class: 'point' + (l.neuf ? ' neuf' : '') + (l.n > 1 ? ' groupe' : '') + (l.siege ? ' siege' : ''), title: l.nom,
+      'aria-label': `${l.nom}, ${l.n} incident${l.n > 1 ? 's' : ''}${l.siege ? ', siège' : ''}`, 'aria-pressed': vue.lieu === l.nom,
       style: dedans ? `left:${(l.x - 47.9) / 0.06}%;top:${(l.y - 22.6) / 0.0629}%` : `left:${l.x}%;top:${l.y}%` }, el('span', {}, l.n > 1 ? String(l.n) : ''));
     l.bouton.addEventListener('click', () => { vue.lieu = vue.lieu === l.nom ? '' : l.nom; vue.tout = false; dessiner(); });
     (dedans ? loupe : points).push(l.bouton);
@@ -92,7 +95,7 @@ function dessinerCarte() {
 }
 
 function dessiner() {
-  choisir($('periodes'), [[7, '7 jours'], [30, '30 jours'], [365, '1 an']], 'jours');
+  choisir($('periodes'), [[7, '7 jours'], [30, '30 jours'], [90, '90 jours']], 'jours');
   choisir($('statuts'), ['Tous', 'Confirmé', 'Revendiqué', 'Signalé'].map((s) => [s, s]), 'statut');
   const liste = filtrer(true), montres = vue.tout ? liste : liste.slice(0, 6);
   const n = (t) => liste.filter((i) => i.statut === t).length;
@@ -104,8 +107,8 @@ function dessiner() {
   const choix = [vue.lieu, vue.jour && court(vue.jour)].filter(Boolean).join(', ');
   $('lieu-choisi').hidden = !choix;
   $('lieu-choisi').textContent = `${choix} : tout revoir`;
-  const sans = filtrer(false).filter((i) => i.x === undefined).length;
-  $('sans-lieu').textContent = sans ? `${sans} sans lieu précis, absent${sans > 1 ? 's' : ''} de la carte.` : '';
+  const sans = filtrer(false).filter((i) => i.x === undefined && !i.siege).length;
+  $('sans-lieu').textContent = sans ? `${nombre(sans)} sans lieu connu, absent${sans > 1 ? 's' : ''} de la carte.` : '';
   dessinerCarte();
 }
 
@@ -127,10 +130,10 @@ function frise() {
   }));
 }
 
-function lignes(cible, donnees, clic) {
+function lignes(cible, donnees, clic, unite = '') {
   const max = Math.max(1, ...donnees.map((d) => d.n));
   cible.append(...donnees.map((d) => {
-    const contenu = [el('span', { class: 'rang' }, el('span', {}, d.nom), el('strong', {}, nombre(d.n))), el('i', { style: `width:${d.n / max * 100}%` })];
+    const contenu = [el('span', { class: 'rang' }, el('span', {}, d.nom), el('strong', {}, nombre(d.n) + unite)), el('i', { style: `width:${d.n / max * 100}%` })];
     if (!clic) return el('div', {}, ...contenu);
     const b = el('button', { type: 'button' }, ...contenu);
     b.addEventListener('click', () => clic(d.nom));
@@ -149,7 +152,7 @@ function analyse() {
   lignes($('secteurs'), rangs((i) => i.secteur !== 'Autre' && i.secteur).slice(0, 9), chercher);
   lignes($('departements'), rangs((i) => i.dep).slice(0, 9), chercher);
   const sans = mois.filter((i) => !i.dep).length;
-  $('dep-note').textContent = sans ? `${sans} incidents sur ${mois.length} ne citent aucune ville.` : '';
+  $('dep-note').textContent = sans ? `${sans} incidents sur ${mois.length} ne citent aucune ville. Les sièges ne sont pas comptés ici.` : '';
   const fuites = mois.filter((i) => i.personnes).sort((a, b) => b.personnes - a.personnes).slice(0, 6);
   $('fuites').replaceChildren(...fuites.map((i) => el('li', {}, el('b', {}, nombre(i.personnes)), lien(nomDe(i), i.articles[0].url), `, ${i.statut.toLowerCase()}`)));
   const presta = compter(incidents.filter((i) => age(i.date) < 60), (i) => i.via);
@@ -176,6 +179,26 @@ function barres(cible, donnees, hauteur, texte, seuil) {
     el('b', {}, nombre(d.n)), el('i', { style: `height:${Math.round(d.n / max * hauteur)}px` }), el('span', {}, d.nom))));
 }
 
+// « Entre 0 et 5 », « Entre 6 et 50 »… : de la plus petite à la plus grande fuite.
+const parTaille = (d) => (d || []).filter((x) => /\d/.test(x.nom)).map((x) => ({ ...x, rang: /plus de/i.test(x.nom) ? 1e9 : +x.nom.match(/\d+/)[0] })).sort((a, b) => a.rang - b.rang);
+
+// Le recensement de Bonjour la fuite, mois par mois depuis septembre 2024.
+function fuites(f) {
+  const mois = Object.entries(f?.mois || {});
+  if (!f?.total || mois.length < 3) return;
+  const ici = jourIso(new Date()).slice(0, 7), finis = mois.filter(([m]) => m !== ici), max = Math.max(1, ...mois.map((m) => m[1]));
+  const nom = (m) => jourDe(m + '-01').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+  const somme = (l) => l.reduce((t, [, n]) => t + n, 0), an = finis.slice(-12), avant = finis.slice(-24, -12), record = finis.reduce((a, b) => (b[1] > a[1] ? b : a));
+  $('recensement').hidden = false;
+  $('recens-texte').textContent = `${nombre(somme(an))} fuites recensées en douze mois` + (avant.length === 12 ? `, contre ${nombre(somme(avant))} les douze mois d'avant` : '') + `. Le mois le plus chargé est ${nom(record[0])}, avec ${nombre(record[1])} fuites.`;
+  $('recens-mois').setAttribute('role', 'img');
+  $('recens-mois').setAttribute('aria-label', 'Fuites par mois : ' + mois.map(([m, n]) => `${nom(m)} ${n}`).join(', '));
+  $('recens-mois').replaceChildren(...mois.map(([m, n]) => el('i', { title: `${nom(m)} : ${n}`, class: m === record[0] ? 'fort' : '', style: `height:${n / max * 100}%` })));
+  $('recens-mois').after(el('div', { class: 'axe' }, el('span', {}, nom(mois[0][0])), el('span', {}, `maximum ${nombre(max)}`), el('span', {}, nom(mois.at(-1)[0]))));
+  lignes($('recens-types'), f.types.slice(0, 11).map((t) => ({ nom: t.nom, n: Math.round(t.n / f.avec_donnees * 100) })), null, ' %');
+  $('recens-records').replaceChildren(...f.records.slice(0, 6).map((r) => el('li', {}, el('b', {}, nombre(r.n)), lien(r.nom, r.url), `, ${court(r.date)} ${r.date.slice(0, 4)}, ${r.statut.toLowerCase()}`)));
+}
+
 function chiffres(c) {
   const mois = Object.entries(c.cnil?.mois || {}).slice(-6);
   if (mois.length) {
@@ -185,11 +208,13 @@ function chiffres(c) {
     $('cnil-texte').textContent = `${nombre(total)} notifications de ${nomMois(mois[0][0], { month: 'long', year: 'numeric' })} à ${nomMois(mois.at(-1)[0], { month: 'long', year: 'numeric' })}, derniers mois publiés.`;
     const dernier = mois.at(-1);
     tuile(2, 'Violations déclarées', nomMois(dernier[0], { month: 'long' }), nombre(dernier[1]), mois.map((m) => m[1]), 'notifications à la CNIL', '#chiffres');
-    for (const [id, titre, d] of [['cnil-secteurs', 'Par secteur, sur la même période', c.cnil.secteurs], ['cnil-causes', 'Par origine', c.cnil.causes]]) {
+    for (const [id, titre, d] of [['cnil-secteurs', 'Par secteur, sur la même période', c.cnil.secteurs], ['cnil-causes', 'Par origine', c.cnil.causes],
+      ['cnil-types', 'Données concernées', c.cnil.types?.map((t) => ({ ...t, nom: t.nom === 'NIR' ? 'Numéro de sécurité sociale' : /autres données/.test(t.nom) ? 'Autres données' : t.nom }))], ['cnil-ampleur', 'Nombre de personnes touchées par violation', parTaille(c.cnil.ampleur)]]) {
       if (d?.length) { $(id).hidden = false; $(id).append(el('h3', {}, titre)); lignes($(id), d.slice(0, id === 'cnil-causes' ? 5 : 7)); }
     }
     barres($('cnil-barres'), mois.map(([m, n]) => ({ nom: nomMois(m, { month: 'short' }), n })), 200, 'Notifications par mois');
   }
+  fuites(c.fuites);
   const r = c.rancongiciels;
   if (r?.semaines) {
     $('rancon').hidden = false;
@@ -236,7 +261,7 @@ function etat(e) {
   const ok = e.sources.filter((s) => s.ok).length;
   $('sources-texte').textContent = `${ok} source${ok > 1 ? 's' : ''} sur ${e.sources.length} ${ok > 1 ? 'ont' : 'a'} répondu à la dernière lecture.`;
   $('sources-liste').replaceChildren(...e.sources.map((s) => el('li', { class: s.ok ? '' : 'panne' }, lien(s.nom, s.site),
-    el('small', {}, !s.ok ? 'En panne à la dernière lecture' : s.lus ? `${s.lus} articles lus` : 'À jour'))));
+    el('small', {}, !s.ok ? 'En panne à la dernière lecture' : s.lus ? `${nombre(s.lus)} ${s.nom === 'Bonjour la fuite' ? 'fiches lues' : 'articles lus'}` : 'À jour'))));
   if (e.alerte) {
     const a = $('alerte').querySelector('a');
     a.textContent = e.alerte.titre; a.href = /^https:/.test(e.alerte.url) ? e.alerte.url : '#';
@@ -250,7 +275,7 @@ $('plus').addEventListener('click', () => { vue.tout = true; dessiner(); });
 $('lieu-choisi').addEventListener('click', () => { vue.lieu = vue.jour = ''; dessiner(); });
 const arrivees = [
 charger('incidents').then((d) => {
-  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.resume, ...i.articles.map((a) => a.titre)].join(' ')) }));
+  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.siege?.lieu, i.resume, ...(i.donnees || []), ...i.articles.map((a) => a.titre)].join(' ')) }));
   const mois = incidents.filter((i) => age(i.date) < 30);
   tuile(1, 'Incidents signalés', '30 jours', nombre(mois.length), Array.from({ length: 30 }, (_, k) => mois.filter((i) => i.date === ilYA(29 - k)).length), `dont ${mois.filter((i) => age(i.date) < 7).length} sur 7 jours`, '#incidents');
   dessiner(); analyse();
