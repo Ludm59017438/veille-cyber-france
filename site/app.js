@@ -209,7 +209,7 @@ function chiffres(c) {
     const dernier = mois.at(-1);
     tuile(2, 'Violations déclarées', nomMois(dernier[0], { month: 'long' }), nombre(dernier[1]), mois.map((m) => m[1]), 'notifications à la CNIL', '#chiffres');
     for (const [id, titre, d] of [['cnil-secteurs', 'Par secteur, sur la même période', c.cnil.secteurs], ['cnil-causes', 'Par origine', c.cnil.causes],
-      ['cnil-types', 'Données concernées', c.cnil.types?.map((t) => ({ ...t, nom: t.nom === 'NIR' ? 'Numéro de sécurité sociale' : /autres données/.test(t.nom) ? 'Autres données' : t.nom }))], ['cnil-ampleur', 'Nombre de personnes touchées par violation', parTaille(c.cnil.ampleur)]]) {
+      ['cnil-types', 'Données concernées', c.cnil.types?.map((t) => ({ ...t, nom: t.nom === 'NIR' ? 'Numéro de sécurité sociale' : /autres données/.test(t.nom) ? 'Autres données' : /financières/.test(t.nom) ? 'Informations financières et économiques' : t.nom }))], ['cnil-ampleur', 'Nombre de personnes touchées par violation', parTaille(c.cnil.ampleur)]]) {
       if (d?.length) { $(id).hidden = false; $(id).append(el('h3', {}, titre)); lignes($(id), d.slice(0, id === 'cnil-causes' ? 5 : 7)); }
     }
     barres($('cnil-barres'), mois.map(([m, n]) => ({ nom: nomMois(m, { month: 'short' }), n })), 200, 'Notifications par mois');
