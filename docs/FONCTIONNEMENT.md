@@ -134,6 +134,14 @@ Le code est dans `collecte/attaquants.py`.
 
 **Ransomware.live** sert seulement à compléter un incident déjà rapporté ailleurs, à moins de 60 jours d'écart. Une victime citée par un groupe seul n'est jamais ajoutée. Ses conditions interdisent de republier ses données brutes : les noms qui en viennent sont donc absents du fichier Excel.
 
+**Le classement** (`attaquants.html`, une page par attaquant dans `attaquant/`, et un bloc sur l'accueil) porte sur douze mois.
+
+- *Victimes* : le plus grand de deux comptes, les victimes françaises que le groupe revendique sur Ransomware.live (un nombre, jamais leurs noms) ou les incidents du registre. Ils se recoupent, donc on ne les additionne pas.
+- *Personnes touchées* : la somme des nombres annoncés. Les chiffres au-delà de 70 millions sont écartés, car ils portent sur le monde entier.
+- *Volume annoncé* : lignes de données et gigaoctets, lus dans les titres par `volume()`. Ils ne se comparent pas aux personnes et sont donc montrés à part.
+- Un chiffre inconnu reste vide : il ne vaut pas zéro.
+- Un même groupe écrit de plusieurs façons (« clop », « Cl0p ») est réuni par `cle_attaquant()`. Pour ajouter un cas : `ALIAS` et `LISIBLES` dans `collecte/attaquants.py`.
+
 **La technique** est déduite de la méthode :
 
 | Méthode | Technique |
