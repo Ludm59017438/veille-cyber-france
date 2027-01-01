@@ -16,13 +16,108 @@
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
   "verifie": "2027-01-01",
-  "version": 5,
+  "version": 6,
   "colonnes": [
-   "Date de réception de la notification ;Secteur d'activité de "
+   "Date de réception de la notification",
+   "Secteur d'activité de l'organisme concerné",
+   "Natures de la violation",
+   "Nombre de personnes impactées",
+   "Typologies des données impactées",
+   "Données sensibles",
+   "Origines de l'incident",
+   "Causes de l'incident",
+   "Information des personnes"
   ],
-  "secteurs": [],
-  "causes": [],
-  "ampleur": []
+  "secteurs": [
+   {
+    "nom": "Santé humaine et action sociale",
+    "n": 1102
+   },
+   {
+    "nom": "Hébergement et restauration",
+    "n": 712
+   },
+   {
+    "nom": "Administration publique",
+    "n": 649
+   },
+   {
+    "nom": "Activités financières et d''assurance",
+    "n": 528
+   },
+   {
+    "nom": "Commerce",
+    "n": 465
+   },
+   {
+    "nom": "réparation d''automobiles et de motocycles",
+    "n": 465
+   },
+   {
+    "nom": "Activités spécialisées, scientifiques et techniques",
+    "n": 453
+   },
+   {
+    "nom": "Activités immobilières",
+    "n": 358
+   }
+  ],
+  "causes": [
+   {
+    "nom": "Piratage, logiciel malveillant (par exemple rançongiciel) et/ou hameçonnage",
+    "n": 3538
+   },
+   {
+    "nom": "Autre",
+    "n": 972
+   },
+   {
+    "nom": "Données personnelles envoyées à un mauvais destinataire",
+    "n": 452
+   },
+   {
+    "nom": "Publication non volontaire d'informations",
+    "n": 260
+   },
+   {
+    "nom": "Equipement perdu ou volé",
+    "n": 173
+   },
+   {
+    "nom": "Piratage, logiciel malveillant (par exemple rançongiciel) et/ou hameçonnage,Autre",
+    "n": 94
+   },
+   {
+    "nom": "Données de la mauvaise personne affichées sur le portail du client",
+    "n": 66
+   },
+   {
+    "nom": "Publication non volontaire d'informations,Données personnelles envoyées à un mauvais desti",
+    "n": 46
+   }
+  ],
+  "ampleur": [
+   {
+    "nom": "Entre 301 et 5000 personnes",
+    "n": 1572
+   },
+   {
+    "nom": "Entre 0 et 5 personnes",
+    "n": 1245
+   },
+   {
+    "nom": "Plus de 5000 personnes",
+    "n": 1168
+   },
+   {
+    "nom": "Entre 51 et 300 personnes",
+    "n": 996
+   },
+   {
+    "nom": "Entre 6 et 50 personnes",
+    "n": 903
+   }
+  ]
  },
  "rancongiciels": {
   "annee": 2027,
