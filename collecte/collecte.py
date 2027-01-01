@@ -564,7 +564,7 @@ def repartition(lignes, mois_des_lignes, retenus, entete, motif):
             for v in re.split(r"\s*[|;]\s*", l[col]):
                 if v.strip():
                     compte[propre(v, 90)] += 1
-    return [{"nom": v, "n": n} for v, n in compte.most_common(8)] if 2 <= len(compte) <= 400 else []
+    return [{"nom": v, "n": n} for v, n in compte.most_common(8)] if 2 <= len(compte) <= 400 and not any(mois_de(v) for v in compte) else []
 
 
 def cnil_par_mois(texte, details=None):
@@ -572,6 +572,8 @@ def cnil_par_mois(texte, details=None):
     debut = texte[:20_000]
     separateur = max(";,\t|", key=debut.count)
     lignes = [l for l in csv.reader(io.StringIO(texte), delimiter=separateur) if any(c.strip() for c in l)]
+    # Dans le fichier de la CNIL, une ligne entière peut tenir entre guillemets dans la première case : on la redécoupe.
+    lignes = [next(csv.reader([l[0]], delimiter=separateur)) if separateur in l[0] and not any(c.strip() for c in l[1:]) else l for l in lignes]
     essai = lignes[1:200]
     largeur = max((len(l) for l in essai), default=0)
     notes = [sum(bool(mois_de(l[n])) for l in essai if len(l) > n) for n in range(largeur)]
@@ -590,7 +592,7 @@ def cnil_par_mois(texte, details=None):
         retenus, corps = set(list(mois)[-6:]), lignes[debut_donnees:]
         des_lignes = [mois_de(l[col]) if len(l) > col else None for l in corps]
         details.update(colonnes=[propre(c, 60) for c in entete],
-                       secteurs=repartition(corps, des_lignes, retenus, entete, r"secteur|activite"),
+                       secteurs=repartition(corps, des_lignes, retenus, entete, r"^secteur|activite"),
                        causes=repartition(corps, des_lignes, retenus, entete, r"origine|cause"),
                        ampleur=repartition(corps, des_lignes, retenus, entete, r"nombre.*personne|personnes? (?:impact|concern)"))
     return mois
@@ -598,11 +600,11 @@ def cnil_par_mois(texte, details=None):
 
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 4:
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 5:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
-    if res["url"] != bloc.get("fichier") or bloc.get("version") != 4:
+    if res["url"] != bloc.get("fichier") or bloc.get("version") != 5:
         corps = charger(res["url"], limite=80_000_000)
         if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
             texte = corps.decode("utf-16")
@@ -613,7 +615,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("cp1252")
         details = {}
         mois = cnil_par_mois(texte, details)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=4, **details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=5, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
