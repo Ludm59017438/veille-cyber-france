@@ -627,13 +627,16 @@ def cnil_par_mois(texte, details=None):
     return mois
 
 
+VERSION_CNIL = 10      # à augmenter pour relire le fichier quand son analyse change
+
+
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 9:
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == VERSION_CNIL:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
-    if res["url"] != bloc.get("fichier") or bloc.get("version") != 8:
+    if res["url"] != bloc.get("fichier") or bloc.get("version") != VERSION_CNIL:
         corps = charger(res["url"], limite=80_000_000)
         if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
             texte = corps.decode("utf-16")
@@ -644,7 +647,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("cp1252")
         details = {}
         mois = cnil_par_mois(texte, details)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=9, **details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=VERSION_CNIL, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
