@@ -907,8 +907,8 @@
  },
  "methodes": {
   "incidents": 759,
-  "avec": 163,
-  "articles_lus": 37,
+  "avec": 166,
+  "articles_lus": 72,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -917,12 +917,12 @@
    },
    {
     "nom": "Rançongiciel",
-    "n": 12,
+    "n": 13,
     "technique": "T1486"
    },
    {
     "nom": "Faille logicielle",
-    "n": 5,
+    "n": 7,
     "technique": "T1190"
    },
    {
@@ -1148,7 +1148,7 @@
  "attaquants": [
   {
    "nom": "0xRuby",
-   "n": 7,
+   "n": 8,
    "victimes": [
     {
      "nom": "Plaud",
@@ -1263,6 +1263,18 @@
    "url": "https://www.ransomware.live/group/wasp"
   },
   {
+   "nom": "Angel_Batista",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Antai, amendes.gouv.fr",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+  },
+  {
    "nom": "Scarlettgroup",
    "n": 1,
    "victimes": [
@@ -1287,40 +1299,28 @@
    "url": "https://www.ransomware.live/group/booba%20project"
   },
   {
-   "nom": "direwolf",
+   "nom": "nova",
    "n": 1,
    "victimes": [
     {
-     "nom": "TrainMe",
-     "date": "2026-10-08"
+     "nom": "Crystal",
+     "date": "2026-12-01"
     }
    ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/direwolf"
+   "source": "Bonjour la fuite",
+   "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
   },
   {
-   "nom": "anubis",
+   "nom": "panzer",
    "n": 1,
    "victimes": [
     {
-     "nom": "Prelys Courtage",
-     "date": "2026-08-08"
+     "nom": "Crystal",
+     "date": "2026-12-01"
     }
    ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/anubis"
-  },
-  {
-   "nom": "thegentlemen",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "Au vieux campeur",
-     "date": "2026-06-08"
-    }
-   ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/thegentlemen"
+   "source": "Bonjour la fuite",
+   "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
   }
  ]
 }
