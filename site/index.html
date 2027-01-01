@@ -55,11 +55,12 @@
       </div>
 
       <div class="journal">
+        <h2 class="cache">Les incidents</h2>
         <div class="filtres">
           <div id="periodes" role="group" aria-label="Période"></div>
           <div id="statuts" role="group" aria-label="Statut"></div>
         </div>
-        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span>Cliquez sur un jour</span></div>
+        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span id="jours-aide"></span></div>
         <div id="jours" class="jours" role="group" aria-label="Incidents par jour"></div>
         <label for="q">Rechercher un organisme, une ville, un secteur</label>
         <input id="q" type="search" placeholder="Lyon, santé, stationnement" autocomplete="off">
@@ -100,7 +101,7 @@
 <section id="cascade" class="bande peche" hidden>
   <div class="large">
     <h2>Une attaque, plusieurs victimes</h2>
-    <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Voici ceux qui reviennent plusieurs fois.</p>
+    <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Voici ceux qui reviennent plusieurs fois depuis 90 jours.</p>
     <div id="cascades" class="colonnes"></div>
     <p id="autres-presta" class="note"></p>
     <p><a class="bouton" href="prestataires.html">Voir tous les prestataires</a></p>

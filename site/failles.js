@@ -18,7 +18,7 @@ function dessiner() {
     s.textContent = x.score ? fr(x.score) : t('inconnue', 'unknown'); s.className = 'score' + (x.score >= 9 ? ' critique' : x.score >= 7 ? ' elevee' : '');
     cellule(l, 'td', jour); cellule(l, 'th', lien(x.cve, 'https://www.cve.org/CVERecord?id=' + x.cve)).scope = 'row';
     cellule(l, 'td', [x.editeur, x.produit].filter(Boolean).join(' ')); cellule(l, 'td', mot(x.genre)); cellule(l, 'td', s);
-    cellule(l, 'td', x.epss == null ? '' : x.epss < 1 ? t('moins de 1 %', 'under 1%') : Math.round(x.epss) + t(' %', '%')); cellule(l, 'td', x.rancon ? t('Oui', 'Yes') : '');
+    cellule(l, 'td', x.epss == null ? '' : x.epss < 1 ? t('moins de 1 %', 'under 1%') : x.epss > 99 ? t('plus de 99 %', 'over 99%') : Math.round(x.epss) + t(' %', '%')); cellule(l, 'td', x.rancon ? t('Oui', 'Yes') : '');
     const c = cellule(l, 'td');
     for (const i of x.fuites) { const d = document.createElement('div'), p = document.createElement('small'); p.textContent = (i.lien === 'citée' ? t('citée', 'named in the article') : t('rapprochée', 'possible match')) + (i.pirate ? t(', selon le pirate', ', according to the attacker') : ''); d.append(lien(i.nom, i.url), p); c.append(d); }
     return l;
