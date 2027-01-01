@@ -4,6 +4,8 @@
 - [Les sources](#les-sources)
 - [Le tri des incidents](#le-tri-des-incidents)
 - [Les méthodes d'attaque et les failles](#les-méthodes-dattaque-et-les-failles)
+- [Les attaquants et MITRE ATT&CK](#les-attaquants-et-mitre-attck)
+- [Le français et l'anglais](#le-français-et-langlais)
 - [Les fichiers](#les-fichiers)
 - [Corriger le tri](#corriger-le-tri)
 - [Ajouter ou retirer une source](#ajouter-ou-retirer-une-source)
@@ -36,9 +38,11 @@ Le site est fait de pages simples, sans base de données, sans cookie et sans ap
 |---|---|---|
 | Flux de presse et sites spécialisés (`collecte/sources.json`) | Incidents et fil d'actualité | Chaque passage |
 | Bonjour la fuite | Historique depuis 2024, données touchées, sous-traitants | 6 heures |
+| The Record, TechCrunch, SecurityWeek, Help Net Security, NCSC britannique | Articles en anglais : surtout le fil, parfois un incident | Chaque passage |
+| Have I Been Pwned | Nombre de comptes touchés, pour des incidents déjà connus | Une fois par jour |
 | CERT-FR | Alerte du bandeau et rubrique « Alertes » | Chaque passage |
 | CNIL, sur data.gouv.fr | Violations déclarées : mois, secteurs, données, ampleur, origine | Une vérification par jour, publication en retard de trois mois au moins |
-| Ransomware.live | Nombre de revendications, jamais le nom des victimes | 2 heures |
+| Ransomware.live | Nombre de revendications, groupe derrière un incident déjà connu, techniques habituelles des groupes | 2 heures |
 | Cloudflare Radar | Part des attaques web qui visent la France | Plusieurs fois par jour |
 | Catalogue KEV de la CISA | Failles dont l'exploitation est avérée | 6 heures |
 | Programme CVE | Gravité de chaque faille (score CVSS) | 250 failles par passage au départ, puis les nouvelles |
@@ -49,6 +53,7 @@ Le programme respecte `robots.txt` et s'annonce sous le nom `veille-cyber-france
 **Sources écartées**
 
 - Conditions d'utilisation : Fuites Infos interdit la reprise par un agrégateur, même depuis son flux RSS, sauf accord écrit (contact@fuitesinfos.fr). Elle est dans la liste `retirees` : ses articles sont effacés.
+- Sources anglophones : Infosecurity Magazine interdit les robots de collecte, BleepingComputer limite la conservation à un usage personnel, DataBreaches.net et The Register refusent les robots, les conditions de France 24 et de The Next Web sont introuvables.
 - Robots refusés : Ouest-France, La Gazette des communes, TICsanté, La Nouvelle République.
 - Accès refusé : Le Télégramme, La Voix du Nord, actu.fr, Paris-Normandie, L'Union, Courrier picard, Nord Littoral.
 - Flux introuvable ou illisible : Le Parisien, La Montagne, Banque des territoires, Corse-Matin, Var-Matin, La Provence.
@@ -100,17 +105,54 @@ Un rapprochement est une piste, pas une preuve.
 
 La base contient les failles exploitées, pas les centaines de milliers de CVE existantes : la plupart ne servent jamais à une attaque.
 
+## Les attaquants et MITRE ATT&CK
+
+Le code est dans `collecte/attaquants.py`.
+
+**Le nom** vient des titres et des articles lus, ou de Ransomware.live. Il est toujours affiché avec sa source, car un pirate peut mentir. Seuls les pseudonymes et les noms de groupes sont repris : un nom de personne n'est jamais cherché. Pour faire reconnaître un nouveau nom partout, ajoutez-le à la liste `CONNUS`.
+
+**Ransomware.live** sert seulement à compléter un incident déjà rapporté ailleurs, à moins de 60 jours d'écart. Une victime citée par un groupe seul n'est jamais ajoutée. Ses conditions interdisent de republier ses données brutes : les noms qui en viennent sont donc absents du fichier Excel.
+
+**La technique** est déduite de la méthode :
+
+| Méthode | Technique |
+|---|---|
+| Faille logicielle | T1190 |
+| Identifiants volés | T1078 |
+| Hameçonnage | T1566 |
+| Prestataire piraté | T1199 |
+| Rançongiciel | T1486 |
+| Site défiguré | T1491.002 |
+| Saturation (DDoS) | T1498 |
+
+« Accès mal protégé » et « aspiration de données » n'ont pas de technique : aucune ne convient vraiment. Les « techniques habituelles », dans le bloc des rançongiciels, décrivent un groupe et pas une attaque précise.
+
+## Le français et l'anglais
+
+Le français est la langue par défaut. Les pages anglaises sont dans `site/en/` et utilisent les mêmes programmes et les mêmes données. Le choix FR / EN est gardé dans le navigateur du visiteur.
+
+- **Un texte de page** : modifiez le fichier français dans `site/` et son jumeau dans `site/en/`.
+- **Un texte produit par un programme** : il est écrit dans les deux langues, sous la forme `t('français', 'anglais')`.
+- **Une valeur des données** (secteur, méthode, type de donnée) : sa traduction est dans la liste `MOTS` de `site/langue.js`. Sans traduction, le français s'affiche.
+
+Les titres français ne sont pas traduits. La version anglaise montre une phrase construite à partir des données, puis le titre d'origine.
+
+Un article en anglais ne crée un incident que s'il cite la France et un organisme que le site connaît déjà. Dans `sources.json`, ces flux portent `"langue": "en"`.
+
 ## Les fichiers
 
 | Fichier | Rôle |
 |---|---|
 | `collecte/collecte.py` | Lecture des sources, tri, chiffres, écriture des données |
 | `collecte/failles.py` | Failles, gravité, méthodes d'attaque |
+| `collecte/attaquants.py` | Noms des attaquants, techniques MITRE, Ransomware.live |
 | `collecte/sources.json` | Liste des flux lus et des sources retirées |
 | `collecte/organismes.json` | Organismes connus, leur secteur et leur siège |
 | `collecte/corrections.json` | Vos corrections |
 | `collecte/lieux.json` | Communes et départements, avec leur place sur la carte |
 | `site/*.html`, `*.js`, `style.css` | Les pages |
+| `site/en/` | Les pages en anglais |
+| `site/langue.js` | Traductions et choix de la langue |
 | `site/data/registre.json` | Tous les incidents |
 | `site/data/incidents.json` | Les 100 derniers jours, pour l'accueil |
 | `site/data/chiffres.json` | Statistiques et graphiques |
@@ -141,12 +183,13 @@ Dans `collecte/corrections.json`, avec l'adresse d'un article de l'incident :
     "via": "Nom du prestataire",
     "personnes": 12000,
     "methodes": [{"nom": "Hameçonnage", "pirate": false, "source": "Le Monde", "url": "https://exemple.fr/article"}],
-    "cves": [{"cve": "CVE-2026-12345", "lien": "citée", "source": "Le Monde", "url": "https://exemple.fr/article"}]
+    "cves": [{"cve": "CVE-2026-12345", "lien": "citée", "source": "Le Monde", "url": "https://exemple.fr/article"}],
+    "attaquants": [{"nom": "Qilin", "source": "Le Monde", "url": "https://exemple.fr/article"}]
   }
 }
 ```
 
-N'indiquez que ce qui change. Pour effacer une méthode fausse, écrivez `"methodes": []` ; pour une faille, `"cves": []`.
+N'indiquez que ce qui change. Pour effacer une méthode fausse, écrivez `"methodes": []` ; pour une faille, `"cves": []` ; pour un attaquant, `"attaquants": []`.
 
 Attention aux virgules : il en faut une entre deux lignes, jamais après la dernière.
 
@@ -161,6 +204,7 @@ Dans `collecte/sources.json`, une ligne par flux :
 | Option | Effet |
 |---|---|
 | `"essai": true` | Si la source échoue, elle n'apparaît pas comme « en panne » sur le site |
+| `"langue": "en"` | Articles en anglais, triés avec des règles à part |
 | `"france": true` | La source ne parle que de cas français |
 | `"titre_organisme": true` | Le titre du flux est seulement le nom de l'organisme |
 | `"actualites_seules": true` | Alimente le fil, jamais les incidents |
@@ -185,7 +229,7 @@ Le calendrier de GitHub reste en place comme secours. Si les deux partent ensemb
 |---|---|---|---|
 | `CLE_GITHUB` | Cloudflare | Lancer les Actions de ce seul dépôt | L'horloge s'arrête |
 | `RADAR_API_TOKEN` | GitHub, **Settings**, **Secrets and variables**, **Actions** | Lecture de Cloudflare Radar | Le graphique des attaques web n'avance plus |
-| `RANSOMWARE_LIVE_TOKEN` | Au même endroit | Facultatif, lecture | Rien ne change |
+| `RANSOMWARE_LIVE_TOKEN` | Au même endroit | Lecture de Ransomware.live | Le site revient à l'ancienne adresse, sans le nom des groupes ni leurs techniques |
 
 Une clé ne s'écrit jamais dans un fichier du dépôt : il est public. En cas de doute, supprimez-la et créez-en une autre.
 
