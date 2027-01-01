@@ -908,7 +908,7 @@
  "methodes": {
   "incidents": 759,
   "avec": 161,
-  "articles_lus": 37,
+  "articles_lus": 72,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -1259,6 +1259,18 @@
    "url": "https://www.ransomware.live/group/wasp"
   },
   {
+   "nom": "Angel_Batista",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Antai, amendes.gouv.fr",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+  },
+  {
    "nom": "Scarlettgroup",
    "n": 1,
    "victimes": [
@@ -1305,18 +1317,6 @@
    ],
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/group/anubis"
-  },
-  {
-   "nom": "thegentlemen",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "Au vieux campeur",
-     "date": "2026-06-08"
-    }
-   ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/thegentlemen"
   }
  ]
 }
