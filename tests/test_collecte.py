@@ -155,6 +155,41 @@ class Donnees(unittest.TestCase):
         self.assertEqual([(x["cve"], x["lien"]) for x in lot[1]["cves"]], [("CVE-2022-43939", "citée")])
         self.assertTrue(lot[1]["methodes"][0]["pirate"])
 
+    def test_anglais(self):
+        for titre, chapo, attendu in (("France confirms data breach at driving licence agency France Titres", "", ("France Titres (ANTS)", "Confirmé")),
+                                      ("Hackers deface French National Assembly website", "", ("Assemblée nationale", "Signalé")),
+                                      ("Louis Vuitton says customer data stolen", "The French luxury house", ("Louis Vuitton", "Confirmé")),
+                                      ("Orange County hit by ransomware", "California officials said", None), ("Brazil's National Assembly hacked", "", None),
+                                      ("Hacker arrested over French tax website breach", "", None)):
+            r = c.analyser_en({"titre": titre, "chapo": chapo}, REP)
+            self.assertEqual(r and (r["organisme"], r["statut"]), attendu, titre)
+        self.assertEqual(c.rubrique_en({"titre": "Third VMware vCenter Flaw Flagged as Exploited"}), "Failles")
+        self.assertIsNone(c.rubrique_en({"titre": "Dutch court bans sale of smart glasses"}))
+
+    def test_attaquants(self):
+        q = c.attaquants
+        noms = q.motifs(["play", "lynx", "alduin"])
+        for texte, attendu in (("Le pirate 0xRuby revendique l'attaque.", ["0xRuby"]), ("Le groupe de rançongiciel Play a publié les données.", ["play"]),
+                               ("Le pirate, sous le pseudonyme « xKrypt99 », affirme avoir volé les données.", ["xKrypt99"]),
+                               ("Le hacker Jean Dupont a été interpellé après l'attaque.", []), ("Un homme surnommé Martin a piraté le site.", []), ("Lynx RH victime d'un piratage.", [])):
+            self.assertEqual(q.chercher(texte, noms), attendu, texte)
+
+    def test_ransomware_live(self):
+        q = c.attaquants
+        lot = [{"date": "2026-12-20", "organisme": "Clinique Bizet", "articles": []}]
+        victimes = [{"victim": "Clinique Bizet", "group": "qilin", "attackdate": "2026-12-28 10:00:00"}, {"victim": "Victime Inconnue", "group": "akira", "attackdate": "2026-12-28"}]
+        self.assertEqual(q.relier(lot, victimes, c.cle_organisme, c.date_de), 1)
+        self.assertEqual((len(lot), lot[0]["attaquants"][0]["nom"]), (1, "qilin"))      # une victime absente du registre n'est jamais ajoutée
+        fiche = {"group": "x", "ttps": [{"tactic_name": "Impact", "techniques": [{"technique_id": "T1486", "technique_name": "Data Encrypted for Impact"}]},
+                                        {"tactic_name": "Initial Access", "techniques": [{"technique_id": "T1566", "technique_name": "Phishing"}]}]}
+        self.assertEqual([t["id"] for t in q.techniques_du_groupe(fiche)], ["T1566", "T1486"])
+
+    def test_hibp(self):
+        lot = [{"date": "2026-12-20", "organisme": "Canal+", "articles": []}, {"date": "2026-12-20", "organisme": "Alltricks", "articles": []}]
+        f = {"Name": "Alltricks", "Title": "Alltricks", "Domain": "alltricks.fr", "BreachDate": "2026-12-10", "AddedDate": "2026-12-22T00:00:00Z", "PwnCount": 1234567}
+        self.assertEqual(c.completer_hibp(lot, [f, {**f, "IsFabricated": True}]), 1)
+        self.assertEqual(c.personnes(lot[1]["articles"][0]["titre"]), 1234567)
+
     def test_score(self):
         fiche = {"containers": {"cna": {"metrics": [{"cvssV3_1": {"baseScore": 9}}]}, "adp": [{"metrics": [{"cvssV4_0": {"baseScore": 8.7}}]}]}}
         self.assertEqual(c.failles.score_de(fiche), (8.7, "4.0"))
