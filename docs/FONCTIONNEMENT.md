@@ -85,7 +85,7 @@ Le code est dans `collecte/failles.py`.
 
 Le piège principal : presque tous les articles conseillent de se méfier de l'hameçonnage. Les phrases de conseil, de risque et d'hypothèse sont donc ignorées. « Selon le pirate » s'affiche quand seul l'attaquant l'affirme.
 
-Deux autres pièges : un article qui raconte plusieurs piratages, et le rappel d'une attaque ancienne. Le programme suit donc l'organisme dont parle chaque phrase, range la méthode chez la bonne victime, écarte les phrases ambiguës et ignore les rappels du passé.
+Deux autres pièges : un article qui raconte plusieurs piratages, et le rappel d'une attaque ancienne. Le programme suit donc l'organisme dont parle chaque phrase, range la méthode chez la bonne victime, écarte les phrases ambiguës et ignore les rappels du passé. Il ne lit que le corps de l'article, pas les encadrés ni les listes d'autres sujets.
 
 Après un changement de règle, augmentez `VERSION_LECTURE` dans `failles.py` : tous les articles seront relus.
 
