@@ -907,8 +907,8 @@
  },
  "methodes": {
   "incidents": 759,
-  "avec": 166,
-  "articles_lus": 72,
+  "avec": 161,
+  "articles_lus": 37,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -917,12 +917,12 @@
    },
    {
     "nom": "Rançongiciel",
-    "n": 13,
+    "n": 12,
     "technique": "T1486"
    },
    {
     "nom": "Faille logicielle",
-    "n": 7,
+    "n": 2,
     "technique": "T1190"
    },
    {
@@ -1148,12 +1148,8 @@
  "attaquants": [
   {
    "nom": "0xRuby",
-   "n": 8,
+   "n": 4,
    "victimes": [
-    {
-     "nom": "Plaud",
-     "date": "2027-01-01"
-    },
     {
      "nom": "France Titres (ANTS)",
      "date": "2026-12-31"
@@ -1167,12 +1163,12 @@
      "date": "2026-12-31"
     },
     {
-     "nom": "Fitness Park",
-     "date": "2026-12-31"
+     "nom": "Assemblée nationale",
+     "date": "2026-12-30"
     }
    ],
    "source": "Cyberattaque.org",
-   "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+   "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
   },
   {
    "nom": "Alduin",
@@ -1263,18 +1259,6 @@
    "url": "https://www.ransomware.live/group/wasp"
   },
   {
-   "nom": "Angel_Batista",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "Antai, amendes.gouv.fr",
-     "date": "2026-12-24"
-    }
-   ],
-   "source": "Le Monde Informatique",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
-  },
-  {
    "nom": "Scarlettgroup",
    "n": 1,
    "victimes": [
@@ -1299,28 +1283,40 @@
    "url": "https://www.ransomware.live/group/booba%20project"
   },
   {
-   "nom": "nova",
+   "nom": "direwolf",
    "n": 1,
    "victimes": [
     {
-     "nom": "Crystal",
-     "date": "2026-12-01"
+     "nom": "TrainMe",
+     "date": "2026-10-08"
     }
    ],
-   "source": "Bonjour la fuite",
-   "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/direwolf"
   },
   {
-   "nom": "panzer",
+   "nom": "anubis",
    "n": 1,
    "victimes": [
     {
-     "nom": "Crystal",
-     "date": "2026-12-01"
+     "nom": "Prelys Courtage",
+     "date": "2026-08-08"
     }
    ],
-   "source": "Bonjour la fuite",
-   "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/anubis"
+  },
+  {
+   "nom": "thegentlemen",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Au vieux campeur",
+     "date": "2026-06-08"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/thegentlemen"
   }
  ]
 }
