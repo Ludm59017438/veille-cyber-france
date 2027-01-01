@@ -1,9 +1,31 @@
 {
  "incidents": [
   {
+   "id": "plaud-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T03:42:10+00:00",
+   "organisme": "Plaud",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Plaud : fuite de données touchant des enregistrements de clients",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-plaud",
+     "date": "2027-01-01"
+    },
+    {
+     "titre": "Cyberattaque de Plaud : des enregistrements audio et des conversations confidentielles compromis",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
    "id": "mairie-de-bourges-2026-12-31",
    "date": "2026-12-31",
-   "dernier": "2026-12-31T12:00:00+00:00",
+   "dernier": "2026-12-31T23:35:13+00:00",
    "organisme": "Mairie de Bourges",
    "secteur": "Collectivité",
    "statut": "Signalé",
@@ -14,6 +36,18 @@
      "source": "Économie Matin",
      "url": "https://economiematin.fr/bourges-cyberattaque-site-mairie-1-janvier-2027",
      "date": "2026-12-31"
+    },
+    {
+     "titre": "Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/",
+     "date": "2027-01-01"
+    },
+    {
+     "titre": "Ville de Bourges : Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
+     "date": "2026-12-31"
     }
    ],
    "lieu": "Bourges",
@@ -21,9 +55,295 @@
    "y": 43.4
   },
   {
+   "id": "grande-loge-nationale-francaise-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T21:24:18+00:00",
+   "organisme": "Grande Loge Nationale Française",
+   "secteur": "Sport et associations",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Grande Loge Nationale Française : son nom dans une fuite revendiquée",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-grande-loge-nationale-francaise",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "fitness-park-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T16:40:45+00:00",
+   "organisme": "Fitness Park",
+   "secteur": "Sport",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Fitness Park : fuite de données d'adhérents après une cyberattaque chez Resamania",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-fitness-park",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Fitness Park (via Resamania) : Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness Park, l'une des principales chaînes françaises de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "jeunes-sapeurs-pompiers-de-suippes-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T16:40:45+00:00",
+   "organisme": "Jeunes sapeurs-pompiers de Suippes",
+   "secteur": "Sport et associations",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Jeunes sapeurs-pompiers de Suippes : fuite revendiquée, environ 466 personnes concernées",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-jeunes-sapeurs-pompiers-de-suippes",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Jeunes sapeurs-pompiers de Suippes : Jeunes sapeurs-pompiers : une fuite de données revendiquée dans la Marne Une revendication publiée le 31 décembre 2026 vise le site des jeunes sapeurs-pompiers (JSP) de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav",
+     "date": "2026-12-31"
+    }
+   ],
+   "lieu": "Suippes",
+   "x": 65.3,
+   "y": 22.3
+  },
+  {
+   "id": "service-useservice-app-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T16:40:45+00:00",
+   "organisme": "Service (useservice.app)",
+   "secteur": "Commerce",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Service (useservice.app) : fuite revendiquée visant des clients de restaurants",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-service-useservice-app",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T16:03:00+00:00",
+   "organisme": "Parcoursup",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Parcoursup : Cyberattaque : Parcoursup à son tour dans le viseur du pirate présumé du cadastre",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "[Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+     "source": "Next",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+     "source": "IT-Connect",
+     "url": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "marne-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T15:34:02+00:00",
+   "organisme": "Marne",
+   "secteur": "Sport et associations",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Marne : les données personnelles de jeunes sapeurs-pompiers en fuite",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/",
+     "date": "2026-12-31"
+    }
+   ],
+   "lieu": "Marne",
+   "x": 63.8,
+   "y": 23.6
+  },
+  {
+   "id": "alptis-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T15:20:30+00:00",
+   "organisme": "Alptis",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Alptis Assurances : fuite de données de santé et numéros de Sécurité sociale",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-alptis-assurances",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Alptis : des données de santé et bancaires dérobées après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Alptis Assurances : Cyberattaque chez Alptis : des informations sensibles sur les assurés et leurs ayants droit dérobées Numéros de Sécurité sociale, données de santé, décomptes de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "galeries-lafayette-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T15:20:30+00:00",
+   "organisme": "Galeries Lafayette",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Galeries Lafayette : incident de sécurité sur les commandes en ligne",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-galeries-lafayette",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Galeries Lafayette : les historiques d’achats des clients en fuite",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Galeries Lafayette : Les Galeries Lafayette alertent leurs clients : leurs achats et données personnelles concernés par un incident de sécurité Les Galeries Lafayette informent leurs clients…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ixina-france-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T15:20:30+00:00",
+   "organisme": "Ixina France",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Ixina France : cyberattaque contre un serveur contenant des données de clients",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-29-ixina-france",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Ixina : Cyberattaque chez Ixina : les commandes et les paiements des clients potentiellement exposés L'enseigne de cuisines équipées Ixina France informe ses clients d'une…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "france-titres-ants-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T13:45:03+00:00",
+   "organisme": "France Titres (ANTS)",
+   "secteur": "État",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Cyberattaque de France Titres : 120 millions de lignes revendiquées sur les permis de conduire",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-31-france-titres-ants",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "France Titres (ANTS) : Piratage de France Titres (ANTS) : 120 millions d'enregistrements revendiqués, des données de santé dans le viseur",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "banque-populaire-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T12:17:34+00:00",
+   "organisme": "Banque populaire",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "enac-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T11:57:00+00:00",
+   "organisme": "ENAC",
+   "secteur": "Éducation",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "L’École nationale de l’aviation civile (ENAC) : Cyberattaque : l’ENAC alerte ses candidats après le piratage de son prestataire de recrutement L’École nationale de l’aviation civile (ENAC), établissement public…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "regie-janin-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T10:45:00+00:00",
+   "organisme": "Régie Janin",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Régie Janin (via Neoteem) : Régie Janin : des données clients dérobées après le piratage de Neoteem La cyberattaque contre Neoteem continue de faire de nouvelles victimes dans le secteur immobilier…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "ville-de-rochefort-2026-12-30",
    "date": "2026-12-30",
-   "dernier": "2026-12-30T12:00:00+00:00",
+   "dernier": "2026-12-31T15:20:30+00:00",
    "organisme": "Ville de Rochefort",
    "secteur": "Collectivité",
    "statut": "Confirmé",
@@ -34,6 +354,12 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
      "date": "2026-12-30"
+    },
+    {
+     "titre": "Ville de Rochefort : fuite de données sur les forfaits de post-stationnement",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-30-ville-de-rochefort",
+     "date": "2026-12-31"
     }
    ],
    "lieu": "Rochefort",
@@ -41,9 +367,25 @@
    "y": 54.6
   },
   {
+   "id": "ekobutiks-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T19:25:00+00:00",
+   "organisme": "Ekobutiks",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Ekobutiks : Le site français de jouets écologiques Ekobutiks alerte ses clients après une fuite de données Nouvelle fuite de données dans le commerce en ligne français",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
    "id": "ville-de-paris-2026-12-30",
    "date": "2026-12-30",
-   "dernier": "2026-12-30T12:00:00+00:00",
+   "dernier": "2026-12-30T16:51:00+00:00",
    "organisme": "Ville de Paris",
    "secteur": "Collectivité",
    "statut": "Revendiqué",
@@ -54,11 +396,411 @@
      "source": "Fuites Infos",
      "url": "https://fuitesinfos.fr/article/2026-12-30-ville-de-paris",
      "date": "2026-12-30"
+    },
+    {
+     "titre": "Ville de Paris (Decider Paris) : La plateforme citoyenne Décider pour Paris visée par une revendication de vol de données La Ville de Paris se retrouve dans le viseur d’une nouvelle revendication de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
+     "date": "2026-12-30"
     }
    ],
    "lieu": "Paris",
    "x": 51.2,
    "y": 25.2
+  },
+  {
+   "id": "interflora-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T16:47:00+00:00",
+   "organisme": "Interflora",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Interflora : Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora Le géant de la livraison de fleurs Interflora est de nouveau dans le…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "ultra-premium-direct-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T16:32:00+00:00",
+   "organisme": "Ultra Premium Direct",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Ultra Premium Direct : Moins de deux semaines après une première alerte, Ultra Premium Direct annonce un nouveau vol de données Décidément, les cyberattaques se succèdent pour Ultra Premium…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "caisse-d-epargne-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T16:15:00+00:00",
+   "organisme": "Caisse d'épargne",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Caisse d'Épargne (via iPaidThat) : Incident de sécurité chez iPaidThat : la Caisse d’Épargne alerte ses clients professionnels La Caisse d’Épargne informe ses clients professionnels d’un incident de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "pixmania-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T15:04:00+00:00",
+   "organisme": "Pixmania",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Pixmania : Piratage de Pixmania : le spécialiste du high-tech alerte ses clients sur une possible fuite de données Pixmania, plateforme française de vente en ligne spécialisée dans…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "b2c-immobilier-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T14:57:00+00:00",
+   "organisme": "B2C Immobilier",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données Une nouvelle agence immobilière française informe ses clients d'un incident…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "assemblee-nationale-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T14:25:00+00:00",
+   "organisme": "Assemblée nationale",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Assemblée Nationale : Assemblée nationale : 35 millions d’enregistrements et des données personnelles d’élus revendiqués après le piratage INTERVIEW EXCLUSIVE FRENCHBREACHES — Motivations,…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v",
+     "date": "2026-12-30"
+    },
+    {
+     "titre": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+     "source": "ZATAZ",
+     "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+     "date": "2026-12-30"
+    },
+    {
+     "titre": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
+     "source": "Next",
+     "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/",
+     "date": "2026-12-30"
+    },
+    {
+     "titre": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
+     "source": "IT-Connect",
+     "url": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+     "date": "2026-12-30"
+    },
+    {
+     "titre": "Des données de visiteurs de l'Assemblée nationale auraient été volées et mises en vente par le pirate présumé du cadastre",
+     "source": "Clubic",
+     "url": "https://www.clubic.com/actualite-646228-assemblee-nationale-piratage-donnees-visiteurs-pirate-cadastre.html",
+     "date": "2026-12-30"
+    },
+    {
+     "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+     "source": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "federation-francaise-de-petanque-et-de-jeu-provenc-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T10:59:00+00:00",
+   "organisme": "Fédération française de pétanque et de jeu provençal (FFPJP)",
+   "secteur": "Sport et associations",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Fédération française de pétanque et de jeu provençal (FFPJP) : Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés La Fédération française de pétanque et de jeu provençal (FFPJP) confirme…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "sanofi-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T10:51:00+00:00",
+   "organisme": "Sanofi",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Sanofi : Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français Le géant pharmaceutique français Sanofi est à son tour dans le viseur des…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "neoness-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T10:30:00+00:00",
+   "organisme": "Neoness",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés Neoness, la chaîne française de salles de sport qui revendique plus de 100 000 adhérents, confirme…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "keepcool-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T10:17:00+00:00",
+   "organisme": "Keepcool",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Keepcool : Cyberattaque chez Keepcool : les clients des salles de sport alertés Numéros de pièces d'identité, IBAN, mandats de prélèvement et informations d'abonnement : Keepcool,…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "iadvize-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T07:41:00+00:00",
+   "organisme": "IAdvize",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "iAdvize : Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées Même les comptes supprimés…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "synlab-france-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T07:10:00+00:00",
+   "organisme": "Synlab France",
+   "secteur": "Santé",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "SYNLAB France : Cyberattaque chez SYNLAB : des données médicales et bancaires dérobées, les patients alertés du risque de chantage Des données de santé, des adresses personnelles, des…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/synlab-piratage-laboratoires-donnees-sante-securite-sociale-my9tcm322wqp2b0s47p",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "monoprix-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-30T13:35:16+00:00",
+   "organisme": "Monoprix",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Monoprix : Cyberattaque chez Monoprix : les données personnelles des clients potentiellement compromises Monoprix informe ses clients d'un incident de sécurité informatique ayant…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly",
+     "date": "2026-12-29"
+    },
+    {
+     "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+     "source": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "france-alumni-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T18:29:52+00:00",
+   "organisme": "France Alumni",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "France Alumni victime d’un vol de données personnelles",
+     "source": "ZATAZ",
+     "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "plombier-in-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T16:42:00+00:00",
+   "organisme": "Plombier.in",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Plombier.in : Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées Même les demandes de dépannage à domicile…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "fip-syndic-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T15:01:00+00:00",
+   "organisme": "FIP Syndic",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "FIP Syndic : Fuite de données dans l’immobilier : FIP Syndic alerte ses copropriétaires La Foncière et Immobilière de Paris (FIP), un acteur indépendant de la gestion immobilière en…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cyberattaques-bercy-et-la-grande-loge-de-france-vi-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T14:56:49+00:00",
+   "organisme": null,
+   "secteur": "Sport et associations",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+     "source": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "alumni-insa-lyon-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T13:43:00+00:00",
+   "organisme": "Alumni INSA Lyon",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Alumni INSA Lyon (Via Eudonet / NetAnswer) : INSA Lyon : les anciens élèves alertés après le piratage du prestataire de leur association Les coordonnées personnelles d'anciens élèves de l'une des grandes écoles…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn",
+     "date": "2026-12-29"
+    }
+   ],
+   "lieu": "Lyon",
+   "x": 68.2,
+   "y": 56.9
+  },
+  {
+   "id": "hotel-37-lodge-courbevoie-paris-la-defense-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T13:42:00+00:00",
+   "organisme": "Hôtel 37 Lodge (Courbevoie, Paris La Défense)",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Hôtel 37 Lodge (Courbevoie, Paris La Défense) : Fuite de données dans un hôtel près de Paris : attention aux faux messages concernant votre réservation Un nouvel établissement hôtelier français informe ses clients…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/hotel-37-lodge-courbevoie-paris-fuite-donnees-reservations-my8rbhvjy0q42mn1z1q",
+     "date": "2026-12-29"
+    }
+   ],
+   "lieu": "Courbevoie",
+   "x": 50.6,
+   "y": 24.8
+  },
+  {
+   "id": "kddi-france-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T13:40:00+00:00",
+   "organisme": "KDDI France",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "KDDI France : Cyberattaque chez KDDI France : les données de connexion de tous les comptes du domaine principal copiées Des droits d'administrateur obtenus par un intrus, des données…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "oney-trust-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T13:04:00+00:00",
+   "organisme": "Oney Trust",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Oney Trust : Cyberattaque : un spécialiste français de la lutte contre la fraude confirme le vol de milliers de transactions Ironie de la situation : une entreprise spécialisée dans…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "abo-online-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T12:57:00+00:00",
+   "organisme": "Abo-Online",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Abo-Online : Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance Le site français de vente de magazines jeunesse et d'abonnements Abo-Online…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
+     "date": "2026-12-29"
+    }
+   ]
   },
   {
    "id": "darrois-villey-maillot-brochier-2026-12-29",
@@ -81,9 +823,149 @@
    "y": 25.2
   },
   {
+   "id": "grande-loge-de-france-gldf-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T08:26:00+00:00",
+   "organisme": "Grande Loge De France (GLDF)",
+   "secteur": "Sport et associations",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Grande Loge De France (GLDF) : Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars La Grande Loge de France, qui…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "direction-generale-des-finances-publiques-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-31T12:15:00+00:00",
+   "organisme": "Direction générale des finances publiques",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Cadastre (DGFiP) : Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français et aux données des propriétaires",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
+     "date": "2026-12-28"
+    },
+    {
+     "titre": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
+     "source": "Clubic",
+     "url": "https://www.clubic.com/actualite-646339-cyberattaques-impots-cadastre-permis-de-conduire-services-publics-fermes.html",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "magnolia-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T19:40:00+00:00",
+   "organisme": "Magnolia",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Magnolia : Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises Identités, IBAN, montants des crédits immobiliers…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "campus-france-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T19:30:00+00:00",
+   "organisme": "Campus France",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Campus France : Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis Identités, dates de naissance, coordonnées…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "xefi-grand-lyon-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T16:49:00+00:00",
+   "organisme": "XEFI Grand Lyon",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "XEFI Grand Lyon : Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates Spécialisé dans la cybersécurité, l'hébergement de données et la…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5",
+     "date": "2026-12-28"
+    }
+   ],
+   "lieu": "Lyon",
+   "x": 68.2,
+   "y": 56.9
+  },
+  {
+   "id": "lojii-neoteem-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T16:26:00+00:00",
+   "organisme": "Lojii (Neoteem)",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Lojii (Neoteem) : Cyberattaque dans l'immobilier : des adresses e-mail dérobées et de fausses demandes de paiement de loyers signalées Locataires, propriétaires et copropriétaires sont…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "geodis-groupe-sncf-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T15:41:00+00:00",
+   "organisme": "GEODIS - Groupe SNCF",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "GEODIS - Groupe SNCF (via Basware) : Cyberattaque : des données de GEODIS dérobées chez son prestataire Basware Le piratage du géant de la facturation électronique Basware continue de faire des victimes en…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "l-union-sportive-de-sartrouville-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-28T12:37:00+00:00",
+   "organisme": "L'Union Sportive de Sartrouville",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "L'Union Sportive de Sartrouville (via MonClub) : Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées Noms, prénoms, dates de naissance et coordonnées personnelles : l'Union Sportive…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
+     "date": "2026-12-28"
+    }
+   ],
+   "lieu": "Sartrouville",
+   "x": 50.1,
+   "y": 24.3
+  },
+  {
    "id": "ville-de-yerres-2026-12-27",
    "date": "2026-12-27",
-   "dernier": "2026-12-27T12:00:00+00:00",
+   "dernier": "2026-12-27T19:33:00+00:00",
    "organisme": "Ville de Yerres",
    "secteur": "Collectivité",
    "statut": "Revendiqué",
@@ -94,6 +976,12 @@
      "source": "Fuites Infos",
      "url": "https://fuitesinfos.fr/article/2026-12-27-ville-de-yerres",
      "date": "2026-12-27"
+    },
+    {
+     "titre": "Ville de Yerres (Mairie) : Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts Identités, adresses personnelles, informations scolaires,…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u",
+     "date": "2026-12-27"
     }
    ],
    "lieu": "Yerres",
@@ -101,9 +989,73 @@
    "y": 26.6
   },
   {
+   "id": "deboisec-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T18:13:00+00:00",
+   "organisme": "Deboisec",
+   "secteur": "Autre",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Deboisec (via Arobases) : Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées Le spécialiste français de la vente de bois massif…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "cmtra-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T17:46:00+00:00",
+   "organisme": "CMTRA",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "CMTRA : Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés Des noms, des adresses personnelles et des mots de passe…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/cmtra-piratage-fuite-donnees-1779-mots-de-passe-my656jqxyrht8auzjwk",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "twimmo-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T17:39:00+00:00",
+   "organisme": "Twimmo",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Twimmo : Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile Propriétaires, vendeurs, acquéreurs,…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "savoir-faire-decouverte-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T15:16:00+00:00",
+   "organisme": "Savoir Faire & Découverte",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Savoir Faire & Découverte : Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente Des noms, des adresses personnelles, des numéros de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/savoir-faire-decouverte-piratage-50000-donnees-mots-de-passe-my644cq2r33ovivx5q",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
    "id": "sephora-2026-12-27",
    "date": "2026-12-27",
-   "dernier": "2026-12-27T12:00:00+00:00",
+   "dernier": "2026-12-27T12:43:00+00:00",
    "organisme": "Sephora",
    "secteur": "Commerce",
    "statut": "Confirmé",
@@ -114,6 +1066,82 @@
      "source": "Selectra",
      "url": "https://selectra.info/telecom/actualites/marche/sephora-fuite-donnees-clients-decembre-2026",
      "date": "2026-12-27"
+    },
+    {
+     "titre": "Sephora : Cyberattaque : Sephora alerte ses clients français après une fuite de données personnelles Noms, adresses, dates de naissance, numéros de téléphone et identifiants de…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "novencia-2026-12-26",
+   "date": "2026-12-26",
+   "dernier": "2026-12-26T19:19:00+00:00",
+   "organisme": "Novencia",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Novencia (via Maileva) : Cyberattaque : Novencia confirme une compromission de données personnelles Novencia, société française spécialisée dans le conseil informatique, la data et la…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "technology-strategy-2026-12-26",
+   "date": "2026-12-26",
+   "dernier": "2026-12-26T19:17:00+00:00",
+   "organisme": "Technology & Strategy",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Technology & Strategy (via Maileva) : Cyberattaque : des données personnelles et des courriers du groupe Technology & Strategy exposés Le groupe français Technology & Strategy (T&S), spécialisé dans le…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "mr-bricolage-2026-12-26",
+   "date": "2026-12-26",
+   "dernier": "2026-12-26T18:12:00+00:00",
+   "organisme": "Mr.Bricolage",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Mr.Bricolage : Cyberattaque chez un prestataire de Mr.Bricolage : quelles données de vos achats ont été exposées",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "suez-2026-12-31",
+   "date": "2026-12-25",
+   "dernier": "2026-12-31T15:29:18+00:00",
+   "organisme": "Suez",
+   "secteur": "Entreprise",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "SUEZ : Cyberattaque chez SUEZ : 29 portails web perturbés, votre commune est-elle concernée",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
+     "date": "2026-12-25"
     }
    ]
   },
@@ -140,7 +1168,7 @@
   {
    "id": "antai-amendes-gouv-fr-2026-12-24",
    "date": "2026-12-24",
-   "dernier": "2026-12-24T12:00:00+00:00",
+   "dernier": "2026-12-24T18:19:58+00:00",
    "organisme": "Antai, amendes.gouv.fr",
    "secteur": "État",
    "statut": "Confirmé",
@@ -150,6 +1178,12 @@
      "titre": "Antai, amendes.gouv.fr : Données liées à 2,7 millions d’amendes diffusées, paiement en ligne suspendu.",
      "source": "IT for Business",
      "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+     "date": "2026-12-24"
+    },
+    {
+     "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+     "source": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
      "date": "2026-12-24"
     }
    ]
