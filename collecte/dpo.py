@@ -13,13 +13,14 @@ import re
 import urllib.parse
 
 JEU = "https://www.data.gouv.fr/api/1/datasets/5c926a7a634f410578005c68/"
-VERSION = 1            # à augmenter pour tout rechercher de nouveau quand les règles changent
+VERSION = 2            # à augmenter pour tout rechercher de nouveau quand les règles changent
 TOUS_LES = dt.timedelta(days=7)
 NOUVEAUX = dt.timedelta(hours=20)      # un organisme jamais cherché : au plus un téléchargement par jour (34 Mo)
 COLONNES = {"siren": "SIREN organisme désignant", "nom": "Nom organisme désignant", "ville": "Ville organisme désignant", "mail": "Moyen contact DPO email", "url": "Moyen contact DPO url"}
 FORTS = r"dpo|dpd|rgpd|gdpr|cnil|cil|privacy|donnees|vieprivee|dataprotection|confidentialite|libertes|acces|personnes"
 MOTS = re.compile(r"informatique|confidentialite|personnelles|personnel|personnes|protection|correspondant|mutualises?|delegue[es]?|referents?|juridique|libertes|contact|donnees|privacy|enseigne"
                   r"|services?|clients?|groupe?|global|hotels|office|droits?|legal|prive[es]?|perso|acces|infos?|mutu|data|rgpd|gdpr|cnil|dpo|dpd|cil|mes|vos|nos|vie|des|de|du|la|et|my|fr")
+RACCOURCIS = {"urlr.me", "bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "cutt.ly", "rebrand.ly", "lnkd.in", "t.ly", "is.gd"}      # on ne sait pas où ils mènent
 PUBLICS = {"gmail", "orange", "wanadoo", "free", "yahoo", "hotmail", "outlook", "laposte", "sfr", "live", "icloud", "protonmail"}
 
 
@@ -49,7 +50,7 @@ def adresse_web(url):
     if url and not re.match(r"https?://", url, re.I):
         url = "https://" + url
     u = urllib.parse.urlsplit(url)
-    if u.scheme.lower() not in ("http", "https") or not re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,}", (u.hostname or "")) or u.username or len(url) > 300 or re.search(r"[\s\"'<>]", url):
+    if u.scheme.lower() not in ("http", "https") or not re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,}", (u.hostname or "")) or u.username or u.hostname in RACCOURCIS or len(url) > 300 or re.search(r"[\s\"'<>]", url):
         return None
     return url
 
