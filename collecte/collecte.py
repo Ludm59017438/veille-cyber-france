@@ -30,6 +30,7 @@ sys.path.insert(0, str(ICI))
 import attaquants  # noqa: E402  (collecte/attaquants.py)
 import failles  # noqa: E402  (collecte/failles.py)
 import annuaire  # noqa: E402  (collecte/annuaire.py)
+import dpo  # noqa: E402  (collecte/dpo.py)
 import pages  # noqa: E402  (collecte/pages.py)
 
 DATA = ICI.parent / "site" / "data"
@@ -1109,6 +1110,7 @@ def tableur(incidents, chemin):
 
 
 REPRIS = ("registre", "chiffres", "actualites", "failles", "annuaire")
+REPRIS_SI_PRESENT = ("dpo",)      # un fichier tout neuf n'est pas encore en ligne : son absence ne doit pas faire perdre le reste
 
 
 def reprendre(adresse, charger=telecharger):
@@ -1121,6 +1123,11 @@ def reprendre(adresse, charger=telecharger):
     except Exception as e:
         print("données en ligne illisibles, on garde celles du dépôt :", type(e).__name__)
         return False
+    for nom in REPRIS_SI_PRESENT:
+        try:
+            lus[nom] = json.loads(charger(f"{adresse}data/{nom}.json?reprise={jeton}", limite=30_000_000))
+        except Exception as e:
+            print("pas encore en ligne :", nom, type(e).__name__)
     ici = lire(DATA / "registre.json", {"incidents": []})
     la = lus["registre"]
     if not isinstance(la.get("incidents"), list) or (la.get("maj") or "") <= (ici.get("maj") or "") or len(la["incidents"]) < 0.9 * len(ici["incidents"]):
@@ -1351,6 +1358,12 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     ecrire(DATA / "failles.json", base)
     debut = (maintenant - dt.timedelta(days=ACCUEIL_JOURS)).date().isoformat()
     ecrire(DATA / "annuaire.json", repertoire)
+    contacts = lire(DATA / "dpo.json", {"noms": {}})
+    try:
+        print("contacts DPO :", dpo.maj(contacts, incidents, repertoire, corrections, maintenant, charger, cle_organisme, plat))
+    except Exception as e:      # un complément, qui ne doit pas bloquer la mise à jour
+        print("liste des DPO :", type(e).__name__, e)
+    ecrire(DATA / "dpo.json", contacts)
     ecrire(DATA / "registre.json", {"maj": etat["maj"], "incidents": incidents})
     ecrire(DATA / "incidents.json", {"incidents": [i for i in incidents if i["date"] >= debut]})
     recents = (maintenant - dt.timedelta(days=30)).isoformat()

@@ -1,5 +1,5 @@
 {
- "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes. 'detacher' : adresse d'un article rangé chez la mauvaise victime, puis le bon organisme. 'fusionner' : listes d'identifiants d'incidents à réunir, le premier est gardé.",
+ "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes. 'detacher' : adresse d'un article rangé chez la mauvaise victime, puis le bon organisme. 'fusionner' : listes d'identifiants d'incidents à réunir, le premier est gardé. 'dpo' : nom d'organisme tel qu'affiché, puis son contact (nom, ville, mail, url), ou null pour retirer un contact faux.",
  "retirer": [
   "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
  ],
@@ -78,5 +78,13 @@
     "url": "https://vernam.fr/isoskele"
    }
   }
- ]
+ ],
+ "dpo": {
+  "France Travail": {
+   "nom": "FRANCE TRAVAIL",
+   "ville": "PARIS",
+   "mail": "contact-dpd@pole-emploi.fr"
+  },
+  "Pandora": null
+ }
 }

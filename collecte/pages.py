@@ -149,6 +149,14 @@ def conseils(L, donnees, tous):
     return "<ul class=\"conseils\">" + "".join(f"<li>{h(c['en' if L.en else 'fr'])} {lien(c['nom_en' if L.en else 'nom_fr'], c['lien'])}</li>" for c in vus) + "</ul>"
 
 
+def ecrire_a(i, L):
+    """Le nom passe après le #, que le navigateur n'envoie jamais au serveur."""
+    nom = i.get("organisme") or ""
+    if not nom or nom.startswith(("Un ", "Une ")):
+        return ""
+    return f'<p><a class="bouton" href="../concerne.html#nom={h(urllib.parse.quote(nom))}">{L.t("Lui demander si vous êtes concerné", "Ask them whether you are affected")}</a></p>'
+
+
 def page_incident(i, L, par_nom, prestataires, tous_conseils, adresse, depot):
     nom = nom_de(i, L)
     siege = i.get("siege")
@@ -189,7 +197,7 @@ def page_incident(i, L, par_nom, prestataires, tous_conseils, adresse, depot):
 <h2>{L.t('Ce que disent les sources', 'What the sources say')}</h2>
 <ol class="chrono">{articles}</ol>
 <h2>{L.t("Si vous êtes client ou usager", "If you are a customer or user")}</h2>
-{conseils(L, i.get('donnees', []), tous_conseils)}
+{ecrire_a(i, L)}{conseils(L, i.get('donnees', []), tous_conseils)}
 {suite}
 <p class="note">{L.t("Ce site rapporte ce que publient ses sources, sans le vérifier.", "This site reports what its sources publish, without verifying it.")}{' ' + lien(L.t('Signaler une erreur', 'Report a mistake'), erreur) if erreur else ''}</p></div>"""
     return page(L, f"incident/{i['id']}.html", titre, resume(i, L), corps, adresse)
