@@ -80,8 +80,12 @@ def page(L, chemin, titre, description, corps, adresse, barres=False):
     fond = chemin.count("/")
     ici, racine = "../" * fond, "../" * (fond + L.en)
     autre = racine + chemin if L.en else ici + "en/" + chemin
-    nav = [("index.html", L.t("Accueil", "Home")), ("concerne.html", L.t("Suis-je concerné ?", "Am I affected?")), ("registre.html", L.t("Registre", "Register")),
-           ("bilans.html", L.t("Bilans", "Monthly reports")), ("prestataires.html", L.t("Prestataires", "Suppliers")), ("a-propos.html", L.t("À propos", "About"))]
+    # Le même menu que dans les pages de site/. Une page d'incident relève du registre, un bilan des bilans.
+    nav = [("concerne.html", L.t("Suis-je concerné ?", "Am I affected?")), ("index.html#journal", "Incidents"), ("index.html#analyse", L.t("Analyse", "Analysis")),
+           ("index.html#chiffres", L.t("Chiffres", "Figures")), ("index.html#actualites", L.t("Actualités", "News")), ("failles.html", L.t("Failles", "Vulnerabilities")),
+           ("registre.html", L.t("Registre", "Register")), ("bilans.html", L.t("Bilans", "Monthly reports")), ("a-propos.html", L.t("À propos", "About"))]
+    rubrique = {"incident": "registre.html", "bilan": "bilans.html"}.get(chemin.split("/")[0])
+    marque = lambda u: ' aria-current="page"' if u == chemin else ' aria-current="true"' if u == rubrique else ""
     langues = (f'<a href="{h(autre)}" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong>' if L.en
                else f'<strong>FR</strong><a href="{h(autre)}" hreflang="en" lang="en" title="English version">EN</a>')
     complet = adresse + ("en/" if L.en else "") + chemin
@@ -103,7 +107,7 @@ def page(L, chemin, titre, description, corps, adresse, barres=False):
 <link rel="stylesheet" href="{racine}style.css">
 </head>
 <body>
-<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav aria-label="{L.t('Pages', 'Pages')}">{''.join(f'<a href="{ici}{u}">{h(n)}</a>' for u, n in nav)}</nav><div class="langues">{langues}</div></div></header>
+<header class="bande nuit tete"><div class="large"><a class="nom" href="{ici}index.html">Veille cyber France</a><nav aria-label="Menu">{''.join(f'<a href="{ici}{u}"{marque(u)}>{h(n)}</a>' for u, n in nav)}</nav><div class="langues">{langues}</div></div></header>
 <main class="bande"><div class="large">
 {corps}
 </div></main>
