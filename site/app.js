@@ -195,7 +195,7 @@ function chiffres(c) {
     $('rancon').hidden = false;
     const sem = r.semaines.map((x) => x.n), habitude = mediane(sem);
     $('rancon-texte').textContent = `${nombre(r.total_90j)} organisations françaises revendiquées en 90 jours. Une semaine habituelle en compte ${habitude}.`;
-    tuile(3, 'Rançongiciels', '30 jours', nombre(r.total_30j ?? r.total_90j), sem, 'organisations revendiquées', '#chiffres', (v) => v > 2 * habitude);
+    tuile(3, 'Rançongiciels', '30 jours', nombre(r.total_30j ?? r.total_90j), sem, 'organisations revendiquées, courbe sur 13 semaines', '#chiffres', (v) => v > 2 * habitude);
     barres($('rancon-semaines'), r.semaines.map((s) => { const d = jourDe(s.lundi); return { nom: d.getDate() + '/' + (d.getMonth() + 1), n: s.n }; }), 110, 'Revendications par semaine', 2 * habitude);
     const max = Math.max(1, ...r.groupes_90j.map((g) => g.n));
     $('rancon-groupes').replaceChildren(...r.groupes_90j.map((g) => el('div', {}, el('div', {}, el('span', {}, g.nom), el('strong', {}, nombre(g.n))), el('i', { style: `width:${g.n / max * 100}%` }))));
