@@ -197,7 +197,7 @@ class Donnees(unittest.TestCase):
         lot = [{"date": "2026-12-20", "organisme": "Clinique Bizet", "articles": []}]
         victimes = [{"victim": "Clinique Bizet", "group": "qilin", "attackdate": "2026-12-28 10:00:00"}, {"victim": "Victime Inconnue", "group": "akira", "attackdate": "2026-12-28"}]
         self.assertEqual(q.relier(lot, victimes, c.cle_organisme, c.date_de), 1)
-        self.assertEqual((len(lot), lot[0]["attaquants"][0]["nom"]), (1, "qilin"))      # une victime absente du registre n'est jamais ajoutée
+        self.assertEqual((len(lot), lot[0]["attaquants"][0]["nom"]), (1, "Qilin"))      # une victime absente du registre n'est jamais ajoutée
         fiche = {"group": "x", "ttps": [{"tactic_name": "Impact", "techniques": [{"technique_id": "T1486", "technique_name": "Data Encrypted for Impact"}]},
                                         {"tactic_name": "Initial Access", "techniques": [{"technique_id": "T1566", "technique_name": "Phishing"}]}]}
         self.assertEqual([t["id"] for t in q.techniques_du_groupe(fiche)], ["T1566", "T1486"])
@@ -388,6 +388,26 @@ class Qualite(unittest.TestCase):
         self.assertEqual(c.date_passee("2027-12-28", "2027-01-01"), "2026-12-28")      # faute d'année dans la source
         self.assertEqual(c.date_passee("2028-02-29", "2027-06-01"), "2027-02-28")
 
+    def test_classement_des_attaquants(self):
+        q = c.attaquants
+        i = {"date": "2025-11-21", "attaquants": [{"nom": "clop", "source": "A", "url": "a"}, {"nom": "Cl0p", "source": "B", "url": "b"}]}
+        q.unifier(i)
+        self.assertEqual([(a["nom"], a["source"]) for a in i["attaquants"]], [("Cl0p", "A")])
+        inc = lambda id, nom, **k: {"id": id, "date": "2026-12-01", "organisme": id, "secteur": "Autre", "attaquants": [{"nom": nom, "source": "S", "url": "u"}], **k}
+        lot = [inc("a", "0xRuby", personnes=100, volume={"lignes": 5000}), inc("b", "0xRuby", personnes=50), inc("c", "qilin"), {**inc("d", "akira"), "date": "2024-01-01"}]
+        r = q.bilan(lot, "2026-01-01", [{"nom": "qilin", "n": 9}, {"nom": "thegentlemen", "n": 8}, {"nom": "inconnu", "n": 99}])
+        self.assertEqual([(x["nom"], x["n"], x["fiche"]) for x in r], [("Qilin", 9, True), ("The Gentlemen", 8, False), ("0xRuby", 2, True)])      # le plus grand compte, jamais la somme
+        self.assertEqual([x["nom"] for x in q.plus_gros(r)], ["0xRuby"])
+        self.assertEqual((r[2]["personnes"], r[2]["lignes"]), (150, 5000))
+        self.assertNotIn("personnes", r[0])      # inconnu n'est pas zéro
+
+    def test_volumes(self):
+        for titre, attendu in {"Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués": {"lignes": 120_000_000}, "Un pirate affirme avoir volé 1,45 milliard de données": {"lignes": 1_450_000_000},
+                               "met en vente 1,69 Go de données": {"go": 1.69}, "volé 1,7 To de documents": {"go": 1700}, "fuite de données (1.22Go, 13 446 enregistrements)": {"lignes": 13446, "go": 1.22},
+                               "fuite de données (2.7 millions d’amendes)": {"lignes": 2_700_000}, "En 2026, données volées": {}, "273 000 clients touchés": {}}.items():
+            with self.subTest(titre):
+                self.assertEqual(c.volume([titre]), attendu)
+
     def test_meme_menu_partout(self):
         import re
         lire = lambda t: re.findall(r'<a href="(?:\.\./)*(?:index\.html)?([^"]*)"[^>]*>([^<]*)</a>', re.search(r"<nav.*?</nav>", t, re.S)[0])
@@ -395,7 +415,7 @@ class Qualite(unittest.TestCase):
         mots = c.pages.lire_langue(site)
         for en in (False, True):
             attendu = lire(c.pages.page(c.pages.Langue(en, *mots), "incident/x.html", "", "", "", "https://x/"))
-            self.assertEqual(len(attendu), 9)
+            self.assertEqual(len(attendu), 10)
             for n in ("index", "concerne", "registre", "failles", "a-propos"):
                 with self.subTest(n, en=en):
                     self.assertEqual(lire((site / ("en" if en else "") / f"{n}.html").read_text(encoding="utf-8")), attendu)
