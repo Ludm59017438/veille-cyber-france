@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About, Cyber Watch France</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="../icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Home</a><a href="failles.html">Vulnerabilities</a><a href="registre.html">Register</a></nav><div class="langues"><a href="../a-propos.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div></div></header>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Home</a><a href="concerne.html">Am I affected?</a><a href="failles.html">Vulnerabilities</a><a href="registre.html">Register</a><a href="bilans.html">Monthly reports</a></nav><div class="langues"><a href="../a-propos.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div></div></header>
 <main class="bande"><div class="large"><div class="texte">
 <h1>About</h1>
 <p>This site gathers the cyberattacks and data breaches reported in France. Every incident links to the articles that mention it.</p>
@@ -44,17 +44,26 @@
 <h2>Where the charts come from</h2>
 <p>Sectors, departments, suppliers and numbers of people are taken from headlines. They show what these sources report, not every attack. A number given by an attacker may be exaggerated.</p>
 
+<h2>Headquarters and sector</h2>
+<p>When no source gives an organisation's town or activity, the site looks up its name in the public French company directory. It keeps a company only if it is the only possible match. The incident page then says so.</p>
+
+<h2>Fines by the data regulator</h2>
+<p>The site links a fine to a breach when the CNIL names the organisation and its decision concerns that breach. Most fines are anonymous: they are left out, even when the press suggests a name.</p>
+
+<h2>Monthly reports</h2>
+<p>They are written automatically from the register. Since December 2026 the site has read many more sources than before, so month-to-month change is measured on the Bonjour la fuite census alone.</p>
+
 <h2 id="erreur">Report an error</h2>
 <p>Wrong name, wrong town, an incident to remove? <a id="lien-erreur" href="https://github.com">Write to us on GitHub</a> with the name of the incident and what needs correcting.</p>
 
 <h2>Privacy</h2>
-<p>The site uses no cookies or tracking and calls no outside service. Your language choice is kept in your browser and sent nowhere. Its host, GitHub, receives visitors' IP addresses, as any host does.</p>
+<p>The site uses no cookies or tracking and calls no outside service. Names typed in “Am I affected?” stay in your browser. Your language choice is kept in your browser and sent nowhere. Its host, GitHub, receives visitors' IP addresses, as any host does.</p>
 
 <h2>Legal notice</h2>
 <p>Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
 
 <h2>Credits</h2>
-<p>Original idea: <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, by Lucien Pannatier. Headlines belong to their publishers. ATT&amp;CK®: <span>© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Number of accounts: <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. UK alerts: NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Breach records: <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, MIT licence. Figures: <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, French Open Licence 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> and <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Vulnerabilities: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalogue</a>, CC0, <a href="https://www.cve.org">CVE Program</a> and <a href="https://www.first.org/epss">FIRST EPSS</a>; these organisations do not endorse this site. Map: <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplified and recoloured. Town locations: <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Typeface: Schibsted Grotesk, OFL licence.</p>
+<p>Original idea: <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, by Lucien Pannatier. Headlines belong to their publishers. ATT&amp;CK®: <span>© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Number of accounts: <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. UK alerts: NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Breach records: <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, MIT licence. Headquarters and sector: <a href="https://recherche-entreprises.api.gouv.fr">API Recherche d'entreprises</a>, Licence Ouverte 2.0. Figures: <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, French Open Licence 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> and <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Vulnerabilities: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalogue</a>, CC0, <a href="https://www.cve.org">CVE Program</a> and <a href="https://www.first.org/epss">FIRST EPSS</a>; these organisations do not endorse this site. Map: <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplified and recoloured. Town locations: <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Typeface: Schibsted Grotesk, OFL licence.</p>
 </div></div></main>
 <script src="../langue.js"></script>
 <script src="../a-propos.js"></script>

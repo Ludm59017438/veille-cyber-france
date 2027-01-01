@@ -6,6 +6,7 @@
 <title>Cyber Watch France</title>
 <meta name="description" content="Cyberattacks and data breaches reported in France: who, where and when. Updated every 30 minutes.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta property="og:type" content="website"><meta property="og:title" content="Cyber Watch France"><meta property="og:description" content="Cyberattacks and data breaches reported in France: who, where and when. Updated every 30 minutes."><meta property="og:url" content="https://ludm59017438.github.io/veille-cyber-france/en/"><meta property="og:image" content="https://ludm59017438.github.io/veille-cyber-france/partage.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="fr" href="../index.html">
@@ -17,11 +18,13 @@
     <strong class="nom">Veille cyber France</strong>
     <nav aria-label="Sections">
       <a href="#incidents">Incidents</a>
+      <a href="concerne.html">Am I affected?</a>
       <a href="#analyse">Analysis</a>
       <a href="#chiffres">Figures</a>
       <a href="#actualites">News</a>
       <a href="failles.html">Vulnerabilities</a>
       <a href="registre.html">Register</a>
+      <a href="bilans.html">Monthly reports</a>
       <a href="a-propos.html">About</a>
     </nav>
     <div class="langues"><a href="../index.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div>
@@ -95,6 +98,7 @@
     <p class="intro">When a supplier is hit, its clients announce it one by one. These are the suppliers that come up more than once.</p>
     <div id="cascades" class="colonnes"></div>
     <p id="autres-presta" class="note"></p>
+    <p><a class="bouton" href="prestataires.html">See all suppliers</a></p>
   </div>
 </section>
 
@@ -142,6 +146,11 @@
       <p class="note">These are claims by criminals, and often false. Usual techniques describe the group, not each attack. Victims' names are not repeated in these totals. Orange: more than double a usual week. Source: <a href="https://www.ransomware.live">Ransomware.live</a></p>
     </div>
   </div>
+    <div id="sanctions" class="sous" hidden>
+      <h2>Security-related fines by the data regulator</h2>
+      <ul id="sanctions-liste" class="liees"></ul>
+      <p class="note">Only decisions where the CNIL names the organisation. <a href="bilans.html">See the monthly reports</a></p>
+    </div>
   </div>
 </section>
 
@@ -167,7 +176,7 @@
 <footer class="bande nuit pied">
   <div class="large">
     <p>Incidents are reported by the press and are not verified by this site. Sorting is automatic and can be wrong: <a href="a-propos.html#erreur">report an error</a>.</p>
-    <p>No cookies, no tracking. <a href="failles.html">Exploited vulnerabilities</a> · <a href="registre.html">Full register</a> · <a href="../feed.xml">RSS feed (in French)</a> · <a href="a-propos.html">Method and legal notice</a></p>
+    <p>No cookies, no tracking. <a href="failles.html">Exploited vulnerabilities</a> · <a href="registre.html">Full register</a> · <a href="prestataires.html">Suppliers</a> · <a href="bilans.html">Monthly reports</a> · <a href="flux.html">RSS feeds</a> · <a href="a-propos.html">Method and legal notice</a></p>
     <p>Inspired by <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, by Lucien Pannatier. Map: <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplified and recoloured.</p>
   </div>
 </footer>
