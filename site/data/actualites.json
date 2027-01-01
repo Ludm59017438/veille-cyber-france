@@ -1,6 +1,13 @@
 {
  "articles": [
   {
+   "titre": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
+   "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
+   "source": "La Dépêche",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T11:35:14+00:00"
+  },
+  {
    "titre": "Des pirates revendiquent le vol de données chez le logisticien CEVA Logistics",
    "url": "https://gladiacteur.com/des-pirates-revendiquent-le-vol-de-donnees-chez-le-logisticien-ceva-logistics/",
    "source": "Gladiacteur",
@@ -44,8 +51,8 @@
   },
   {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.lalsace.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "L'Alsace",
+   "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "Le Journal de Saône-et-Loire",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },
@@ -65,8 +72,8 @@
   },
   {
    "titre": "Guyane. Orpaillage illégal, insécurité, cyberattaques : Sébastien Lecornu auprès des militaires pour le Nouvel An",
-   "url": "https://www.lejsl.com/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
-   "source": "Le Journal de Saône-et-Loire",
+   "url": "https://www.leprogres.fr/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
+   "source": "Le Progrès",
    "rubrique": "Actualité",
    "date": "2027-01-01T07:00:00+00:00"
   },
