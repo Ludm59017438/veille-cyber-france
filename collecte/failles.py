@@ -146,19 +146,24 @@ COURANTS = set("business analytics server manager management platform security s
 
 
 class Texte(HTMLParser):
-    """Les paragraphes d'une page, sans menus, encadrés ni scripts."""
-    MUET = {"script", "style", "nav", "footer", "aside", "header", "form", "noscript", "svg", "button"}
+    """Les paragraphes de l'article, sans menus, encadrés, scripts, ni listes d'autres articles."""
+    MUET = {"script", "style", "nav", "footer", "aside", "header", "form", "noscript", "svg", "button", "li"}
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.muet, self.dedans, self.morceaux, self.titre, self.en_titre, self.reserve = 0, False, [], "", False, False
+        self.muet, self.dedans, self.titre, self.en_titre, self.reserve = 0, False, "", False, False
+        self.articles, self.niveau, self.hors = [], 0, []      # un groupe de paragraphes par <article>, et ceux hors de tout <article>
 
     def handle_starttag(self, tag, attrs):
         if tag in self.MUET:
             self.muet += 1
+        elif tag == "article":
+            self.niveau += 1
+            if self.niveau == 1:
+                self.articles.append([])
         elif tag == "p":
             self.dedans = True
-            self.morceaux.append("")
+            (self.articles[-1] if self.niveau else self.hors).append("")
         elif tag == "title":
             self.en_titre = True
         elif tag == "meta":
@@ -169,6 +174,8 @@ class Texte(HTMLParser):
     def handle_endtag(self, tag):
         if tag in self.MUET:
             self.muet = max(0, self.muet - 1)
+        elif tag == "article":
+            self.niveau = max(0, self.niveau - 1)
         elif tag == "p":
             self.dedans = False
         elif tag == "title":
@@ -178,7 +185,34 @@ class Texte(HTMLParser):
         if self.en_titre:
             self.titre += data
         elif self.dedans and not self.muet:
-            self.morceaux[-1] += data
+            groupe = self.articles[-1] if self.niveau else self.hors
+            if groupe:
+                groupe[-1] += data
+
+    @property
+    def morceaux(self):
+        """Le plus long <article> de la page ; les autres sont souvent des vignettes vers d'autres sujets."""
+        poids = lambda g: sum(map(len, g))
+        principal = max(self.articles, key=poids, default=[])
+        return principal if poids(principal) > 400 else self.hors + principal
+
+
+MOIS = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "decembre"]
+RAPPEL = re.compile(r"(?:attaques?|cyberattaques?|incidents?|piratages?|fuites?|victimes?|cas) (?:precedent|similaire|comparable|recents)|(?:d'autres|plusieurs autres|autres) (?:attaques|cyberattaques|entreprises|organisations|victimes|organismes|fuites)"
+                    r"|ces derni(?:ers|eres) (?:mois|semaines)|serie (?:d'attaques|de (?:cyberattaques|piratages|fuites))|l'an dernier|l'annee derniere|a deja ete|deja ete (?:victime|pirate|vise)")
+
+
+def sans_rappels(morceaux, jour):
+    """Retire les paragraphes qui racontent d'autres attaques, et les phrases datées d'un autre mois."""
+    mois = int(jour[5:7])
+    permis = {MOIS[mois - 1], MOIS[mois - 2], MOIS[mois % 12]}
+    gardes = []
+    for m in morceaux:
+        p = plat(m)
+        if RAPPEL.search(p) or any(re.search(rf"\b(?:en|debut|fin|mi-|depuis|courant) ?{x}\b", p) for x in MOIS if x not in permis):
+            continue
+        gardes.append(m)
+    return gardes
 
 
 def phrases(texte):
@@ -268,7 +302,7 @@ def partager(titre, morceaux, organisme, nommes):
     return {qui: "\n".join(p) for qui, p in parts.items()}
 
 
-VERSION_LECTURE = 4      # à augmenter pour relire tous les articles quand les règles changent
+VERSION_LECTURE = 5      # à augmenter pour relire tous les articles quand les règles changent
 
 
 def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=lambda t: [], qui_attaque=None, dormir=time.sleep, horloge=time.monotonic):
@@ -312,7 +346,7 @@ def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=
             if page.reserve or not parle_de(i.get("organisme") or i.get("lieu"), page.titre, a["url"]):
                 continue
             a["lu"] = 1
-            for qui, texte in partager(page.titre, page.morceaux, i.get("organisme") or i.get("lieu"), nommes).items():
+            for qui, texte in partager(page.titre, sans_rappels(page.morceaux, i["date"]), i.get("organisme") or i.get("lieu"), nommes).items():
                 cible = i
                 if qui is None and qui_attaque:
                     qui_attaque(i, a, texte)
