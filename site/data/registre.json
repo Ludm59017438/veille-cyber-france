@@ -322,13 +322,15 @@
      "titre": "Galeries Lafayette : les historiques d’achats des clients en fuite",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     },
     {
      "titre": "Galeries Lafayette : Les Galeries Lafayette alertent leurs clients : leurs achats et données personnelles concernés par un incident de sécurité",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "siege": {
@@ -349,7 +351,8 @@
      "titre": "Ixina : Cyberattaque chez Ixina : les commandes et les paiements des clients potentiellement exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     }
    ]
   },
@@ -365,7 +368,8 @@
      "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "siege": {
@@ -386,7 +390,8 @@
      "titre": "L’École nationale de l’aviation civile (ENAC) : Cyberattaque : l’ENAC alerte ses candidats après le piratage de son prestataire de recrutement",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "siege": {
@@ -407,7 +412,8 @@
      "titre": "Régie Janin : des données clients dérobées après le piratage de Neoteem",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     },
     {
      "titre": "Régie Janin : données touchées : Adresse emafil",
@@ -444,7 +450,8 @@
      "titre": "Assemblée Nationale : 35 millions d’enregistrements et des données personnelles d’élus revendiqués après le piratage",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque : le site de l’Assemblée nationale défiguré",
@@ -542,7 +549,8 @@
      "titre": "Ville de Rochefort : Données volées chez des usagers du stationnement payant.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "lieu": "Rochefort",
@@ -1946,13 +1954,22 @@
      "titre": "Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/",
-     "date": "2026-12-31"
+     "date": "2026-12-31",
+     "lu": 1
     },
     {
      "titre": "SUEZ : Cyberattaque chez SUEZ : 29 portails web perturbés, votre commune est-elle concernée",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
      "date": "2026-12-25"
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/"
     }
    ]
   },
@@ -2075,19 +2092,22 @@
      "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
      "source": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 1
     },
     {
      "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
      "source": "Le Monde",
      "url": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "\"Aucune donnée personnelle des usagers n'a été compromise\": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque",
      "source": "BFM Tech",
      "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -2104,7 +2124,8 @@
      "titre": "Ville de Lyon : Abonnés au stationnement résidentiel exposés, via un prestataire.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 1
     },
     {
      "titre": "Ville de Lyon : fuite de données",
@@ -2143,7 +2164,8 @@
      "titre": "DiviaMobilités : Vol de données dans la filiale chargée du stationnement.",
      "source": "ICI Bourgogne",
      "url": "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-cyberattaque-a-vise-une-filiale-de-divia-mobilites-5982327",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 0
     }
    ],
    "lieu": "Dijon",
@@ -2173,7 +2195,8 @@
      "titre": "Aéroport de Nice : Données de clients des services en ligne exposées, via Isoskèle.",
      "source": "Vernam",
      "url": "https://vernam.fr/isoskele",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 0
     }
    ],
    "lieu": "Nice",
@@ -2249,7 +2272,8 @@
      "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
      "source": "Bonjour la fuite",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 0
     }
    ]
   },
@@ -2287,7 +2311,8 @@
      "titre": "Ce que l’on sait de la nouvelle cyberattaque au ministère de l’Intérieur",
      "source": "20 Minutes",
      "url": "https://www.20minutes.fr/high-tech/4271975-20261224-sait-nouvelle-cyberattaque-ministere-interieur?at_medium=display&at_campaign=149",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "lu": 1
     }
    ],
    "siege": {
@@ -2347,7 +2372,8 @@
      "titre": "Ville de Gravelines : Billetterie en ligne attaquée : huit services municipaux concernés.",
      "source": "Gladiacteur",
      "url": "https://gladiacteur.com/une-cyberattaque-expose-les-donnees-de-huit-services-municipaux-de-gravelines/",
-     "date": "2026-12-23"
+     "date": "2026-12-23",
+     "lu": 1
     }
    ],
    "lieu": "Gravelines",
@@ -2634,7 +2660,8 @@
      "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
      "source": "Le Figaro",
      "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
-     "date": "2026-12-22"
+     "date": "2026-12-22",
+     "lu": 0
     }
    ],
    "siege": {
@@ -3050,7 +3077,8 @@
      "titre": "Simone Pérèle : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://fr.simone-perele.com/pages/securite-donnees",
-     "date": "2026-12-21"
+     "date": "2026-12-21",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -3264,7 +3292,8 @@
      "titre": "Sumeria : données touchées : Nom, prénom, Adresse postale, Adresse email, Solde des comptes",
      "source": "Bonjour la fuite",
      "url": "https://informations.sumeria.eu/article/jejzf8e5n9-perturbations-des-services-21-12-fr",
-     "date": "2026-12-21"
+     "date": "2026-12-21",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -3317,7 +3346,8 @@
      "titre": "Meet5 : données touchées : Nom, Âge, Photos de profil, Status premium…",
      "source": "Bonjour la fuite",
      "url": "https://www.meet5.com/fr/avis-de-securite",
-     "date": "2026-12-20"
+     "date": "2026-12-20",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -3372,7 +3402,8 @@
      "titre": "E.Leclerc : Accès non autorisé à une base du programme de fidélité.",
      "source": "Yahoo Actualités",
      "url": "https://fr.news.yahoo.com/cyberattaque-chez-leclerc-donn%C3%A9es-personnelles-062600968.html",
-     "date": "2026-12-19"
+     "date": "2026-12-19",
+     "lu": 1
     },
     {
      "titre": "E.Leclerc : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -3561,7 +3592,8 @@
      "titre": "Rolex : données touchées : Nom, prénom, Adresse postale, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html",
-     "date": "2026-12-19"
+     "date": "2026-12-19",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -3589,7 +3621,8 @@
      "titre": "alwaysdata : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/",
-     "date": "2026-12-15"
+     "date": "2026-12-15",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -4011,7 +4044,8 @@
      "titre": "Domifa : données touchées : Nom, prénom, Adresse email, Numéro de téléphone, Ville de naissance…",
      "source": "Bonjour la fuite",
      "url": "https://mon-domifa.social.gouv.fr/securite",
-     "date": "2026-12-17"
+     "date": "2026-12-17",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -4401,7 +4435,8 @@
      "titre": "Floa : données touchées : Nom, prénom, IBAN",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
-     "date": "2026-12-16"
+     "date": "2026-12-16",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -5077,7 +5112,8 @@
      "titre": "Office de tourisme de l'Auxerrois : données touchées : Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/cybersecurite-des-pirates-informatiques-presentent-de-fausses-factures-au-nom-d-un-office-de-tourisme-de-bourgogne-3465344.html",
-     "date": "2026-12-12"
+     "date": "2026-12-12",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -5102,7 +5138,8 @@
      "titre": "Gesbac : Hébergeur du logiciel de collecte des déchets de Dieppe-Maritime attaqué.",
      "source": "LeMagIT",
      "url": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "lu": 0
     }
    ],
    "lieu": "Dieppe",
@@ -5123,7 +5160,8 @@
      "titre": "Nalo : données touchées : Nom, prénom, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.undernews.fr/alertes-securite/nalo-fuite-de-donnees-et-mails-frauduleux.html",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -5235,7 +5273,8 @@
      "titre": "Nestlé : données touchées : Données de clients, Données de partenaires, Données d'employés",
      "source": "Bonjour la fuite",
      "url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
-     "date": "2026-12-10"
+     "date": "2026-12-10",
+     "lu": 0
     }
    ]
   },
@@ -5438,7 +5477,8 @@
      "titre": "Quad Lock : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.quadlockcase.eu/fr/blogs/news/data-breach",
-     "date": "2026-12-10"
+     "date": "2026-12-10",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -5494,7 +5534,8 @@
      "titre": "Mairie de Mazamet : Services municipaux paralysés par une cyberattaque.",
      "source": "Fuite de données",
      "url": "https://xn--fuitededonnes-lhb.fr/fuites/secteur/collectivites/",
-     "date": "2026-12-09"
+     "date": "2026-12-09",
+     "lu": 0
     }
    ],
    "lieu": "Mazamet",
@@ -5701,7 +5742,8 @@
      "titre": "Clinique Bizet : Rançon demandée, près de 150 opérations annulées.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/",
-     "date": "2026-12-07"
+     "date": "2026-12-07",
+     "lu": 1
     }
    ],
    "lieu": "Paris",
@@ -5730,7 +5772,8 @@
      "titre": "Hôtels : données touchées : Nom, prénom, Numéro de téléphone, Adresse email, Dates de séjour",
      "source": "Bonjour la fuite",
      "url": "https://www.mylighthouse.com/resources/lighthouse-security-update-center",
-     "date": "2026-12-07"
+     "date": "2026-12-07",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -5895,13 +5938,15 @@
      "titre": "CHU de Bordeaux : Données de santé de près de 4 millions d'usagers dérobées.",
      "source": "Planet",
      "url": "https://www.planet.fr/cyberattaque-geante-du-meilleur-hopital-public-de-france-4-millions-de-personnes-touchees.3000706.817023.html",
-     "date": "2026-12-04"
+     "date": "2026-12-04",
+     "lu": 0
     },
     {
      "titre": "CHU de Bordeaux : données touchées : Documents administratifs, contractuels et juridiques de l'établissement, Dossiers patients informatisés (30Go de données)",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
-     "date": "2026-11-30"
+     "date": "2026-11-30",
+     "lu": 1
     }
    ],
    "lieu": "Bordeaux",
@@ -6029,7 +6074,8 @@
      "titre": "Socram Banque : données touchées : Nom, prénom, Date de naissance, Coordonnées, Catégorie socio-professionnel…",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/socram-banque-la-banque-de-la-macif-piratee/",
-     "date": "2026-12-03"
+     "date": "2026-12-03",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -6056,7 +6102,8 @@
      "titre": "Tudigo : données touchées : Fiche contact (433 490 contacts)",
      "source": "Bonjour la fuite",
      "url": "https://fr.zero-bullshit.fr/actualites/fuite-chez-tudigo-433-490-contacts-dehors-aucun-signalement-a-la-cnil/",
-     "date": "2026-12-03"
+     "date": "2026-12-03",
+     "lu": 1
     }
    ],
    "personnes": 433490
@@ -6488,7 +6535,8 @@
      "titre": "BRED : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
-     "date": "2026-12-01"
+     "date": "2026-12-01",
+     "lu": 1
     }
    ],
    "siege": {
@@ -6510,7 +6558,16 @@
      "titre": "Crystal : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/",
-     "date": "2026-12-01"
+     "date": "2026-12-01",
+     "lu": 1
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Rançongiciel",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
     }
    ]
   },
@@ -6856,7 +6913,8 @@
      "titre": "Murano : données touchées : Nom, prénom, Adresse email, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-la-cyberattaque-expose-des-coordonnees-clients/",
-     "date": "2026-11-29"
+     "date": "2026-11-29",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -7000,7 +7058,8 @@
      "titre": "Todoist : données touchées : Adresse email, Mot de passe hashé (SHA1, algorithme obsolète), Date de création des comptes, Token API… (6 % des utilisateurs)",
      "source": "Bonjour la fuite",
      "url": "https://www.todoist.com/fr/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU",
-     "date": "2026-11-26"
+     "date": "2026-11-26",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -7416,7 +7475,8 @@
      "titre": "1password : données touchées : Nom, prénom, Adresse postale, Adresse email, Login…",
      "source": "Bonjour la fuite",
      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-     "date": "2026-11-19"
+     "date": "2026-11-19",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -7480,7 +7540,8 @@
      "titre": "Contabo : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026",
-     "date": "2026-11-17"
+     "date": "2026-11-17",
+     "lu": 1
     }
    ]
   },
@@ -7594,7 +7655,8 @@
      "titre": "Trezor : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
-     "date": "2026-11-15"
+     "date": "2026-11-15",
+     "lu": 1
     }
    ],
    "donnees": [
