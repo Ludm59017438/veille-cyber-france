@@ -25,6 +25,9 @@ from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
 ICI = Path(__file__).resolve().parent
+sys.path.insert(0, str(ICI))
+import failles  # noqa: E402  (collecte/failles.py)
+
 DATA = ICI.parent / "site" / "data"
 PARIS = ZoneInfo("Europe/Paris")
 UTC = dt.timezone.utc
@@ -57,6 +60,8 @@ def ecrire(chemin, donnees):
 def telecharger(url, limite=8_000_000, entetes=None):
     req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "*/*", **(entetes or {})})
     with urllib.request.urlopen(req, timeout=30) as rep:
+        if (entetes or {}).get("Accept") == "text/html" and rep.headers.get("tdm-reservation") == "1":
+            raise ValueError("fouille de textes refusée par le site")
         corps = rep.read(limite + 1)
     if len(corps) > limite:
         raise ValueError("réponse trop grosse")
@@ -77,6 +82,12 @@ def autorise(url, charger):
             regles.parse([])
         _robots[hote] = regles
     return _robots[hote].can_fetch("veille-cyber-france", url)
+
+
+def delai_robots(url):
+    """Le temps que le site demande entre deux lectures, en secondes."""
+    regles = _robots.get("/".join(url.split("/")[:3]))
+    return min(30, float(regles.crawl_delay("veille-cyber-france") or 0)) if regles else 0
 
 
 @functools.lru_cache(maxsize=100_000)
@@ -541,7 +552,7 @@ def corriger(incidents, corrections, rep):
             continue
         for cle in adresses | {i["id"]}:
             c = corrections.get("modifier", {}).get(cle, {})
-            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep")})
+            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep", "methodes", "cves")})
             if "lieu" in c:
                 for k in ("lieu", "x", "y"):
                     i.pop(k, None)
@@ -894,9 +905,10 @@ def tableur(incidents, chemin):
         return "'" + v if v.startswith(("=", "+", "-", "@", "\t", "\r")) else v      # jamais une formule
     sortie = io.StringIO()
     w = csv.writer(sortie, delimiter=";")
-    w.writerow(["date", "organisme", "lieu", "département", "secteur", "statut", "personnes", "prestataire", "données touchées", "titre", "sources", "lien"])
+    w.writerow(["date", "organisme", "lieu", "département", "secteur", "statut", "personnes", "prestataire", "données touchées", "méthode", "failles", "titre", "sources", "lien"])
     for i in incidents:
         w.writerow([sur(v) for v in (i["date"], i.get("organisme"), i.get("lieu"), i.get("dep"), i["secteur"], i["statut"], i.get("personnes"), i.get("via"), ", ".join(i.get("donnees", [])),
+                                     ", ".join(m["nom"] + (" (selon le pirate)" if m["pirate"] else "") for m in i.get("methodes", [])), ", ".join(c["cve"] + " (" + c["lien"] + ")" for c in i.get("cves", [])),
                                      i.get("resume") or i["articles"][0]["titre"], ", ".join(dict.fromkeys(a["source"] for a in i["articles"])), i["articles"][0]["url"])])
     Path(chemin).write_text(sortie.getvalue(), encoding="utf-8-sig", newline="")
 
@@ -909,8 +921,17 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     # Le registre garde tout ; incidents.json n'est que sa partie récente, pour la page d'accueil.
     incidents = lire(DATA / "registre.json", None) or lire(DATA / "incidents.json", {"incidents": []})
     incidents = incidents["incidents"]
+    # Sources retirées, parce que leurs conditions l'exigent : tout ce qui en venait disparaît aussi.
+    retirees = set(config.get("retirees", []))
+    for i in incidents:
+        restent = [a for a in i["articles"] if a["source"] not in retirees]
+        if len(restent) < len(i["articles"]):
+            i["articles"] = restent
+            for k in ("resume", "personnes"):
+                i.pop(k, None)
+    incidents = [i for i in incidents if i["articles"]]
     chiffres = lire(DATA / "chiffres.json", {})
-    fil = {a["url"]: a for a in lire(DATA / "actualites.json", {"articles": []})["articles"]}
+    fil = {a["url"]: a for a in lire(DATA / "actualites.json", {"articles": []})["articles"] if a["source"] not in retirees}
     for a in fil.values():      # une règle de tri améliorée profite aussi aux articles déjà gardés
         if a["rubrique"] == "Actualité":
             a["rubrique"] = rubrique(a, {}) or "Actualité"
@@ -993,6 +1014,18 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         bloc.update(version=2, maj=maintenant.isoformat(timespec="seconds"), fiches=len(fiches), illisibles=illisibles)
         return {"lus": len(fiches), "nouveaux": nouveaux}
     essai("Bonjour la fuite", "https://bonjourlafuite.eu.org", bonjour_la_fuite)
+    base = lire(DATA / "failles.json", {})
+    cites = lambda: {c["cve"] for i in incidents for c in i.get("cves", [])}
+    essai("Failles (CISA, CVE, EPSS)", "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", lambda: failles.maj_failles(base, cites(), maintenant, charger))
+    try:
+        print("articles lus :", failles.lire_articles(incidents, base, maintenant, charger, autorise, delai_robots)["lus"])
+    except Exception as e:      # un complément, qui ne doit pas bloquer la mise à jour
+        print("lecture des articles interrompue :", type(e).__name__, e)
+    if any("score" not in f for f in base.get("failles", []) if f["cve"] in cites()) or cites() - {f["cve"] for f in base.get("failles", [])}:
+        try:
+            failles.maj_failles(base, cites(), maintenant, charger, 20)
+        except Exception as e:
+            print("score des failles citées :", type(e).__name__)
     # Une source à l'essai qui ne répond pas est notée à part, sans encombrer la page.
     a_essai = {s["nom"] for s in config["sources"] if s.get("essai")}
     etat["essais_rates"] = [l for l in etat["sources"] if l["nom"] in a_essai and not l["ok"]]
@@ -1002,10 +1035,22 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     incidents = [i for i in corriger(incidents, corrections, rep) if i["date"] >= limite]
     for i in incidents:
         enrichir(i, rep)
+        failles.methodes_des_titres(i)
     incidents = corriger(incidents, corrections, rep)
     incidents.sort(key=lambda i: (i["date"], i["dernier"]), reverse=True)
     if incidents:
         chiffres.setdefault("fuites", {}).update(bilan_fuites(incidents, maintenant))
+    chiffres["methodes"] = failles.bilan(incidents, maintenant)
+    mois_passe = (maintenant - dt.timedelta(days=30)).date().isoformat()
+    connues = {f["cve"]: f for f in base.get("failles", [])}
+    chiffres["failles"] = {
+        "total": sum(bool(f.get("ajout")) for f in connues.values()), "rancon": sum(bool(f.get("rancon")) for f in connues.values()),
+        "sur_30_jours": sum((f.get("ajout") or "") >= mois_passe for f in connues.values()),
+        "recentes": [f for f in base.get("failles", []) if f.get("ajout")][:12],
+        "citees": {c["cve"]: connues[c["cve"]] for i in incidents for c in i.get("cves", []) if c["cve"] in connues},
+        "liees": [{"nom": i.get("organisme") or i.get("lieu"), "date": i["date"], "cves": i["cves"], "pirate": next((m["pirate"] for m in i.get("methodes", []) if m["nom"] == "Faille logicielle"), False)}
+                  for i in incidents if i.get("cves")][:30]}
+    ecrire(DATA / "failles.json", base)
     debut = (maintenant - dt.timedelta(days=ACCUEIL_JOURS)).date().isoformat()
     ecrire(DATA / "registre.json", {"incidents": incidents})
     ecrire(DATA / "incidents.json", {"incidents": [i for i in incidents if i["date"] >= debut]})

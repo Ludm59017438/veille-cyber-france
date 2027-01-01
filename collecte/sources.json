@@ -1,7 +1,8 @@
 {
   "_aide": "Une source par ligne. 'france': true = la source ne parle que de cas qui touchent la France. 'titre_organisme': true = le titre du flux est seulement le nom de l'organisme. Pour retirer une source, effacez sa ligne. 'essai': true = source testée, affichée seulement si elle répond. 'actualites_seules': true = ne sert qu'au fil d'actualité.",
+  "_aide_retirees": "Sources dont les conditions interdisent la reprise par un agrégateur. Leurs articles sont effacés du site.",
+  "retirees": ["Fuites Infos"],
   "sources": [
-    {"nom": "Fuites Infos", "url": "https://fuitesinfos.fr/feed.xml", "site": "https://fuitesinfos.fr", "france": true},
     {"nom": "Cyberattaque.org", "url": "https://www.cyberattaque.org/feed/", "site": "https://www.cyberattaque.org", "france": true},
     {"nom": "FrenchBreaches", "url": "https://frenchbreaches.com/feed.xml", "site": "https://frenchbreaches.com", "titre_organisme": true},
     {"nom": "ZATAZ", "url": "https://www.zataz.com/feed/", "site": "https://www.zataz.com"},
