@@ -6,11 +6,15 @@
 - [Les méthodes d'attaque et les failles](#les-méthodes-dattaque-et-les-failles)
 - [Les attaquants et MITRE ATT&CK](#les-attaquants-et-mitre-attck)
 - [Le français et l'anglais](#le-français-et-langlais)
+- [Les pages fabriquées](#les-pages-fabriquées)
+- [Les sanctions de la CNIL](#les-sanctions-de-la-cnil)
 - [Les fichiers](#les-fichiers)
 - [Corriger le tri](#corriger-le-tri)
 - [Ajouter ou retirer une source](#ajouter-ou-retirer-une-source)
 - [L'horloge Cloudflare](#lhorloge-cloudflare)
 - [Les clés](#les-clés)
+- [Sécurité du dépôt](#sécurité-du-dépôt)
+- [Les alertes](#les-alertes)
 - [Quand quelque chose ne va pas](#quand-quelque-chose-ne-va-pas)
 - [Limites connues](#limites-connues)
 
@@ -20,15 +24,21 @@
 flowchart LR
   H[Horloge Cloudflare<br>minutes 13 et 43] --> G[GitHub Actions]
   P[Modification d'un fichier] --> G
-  G --> T[Tests] --> C[Collecte] --> D[site/data] --> S[GitHub Pages]
+  G --> T[Tests] --> C[Collecte] --> D[Données et pages] --> S[GitHub Pages]
+  S -- dernières données --> C
+  D -- une fois par jour --> R[Copie dans le dépôt]
+  D -- source en panne --> A[Ticket et e-mail]
 ```
 
 À chaque passage, GitHub :
 
 1. vérifie les règles de tri (`tests/test_collecte.py`). Si un test échoue, tout s'arrête et le site en ligne ne change pas ;
-2. lance `collecte/collecte.py`, qui lit les sources. Une source en panne n'arrête pas les autres ;
-3. enregistre les nouvelles données dans le dépôt, sous le nom « Nouvelles données » ;
-4. publie le dossier `site`.
+2. reprend les données du site en ligne, plus fraîches que celles du dépôt ;
+3. lance `collecte/collecte.py`, qui lit les sources et fabrique les pages. Une source en panne n'arrête pas les autres ;
+4. publie le dossier `site` ;
+5. une fois par jour seulement, garde une copie des données dans le dépôt, sous le nom « Données du… ».
+
+Cette copie quotidienne évite de gonfler le dépôt avec 48 versions par jour. Si le site en ligne est illisible ou incomplet, la collecte repart de la dernière copie : on perd au pire une journée, que les flux des sources rattrapent en partie.
 
 Le site est fait de pages simples, sans base de données, sans cookie et sans appel à un service extérieur. Il n'y a pas d'intelligence artificielle : le tri suit des règles écrites dans le code.
 
@@ -41,6 +51,8 @@ Le site est fait de pages simples, sans base de données, sans cookie et sans ap
 | The Record, TechCrunch, SecurityWeek, Help Net Security, NCSC britannique | Articles en anglais : surtout le fil, parfois un incident | Chaque passage |
 | Have I Been Pwned | Nombre de comptes touchés, pour des incidents déjà connus | Une fois par jour |
 | CERT-FR | Alerte du bandeau et rubrique « Alertes » | Chaque passage |
+| Annuaire public des entreprises | Siège et secteur, quand aucune source ne les donne | 120 noms par passage, une fois par nom |
+| CNIL, son flux d'actualité | Amendes liées à la sécurité, si l'organisme est nommé | Chaque passage |
 | CNIL, sur data.gouv.fr | Violations déclarées : mois, secteurs, données, ampleur, origine | Une vérification par jour, publication en retard de trois mois au moins |
 | Ransomware.live | Nombre de revendications, groupe derrière un incident déjà connu, techniques habituelles des groupes | 2 heures |
 | Cloudflare Radar | Part des attaques web qui visent la France | Plusieurs fois par jour |
@@ -64,8 +76,10 @@ Un article devient un incident s'il annonce une attaque ou une fuite, qu'il touc
 
 - **Organisme** : reconnu dans la liste `organismes.json`, ou déduit du titre.
 - **Regroupement** : les articles sur un même organisme, à moins de 30 jours d'écart, forment un seul incident.
+- **Doublons** : à chaque passage, deux incidents au même nom, à une espace ou un accent près, sont réunis s'ils ont moins de 30 jours d'écart. L'ancien lien continue de marcher.
 - **Lieu** : la ville ou le département cité. Sinon, le siège de l'organisme s'il est connu, montré par un point creux et exclu du classement des départements.
-- **Secteur** : celui de l'organisme s'il est connu, sinon déduit des mots du titre.
+- **Secteur** : celui de l'organisme s'il est connu, sinon déduit des mots du titre, sinon cherché dans l'annuaire des entreprises.
+- **Annuaire** : une société n'est retenue que si elle porte exactement ce nom et qu'aucune autre ne peut convenir (`collecte/annuaire.py`). Pour tout rechercher de nouveau, augmentez `VERSION` dans ce fichier.
 
 | Statut | Presse | Fiche de Bonjour la fuite |
 |---|---|---|
@@ -139,6 +153,27 @@ Les titres français ne sont pas traduits. La version anglaise montre une phrase
 
 Un article en anglais ne crée un incident que s'il cite la France et un organisme que le site connaît déjà. Dans `sources.json`, ces flux portent `"langue": "en"`.
 
+## Les pages fabriquées
+
+`collecte/pages.py` les écrit à chaque passage, en français et en anglais. Elles sont publiées, mais pas gardées dans le dépôt.
+
+| Adresse | Contenu |
+|---|---|
+| `incident/<identifiant>.html` | Un incident : faits, sources, conseils, lien à partager |
+| `prestataire/<nom>.html`, `prestataires.html` | Les clients touchés par un même prestataire |
+| `bilan/<année-mois>.html`, `bilans.html` | Le bilan d'un mois, recalculé à chaque passage |
+| `flux/secteur-…`, `departement-…`, `prestataire-….xml`, `flux.html` | Les flux RSS ciblés |
+
+Les noms anglais viennent de `site/langue.js`, pour ne pas traduire deux fois. Les conseils sont dans `site/conseils.json`, utilisés aussi par la page « Suis-je concerné ? » (`site/concerne.html`), dont la recherche se fait entièrement dans le navigateur.
+
+Dans les bilans, la comparaison avec les mois passés n'utilise que Bonjour la fuite : le site lit une cinquantaine de sources de plus depuis décembre 2026, et comparer les totaux serait trompeur.
+
+## Les sanctions de la CNIL
+
+`collecte/sanctions.json` contient les amendes vérifiées sur cnil.fr. Une nouvelle amende annoncée par le flux de la CNIL s'ajoute seule à la liste, sans lien avec un incident. Pour la relier, copiez-la dans ce fichier avec l'identifiant de l'incident, visible dans l'adresse de sa page.
+
+Règle à tenir : ne jamais nommer un organisme que la CNIL a choisi de ne pas nommer, même si la presse le fait.
+
 ## Les fichiers
 
 | Fichier | Rôle |
@@ -146,6 +181,9 @@ Un article en anglais ne crée un incident que s'il cite la France et un organis
 | `collecte/collecte.py` | Lecture des sources, tri, chiffres, écriture des données |
 | `collecte/failles.py` | Failles, gravité, méthodes d'attaque |
 | `collecte/attaquants.py` | Noms des attaquants, techniques MITRE, Ransomware.live |
+| `collecte/pages.py` | Pages d'incident, de prestataire, bilans, flux RSS |
+| `collecte/annuaire.py` | Siège et secteur, par l'annuaire des entreprises |
+| `collecte/sanctions.json` | Amendes de la CNIL |
 | `collecte/sources.json` | Liste des flux lus et des sources retirées |
 | `collecte/organismes.json` | Organismes connus, leur secteur et leur siège |
 | `collecte/corrections.json` | Vos corrections |
@@ -159,9 +197,16 @@ Un article en anglais ne crée un incident que s'il cite la France et un organis
 | `site/data/actualites.json` | Fil d'actualité, sur 30 jours |
 | `site/data/failles.json` | Base des failles |
 | `site/data/incidents.csv` | Le registre pour Excel |
+| `site/data/annuaire.json` | Noms déjà cherchés dans l'annuaire |
+| `site/conseils.json` | Conseils selon les données touchées |
+| `outils/alerte.py` | Ouvre et ferme les tickets d'alerte |
+| `outils/jour.py` | Dit si la copie du jour reste à faire |
 | `outils/horloge.js` | Copie du programme installé chez Cloudflare |
 | `tests/test_collecte.py` | Vérification des règles de tri |
 | `.github/workflows/mise-a-jour.yml` | Étapes suivies par GitHub |
+| `.github/workflows/surveillance.yml` | Vérifie que le site avance |
+| `.github/dependabot.yml` | Propose les nouvelles versions des actions |
+| `SECURITY.md` | Comment signaler une faille |
 
 `site/data/etat.json` (état des sources) et `site/feed.xml` (flux RSS) sont créés à chaque passage et publiés, mais pas gardés dans le dépôt.
 
@@ -190,6 +235,15 @@ Dans `collecte/corrections.json`, avec l'adresse d'un article de l'incident :
 ```
 
 N'indiquez que ce qui change. Pour effacer une méthode fausse, écrivez `"methodes": []` ; pour une faille, `"cves": []` ; pour un attaquant, `"attaquants": []`.
+
+Deux autres corrections, au même niveau que `"modifier"` :
+
+```json
+"detacher": {"https://exemple.fr/article": {"organisme": "La bonne victime", "lieu": "Paris"}},
+"fusionner": [["identifiant-gardé", "identifiant-en-double"]]
+```
+
+`detacher` sort un article rangé chez la mauvaise victime. `fusionner` réunit deux incidents que leur nom ne rapproche pas.
 
 Attention aux virgules : il en faut une entre deux lignes, jamais après la dernière.
 
@@ -233,6 +287,50 @@ Le calendrier de GitHub reste en place comme secours. Si les deux partent ensemb
 
 Une clé ne s'écrit jamais dans un fichier du dépôt : il est public. En cas de doute, supprimez-la et créez-en une autre.
 
+## Sécurité du dépôt
+
+**Dans les fichiers**
+
+| Protection | Pourquoi |
+|---|---|
+| Étapes séparées, sans droit par défaut | L'étape qui lit des sites extérieurs ne peut ni écrire dans le dépôt ni publier |
+| Actions désignées par leur empreinte | Une version piratée ne peut pas remplacer celle qu'on utilise. Dependabot propose les mises à jour |
+| Clés données à la seule étape de collecte | Le reste ne les voit pas |
+| Adresses filtrées | Un flux piégé ne peut pas faire lire une adresse interne, et une clé ne suit jamais une redirection |
+| Textes des sources échappés partout | Un titre malveillant reste du texte. Un test le vérifie |
+| Règle de contenu stricte (CSP) | Le navigateur refuse tout programme qui ne vient pas du site |
+| Cases du fichier Excel neutralisées | Un titre ne peut pas devenir une formule |
+
+**Dans les réglages GitHub**
+
+| Réglage | Effet |
+|---|---|
+| Règle « Protéger main » | La branche principale ne peut être ni supprimée ni réécrite : l'historique est à l'abri |
+| Actions limitées à celles de GitHub, avec empreinte obligatoire | Aucun programme d'un inconnu ne peut tourner ici |
+| Droits en lecture seule par défaut | Une étape n'obtient un droit que si son fichier le demande |
+| Accord obligatoire pour les contributeurs extérieurs | Une proposition de modification ne lance rien sans vous |
+| CodeQL | GitHub cherche des failles dans le code à chaque modification |
+| Dependabot | Prévient quand une action utilisée a une faille |
+| Détection des clés | GitHub refuse un envoi qui contient une clé connue |
+| Signalement privé | On peut vous prévenir d'une faille sans la rendre publique |
+
+**À faire de votre côté**
+
+- Gardez la double authentification de votre compte GitHub : elle protège tout le reste.
+- Donnez une date de fin à la clé `CLE_GITHUB` et limitez-la à ce dépôt, avec le seul droit « Actions ».
+- N'acceptez pas une modification proposée par un inconnu sans la lire.
+
+## Les alertes
+
+| Alerte | Quand | Comment |
+|---|---|---|
+| Bandeau orange sur le site | Données de plus de 3 heures | Affiché aux visiteurs |
+| Ticket « des sources sont en panne » | Source muette depuis 3 jours | Ticket GitHub, donc e-mail. Il se ferme seul |
+| Ticket « le site ne se met plus à jour » | Données de plus de 3 heures | `surveillance.yml`, toutes les 3 heures. Il relance aussi la collecte |
+| Échec d'une étape | Croix rouge dans **Actions** | E-mail de GitHub, si vos notifications sont actives |
+
+La surveillance dépend du calendrier de GitHub, qui peut avoir du retard.
+
 ## Quand quelque chose ne va pas
 
 | Ce que vous voyez | Que faire |
@@ -241,6 +339,7 @@ Une clé ne s'écrit jamais dans un fichier du dépôt : il est public. En cas d
 | Erreur 401 dans l'horloge | La clé GitHub a expiré : renouvelez-la |
 | Une croix rouge dans **Actions** | Ouvrez la ligne rouge. Après une modification, c'est souvent une virgule ou un guillemet oublié. Le site en ligne ne change pas |
 | Un cercle gris, « Canceled » | Normal : un lancement plus récent l'a remplacé |
+| Une demande « Bump… » de Dependabot | Une nouvelle version d'une action. Si tout est vert, cliquez sur **Merge pull request** |
 | Une source « en panne » | Attendez un jour. Si cela dure, son adresse a changé dans `sources.json` |
 | Une erreur de tri | [Corriger le tri](#corriger-le-tri) |
 | Votre modification n'apparaît pas | Attendez 10 minutes, puis rechargez la page |
