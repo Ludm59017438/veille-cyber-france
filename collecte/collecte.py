@@ -113,7 +113,8 @@ def lire_flux(corps):
         quand = date_de(champs.get("pubdate") or champs.get("published") or champs.get("updated") or champs.get("date"))
         if titre and lien and quand:
             articles.append({"titre": titre, "url": lien, "date": quand,
-                             "chapo": propre(champs.get("description") or champs.get("summary"), 600)})
+                             "chapo": propre(champs.get("description") or champs.get("summary"), 600),
+                             "categorie": plat(propre(champs.get("category")))})
     if not articles:
         raise ValueError("aucun article lisible dans le flux")
     return articles
@@ -135,7 +136,7 @@ PAS_INCIDENT = re.compile(
 ETRANGER = re.compile(
     r"etats-unis|americain|\busa\b|britanni|royaume-uni|\blondres\b|allemagne|allemand|espagn|itali|belg|bruxelles|suisse|geneve|lausanne"
     r"|canad|quebec|montreal|\bchin|russ|ukrain|japon|coree|\binde\b|indien|australi|pays-bas|neerland|polo[gn]|portug|bresil|mexi|iran|israel"
-    r"|turqu|maroc|marocain|alger|tunisi|senegal|luxembourg|suede|norveg|danemark|finland|autrich|grec|\bgoogle\b|microsoft|\bapple\b|amazon|\bopenai\b|crypto\.com")
+    r"|turqu|maroc|marocain|alger|tunisi|senegal|luxembourg|suede|norveg|danemark|finland|autrich|grec|\bgoogle\b|microsoft|\bapple\b|amazon|\bopenai\b|crypto\.com|datadog")
 FRANCE = re.compile(r"\bfrance\b|francais|\.fr\b|\bministere\b|prefecture|\bchu\b|\bmairie\b|conseil (?:departemental|regional)|hexagone|cnil\b|anssi\b")
 
 NON_CONFIRME = re.compile(r"(?:aucune?|pas|non|sans)\b[^.:;]{0,45}confirm\w*|a confirmer|confirmer\b")
@@ -171,10 +172,11 @@ class Reperes:
                 self.organismes.append((re.compile(r"(?<![\w-])" + re.escape(texte) + r"(?![\w-])"), court, nom, secteur, len(a)))
         self.organismes.sort(key=lambda o: -o[4])
 
-    def organisme(self, texte):
+    def organisme(self, texte, entier=False):
+        """entier : le texte est déjà un nom ; « GEODIS, groupe SNCF » n'est pas la SNCF."""
         brut, p = texte.replace("’", "'"), plat(texte)
-        for motif, court, nom, secteur, _ in self.organismes:
-            if motif.search(brut if court else p):
+        for motif, court, nom, secteur, taille in self.organismes:
+            if motif.search(brut if court else p) and not (entier and taille < 0.5 * len(re.sub(r"\([^)]*\)", "", p).strip())):
                 return nom, secteur
         return None
 
@@ -221,6 +223,8 @@ def trouver_lieu(titre, rep):
                 continue
             elif re.search(r"\ba $", avant) and v["pop"] >= 3000:
                 candidats.append((3, n, v))
+            elif texte[:debut].endswith("(") and v["pop"] >= 3000:
+                candidats.append((3, n, v))
             elif tete and deux_points and v["pop"] >= 10000:
                 candidats.append((3, n, v))
             elif re.search(r"(?:\bde |\bd')$", avant) and v["pop"] >= 3000:
@@ -239,8 +243,11 @@ VERBES = (r"(?:est |a été |sont |ont été |serait |aurait été )?(?:de nouve
 COUPE = r"(?= ?[:,;(«!?]| – | — |\.\s|$| après\b| qui\b| dont\b| avec\b| le \d| ce \w+di\b| : )"
 
 
+VAGUES = {"etat", "l'etat", "la france", "france", "bercy", "entreprises", "collectivites", "plusieurs villes", "hopitaux"}
+
+
 def nettoyer_organisme(nom):
-    nom = re.sub(r"\s*\((?:via|chez)\b[^)]*\)", "", nom)
+    nom = re.sub(r"\s*\((?:via|chez|mairie)\b[^)]*\)", "", nom, flags=re.I)
     nom = re.sub(r"^(?:\[[^\]]*\]\s*)", "", nom).strip(" .«»\"'-–—:")
     nom = re.sub(r"^(?:les? clients? d(?:e|u)|le site (?:internet |web )?d(?:e |u |es ))\s*", "", nom, flags=re.I)
     nom = re.sub(r"^(?:l[’']|la |le |les )(?=(?:mairie|ville|commune|clinique|hôpital|chu|lycée|université|département|région|métropole|fédération|fabricant|hébergeur|cuisiniste)\b)", "", nom, flags=re.I)
@@ -252,7 +259,7 @@ def trouver_organisme(titre, rep, titre_organisme=False):
     """(nom, secteur) de l'organisme touché. None si le titre ne le dit pas clairement."""
     if titre_organisme:
         nom = nettoyer_organisme(titre)
-        return rep.organisme(nom or "") or (nom, None)
+        return rep.organisme(nom or "", entier=True) or (nom, None)
     t = re.sub(r"^\[[^\]]*\]\s*", "", titre.replace("’", "'"))
     avant, sep, suite = t.partition(" :")
     nom = None
@@ -269,8 +276,13 @@ def trouver_organisme(titre, rep, titre_organisme=False):
         m = re.match(r"([^:,;(«!?]{2,70}?)\s+" + VERBES, t)
         if m and not CYBER.search(plat(m.group(1))):
             nom = m.group(1)
+    if not nom:      # « Datadog, géant de la surveillance, frappé par… »
+        m = re.match(r"([A-ZÉÈÎ][\w.&' -]{1,40}), [^:,]{3,60}, " + VERBES, t)
+        nom = m and m.group(1)
+    if nom and plat(nom) in VAGUES:
+        nom = None
     nom = nettoyer_organisme(nom) if nom else None
-    connu = rep.organisme(nom) if nom else rep.organisme(t)
+    connu = rep.organisme(nom, entier=True) if nom else rep.organisme(t)
     return connu or (nom, None)
 
 
@@ -283,6 +295,9 @@ def cle_organisme(nom):
 def cle_incident(organisme, lieu):
     """Ce qui identifie la victime : son nom, sinon la ville citée."""
     return cle_organisme(organisme) or cle_organisme(lieu)
+
+
+STATUT_SOURCE = {"confirmed": "Confirmé", "claimed": "Revendiqué", "unconfirmed": "Revendiqué", "credible": "Signalé"}
 
 
 def statut(titre):
@@ -301,6 +316,8 @@ def analyser(article, source, rep):
     """L'incident décrit par un article, ou None s'il n'en annonce pas un qui touche la France."""
     titre, p = article["titre"], plat(article["titre"])
     liste = source.get("titre_organisme")
+    if liste and article.get("categorie") in ("false", "fake", "denied", "refuted", "debunked"):
+        return None
     if not liste and (not CYBER.search(p) or PAS_INCIDENT.search(p)):
         return None
     lieu = trouver_lieu(titre, rep)
@@ -313,7 +330,12 @@ def analyser(article, source, rep):
         if not source.get("france") and not FRANCE.search(chapo if liste else p):
             return None
     return {"organisme": nom, "lieu": lieu, "secteur": secteur or secteur_de((nom or "") + " " + titre),
-            "statut": "Confirmé" if liste and "confirmee par l'organisation" in chapo else statut(titre)}
+            "statut": STATUT_SOURCE.get(article.get("categorie"), "Revendiqué" if "revendi" in chapo else "Signalé") if liste else statut(titre)}
+
+
+def premiere_phrase(texte):
+    phrase = re.split(r"\s*(?:…|\.\.\.|[.!?] |Mise à jour|Mis à jour|\[Mise)", texte)[0]
+    return phrase if len(phrase) <= 170 else phrase[:170].rsplit(" ", 1)[0] + "…"
 
 
 # ---------- Regroupement ----------
@@ -390,26 +412,39 @@ def corriger(incidents, corrections, rep):
 
 # ---------- Chiffres ----------
 
+MOIS = ("janv", "fevr", "mars", "avri", "mai", "juin", "juil", "aout", "sept", "octo", "nove", "dece")
+
+
+def mois_de(valeur):
+    """« 2026-05 », « 15/05/2026 », « 05/2026 », « mai 2026 » donnent « 2026-05 »."""
+    v = plat(valeur.strip())
+    m = re.match(r"(\d{4})[-/. ](\d{1,2})(?!\d)", v)
+    if m:
+        an, mo = m.group(1), int(m.group(2))
+    elif m := re.match(r"(?:\d{1,2}[-/. ])?(\d{1,2})[-/. ](\d{4})(?!\d)", v):
+        an, mo = m.group(2), int(m.group(1))
+    elif m := re.match(r"(?:\d{1,2}[- ])?([a-z]{3,9})\.?[-/ ](\d{4}|\d{2})$", v):
+        an = m.group(2) if len(m.group(2)) == 4 else "20" + m.group(2)
+        mo = next((n for n, d in enumerate(MOIS, 1) if d.startswith(m.group(1)[:4]) or m.group(1).startswith(d)), 0)
+    else:
+        return None
+    return f"{an}-{mo:02d}" if 1 <= mo <= 12 and "2018" <= an <= "2100" else None
+
+
 def cnil_par_mois(texte):
-    """Nombre de notifications par mois dans le fichier CNIL. Refuse un fichier qu'il ne comprend pas."""
-    separateur = ";" if texte.split("\n", 1)[0].count(";") >= texte.split("\n", 1)[0].count(",") else ","
-    lignes = csv.reader(io.StringIO(texte), delimiter=separateur)
-    entete = [plat(c) for c in next(lignes)]
-    col = next((n for n, c in enumerate(entete) if "date" in c), None)
-    if col is None:
-        raise ValueError("colonne de date introuvable")
-    mois, total = Counter(), 0
-    for l in lignes:
-        if len(l) <= col:
-            continue
-        total += 1
-        v = l[col].strip()
-        m = re.match(r"(\d{4})[-/](\d{1,2})", v) or re.match(r"(?:\d{1,2}[-/])?(\d{1,2})[-/](\d{4})", v)
-        if m:
-            an, mo = (m.group(1), m.group(2)) if len(m.group(1)) == 4 else (m.group(2), m.group(1))
-            if 1 <= int(mo) <= 12:
-                mois[f"{an}-{int(mo):02d}"] += 1
-    if total < 1000 or sum(mois.values()) < 0.95 * total:
+    """Notifications par mois. La colonne de date se reconnaît à son contenu ; un fichier incompris est refusé."""
+    debut = texte[:20_000]
+    separateur = max(";,\t|", key=debut.count)
+    lignes = [l for l in csv.reader(io.StringIO(texte), delimiter=separateur) if any(c.strip() for c in l)]
+    essai = lignes[1:200]
+    largeur = max((len(l) for l in essai), default=0)
+    notes = [sum(bool(mois_de(l[n])) for l in essai if len(l) > n) for n in range(largeur)]
+    if not notes or max(notes) < 0.8 * len(essai):
+        raise ValueError("date introuvable, début du fichier : " + " / ".join(propre(" ; ".join(l), 50) for l in lignes[:2]))
+    col = notes.index(max(notes))      # la première colonne de dates : celle de la notification
+    mois = Counter(mois_de(l[col]) for l in lignes[1:] if len(l) > col)
+    illisibles = mois.pop(None, 0)
+    if sum(mois.values()) < 1000 or illisibles > 0.05 * len(lignes):
         raise ValueError("dates illisibles dans le fichier CNIL")
     return dict(sorted(mois.items()))
 
@@ -422,10 +457,13 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
     if res["url"] != bloc.get("fichier"):
         corps = charger(res["url"], limite=80_000_000)
-        try:
-            texte = corps.decode("utf-8-sig")
-        except UnicodeDecodeError:
-            texte = corps.decode("cp1252")
+        if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
+            texte = corps.decode("utf-16")
+        else:
+            try:
+                texte = corps.decode("utf-8-sig")
+            except UnicodeDecodeError:
+                texte = corps.decode("cp1252")
         mois = cnil_par_mois(texte)
         bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"])
     bloc["verifie"] = maintenant.date().isoformat()
@@ -511,6 +549,8 @@ def principal(maintenant=None, charger=telecharger):
                     continue
                 trouve = analyser(a, s, rep)
                 if trouve:
+                    if s.get("titre_organisme") and a["chapo"]:      # le titre n'est qu'un nom : on montre le début du chapô
+                        a["titre"] = a["titre"] + " : " + premiere_phrase(a["chapo"])
                     ajouter(incidents, a, s, trouve)
                     connus.add(a["url"])
                     nouveaux += 1
