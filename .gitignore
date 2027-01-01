@@ -1,0 +1,4 @@
+__pycache__/
+*.tmp
+site/data/etat.json
+site/feed.xml
