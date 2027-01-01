@@ -161,27 +161,157 @@
   "groupes_90j": [
    {
     "nom": "Alduin",
-    "n": 34
+    "n": 34,
+    "techniques": []
    },
    {
     "nom": "thegentlemen",
-    "n": 8
+    "n": 8,
+    "techniques": [
+     {
+      "id": "T1078",
+      "nom": "Valid Accounts",
+      "entree": true
+     },
+     {
+      "id": "T1078.002",
+      "nom": "Valid Accounts: Domain Accounts",
+      "entree": true
+     },
+     {
+      "id": "T1133",
+      "nom": "External Remote Services",
+      "entree": true
+     },
+     {
+      "id": "T1190",
+      "nom": "Exploit Public-Facing Application",
+      "entree": true
+     },
+     {
+      "id": "T1566",
+      "nom": "Phishing",
+      "entree": true
+     },
+     {
+      "id": "T1047",
+      "nom": "Windows Management Instrumentation",
+      "entree": false
+     }
+    ]
    },
    {
     "nom": "N0n",
-    "n": 6
+    "n": 6,
+    "techniques": [
+     {
+      "id": "T1078",
+      "nom": "Valid Accounts",
+      "entree": true
+     },
+     {
+      "id": "T1059",
+      "nom": "Command and Scripting Interpreter",
+      "entree": false
+     },
+     {
+      "id": "T1547",
+      "nom": "Boot or Logon Autostart Execution",
+      "entree": false
+     },
+     {
+      "id": "T1027",
+      "nom": "Obfuscated Files or Information",
+      "entree": false
+     },
+     {
+      "id": "T1021.001",
+      "nom": "Remote Services: Remote Desktop Protocol",
+      "entree": false
+     },
+     {
+      "id": "T1074",
+      "nom": "Data Staged",
+      "entree": false
+     }
+    ]
    },
    {
     "nom": "qilin",
-    "n": 4
+    "n": 4,
+    "techniques": [
+     {
+      "id": "T1078",
+      "nom": "Valid Accounts",
+      "entree": true
+     },
+     {
+      "id": "T1190",
+      "nom": "Exploit Public-Facing Application",
+      "entree": true
+     },
+     {
+      "id": "T1566",
+      "nom": "Phishing",
+      "entree": true
+     },
+     {
+      "id": "T1566.003",
+      "nom": "Phishing: Spearphishing via Service",
+      "entree": true
+     },
+     {
+      "id": "T1059.001",
+      "nom": "Command and Scripting Interpreter: PowerShell",
+      "entree": false
+     },
+     {
+      "id": "T1059.004",
+      "nom": "Command and Scripting Interpreter: Unix Shell",
+      "entree": false
+     }
+    ]
+   },
+   {
+    "nom": "Majinahanashi",
+    "n": 2,
+    "techniques": [
+     {
+      "id": "T1059",
+      "nom": "Command and Scripting Interpreter",
+      "entree": false
+     },
+     {
+      "id": "T1542.003",
+      "nom": "Pre-OS Boot: Bootkit",
+      "entree": false
+     },
+     {
+      "id": "T1543",
+      "nom": "Create or Modify System Process",
+      "entree": false
+     },
+     {
+      "id": "T1543.003",
+      "nom": "Create or Modify System Process: Windows Service",
+      "entree": false
+     },
+     {
+      "id": "T1070",
+      "nom": "Indicator Removal",
+      "entree": false
+     },
+     {
+      "id": "T1202",
+      "nom": "Indirect Command Execution",
+      "entree": false
+     }
+    ]
    },
    {
     "nom": "Vexy Ransomware",
-    "n": 2
-   },
-   {
-    "nom": "Booba Project",
-    "n": 2
+    "n": 2,
+    "techniques": []
    }
   ],
   "secteurs_90j": [
@@ -264,7 +394,7 @@
     "n": 4
    }
   ],
-  "maj": "2027-01-01T10:36:13+00:00"
+  "maj": "2027-01-01T12:22:35+00:00"
  },
  "attaques_web": {
   "jours": {
@@ -759,46 +889,46 @@
     "url": "https://actu.orange.fr/france/cyberattaque-un-site-medical-cible-6-8-millions-de-personnes-concernees-magic-CNT000002rqCsI.html"
    },
    {
+    "nom": "Instagram",
+    "n": 6215150,
+    "date": "2026-01-12",
+    "statut": "Signalé",
+    "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
+   },
+   {
     "nom": "Atol",
     "n": 5900000,
     "date": "2026-05-22",
     "statut": "Confirmé",
     "url": "https://www.cyberattaque.org/atol-mon-opticien-59-millions-de-clients-exposes-dans-une-fuite-massive-de-donnees/"
-   },
-   {
-    "nom": "Instagram",
-    "n": 5000000,
-    "date": "2026-01-12",
-    "statut": "Signalé",
-    "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
    }
   ],
   "version": 2
  },
  "methodes": {
   "incidents": 759,
-  "avec": 174,
-  "articles_lus": 144,
+  "avec": 163,
+  "articles_lus": 37,
   "methodes": [
    {
     "nom": "Prestataire piraté",
-    "n": 146
+    "n": 146,
+    "technique": "T1199"
    },
    {
     "nom": "Rançongiciel",
-    "n": 14
+    "n": 12,
+    "technique": "T1486"
    },
    {
     "nom": "Faille logicielle",
-    "n": 12
-   },
-   {
-    "nom": "Identifiants volés",
-    "n": 3
+    "n": 5,
+    "technique": "T1190"
    },
    {
     "nom": "Site défiguré",
-    "n": 2
+    "n": 2,
+    "technique": "T1491.002"
    }
   ]
  },
@@ -1011,5 +1141,186 @@
     "pirate": true
    }
   ]
- }
+ },
+ "hibp": {
+  "verifie": "2027-01-01"
+ },
+ "attaquants": [
+  {
+   "nom": "0xRuby",
+   "n": 7,
+   "victimes": [
+    {
+     "nom": "Plaud",
+     "date": "2027-01-01"
+    },
+    {
+     "nom": "France Titres (ANTS)",
+     "date": "2026-12-31"
+    },
+    {
+     "nom": "Mairie de Bourges",
+     "date": "2026-12-31"
+    },
+    {
+     "nom": "Parcoursup",
+     "date": "2026-12-31"
+    },
+    {
+     "nom": "Fitness Park",
+     "date": "2026-12-31"
+    }
+   ],
+   "source": "Cyberattaque.org",
+   "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+  },
+  {
+   "nom": "Alduin",
+   "n": 3,
+   "victimes": [
+    {
+     "nom": "Plombier.in",
+     "date": "2026-12-29"
+    },
+    {
+     "nom": "Climb Up",
+     "date": "2026-10-15"
+    },
+    {
+     "nom": "Association des Maires de France",
+     "date": "2026-09-08"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/alduin"
+  },
+  {
+   "nom": "qilin",
+   "n": 2,
+   "victimes": [
+    {
+     "nom": "Ipsos",
+     "date": "2026-11-16"
+    },
+    {
+     "nom": "Tactis",
+     "date": "2026-03-02"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/qilin"
+  },
+  {
+   "nom": "akira",
+   "n": 2,
+   "victimes": [
+    {
+     "nom": "Mingat",
+     "date": "2026-03-18"
+    },
+    {
+     "nom": "Zurflüh-Feller",
+     "date": "2026-01-13"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/akira"
+  },
+  {
+   "nom": "Blackledger",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "CEVA Logistics",
+     "date": "2027-01-01"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/blackledger"
+  },
+  {
+   "nom": "Red John",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Sanofi",
+     "date": "2026-12-30"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/red%20john"
+  },
+  {
+   "nom": "Wasp",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "XEFI Grand Lyon",
+     "date": "2026-12-28"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/wasp"
+  },
+  {
+   "nom": "Scarlettgroup",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "CHU de Bordeaux",
+     "date": "2026-12-04"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/scarlettgroup"
+  },
+  {
+   "nom": "Booba Project",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "RESE",
+     "date": "2026-12-03"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/booba%20project"
+  },
+  {
+   "nom": "direwolf",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "TrainMe",
+     "date": "2026-10-08"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/direwolf"
+  },
+  {
+   "nom": "anubis",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Prelys Courtage",
+     "date": "2026-08-08"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/anubis"
+  },
+  {
+   "nom": "thegentlemen",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Au vieux campeur",
+     "date": "2026-06-08"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/thegentlemen"
+  }
+ ]
 }

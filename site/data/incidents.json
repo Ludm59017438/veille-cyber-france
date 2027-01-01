@@ -32,6 +32,13 @@
      "date": "2027-01-01",
      "lu": 1
     }
+   ],
+   "attaquants": [
+    {
+     "nom": "Blackledger",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/blackledger"
+    }
    ]
   },
   {
@@ -48,6 +55,22 @@
      "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
      "date": "2027-01-01",
      "lu": 1
+    }
+   ],
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
+     "technique": "T1190"
     }
    ]
   },
@@ -114,12 +137,20 @@
     "x": 66.4,
     "y": 15.6
    },
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
+    }
+   ],
    "methodes": [
     {
      "nom": "Faille logicielle",
      "pirate": true,
      "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
+     "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/",
+     "technique": "T1190"
     }
    ],
    "cves": [
@@ -179,12 +210,20 @@
    "x": 51.4,
    "y": 43.4,
    "dep": "Cher",
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/"
+    }
+   ],
    "methodes": [
     {
      "nom": "Site défiguré",
      "pirate": false,
      "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/"
+     "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/",
+     "technique": "T1491.002"
     }
    ]
   },
@@ -238,6 +277,13 @@
      "date": "2026-12-31",
      "lu": 0
     }
+   ],
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Next",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+    }
    ]
   },
   {
@@ -264,12 +310,27 @@
     }
    ],
    "via": "Resamania",
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/"
+    }
+   ],
    "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "technique": "T1190"
+    },
     {
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/"
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "technique": "T1199"
     }
    ]
   },
@@ -313,7 +374,23 @@
    "lieu": "Marne",
    "x": 63.8,
    "y": 23.6,
-   "dep": "Marne"
+   "dep": "Marne",
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/"
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/",
+     "technique": "T1190"
+    }
+   ]
   },
   {
    "id": "alptis-2026-12-31",
@@ -327,15 +404,13 @@
      "titre": "Alptis : des données de santé et bancaires dérobées après une cyberattaque",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     },
     {
      "titre": "Alptis Assurances : Cyberattaque chez Alptis : des informations sensibles sur les assurés et leurs ayants droit dérobées Numéros de Sécurité sociale, données de santé,…",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     }
    ],
    "siege": {
@@ -356,30 +431,20 @@
      "titre": "Galeries Lafayette : les historiques d’achats des clients en fuite",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     },
     {
      "titre": "Galeries Lafayette : Les Galeries Lafayette alertent leurs clients : leurs achats et données personnelles concernés par un incident de sécurité",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     }
    ],
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   },
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/"
-    }
-   ]
+   }
   },
   {
    "id": "ixina-france-2026-12-31",
@@ -393,8 +458,7 @@
      "titre": "Ixina : Cyberattaque chez Ixina : les commandes et les paiements des clients potentiellement exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     }
    ]
   },
@@ -410,8 +474,7 @@
      "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     }
    ],
    "siege": {
@@ -432,8 +495,7 @@
      "titre": "L’École nationale de l’aviation civile (ENAC) : Cyberattaque : l’ENAC alerte ses candidats après le piratage de son prestataire de recrutement",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     }
    ],
    "siege": {
@@ -454,8 +516,7 @@
      "titre": "Régie Janin : des données clients dérobées après le piratage de Neoteem",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     },
     {
      "titre": "Régie Janin : données touchées : Adresse emafil",
@@ -476,7 +537,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj"
+     "url": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj",
+     "technique": "T1199"
     }
    ]
   },
@@ -492,8 +554,7 @@
      "titre": "Assemblée Nationale : 35 millions d’enregistrements et des données personnelles d’élus revendiqués après le piratage",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Cyberattaque : le site de l’Assemblée nationale défiguré",
@@ -564,18 +625,27 @@
     "x": 51.2,
     "y": 25.2
    },
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "ZATAZ",
+     "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/"
+    }
+   ],
    "methodes": [
     {
      "nom": "Faille logicielle",
      "pirate": false,
      "source": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html"
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+     "technique": "T1190"
     },
     {
      "nom": "Site défiguré",
      "pirate": false,
      "source": "ZATAZ",
-     "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/"
+     "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+     "technique": "T1491.002"
     }
    ]
   },
@@ -591,8 +661,7 @@
      "titre": "Ville de Rochefort : Données volées chez des usagers du stationnement payant.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ],
    "lieu": "Rochefort",
@@ -612,8 +681,7 @@
      "titre": "Ekobutiks : Le site français de jouets écologiques Ekobutiks alerte ses clients après une fuite de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Ekobutiks : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -646,8 +714,7 @@
      "titre": "Interflora : Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ],
    "siege": {
@@ -668,8 +735,7 @@
      "titre": "Ultra Premium Direct : Moins de deux semaines après une première alerte, Ultra Premium Direct annonce un nouveau vol de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Ultra Premium Direct : données touchées : Adresse email",
@@ -709,8 +775,7 @@
      "titre": "Caisse d'Épargne : Incident de sécurité chez iPaidThat : la Caisse d’Épargne alerte ses clients professionnels",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Caisse d'épargne : données touchées : Raison sociale, IBAN",
@@ -736,7 +801,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m"
+     "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m",
+     "technique": "T1199"
     }
    ]
   },
@@ -752,8 +818,7 @@
      "titre": "Pixmania : Piratage de Pixmania : le spécialiste du high-tech alerte ses clients sur une possible fuite de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ]
   },
@@ -769,8 +834,7 @@
      "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "B2C immobilier : données touchées : Adresse email",
@@ -798,8 +862,7 @@
      "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
@@ -841,8 +904,7 @@
      "titre": "Fédération française de pétanque et de jeu provençal (FFPJP) : Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ]
   },
@@ -858,15 +920,21 @@
      "titre": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ],
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "attaquants": [
+    {
+     "nom": "Red John",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/red%20john"
+    }
+   ]
   },
   {
    "id": "keepcool-2026-12-30",
@@ -880,8 +948,7 @@
      "titre": "Keepcool : Cyberattaque chez Keepcool : les clients des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "Keepcool : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -917,8 +984,7 @@
      "titre": "IAdvize : Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ]
   },
@@ -1013,6 +1079,13 @@
      "url": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj",
      "date": "2026-12-29"
     }
+   ],
+   "attaquants": [
+    {
+     "nom": "Alduin",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/alduin"
+    }
    ]
   },
   {
@@ -1070,7 +1143,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn"
+     "url": "https://frenchbreaches.com/alertes/alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn",
+     "technique": "T1199"
     }
    ]
   },
@@ -1242,7 +1316,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/canal+.png"
+     "url": "https://bonjourlafuite.eu.org/img/canal+.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -1452,7 +1527,14 @@
    "lieu": "Lyon",
    "x": 68.2,
    "y": 56.9,
-   "dep": "Rhône"
+   "dep": "Rhône",
+   "attaquants": [
+    {
+     "nom": "Wasp",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/wasp"
+    }
+   ]
   },
   {
    "id": "lojii-neoteem-2026-12-28",
@@ -1475,7 +1557,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq"
+     "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
+     "technique": "T1199"
     }
    ]
   },
@@ -1505,7 +1588,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj"
+     "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
+     "technique": "T1199"
     }
    ]
   },
@@ -1571,7 +1655,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6"
+     "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
+     "technique": "T1199"
     }
    ]
   },
@@ -1732,7 +1817,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m"
+     "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
+     "technique": "T1199"
     }
    ]
   },
@@ -1877,7 +1963,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb"
+     "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
+     "technique": "T1199"
     }
    ]
   },
@@ -1902,7 +1989,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe"
+     "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
+     "technique": "T1199"
     }
    ]
   },
@@ -1999,22 +2087,13 @@
      "titre": "Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/",
-     "date": "2026-12-31",
-     "lu": 1
+     "date": "2026-12-31"
     },
     {
      "titre": "SUEZ : Cyberattaque chez SUEZ : 29 portails web perturbés, votre commune est-elle concernée",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
      "date": "2026-12-25"
-    }
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/"
     }
    ]
   },
@@ -2093,7 +2172,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/essor-gendarmerie.png"
+     "url": "https://bonjourlafuite.eu.org/img/essor-gendarmerie.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2137,22 +2217,19 @@
      "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
      "source": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-     "date": "2026-12-24",
-     "lu": 1
+     "date": "2026-12-24"
     },
     {
      "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
      "source": "Le Monde",
      "url": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     },
     {
      "titre": "\"Aucune donnée personnelle des usagers n'a été compromise\": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque",
      "source": "BFM Tech",
      "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
-     "date": "2026-12-30",
-     "lu": 1
+     "date": "2026-12-30"
     }
    ]
   },
@@ -2169,8 +2246,7 @@
      "titre": "Ville de Lyon : Abonnés au stationnement résidentiel exposés, via un prestataire.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/",
-     "date": "2026-12-24",
-     "lu": 1
+     "date": "2026-12-24"
     },
     {
      "titre": "Ville de Lyon : fuite de données",
@@ -2192,7 +2268,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/"
+     "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/",
+     "technique": "T1199"
     }
    ]
   },
@@ -2209,8 +2286,7 @@
      "titre": "DiviaMobilités : Vol de données dans la filiale chargée du stationnement.",
      "source": "ICI Bourgogne",
      "url": "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-cyberattaque-a-vise-une-filiale-de-divia-mobilites-5982327",
-     "date": "2026-12-24",
-     "lu": 0
+     "date": "2026-12-24"
     }
    ],
    "lieu": "Dijon",
@@ -2223,7 +2299,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "ICI Bourgogne",
-     "url": "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-cyberattaque-a-vise-une-filiale-de-divia-mobilites-5982327"
+     "url": "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-cyberattaque-a-vise-une-filiale-de-divia-mobilites-5982327",
+     "technique": "T1199"
     }
    ]
   },
@@ -2240,8 +2317,7 @@
      "titre": "Aéroport de Nice : Données de clients des services en ligne exposées, via Isoskèle.",
      "source": "Vernam",
      "url": "https://vernam.fr/isoskele",
-     "date": "2026-12-24",
-     "lu": 0
+     "date": "2026-12-24"
     }
    ],
    "lieu": "Nice",
@@ -2254,7 +2330,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Vernam",
-     "url": "https://vernam.fr/isoskele"
+     "url": "https://vernam.fr/isoskele",
+     "technique": "T1199"
     }
    ]
   },
@@ -2317,8 +2394,7 @@
      "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
      "source": "Bonjour la fuite",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-     "date": "2026-12-24",
-     "lu": 0
+     "date": "2026-12-24"
     }
    ]
   },
@@ -2356,8 +2432,7 @@
      "titre": "Ce que l’on sait de la nouvelle cyberattaque au ministère de l’Intérieur",
      "source": "20 Minutes",
      "url": "https://www.20minutes.fr/high-tech/4271975-20261224-sait-nouvelle-cyberattaque-ministere-interieur?at_medium=display&at_campaign=149",
-     "date": "2026-12-24",
-     "lu": 1
+     "date": "2026-12-24"
     }
    ],
    "siege": {
@@ -2400,7 +2475,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/versailles.png"
+     "url": "https://bonjourlafuite.eu.org/img/versailles.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2417,8 +2493,7 @@
      "titre": "Ville de Gravelines : Billetterie en ligne attaquée : huit services municipaux concernés.",
      "source": "Gladiacteur",
      "url": "https://gladiacteur.com/une-cyberattaque-expose-les-donnees-de-huit-services-municipaux-de-gravelines/",
-     "date": "2026-12-23",
-     "lu": 1
+     "date": "2026-12-23"
     }
    ],
    "lieu": "Gravelines",
@@ -2460,7 +2535,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/seine-saint-denis.png"
+     "url": "https://bonjourlafuite.eu.org/img/seine-saint-denis.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2496,7 +2572,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/crosscall.png"
+     "url": "https://bonjourlafuite.eu.org/img/crosscall.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2527,7 +2604,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/emma.png"
+     "url": "https://bonjourlafuite.eu.org/img/emma.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2580,7 +2658,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/my-variations.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/my-variations.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -2639,7 +2718,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/speedo.png"
+     "url": "https://bonjourlafuite.eu.org/img/speedo.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2705,8 +2785,7 @@
      "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
      "source": "Le Figaro",
      "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
-     "date": "2026-12-22",
-     "lu": 0
+     "date": "2026-12-22"
     }
    ],
    "siege": {
@@ -2765,7 +2844,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/linvosges.png"
+     "url": "https://bonjourlafuite.eu.org/img/linvosges.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -2798,7 +2878,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/screwfix.png"
+     "url": "https://bonjourlafuite.eu.org/img/screwfix.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3037,7 +3118,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/fulli.png"
+     "url": "https://bonjourlafuite.eu.org/img/fulli.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3088,7 +3170,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ifsec.png"
+     "url": "https://bonjourlafuite.eu.org/img/ifsec.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3122,8 +3205,7 @@
      "titre": "Simone Pérèle : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://fr.simone-perele.com/pages/securite-donnees",
-     "date": "2026-12-21",
-     "lu": 1
+     "date": "2026-12-21"
     }
    ],
    "donnees": [
@@ -3144,7 +3226,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://fr.simone-perele.com/pages/securite-donnees"
+     "url": "https://fr.simone-perele.com/pages/securite-donnees",
+     "technique": "T1199"
     }
    ]
   },
@@ -3194,7 +3277,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/trmnl.png"
+     "url": "https://bonjourlafuite.eu.org/img/trmnl.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3230,7 +3314,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/nexity.png"
+     "url": "https://bonjourlafuite.eu.org/img/nexity.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3265,7 +3350,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/icade-promotion.png"
+     "url": "https://bonjourlafuite.eu.org/img/icade-promotion.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3299,7 +3385,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/thierry-immobilier.png"
+     "url": "https://bonjourlafuite.eu.org/img/thierry-immobilier.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3337,8 +3424,7 @@
      "titre": "Sumeria : données touchées : Nom, prénom, Adresse postale, Adresse email, Solde des comptes",
      "source": "Bonjour la fuite",
      "url": "https://informations.sumeria.eu/article/jejzf8e5n9-perturbations-des-services-21-12-fr",
-     "date": "2026-12-21",
-     "lu": 1
+     "date": "2026-12-21"
     }
    ],
    "donnees": [
@@ -3391,8 +3477,7 @@
      "titre": "Meet5 : données touchées : Nom, Âge, Photos de profil, Status premium…",
      "source": "Bonjour la fuite",
      "url": "https://www.meet5.com/fr/avis-de-securite",
-     "date": "2026-12-20",
-     "lu": 1
+     "date": "2026-12-20"
     }
    ],
    "donnees": [
@@ -3430,7 +3515,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/qonto.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/qonto.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -3447,8 +3533,7 @@
      "titre": "E.Leclerc : Accès non autorisé à une base du programme de fidélité.",
      "source": "Yahoo Actualités",
      "url": "https://fr.news.yahoo.com/cyberattaque-chez-leclerc-donn%C3%A9es-personnelles-062600968.html",
-     "date": "2026-12-19",
-     "lu": 1
+     "date": "2026-12-19"
     },
     {
      "titre": "E.Leclerc : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -3521,7 +3606,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/cycle-tyres.png"
+     "url": "https://bonjourlafuite.eu.org/img/cycle-tyres.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3552,7 +3638,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/le-cyclo.png"
+     "url": "https://bonjourlafuite.eu.org/img/le-cyclo.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3620,7 +3707,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/patagonia.png"
+     "url": "https://bonjourlafuite.eu.org/img/patagonia.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3637,8 +3725,7 @@
      "titre": "Rolex : données touchées : Nom, prénom, Adresse postale, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html",
-     "date": "2026-12-19",
-     "lu": 1
+     "date": "2026-12-19"
     }
    ],
    "donnees": [
@@ -3666,8 +3753,7 @@
      "titre": "alwaysdata : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/",
-     "date": "2026-12-15",
-     "lu": 1
+     "date": "2026-12-15"
     }
    ],
    "donnees": [
@@ -3738,7 +3824,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/heelys.png"
+     "url": "https://bonjourlafuite.eu.org/img/heelys.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -3821,7 +3908,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/passage-desir.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/passage-desir.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -3910,7 +3998,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/humanite.png"
+     "url": "https://bonjourlafuite.eu.org/img/humanite.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4072,7 +4161,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/coucou-suzette.png"
+     "url": "https://bonjourlafuite.eu.org/img/coucou-suzette.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4089,8 +4179,7 @@
      "titre": "Domifa : données touchées : Nom, prénom, Adresse email, Numéro de téléphone, Ville de naissance…",
      "source": "Bonjour la fuite",
      "url": "https://mon-domifa.social.gouv.fr/securite",
-     "date": "2026-12-17",
-     "lu": 1
+     "date": "2026-12-17"
     }
    ],
    "donnees": [
@@ -4133,7 +4222,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/nuxe.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/nuxe.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -4220,7 +4310,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ciel-espace.png"
+     "url": "https://bonjourlafuite.eu.org/img/ciel-espace.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4260,7 +4351,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/revue-dessinee.png"
+     "url": "https://bonjourlafuite.eu.org/img/revue-dessinee.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4298,7 +4390,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/socialter.png"
+     "url": "https://bonjourlafuite.eu.org/img/socialter.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4338,7 +4431,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/revue-dessinee.png"
+     "url": "https://bonjourlafuite.eu.org/img/revue-dessinee.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4371,7 +4465,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/prytanee-asso.png"
+     "url": "https://bonjourlafuite.eu.org/img/prytanee-asso.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4429,7 +4524,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/millet.png"
+     "url": "https://bonjourlafuite.eu.org/img/millet.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4463,7 +4559,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/la-deferlante.png"
+     "url": "https://bonjourlafuite.eu.org/img/la-deferlante.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4480,8 +4577,7 @@
      "titre": "Floa : données touchées : Nom, prénom, IBAN",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
-     "date": "2026-12-16",
-     "lu": 1
+     "date": "2026-12-16"
     }
    ],
    "donnees": [
@@ -4523,7 +4619,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/luminaire.png"
+     "url": "https://bonjourlafuite.eu.org/img/luminaire.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4572,7 +4669,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/20261215-sensilab.png"
+     "url": "https://bonjourlafuite.eu.org/img/20261215-sensilab.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4656,7 +4754,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/darjeeling.png"
+     "url": "https://bonjourlafuite.eu.org/img/darjeeling.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4755,7 +4854,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/alltricks.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/alltricks.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -4793,7 +4893,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/alpine.png"
+     "url": "https://bonjourlafuite.eu.org/img/alpine.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4901,7 +5002,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/remarkable.png"
+     "url": "https://bonjourlafuite.eu.org/img/remarkable.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4938,7 +5040,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/cooperative-u.png"
+     "url": "https://bonjourlafuite.eu.org/img/cooperative-u.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -4976,7 +5079,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/oh-my-cream.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/oh-my-cream.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -5036,7 +5140,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/bonsoirs.png"
+     "url": "https://bonjourlafuite.eu.org/img/bonsoirs.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5067,7 +5172,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/nudie-jeans.png"
+     "url": "https://bonjourlafuite.eu.org/img/nudie-jeans.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5157,8 +5263,7 @@
      "titre": "Office de tourisme de l'Auxerrois : données touchées : Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/cybersecurite-des-pirates-informatiques-presentent-de-fausses-factures-au-nom-d-un-office-de-tourisme-de-bourgogne-3465344.html",
-     "date": "2026-12-12",
-     "lu": 0
+     "date": "2026-12-12"
     }
    ],
    "donnees": [
@@ -5183,8 +5288,7 @@
      "titre": "Gesbac : Hébergeur du logiciel de collecte des déchets de Dieppe-Maritime attaqué.",
      "source": "LeMagIT",
      "url": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
-     "date": "2026-12-11",
-     "lu": 0
+     "date": "2026-12-11"
     }
    ],
    "lieu": "Dieppe",
@@ -5205,8 +5309,7 @@
      "titre": "Nalo : données touchées : Nom, prénom, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.undernews.fr/alertes-securite/nalo-fuite-de-donnees-et-mails-frauduleux.html",
-     "date": "2026-12-11",
-     "lu": 1
+     "date": "2026-12-11"
     }
    ],
    "donnees": [
@@ -5318,10 +5421,16 @@
      "titre": "Nestlé : données touchées : Données de clients, Données de partenaires, Données d'employés",
      "source": "Bonjour la fuite",
      "url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
-     "date": "2026-12-10",
-     "lu": 0
+     "date": "2026-12-10"
+    },
+    {
+     "titre": "Nestlé : 1 048 287 comptes recensés",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Nestle",
+     "date": "2026-12-20"
     }
-   ]
+   ],
+   "personnes": 1048287
   },
   {
    "id": "20261210-biopath-laboratoires",
@@ -5373,7 +5482,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png"
+     "url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5480,7 +5590,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/cercle-marais.png"
+     "url": "https://bonjourlafuite.eu.org/img/cercle-marais.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5522,8 +5633,7 @@
      "titre": "Quad Lock : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.quadlockcase.eu/fr/blogs/news/data-breach",
-     "date": "2026-12-10",
-     "lu": 1
+     "date": "2026-12-10"
     }
    ],
    "donnees": [
@@ -5562,7 +5672,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/otterbox.png"
+     "url": "https://bonjourlafuite.eu.org/img/otterbox.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5579,8 +5690,7 @@
      "titre": "Mairie de Mazamet : Services municipaux paralysés par une cyberattaque.",
      "source": "Fuite de données",
      "url": "https://xn--fuitededonnes-lhb.fr/fuites/secteur/collectivites/",
-     "date": "2026-12-09",
-     "lu": 0
+     "date": "2026-12-09"
     }
    ],
    "lieu": "Mazamet",
@@ -5738,7 +5848,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/bleu.png"
+     "url": "https://bonjourlafuite.eu.org/img/bleu.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5787,8 +5898,7 @@
      "titre": "Clinique Bizet : Rançon demandée, près de 150 opérations annulées.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/",
-     "date": "2026-12-07",
-     "lu": 1
+     "date": "2026-12-07"
     }
    ],
    "lieu": "Paris",
@@ -5800,7 +5910,8 @@
      "nom": "Rançongiciel",
      "pirate": false,
      "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/"
+     "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/",
+     "technique": "T1486"
     }
    ]
   },
@@ -5817,8 +5928,7 @@
      "titre": "Hôtels : données touchées : Nom, prénom, Numéro de téléphone, Adresse email, Dates de séjour",
      "source": "Bonjour la fuite",
      "url": "https://www.mylighthouse.com/resources/lighthouse-security-update-center",
-     "date": "2026-12-07",
-     "lu": 0
+     "date": "2026-12-07"
     }
    ],
    "donnees": [
@@ -5832,7 +5942,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://www.mylighthouse.com/resources/lighthouse-security-update-center"
+     "url": "https://www.mylighthouse.com/resources/lighthouse-security-update-center",
+     "technique": "T1199"
     }
    ]
   },
@@ -5914,7 +6025,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/sushi-shop.png"
+     "url": "https://bonjourlafuite.eu.org/img/sushi-shop.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5966,7 +6078,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/belledonne-chartreuse.png"
+     "url": "https://bonjourlafuite.eu.org/img/belledonne-chartreuse.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -5983,15 +6096,13 @@
      "titre": "CHU de Bordeaux : Données de santé de près de 4 millions d'usagers dérobées.",
      "source": "Planet",
      "url": "https://www.planet.fr/cyberattaque-geante-du-meilleur-hopital-public-de-france-4-millions-de-personnes-touchees.3000706.817023.html",
-     "date": "2026-12-04",
-     "lu": 0
+     "date": "2026-12-04"
     },
     {
      "titre": "CHU de Bordeaux : données touchées : Documents administratifs, contractuels et juridiques de l'établissement, Dossiers patients informatisés (30Go de données)",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
-     "date": "2026-11-30",
-     "lu": 1
+     "date": "2026-11-30"
     }
    ],
    "lieu": "Bordeaux",
@@ -6001,6 +6112,13 @@
    "personnes": 4000000,
    "refs": [
     "20261130_chu_de_bordeaux"
+   ],
+   "attaquants": [
+    {
+     "nom": "Scarlettgroup",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/scarlettgroup"
+    }
    ]
   },
   {
@@ -6016,15 +6134,13 @@
      "titre": "Gironde Numérique : Un pirate affirme avoir volé 1,7 To de documents administratifs.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
-     "date": "2026-12-04",
-     "lu": 1
+     "date": "2026-12-04"
     },
     {
      "titre": "Gironde Numérique : données touchées : Extraits de casiers judiciaires contenant données personnelles, Jugements et pièces de procédures judiciaires, Requêtes devant le tribunal administratif de Bordeaux, Procès-verbaux de constat d’huissier… (1.7 To de données)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
-     "date": "2026-12-04",
-     "lu": 1
+     "date": "2026-12-04"
     }
    ],
    "lieu": "Bordeaux",
@@ -6063,7 +6179,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/coupon.png"
+     "url": "https://bonjourlafuite.eu.org/img/coupon.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6121,8 +6238,7 @@
      "titre": "Socram Banque : données touchées : Nom, prénom, Date de naissance, Coordonnées, Catégorie socio-professionnel…",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/socram-banque-la-banque-de-la-macif-piratee/",
-     "date": "2026-12-03",
-     "lu": 1
+     "date": "2026-12-03"
     }
    ],
    "donnees": [
@@ -6149,8 +6265,7 @@
      "titre": "Tudigo : données touchées : Fiche contact (433 490 contacts)",
      "source": "Bonjour la fuite",
      "url": "https://fr.zero-bullshit.fr/actualites/fuite-chez-tudigo-433-490-contacts-dehors-aucun-signalement-a-la-cnil/",
-     "date": "2026-12-03",
-     "lu": 1
+     "date": "2026-12-03"
     }
    ],
    "personnes": 433490
@@ -6182,7 +6297,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/lendahand.png"
+     "url": "https://bonjourlafuite.eu.org/img/lendahand.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6230,6 +6346,13 @@
     "Nom et prénom",
     "Adresse postale",
     "IBAN ou carte bancaire"
+   ],
+   "attaquants": [
+    {
+     "nom": "Booba Project",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/booba%20project"
+    }
    ]
   },
   {
@@ -6323,7 +6446,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/devesset.png"
+     "url": "https://bonjourlafuite.eu.org/img/devesset.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6374,7 +6498,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/gravieres.png"
+     "url": "https://bonjourlafuite.eu.org/img/gravieres.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6420,7 +6545,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/pourquoi-docteur.png"
+     "url": "https://bonjourlafuite.eu.org/img/pourquoi-docteur.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6449,7 +6575,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saint-agreve.png"
+     "url": "https://bonjourlafuite.eu.org/img/saint-agreve.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6478,7 +6605,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saint-andre-en-vivarais.png"
+     "url": "https://bonjourlafuite.eu.org/img/saint-andre-en-vivarais.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6507,7 +6635,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saint-barthelemy-de-vals.png"
+     "url": "https://bonjourlafuite.eu.org/img/saint-barthelemy-de-vals.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6536,7 +6665,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saint-bauzile.png"
+     "url": "https://bonjourlafuite.eu.org/img/saint-bauzile.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6565,7 +6695,8 @@
      "nom": "Rançongiciel",
      "pirate": true,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saint-laurent-les-bains.png"
+     "url": "https://bonjourlafuite.eu.org/img/saint-laurent-les-bains.png",
+     "technique": "T1486"
     }
    ]
   },
@@ -6582,8 +6713,7 @@
      "titre": "BRED : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
-     "date": "2026-12-01",
-     "lu": 1
+     "date": "2026-12-01"
     }
    ],
    "siege": {
@@ -6605,16 +6735,7 @@
      "titre": "Crystal : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/",
-     "date": "2026-12-01",
-     "lu": 1
-    }
-   ],
-   "methodes": [
-    {
-     "nom": "Rançongiciel",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/"
+     "date": "2026-12-01"
     }
    ]
   },
@@ -6647,7 +6768,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/sncf-optim-services.png"
+     "url": "https://bonjourlafuite.eu.org/img/sncf-optim-services.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6680,7 +6802,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/la-clusaz.png"
+     "url": "https://bonjourlafuite.eu.org/img/la-clusaz.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6714,7 +6837,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/saisies.png"
+     "url": "https://bonjourlafuite.eu.org/img/saisies.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6746,7 +6870,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png"
+     "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6776,7 +6901,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/direct-optic.png"
+     "url": "https://bonjourlafuite.eu.org/img/direct-optic.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -6960,8 +7086,7 @@
      "titre": "Murano : données touchées : Nom, prénom, Adresse email, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://fr.lebriefpatrimonial.fr/actualites/crystal-la-cyberattaque-expose-des-coordonnees-clients/",
-     "date": "2026-11-29",
-     "lu": 0
+     "date": "2026-11-29"
     }
    ],
    "donnees": [
@@ -7105,8 +7230,7 @@
      "titre": "Todoist : données touchées : Adresse email, Mot de passe hashé (SHA1, algorithme obsolète), Date de création des comptes, Token API… (6 % des utilisateurs)",
      "source": "Bonjour la fuite",
      "url": "https://www.todoist.com/fr/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU",
-     "date": "2026-11-26",
-     "lu": 1
+     "date": "2026-11-26"
     }
    ],
    "donnees": [
@@ -7201,7 +7325,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/olympique-lyonnais.png"
+     "url": "https://bonjourlafuite.eu.org/img/olympique-lyonnais.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -7265,8 +7390,13 @@
      "titre": "Decathlon : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone… (163 646 fiches, 255 011 suivis de commandes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/",
-     "date": "2026-11-24",
-     "lu": 1
+     "date": "2026-11-24"
+    },
+    {
+     "titre": "Decathlon : 137 535 comptes recensés",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Decathlon",
+     "date": "2026-11-29"
     }
    ],
    "donnees": [
@@ -7523,8 +7653,7 @@
      "titre": "1password : données touchées : Nom, prénom, Adresse postale, Adresse email, Login…",
      "source": "Bonjour la fuite",
      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-     "date": "2026-11-19",
-     "lu": 1
+     "date": "2026-11-19"
     }
    ],
    "donnees": [
@@ -7588,8 +7717,7 @@
      "titre": "Contabo : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026",
-     "date": "2026-11-17",
-     "lu": 1
+     "date": "2026-11-17"
     }
    ]
   },
@@ -7613,7 +7741,14 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "attaquants": [
+    {
+     "nom": "qilin",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/qilin"
+    }
+   ]
   },
   {
    "id": "20261116-la-fabrique-a-filets",
@@ -7703,8 +7838,7 @@
      "titre": "Trezor : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
-     "date": "2026-11-15",
-     "lu": 1
+     "date": "2026-11-15"
     }
    ],
    "donnees": [
@@ -7720,7 +7854,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon"
+     "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
+     "technique": "T1199"
     }
    ]
   },
@@ -7781,7 +7916,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ordre-malte.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/ordre-malte.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -7817,7 +7953,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/maison-thiriet.jpeg"
+     "url": "https://bonjourlafuite.eu.org/img/maison-thiriet.jpeg",
+     "technique": "T1199"
     }
    ]
   },
@@ -7857,8 +7994,7 @@
      "titre": "CDJapan : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone… (791 111 membres, 36 0538 numéros de CB expirés (2005-2018), 490 numéros de CB va)",
      "source": "Bonjour la fuite",
      "url": "https://www.cdjapan.co.jp/info/20261118",
-     "date": "2026-11-13",
-     "lu": 1
+     "date": "2026-11-13"
     }
    ],
    "donnees": [
@@ -7882,8 +8018,7 @@
      "titre": "Entre Bièvre et Rhône : données touchées : Nom, prénom, Numéro de téléphone, Adresse email, Adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.vivre-villes.fr/vienne/vienne-a-la-une/2026/11/17/la-communaute-de-communes-entre-bievre-et-rhone-victime-dune-cyberattaque-22-565-fiches-dusagers-notamment-concernees/",
-     "date": "2026-11-13",
-     "lu": 1
+     "date": "2026-11-13"
     }
    ],
    "donnees": [
@@ -7939,7 +8074,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/2026-11-12-i3r.png"
+     "url": "https://bonjourlafuite.eu.org/img/2026-11-12-i3r.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -7976,7 +8112,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/macif-2.png"
+     "url": "https://bonjourlafuite.eu.org/img/macif-2.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -8062,7 +8199,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/effy.png"
+     "url": "https://bonjourlafuite.eu.org/img/effy.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -8100,8 +8238,7 @@
      "titre": "Notion : données touchées : Transcription des discussions",
      "source": "Bonjour la fuite",
      "url": "https://www.notion.com/fr/help/security-incident-involving-a-third-party-ai-vendor",
-     "date": "2026-11-11",
-     "lu": 1
+     "date": "2026-11-11"
     }
    ],
    "via": "Fireworks AI",
@@ -8110,7 +8247,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://www.notion.com/fr/help/security-incident-involving-a-third-party-ai-vendor"
+     "url": "https://www.notion.com/fr/help/security-incident-involving-a-third-party-ai-vendor",
+     "technique": "T1199"
     }
    ]
   },
@@ -8127,8 +8265,7 @@
      "titre": "Parti Communiste Français : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.pcf.fr/le_parti_communiste_francais_fait_l_objet_d_une_fuite_de_donnees",
-     "date": "2026-11-11",
-     "lu": 1
+     "date": "2026-11-11"
     }
    ]
   },
@@ -8166,8 +8303,7 @@
      "titre": "Brico Dépôt : données touchées : Factures locations de véhicules, Informations relatives à la location, nom, prénom, adresse postale, adresse électronique, numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276",
-     "date": "2026-11-10",
-     "lu": 1
+     "date": "2026-11-10"
     }
    ],
    "donnees": [
@@ -8176,14 +8312,6 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276"
-    }
    ]
   },
   {
@@ -8208,7 +8336,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://www.radiologie-centre.fr/wp-content/uploads/2026/11/2026-11-10-CAF-Incident-de-securite.pdf"
+     "url": "https://www.radiologie-centre.fr/wp-content/uploads/2026/11/2026-11-10-CAF-Incident-de-securite.pdf",
+     "technique": "T1199"
     }
    ]
   },
@@ -8246,8 +8375,7 @@
      "titre": "Fédération Française de Tennis de Table : données touchées : Numéro de licence, Nom, prénom, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.fftt.com/actualites/federation/la-fftt-victime-dune-cyberattaque-et-dun-vol-de-donnees/",
-     "date": "2026-11-09",
-     "lu": 1
+     "date": "2026-11-09"
     }
    ],
    "donnees": [
@@ -8333,7 +8461,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/encephale.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/encephale.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -8350,8 +8479,7 @@
      "titre": "CHU de Reims : fuite de données (nombre inconnu de patients pris en charge au CHU entre octobre 2019 et avril 202)",
      "source": "Bonjour la fuite",
      "url": "https://www.chu-reims.fr/le-chu/chu-reims/actualites-bis/actualites-du-chu/violation-de-donnees-chez-un-editeur-de-logiciel-externe-le-chu-pleinement-mobilise-pour-assurer-la-transparence-et-la-protection-des-usagers",
-     "date": "2026-11-08",
-     "lu": 1
+     "date": "2026-11-08"
     }
    ],
    "lieu": "Reims",
@@ -8364,7 +8492,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://www.chu-reims.fr/le-chu/chu-reims/actualites-bis/actualites-du-chu/violation-de-donnees-chez-un-editeur-de-logiciel-externe-le-chu-pleinement-mobilise-pour-assurer-la-transparence-et-la-protection-des-usagers"
+     "url": "https://www.chu-reims.fr/le-chu/chu-reims/actualites-bis/actualites-du-chu/violation-de-donnees-chez-un-editeur-de-logiciel-externe-le-chu-pleinement-mobilise-pour-assurer-la-transparence-et-la-protection-des-usagers",
+     "technique": "T1199"
     }
    ]
   },
@@ -8381,8 +8510,7 @@
      "titre": "Softway Medical : données touchées : Nature des donées, ni s'il s'agit des données personnelles des patients ou des collaborateurs des établissements concern (certains etablissements de santé équipés du logiciel One Manager (RIS – Radio In)",
      "source": "Bonjour la fuite",
      "url": "https://www.groupesoftwaymedical.com/mediaroom/victime-acte-de-malveillance-une-violation-de-donnees-one-manager-ris/",
-     "date": "2026-11-08",
-     "lu": 1
+     "date": "2026-11-08"
     }
    ]
   },
@@ -8399,8 +8527,7 @@
      "titre": "Chargemap : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://help.chargemap.com/fr/articles/11583170",
-     "date": "2026-11-08",
-     "lu": 1
+     "date": "2026-11-08"
     }
    ],
    "donnees": [
@@ -8416,15 +8543,7 @@
     "lieu": "Strasbourg",
     "x": 86.4,
     "y": 26.9
-   },
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://help.chargemap.com/fr/articles/11583170"
-    }
-   ]
+   }
   },
   {
    "id": "20261226-centre-d-imagerie-medicale-de-le-port-marly",
@@ -8589,8 +8708,7 @@
      "titre": "Secours Islamique France (SIF) : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/cyberattaque-sif-secours-islamique-france-les-donnees-personnelles-de-ses-donateurs-exposes/",
-     "date": "2026-11-06",
-     "lu": 1
+     "date": "2026-11-06"
     }
    ],
    "donnees": [
@@ -8598,14 +8716,6 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://www.cyberattaque.org/cyberattaque-sif-secours-islamique-france-les-donnees-personnelles-de-ses-donateurs-exposes/"
-    }
    ]
   },
   {
@@ -8661,7 +8771,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/grand-paris-grand-est.png"
+     "url": "https://bonjourlafuite.eu.org/img/grand-paris-grand-est.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -8773,8 +8884,7 @@
      "titre": "Flandre Opale Habitat : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://flandreopalehabitat.fr/actualites/information-incident-de-securite-chez-notre-prestataire-maileva",
-     "date": "2026-11-03",
-     "lu": 1
+     "date": "2026-11-03"
     }
    ],
    "donnees": [
@@ -8790,7 +8900,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://flandreopalehabitat.fr/actualites/information-incident-de-securite-chez-notre-prestataire-maileva"
+     "url": "https://flandreopalehabitat.fr/actualites/information-incident-de-securite-chez-notre-prestataire-maileva",
+     "technique": "T1199"
     }
    ]
   },
@@ -8807,8 +8918,7 @@
      "titre": "Inovie : données touchées : Nom, prénom, Adresse postale, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/inovie-les-donnees-de-patients-de-plusieurs-laboratoires-compromises-apres-la-cyberattaque-de-maileva/",
-     "date": "2026-11-02",
-     "lu": 1
+     "date": "2026-11-02"
     }
    ],
    "donnees": [
@@ -8822,7 +8932,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://www.cyberattaque.org/inovie-les-donnees-de-patients-de-plusieurs-laboratoires-compromises-apres-la-cyberattaque-de-maileva/"
+     "url": "https://www.cyberattaque.org/inovie-les-donnees-de-patients-de-plusieurs-laboratoires-compromises-apres-la-cyberattaque-de-maileva/",
+     "technique": "T1199"
     }
    ]
   },
@@ -8939,8 +9050,7 @@
      "titre": "Hippopotamus : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-643696-cyberattaque-la-bonne-app-hippopotamus-au-bureau-donnees-fidelite.html",
-     "date": "2026-10-29",
-     "lu": 1
+     "date": "2026-10-29"
     }
    ],
    "donnees": [
@@ -9039,8 +9149,7 @@
      "titre": "Alliance Police Nationale : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-635839-alliance-police-nationale-previent-ses-adherents-d-un-acces-non-autorise-a-leurs-donnees.html",
-     "date": "2026-10-24",
-     "lu": 1
+     "date": "2026-10-24"
     }
    ]
   },
@@ -9198,21 +9307,12 @@
      "titre": "Luanti : données touchées : Identifiant, Adresse email, Mot de passe haché (bcrypt), Adresse IP",
      "source": "Bonjour la fuite",
      "url": "https://blog.luanti.org/2026/10/27/contentdb-security-incident/",
-     "date": "2026-10-22",
-     "lu": 1
+     "date": "2026-10-22"
     }
    ],
    "donnees": [
     "E-mail",
     "Mot de passe"
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://blog.luanti.org/2026/10/27/contentdb-security-incident/"
-    }
    ]
   },
   {
@@ -9228,8 +9328,7 @@
      "titre": "Solutions30 : fuite de données (10 millions de lignes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/",
-     "date": "2026-10-21",
-     "lu": 1
+     "date": "2026-10-21"
     }
    ]
   },
@@ -9246,8 +9345,7 @@
      "titre": "I-CAD : données touchées : Nom, prénom, Information d’identification de l’animal",
      "source": "Bonjour la fuite",
      "url": "https://www.i-cad.fr/articles/incident-securite-donnees-detenteurs-chats",
-     "date": "2026-10-21",
-     "lu": 1
+     "date": "2026-10-21"
     }
    ],
    "donnees": [
@@ -9392,8 +9490,7 @@
      "titre": "Climb Up : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.climb-up.fr/fuite-de-donnees-personnelles-chez-climb-up/",
-     "date": "2026-10-15",
-     "lu": 1
+     "date": "2026-10-15"
     }
    ],
    "donnees": [
@@ -9402,6 +9499,13 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
+   ],
+   "attaquants": [
+    {
+     "nom": "Alduin",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/alduin"
+    }
    ]
   },
   {
@@ -9680,7 +9784,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/stc-quimper.png"
+     "url": "https://bonjourlafuite.eu.org/img/stc-quimper.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -9732,6 +9837,13 @@
     "Date de naissance",
     "Santé",
     "Commandes et contrats"
+   ],
+   "attaquants": [
+    {
+     "nom": "direwolf",
+     "source": "Ransomware.live",
+     "url": "https://www.ransomware.live/group/direwolf"
+    }
    ]
   },
   {
@@ -9864,8 +9976,7 @@
      "titre": "Maileva : données touchées : Nom, prénom, Adresse postale, Adresse email, Login…",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279",
-     "date": "2026-10-06",
-     "lu": 1
+     "date": "2026-10-06"
     }
    ],
    "donnees": [
@@ -9874,14 +9985,6 @@
     "Adresse postale",
     "IBAN ou carte bancaire",
     "Commandes et contrats"
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279"
-    }
    ]
   },
   {
@@ -9963,7 +10066,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/hauts-de-france.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/hauts-de-france.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -9995,7 +10099,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/2026-10-05_rue_du_commerce-LDLC.png"
+     "url": "https://bonjourlafuite.eu.org/img/2026-10-05_rue_du_commerce-LDLC.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -10111,8 +10216,7 @@
      "titre": "ANSSI : données touchées : Données statistiques d’utilisation, Identifiant, Adresse mail, Mot de passe hachés…",
      "source": "Bonjour la fuite",
      "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
-     "date": "2026-09-30",
-     "lu": 1
+     "date": "2026-09-30"
     }
    ],
    "donnees": [
@@ -10122,21 +10226,7 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   },
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html"
-    },
-    {
-     "nom": "Identifiants volés",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html"
-    }
-   ]
+   }
   },
   {
    "id": "20260930-cookson",
@@ -10173,8 +10263,7 @@
      "titre": "DINUM : données touchées : Données statistiques d’utilisation, Identifiant, Adresse mail, Mot de passe hachés…",
      "source": "Bonjour la fuite",
      "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
-     "date": "2026-09-30",
-     "lu": 1
+     "date": "2026-09-30"
     }
    ],
    "donnees": [
@@ -10184,21 +10273,7 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   },
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html"
-    },
-    {
-     "nom": "Identifiants volés",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html"
-    }
-   ]
+   }
   },
   {
    "id": "20260930-scribd",
@@ -10213,8 +10288,7 @@
      "titre": "Scribd : données touchées : Informations de base, Informations plus sensibles",
      "source": "Bonjour la fuite",
      "url": "https://support.scribd.com/hc/fr/articles/53787421531284-Informations-concernant-l-incident-de-s%C3%A9curit%C3%A9-r%C3%A9cent",
-     "date": "2026-09-30",
-     "lu": 1
+     "date": "2026-09-30"
     }
    ]
   },
@@ -10265,22 +10339,13 @@
      "titre": "Factuali (VosFactures.fr) : données touchées : données des comptes utilisateurs, mots de passe chiffrés, données des clients / fournisseurs des utilisateurs, comptes bancaires…",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-09-29-factuali-la-plateforme-agreee-de-facturation-electronique-vosfactures-fr-compromise-261",
-     "date": "2026-09-28",
-     "lu": 1
+     "date": "2026-09-28"
     }
    ],
    "donnees": [
     "IBAN ou carte bancaire",
     "Mot de passe",
     "Commandes et contrats"
-   ],
-   "methodes": [
-    {
-     "nom": "Faille logicielle",
-     "pirate": false,
-     "source": "Bonjour la fuite",
-     "url": "https://ewatchers.org/info/2026-09-29-factuali-la-plateforme-agreee-de-facturation-electronique-vosfactures-fr-compromise-261"
-    }
    ]
   },
   {
@@ -10329,7 +10394,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/jacobins.png"
+     "url": "https://bonjourlafuite.eu.org/img/jacobins.png",
+     "technique": "T1199"
     }
    ]
   },
@@ -10403,7 +10469,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/celinni.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/celinni.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -10434,7 +10501,8 @@
      "nom": "Prestataire piraté",
      "pirate": false,
      "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/legalstart.jpg"
+     "url": "https://bonjourlafuite.eu.org/img/legalstart.jpg",
+     "technique": "T1199"
     }
    ]
   },
@@ -10451,8 +10519,7 @@
      "titre": "Agence nationale pour la formation professionnelle (Afpa) : données touchées : Données d'identité, Données de contact",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-09-23-afpa-les-donnees-des-personnes-ayant-beneficie-d-un-hebergement-pendant-leur-formation-compromises-259",
-     "date": "2026-09-23",
-     "lu": 1
+     "date": "2026-09-23"
     }
    ],
    "donnees": [

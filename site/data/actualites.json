@@ -51,8 +51,8 @@
   },
   {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.lalsace.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "L'Alsace",
+   "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "Le Journal de Saône-et-Loire",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },
@@ -197,10 +197,26 @@
    "date": "2026-12-31T15:24:39+00:00"
   },
   {
+   "titre": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "source": "The Record",
+   "rubrique": "Actualité",
+   "langue": "en",
+   "date": "2026-12-31T14:15:00+00:00"
+  },
+  {
    "titre": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
    "source": "Le Monde Informatique",
    "rubrique": "Failles",
+   "date": "2026-12-31T13:15:00+00:00"
+  },
+  {
+   "titre": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "source": "The Record",
+   "rubrique": "International",
+   "langue": "en",
    "date": "2026-12-31T13:15:00+00:00"
   },
   {
@@ -251,6 +267,30 @@
    "source": "Le Monde",
    "rubrique": "Actualité",
    "date": "2026-12-31T11:13:33+00:00"
+  },
+  {
+   "titre": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-31T11:00:00+00:00"
+  },
+  {
+   "titre": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-31T10:47:21+00:00"
+  },
+  {
+   "titre": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "rubrique": "Failles",
+   "langue": "en",
+   "date": "2026-12-31T10:30:44+00:00"
   },
   {
    "titre": "Cybersécurité : comment l’IA a changé la donne en 2026",
@@ -351,6 +391,14 @@
    "date": "2026-12-31T05:31:05+00:00"
   },
   {
+   "titre": "The identity security blind spots attackers are counting on",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "source": "Help Net Security",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-31T05:30:46+00:00"
+  },
+  {
    "titre": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
    "url": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
    "source": "IT-Connect",
@@ -363,6 +411,14 @@
    "source": "IT-Connect",
    "rubrique": "Failles",
    "date": "2026-12-30T22:39:00+00:00"
+  },
+  {
+   "titre": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source": "The Record",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T22:00:00+00:00"
   },
   {
    "titre": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
@@ -414,11 +470,27 @@
    "date": "2026-12-30T17:43:12+00:00"
   },
   {
+   "titre": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "rubrique": "Failles",
+   "langue": "en",
+   "date": "2026-12-30T17:34:33+00:00"
+  },
+  {
    "titre": "Cyberguerre: enjeux étatiques, espionnage, conflits ouverts, groupes affiliés, le cyberespace est devenu un champ de bataille où se jouent les guerres d'aujourd'hui et de demain",
    "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/cyberguerre-enjeux-etatiques-espionnage-conflits-ouverts-groupes-affilies-le-cyberespace-est-devenu-un-champ-de-bataille-ou-se-jouent-les-guerres-d-aujourd-hui-et-de-demain_DN-202606080656.html",
    "source": "BFM Tech",
    "rubrique": "Actualité",
    "date": "2026-12-30T17:24:51+00:00"
+  },
+  {
+   "titre": "The worst hacks, breaches, and cyberattacks of 2026",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "source": "TechCrunch",
+   "rubrique": "Analyse",
+   "langue": "en",
+   "date": "2026-12-30T17:05:00+00:00"
   },
   {
    "titre": "Numéros de parcelles, locaux, noms: plus de 35 millions de propriétaires ont potentiellement été piratés lors de la cyberattaque du site du cadastre",
@@ -512,6 +584,14 @@
    "date": "2026-12-30T12:26:41+00:00"
   },
   {
+   "titre": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "source": "NCSC (Royaume-Uni)",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T12:00:00+00:00"
+  },
+  {
    "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
    "source": "Le Monde Informatique",
@@ -519,11 +599,59 @@
    "date": "2026-12-30T11:53:13+00:00"
   },
   {
+   "titre": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T09:06:43+00:00"
+  },
+  {
+   "titre": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T09:03:21+00:00"
+  },
+  {
+   "titre": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "rubrique": "Failles",
+   "langue": "en",
+   "date": "2026-12-30T08:22:42+00:00"
+  },
+  {
+   "titre": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T07:23:20+00:00"
+  },
+  {
    "titre": "Le site du cadastre victime d’une cyberattaque : les propriétaires immobiliers menacés par des arnaques ciblées",
    "url": "https://www.01net.com/actualites/le-site-du-cadastre-victime-dune-cyberattaque-les-proprietaires-immobiliers-menaces-par-des-arnaques-ciblees.html",
    "source": "01net",
    "rubrique": "Actualité",
    "date": "2026-12-30T06:15:00+00:00"
+  },
+  {
+   "titre": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+   "source": "Help Net Security",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T05:30:31+00:00"
+  },
+  {
+   "titre": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "source": "Help Net Security",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-30T05:00:04+00:00"
   },
   {
    "titre": "Guerre des forums pirates : DarkForums pris pour cible",
@@ -552,6 +680,14 @@
    "source": "ZATAZ",
    "rubrique": "International",
    "date": "2026-12-29T18:39:22+00:00"
+  },
+  {
+   "titre": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-29T17:58:28+00:00"
   },
   {
    "titre": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
@@ -610,6 +746,14 @@
    "date": "2026-12-29T10:58:51+00:00"
   },
   {
+   "titre": "AI is changing cybersecurity from the codebase to the factory floor",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+   "source": "Help Net Security",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-29T06:30:18+00:00"
+  },
+  {
    "titre": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
    "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
    "source": "Next",
@@ -666,6 +810,38 @@
    "date": "2026-12-28T00:00:00+00:00"
   },
   {
+   "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-27T19:32:22+00:00"
+  },
+  {
+   "titre": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-27T17:18:49+00:00"
+  },
+  {
+   "titre": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-26T21:30:32+00:00"
+  },
+  {
    "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
    "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
    "source": "Next",
@@ -685,6 +861,22 @@
    "source": "CERT-FR",
    "rubrique": "Alertes",
    "date": "2026-12-24T00:00:00+00:00"
+  },
+  {
+   "titre": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-23T18:12:10+00:00"
+  },
+  {
+   "titre": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "rubrique": "International",
+   "langue": "en",
+   "date": "2026-12-23T16:43:29+00:00"
   },
   {
    "titre": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
