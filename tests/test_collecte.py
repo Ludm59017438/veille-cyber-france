@@ -107,7 +107,7 @@ class Donnees(unittest.TestCase):
 
     def test_cnil_lignes_entre_guillemets(self):
         texte = ("Extraction (nota : le 1er incident;;;\r\n" + '"Date de réception ;Secteur d\'activité de l\'organisme;Causes de l\'incident;""Données""";;;\r\n'
-                 + '"2026-05;Santé;Vol;""Etat civil (ex : nom; prénom)""";;;\r\n' * 1100 + '"2026-06;Finance;Perte;x";;;\r\n' * 300)
+                 + '"2026-05;Santé;Vol;""Etat civil (ex : nom, sexe, âge, date de naissance, lieu)""";;;\r\n' * 1100 + '"2026-06;Finance;Perte;x";;;\r\n' * 300)
         d = {}
         self.assertEqual(c.cnil_par_mois(texte, d), {"2026-05": 1100, "2026-06": 300})
         self.assertEqual(d["secteurs"], [{"nom": "Santé", "n": 1100}, {"nom": "Finance", "n": 300}])
