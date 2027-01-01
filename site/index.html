@@ -17,8 +17,8 @@
   <div class="large">
     <strong class="nom">Veille cyber France</strong>
     <nav aria-label="Sections">
-      <a href="#incidents">Incidents</a>
       <a href="concerne.html">Suis-je concerné ?</a>
+      <a href="#journal">Incidents</a>
       <a href="#analyse">Analyse</a>
       <a href="#chiffres">Chiffres</a>
       <a href="#actualites">Actualités</a>
@@ -37,9 +37,14 @@
     <p id="alerte" class="alerte" hidden><strong>Alerte CERT-FR</strong> <a></a></p>
     <h1>Qui a été piraté en France, où et quand</h1>
     <p class="doux chapo">Les incidents signalés par la presse et les sites spécialisés, reliés à leurs sources. <span id="maj"></span></p>
+    <div class="cherche">
+      <label for="service">Un service que vous utilisez a‑t‑il été piraté ?</label>
+      <div><input id="service" type="search" placeholder="Free, Boulanger, Almerys" autocomplete="off" maxlength="300"><button id="chercher" type="button">Chercher</button></div>
+      <p>Et s'il l'a été, un courrier prêt à envoyer pour savoir si vos données en font partie.</p>
+    </div>
     <div id="tuiles" class="tuiles"></div>
 
-    <div class="deux">
+    <div class="deux" id="journal">
       <div class="cote-carte">
         <div id="carte" class="carte">
           <img src="france.svg" alt="Carte des départements de France métropolitaine" width="613" height="585">

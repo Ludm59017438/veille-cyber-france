@@ -343,3 +343,11 @@ charger('chiffres').then((c) => { chiffres(c); if (incidents.length) dessiner();
 Promise.all(arrivees).then(() => { const c = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (c) c.scrollIntoView({ behavior: 'instant' }); });
 charger('actualites').then((d) => (d.articles.length ? fil(d.articles) : ($('actualites').hidden = true))).catch(() => { $('actualites').hidden = true; });
 charger('etat').then(etat).catch(() => { $('sources').hidden = true; });
+
+// La recherche de l'accueil ouvre « Suis-je concerné ? ». Les noms passent après le #, que le navigateur n'envoie pas au serveur.
+function versConcerne() {
+  const v = $('service').value.trim();
+  if (v) location.href = 'concerne.html#nom=' + encodeURIComponent(v); else $('service').focus();
+}
+$('chercher').addEventListener('click', versConcerne);
+$('service').addEventListener('keydown', (e) => { if (e.key === 'Enter') versConcerne(); });
