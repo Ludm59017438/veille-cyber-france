@@ -174,6 +174,24 @@ class Donnees(unittest.TestCase):
                                ("Le hacker Jean Dupont a été interpellé après l'attaque.", []), ("Un homme surnommé Martin a piraté le site.", []), ("Lynx RH victime d'un piratage.", [])):
             self.assertEqual(q.chercher(texte, noms), attendu, texte)
 
+    def test_hors_sujet(self):
+        """Ni l'encadré « articles récents », ni le rappel d'autres attaques ne comptent."""
+        corps = "Galeries Lafayette alerte ses clients après une intrusion dans son système. " * 8
+        page = (f"<title>Galeries Lafayette : fuite</title><article><p>{corps}</p><p>Les attaques précédentes ont aussi visé le commerce. En juillet, le groupe de rançongiciel Qilin a revendiqué le vol.</p></article>"
+                "<section><ul><li><p>Kumulus Vape victime d'une cyberattaque après l'exploitation de deux failles PrestaShop.</p></li></ul></section>"
+                "<section><p>Le hacker 0xRuby pirate Bourges pour provoquer le ministre.</p></section>").encode()
+        lot = [{"date": "2026-12-31", "organisme": "Galeries Lafayette", "articles": [{"titre": "x", "source": "S", "url": "https://s.fr/galeries-lafayette"}]}]
+        noms = c.attaquants.motifs([])
+        def charger(u, limite=0, entetes=None):
+            if "tdmrep" in u:
+                raise OSError()
+            return page
+        c.failles.lire_articles(lot, {}, T0, charger, lambda u, ch: True, lambda u: 0, REP.nommes,
+                                lambda i, a, texte: c.attaquants.ajouter(i, c.attaquants.chercher(texte, noms, "2026"), a["source"], a["url"]), dormir=lambda s: None)
+        self.assertEqual(lot[0]["articles"][0]["lu"], 1)
+        self.assertNotIn("attaquants", lot[0])
+        self.assertFalse(lot[0].get("methodes"))
+
     def test_ransomware_live(self):
         q = c.attaquants
         lot = [{"date": "2026-12-20", "organisme": "Clinique Bizet", "articles": []}]
