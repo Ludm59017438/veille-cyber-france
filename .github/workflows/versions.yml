@@ -1,0 +1,30 @@
+name: Versions
+
+# Une nouvelle version dans CHANGELOG.md devient une page Releases.
+on:
+  push:
+    branches: [main]
+    paths: [CHANGELOG.md, outils/versions.py, .github/workflows/versions.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: versions
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write    # créer les étiquettes et les pages Releases
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0      # les anciennes versions désignent d'anciens états du dépôt
+          persist-credentials: false
+      - name: Créer les pages qui manquent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 outils/versions.py
