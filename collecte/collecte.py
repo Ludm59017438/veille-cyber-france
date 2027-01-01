@@ -16,6 +16,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+import urllib.parse
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
@@ -26,6 +27,7 @@ from zoneinfo import ZoneInfo
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
+import attaquants  # noqa: E402  (collecte/attaquants.py)
 import failles  # noqa: E402  (collecte/failles.py)
 
 DATA = ICI.parent / "site" / "data"
@@ -206,6 +208,7 @@ class Reperes:
         self.sans_tiret = {k.replace("'", "-").replace(" ", "-"): v for k, v in self.lieux.items()}
         self.deps = {plat(n): {"nom": n, "x": x, "y": y, "pop": 0, "dep": ""} for n, (x, y) in lieux["departements"].items()}
         self.organismes = []
+        self.noms_exacts = organismes.get("noms", {})
         self.noms = {plat(n): v for n, v in organismes.get("noms", {}).items()}
         self.sieges = {plat(n): self.lieux.get(plat(v)) for n, v in organismes.get("sieges", {}).items()}
         self.sieges.update({n: self.lieux.get(plat(v[1])) for n, v in self.noms.items() if v[1]})
@@ -366,6 +369,66 @@ def secteur_de(texte):
     return next((nom for nom, motif in SECTEURS if re.search(motif, p)), "Autre")
 
 
+# ---------- Sources en anglais ----------
+# On reste prudent : l'article doit citer la France et un organisme que le site connaît déjà.
+
+CYBER_EN = re.compile(r"\bbreach|\bhack|cyber-?\s?attack|ransomware|data (?:leak|theft)|stolen|\bleak|deface|\bddos\b|intrusion|extort")
+PAS_INCIDENT_EN = re.compile(r"^(?:how|why|what|when|who|inside)\b|\bguide\b|\bstudy\b|survey|\breport:|\bbest\b|\bworst\b|in other news|roundup|arrest|sentenc|pleads|charged|extradit|\bflaws?\b|vulnerabilit|\bpatch|\bcve-|zero-day")
+FRANCE_EN = re.compile(r"\bfrance(?:'s)?\b|\bfrench\b|\bparis\b")
+CONFIRME_EN = re.compile(r"confirm|admit|disclos|notif|acknowledg|\bsays\b|\bsaid\b")
+REVENDIQUE_EN = re.compile(r"\bclaim|alleged|purported")
+SUJET_EN = re.compile(r"cyber|hack|breach|ransomware|malware|phishing|vulnerab|\bflaws?\b|\bcve-|zero-day|spyware|botnet|encrypt|cryptograph|data leak|exploit|stolen|backdoor|security")
+RUBRIQUES_EN = [("Justice", r"arrest|sentenc|charged|plead|extradit|indict|\bcourt\b|\bjail|prison|\bfined?\b|takedown|seiz"),
+                ("Failles", r"vulnerab|\bflaws?\b|\bcve-|\bpatch|zero-day|exploit"), ("Analyse", r"\bstudy\b|survey|report finds|^how\b|^why\b|^inside\b|\bworst\b|analysis")]
+NOMS_EN = [(r"national assembly|french parliament", "Assemblée nationale"), (r"interior ministry|ministry of the interior", "Ministère de l'Intérieur"), (r"postal service|la poste", "La Poste"),
+           (r"land registry|tax (?:website|authority|office|agency)|finance ministry", "Direction générale des finances publiques"), (r"id agency|passport.{0,20}\b(?:site|website|agency)|france titres|\bants\b", "France Titres (ANTS)"),
+           (r"football federation", "Fédération française de football"), (r"unemployment agency|employment agency", "France Travail")]
+
+
+def analyser_en(article, rep):
+    p, tout = plat(article["titre"]), plat(article["titre"] + " " + article.get("chapo", ""))
+    if not CYBER_EN.search(p) or PAS_INCIDENT_EN.search(p) or not FRANCE_EN.search(tout):
+        return None
+    connu = rep.organisme(article["titre"])
+    if not connu and FRANCE_EN.search(p):
+        nom = next((n for motif, n in NOMS_EN if re.search(motif, p)), None)
+        connu = rep.organisme(nom) or (nom, "État") if nom else None
+    if not connu:      # « Louis Vuitton » : un nom exact dont le siège est en France
+        connu = next(((n, v[0]) for n, v in rep.noms_exacts.items() if v[1] and len(n) >= 6 and re.search(r"(?<!\w)" + re.escape(plat(n)) + r"(?!\w)", p)), None)
+    if not connu:
+        return None
+    return {"organisme": connu[0], "lieu": None, "secteur": connu[1],
+            "statut": "Revendiqué" if REVENDIQUE_EN.search(p) else "Confirmé" if CONFIRME_EN.search(p) else "Signalé"}
+
+
+def rubrique_en(article):
+    p = plat(article["titre"])
+    if not SUJET_EN.search(p):
+        return None
+    return next((nom for nom, motif in RUBRIQUES_EN if re.search(motif, p)), "Actualité" if FRANCE_EN.search(p) else "International")
+
+
+# ---------- Have I Been Pwned ----------
+
+def completer_hibp(incidents, fuites):
+    """Nombre de comptes touchés, pour les incidents DÉJÀ connus. Le site n'en tire pas une base à part : la licence l'interdit."""
+    par_cle = {}
+    for i in incidents:
+        par_cle.setdefault(cle_organisme(i.get("organisme")).replace(" ", ""), []).append(i)
+    n = 0
+    for f in fuites:
+        if f.get("IsFabricated") or f.get("IsSpamList") or f.get("IsMalware") or f.get("IsStealerLog") or f.get("IsSensitive") or f.get("IsRetired"):
+            continue
+        cles = {re.sub(r"[^a-z0-9]", "", plat(f.get("Title", ""))), re.sub(r"[^a-z0-9]", "", plat(f.get("Domain", "").rsplit(".", 1)[0]))} - {""}
+        for i in {id(x): x for k in cles if len(k) >= 4 for x in par_cle.get(k, [])}.values():
+            jour, url = f.get("BreachDate", "")[:10], "https://haveibeenpwned.com/Breach/" + str(f.get("Name"))
+            if date_de(jour) and abs((date_de(i["date"]) - date_de(jour)).days) <= 75 and not any(a["url"] == url for a in i["articles"]):
+                comptes = f"{int(f['PwnCount']):,}".replace(",", " ")
+                i["articles"].append({"titre": f"{i['organisme']} : {comptes} comptes recensés", "source": "Have I Been Pwned", "url": url, "date": f.get("AddedDate", jour)[:10], "lu": 0})
+                n += 1
+    return n
+
+
 def analyser(article, source, rep):
     """L'incident décrit par un article, ou None s'il n'en annonce pas un qui touche la France."""
     titre, p = article["titre"], plat(article["titre"])
@@ -461,7 +524,7 @@ def ajouter(incidents, article, source, trouve):
         meme = cle and cle == cle_incident(i.get("organisme"), i.get("lieu")) and ecart <= MEME_INCIDENT
         autre = cle_incident(i.get("organisme"), i.get("lieu"))
         if meme or (ecart <= 4 and not (cle and autre) and any(proches(article["titre"], a["titre"]) for a in i["articles"])):
-            i["articles"].append({"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour})
+            i["articles"].append({"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour, **({"langue": "en"} if source.get("langue") == "en" else {})})
             i["dernier"] = max(i["dernier"], vu.astimezone(UTC).isoformat(timespec="seconds"))
             i["date"] = min(i["date"], jour)
             if FORCE[trouve["statut"]] > FORCE[i["statut"]]:
@@ -477,7 +540,7 @@ def ajouter(incidents, article, source, trouve):
     i = {"id": re.sub(r"[^a-z0-9]+", "-", plat(trouve["organisme"] or article["titre"]))[:50].strip("-") + "-" + jour,
          "date": jour, "dernier": vu.astimezone(UTC).isoformat(timespec="seconds"), "organisme": trouve["organisme"],
          "secteur": trouve["secteur"], "statut": trouve["statut"],
-         "articles": [{"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour}]}
+         "articles": [{"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour, **({"langue": "en"} if source.get("langue") == "en" else {})}]}
     if trouve["lieu"]:
         poser_lieu(i, trouve["lieu"])
     if trouve.get("via"):
@@ -557,7 +620,7 @@ def corriger(incidents, corrections, rep):
             continue
         for cle in adresses | {i["id"]}:
             c = corrections.get("modifier", {}).get(cle, {})
-            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep", "methodes", "cves")})
+            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep", "methodes", "cves", "attaquants")})
             if "lieu" in c:
                 for k in ("lieu", "x", "y"):
                     i.pop(k, None)
@@ -692,11 +755,12 @@ def totaux_rancongiciels(victimes, maintenant):
             "semaines": [{"lundi": (lundi - dt.timedelta(weeks=n)).isoformat(), "n": semaines[n]} for n in range(12, -1, -1)]}
 
 
-def maj_rancongiciels(chiffres, maintenant, charger=telecharger):
+def maj_rancongiciels(chiffres, maintenant, charger=telecharger, incidents=()):
     avant = date_de(chiffres.get("rancongiciels", {}).get("maj"))
-    if avant and maintenant - avant < dt.timedelta(hours=2) and "total_30j" in chiffres["rancongiciels"]:
-        return
     jeton = os.environ.get("RANSOMWARE_LIVE_TOKEN", "").strip()
+    complet = not jeton or any("techniques" in g for g in chiffres.get("rancongiciels", {}).get("groupes_90j", []))
+    if avant and maintenant - avant < dt.timedelta(hours=2) and complet:
+        return
     if jeton:
         brut = charger("https://api-pro.ransomware.live/victims/?country=FR", limite=30_000_000, entetes={"X-API-KEY": jeton})
     else:
@@ -706,7 +770,20 @@ def maj_rancongiciels(chiffres, maintenant, charger=telecharger):
         victimes = victimes.get("victims") or victimes.get("data") or []
     if not isinstance(victimes, list) or not victimes:
         raise ValueError("réponse inattendue")
-    chiffres["rancongiciels"] = {**totaux_rancongiciels(victimes, maintenant), "maj": maintenant.isoformat(timespec="seconds")}
+    # Le groupe n'est noté que sur des incidents déjà rapportés par une autre source.
+    print("incidents reliés à un groupe :", attaquants.relier(incidents, victimes, cle_organisme, date_de))
+    anciennes = {g["nom"]: g["techniques"] for g in chiffres.get("rancongiciels", {}).get("groupes_90j", []) if g.get("techniques")}
+    bloc = {**totaux_rancongiciels(victimes, maintenant), "maj": maintenant.isoformat(timespec="seconds")}
+    for g in bloc["groupes_90j"] if jeton else []:
+        if g["nom"] in anciennes and maintenant.hour != 4:      # les fiches de groupe changent peu : relues la nuit
+            g["techniques"] = anciennes[g["nom"]]
+            continue
+        try:
+            fiche = json.loads(charger(attaquants.API + "/groups/" + urllib.parse.quote(g["nom"].lower()), entetes={"X-API-KEY": jeton}))
+            g["techniques"] = attaquants.techniques_du_groupe(fiche)[:6]
+        except Exception as e:
+            print("fiche du groupe illisible :", type(e).__name__)
+    chiffres["rancongiciels"] = bloc
 
 
 RADAR = ("https://api.cloudflare.com/client/v4/radar/attacks/layer7/top/locations/target"
@@ -910,10 +987,11 @@ def tableur(incidents, chemin):
         return "'" + v if v.startswith(("=", "+", "-", "@", "\t", "\r")) else v      # jamais une formule
     sortie = io.StringIO()
     w = csv.writer(sortie, delimiter=";")
-    w.writerow(["date", "organisme", "lieu", "département", "secteur", "statut", "personnes", "prestataire", "données touchées", "méthode", "failles", "titre", "sources", "lien"])
+    w.writerow(["date", "organisme", "lieu", "département", "secteur", "statut", "personnes", "prestataire", "données touchées", "attaquant", "méthode", "technique MITRE", "failles", "titre", "sources", "lien"])
     for i in incidents:
         w.writerow([sur(v) for v in (i["date"], i.get("organisme"), i.get("lieu"), i.get("dep"), i["secteur"], i["statut"], i.get("personnes"), i.get("via"), ", ".join(i.get("donnees", [])),
-                                     ", ".join(m["nom"] + (" (selon le pirate)" if m["pirate"] else "") for m in i.get("methodes", [])), ", ".join(c["cve"] + " (" + c["lien"] + ")" for c in i.get("cves", [])),
+                                     ", ".join(a["nom"] for a in i.get("attaquants", []) if a["source"] != "Ransomware.live"),
+                                     ", ".join(m["nom"] + (" (selon le pirate)" if m["pirate"] else "") for m in i.get("methodes", [])), ", ".join(m["technique"] for m in i.get("methodes", []) if m.get("technique")), ", ".join(c["cve"] + " (" + c["lien"] + ")" for c in i.get("cves", [])),
                                      i.get("resume") or i["articles"][0]["titre"], ", ".join(dict.fromkeys(a["source"] for a in i["articles"])), i["articles"][0]["url"])])
     Path(chemin).write_text(sortie.getvalue(), encoding="utf-8-sig", newline="")
 
@@ -938,7 +1016,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     chiffres = lire(DATA / "chiffres.json", {})
     fil = {a["url"]: a for a in lire(DATA / "actualites.json", {"articles": []})["articles"] if a["source"] not in retirees}
     for a in fil.values():      # une règle de tri améliorée profite aussi aux articles déjà gardés
-        if a["rubrique"] == "Actualité":
+        if a["rubrique"] == "Actualité" and a.get("langue") != "en":
             a["rubrique"] = rubrique(a, {}) or "Actualité"
     connus = {a["url"]: i for i in incidents for a in i["articles"]}
     etat = {"maj": maintenant.isoformat(timespec="seconds"), "sources": [], "alerte": None}
@@ -966,20 +1044,21 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
                         connus[a["url"]].setdefault("via", v)
                 if a["url"] in connus or age > dt.timedelta(days=AGE_MAX_ARTICLE) or age < -dt.timedelta(days=1):
                     continue
-                trouve = analyser(a, s, rep)
+                anglais = s.get("langue") == "en"
+                trouve = analyser_en(a, rep) if anglais else analyser(a, s, rep)
                 if trouve and s.get("actualites_seules"):
                     trouve = None
                 if not trouve:
-                    genre = rubrique(a, s)
+                    genre = rubrique_en(a) if anglais else rubrique(a, s)
                     if genre:
-                        fil.setdefault(a["url"], {"titre": a["titre"], "url": a["url"], "source": s["nom"], "rubrique": genre,
+                        fil.setdefault(a["url"], {"titre": a["titre"], "url": a["url"], "source": s["nom"], "rubrique": genre, **({"langue": "en"} if anglais else {}),
                                                   "date": a["date"].astimezone(UTC).isoformat(timespec="seconds")})
                 if trouve:
                     brut = a["titre"]
                     if s.get("titre_organisme") and a["chapo"]:      # le titre n'est qu'un nom : on montre le début du chapô
                         nom = nettoyer_organisme(a["titre"]) or a["titre"]
                         a["titre"] = nom + " : " + premiere_phrase(a["entete"] or a["chapo"], nom)
-                    trouve["via"] = prestataire(brut, trouve["organisme"])
+                    trouve["via"] = None if anglais else prestataire(brut, trouve["organisme"])
                     connus[a["url"]] = ajouter(incidents, a, s, trouve)
                     fil.pop(a["url"], None)
                     nouveaux += 1
@@ -996,7 +1075,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
             etat["alerte"] = {"titre": derniere["titre"], "url": derniere["url"], "date": derniere["date"].astimezone(PARIS).date().isoformat()}
     essai(config["alertes"]["nom"], config["alertes"]["site"], alertes)
     essai("CNIL", "https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be", lambda: maj_cnil(chiffres, maintenant, charger))
-    essai("Ransomware.live", "https://www.ransomware.live", lambda: maj_rancongiciels(chiffres, maintenant, charger))
+    essai("Ransomware.live", "https://www.ransomware.live", lambda: maj_rancongiciels(chiffres, maintenant, charger, incidents))
     essai("Cloudflare Radar", "https://radar.cloudflare.com/security/fr", lambda: maj_radar(chiffres, maintenant, charger))
 
     def bonjour_la_fuite():
@@ -1019,11 +1098,34 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         bloc.update(version=2, maj=maintenant.isoformat(timespec="seconds"), fiches=len(fiches), illisibles=illisibles)
         return {"lus": len(fiches), "nouveaux": nouveaux}
     essai("Bonjour la fuite", "https://bonjourlafuite.eu.org", bonjour_la_fuite)
+
+    def hibp():
+        bloc = chiffres.setdefault("hibp", {})
+        if bloc.get("verifie") == maintenant.date().isoformat():
+            return
+        fuites = json.loads(charger("https://haveibeenpwned.com/api/v3/breaches", limite=20_000_000))
+        bloc.update(verifie=maintenant.date().isoformat())
+        return {"nouveaux": completer_hibp(incidents, fuites)}
+    essai("Have I Been Pwned", "https://haveibeenpwned.com", hibp)
+
+    groupes, jeton = [], os.environ.get("RANSOMWARE_LIVE_TOKEN", "").strip()
+    if jeton:
+        try:
+            brut = json.loads(charger(attaquants.API + "/groups", entetes={"X-API-KEY": jeton}))
+            brut = brut.get("groups", brut) if isinstance(brut, dict) else brut
+            groupes = [attaquants.champ(g, "group", "name") for g in brut if isinstance(g, dict)]
+            print("groupes connus :", len(groupes))
+        except Exception as e:
+            print("liste des groupes illisible :", type(e).__name__)
+    noms_groupes = attaquants.motifs([g for g in groupes if g])
+
     base = lire(DATA / "failles.json", {})
     cites = lambda: {c["cve"] for i in incidents for c in i.get("cves", [])}
     essai("Failles (CISA, CVE, EPSS)", "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", lambda: failles.maj_failles(base, cites(), maintenant, charger))
     try:
-        print("articles lus :", failles.lire_articles(incidents, base, maintenant, charger, autorise, delai_robots, rep.nommes)["lus"])
+        lus = failles.lire_articles(incidents, base, maintenant, charger, autorise, delai_robots, rep.nommes,
+                                    lambda i, a, texte: attaquants.ajouter(i, attaquants.chercher(texte, noms_groupes, i["date"][:4]), a["source"], a["url"]))
+        print("articles lus :", lus["lus"])
     except Exception as e:      # un complément, qui ne doit pas bloquer la mise à jour
         print("lecture des articles interrompue :", type(e).__name__, e)
     if any("score" not in f for f in base.get("failles", []) if f["cve"] in cites()) or cites() - {f["cve"] for f in base.get("failles", [])}:
@@ -1041,11 +1143,17 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     for i in incidents:
         enrichir(i, rep)
         failles.methodes_des_titres(i)
+        attaquants.des_titres(i, noms_groupes)
+        for m in i.get("methodes", []):
+            m["technique"] = attaquants.TECHNIQUES.get(m["nom"])
     incidents = corriger(incidents, corrections, rep)
     incidents.sort(key=lambda i: (i["date"], i["dernier"]), reverse=True)
     if incidents:
         chiffres.setdefault("fuites", {}).update(bilan_fuites(incidents, maintenant))
     chiffres["methodes"] = failles.bilan(incidents, maintenant)
+    for m in chiffres["methodes"]["methodes"]:
+        m["technique"] = attaquants.TECHNIQUES.get(m["nom"])
+    chiffres["attaquants"] = attaquants.bilan(incidents, (maintenant - dt.timedelta(days=365)).date().isoformat())
     mois_passe = (maintenant - dt.timedelta(days=30)).date().isoformat()
     connues = {f["cve"]: f for f in base.get("failles", [])}
     chiffres["failles"] = {
@@ -1062,7 +1170,8 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     recents = (maintenant - dt.timedelta(days=30)).isoformat()
     uniques = {plat(a["titre"]): a for a in fil.values()}      # un même article repris par plusieurs journaux d'un groupe
     fil = sorted((a for a in uniques.values() if a["date"] >= recents and a["url"] not in connus), key=lambda a: a["date"], reverse=True)
-    ecrire(DATA / "actualites.json", {"articles": fil[:200]})
+    anglais = [a for a in fil if a.get("langue") == "en"][:90]      # le fil reste d'abord français
+    ecrire(DATA / "actualites.json", {"articles": [a for a in fil if a.get("langue") != "en" or a in anglais][:290]})
     tableur(incidents, DATA / "incidents.csv")
     ecrire(DATA / "chiffres.json", chiffres)
     ecrire(DATA / "etat.json", etat)

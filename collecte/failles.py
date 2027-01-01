@@ -268,22 +268,25 @@ def partager(titre, morceaux, organisme, nommes):
     return {qui: "\n".join(p) for qui, p in parts.items()}
 
 
-VERSION_LECTURE = 3      # à augmenter pour relire tous les articles quand les règles changent
+VERSION_LECTURE = 4      # à augmenter pour relire tous les articles quand les règles changent
 
 
-def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=lambda t: [], dormir=time.sleep, horloge=time.monotonic):
+def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=lambda t: [], qui_attaque=None, dormir=time.sleep, horloge=time.monotonic):
     """Lit les articles pas encore lus, les plus récents d'abord, et note la méthode et les CVE."""
     if base.get("version_lecture") != VERSION_LECTURE:
         for i in incidents:
             i.pop("methodes", None)
             i.pop("cves", None)
+            i["attaquants"] = [a for a in i.get("attaquants", []) if a["source"] == "Ransomware.live"]
+            if not i["attaquants"]:
+                i.pop("attaquants")
             for a in i["articles"]:
                 a.pop("lu", None)
         base["version_lecture"] = VERSION_LECTURE
     jour, debut, lus, par_site = maintenant.date().isoformat(), horloge(), 0, {}
     for i in sorted(incidents, key=lambda i: i["date"], reverse=True):
         for a in i["articles"]:
-            if "lu" in a or not lisible(a["url"]):
+            if "lu" in a or a.get("langue") == "en" or not lisible(a["url"]):
                 continue
             hote = urlparse(a["url"]).netloc
             if lus >= ARTICLES_PAR_PASSAGE or horloge() - debut > DUREE_LECTURE:
@@ -311,6 +314,8 @@ def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=
             a["lu"] = 1
             for qui, texte in partager(page.titre, page.morceaux, i.get("organisme") or i.get("lieu"), nommes).items():
                 cible = i
+                if qui is None and qui_attaque:
+                    qui_attaque(i, a, texte)
                 if qui and not NUMERO.search(texte):      # une victime voisine n'est complétée que si l'article nomme la faille
                     continue
                 if qui:

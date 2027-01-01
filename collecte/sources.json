@@ -40,7 +40,12 @@
     {"nom": "Centre Presse Aveyron", "url": "https://www.centrepresseaveyron.fr/rss.xml", "site": "https://www.centrepresseaveyron.fr"},
     {"nom": "Charente Libre", "url": "https://www.charentelibre.fr/rss.xml", "site": "https://www.charentelibre.fr"},
     {"nom": "La République des Pyrénées", "url": "https://www.larepubliquedespyrenees.fr/rss.xml", "site": "https://www.larepubliquedespyrenees.fr"},
-    {"nom": "franceinfo Hauts-de-France", "url": "https://france3-regions.franceinfo.fr/hauts-de-france/rss", "site": "https://france3-regions.franceinfo.fr"}
+    {"nom": "franceinfo Hauts-de-France", "url": "https://france3-regions.franceinfo.fr/hauts-de-france/rss", "site": "https://france3-regions.franceinfo.fr"},
+    {"nom": "The Record", "url": "https://therecord.media/feed/", "site": "https://therecord.media", "langue": "en", "essai": true},
+    {"nom": "TechCrunch", "url": "https://techcrunch.com/category/security/feed/", "site": "https://techcrunch.com", "langue": "en", "essai": true},
+    {"nom": "SecurityWeek", "url": "https://www.securityweek.com/feed/", "site": "https://www.securityweek.com", "langue": "en", "essai": true},
+    {"nom": "Help Net Security", "url": "https://www.helpnetsecurity.com/feed/", "site": "https://www.helpnetsecurity.com", "langue": "en", "essai": true},
+    {"nom": "NCSC (Royaume-Uni)", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "site": "https://www.ncsc.gov.uk", "langue": "en", "essai": true}
   ],
   "alertes": {"nom": "CERT-FR", "url": "https://cert.cyber.gouv.fr/alerte/feed/", "site": "https://cert.cyber.gouv.fr"}
 }
