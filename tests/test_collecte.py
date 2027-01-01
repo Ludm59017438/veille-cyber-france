@@ -138,6 +138,23 @@ class Donnees(unittest.TestCase):
         self.assertEqual([x["cve"] for x in lot[0]["cves"]], ["CVE-2026-12345"])
         self.assertNotIn("methodes", lot[1])      # le site réserve ses droits : rien n'est lu
 
+    def test_bonne_victime(self):
+        f = c.failles
+        page = ("<title>Parcoursup et ANTS piratés</title><p>0xRuby a mis en ligne des données de l'ANTS.</p>"
+                "<p>Le pirate va jusqu'à expliquer la manière de faire : Pentaho exposé, via la faille CVE-2022-43939, puis serveur compromis.</p>"
+                "<p>Parcoursup est aussi touché. Parcoursup avait déjà subi une attaque par déni de service en mars 2023.</p>").encode()
+        def charger(u, limite=0, entetes=None):
+            if "tdmrep" in u:
+                raise OSError()
+            return page
+        lot = [{"date": "2026-12-31", "organisme": "Parcoursup", "articles": [{"titre": "x", "source": "Next", "url": "https://n.fr/parcoursup"}]},
+               {"date": "2026-12-30", "organisme": "France Titres (ANTS)", "articles": []}]
+        f.lire_articles(lot, {}, T0, charger, lambda u, ch: True, lambda u: 0, REP.nommes, dormir=lambda s: None)
+        self.assertNotIn("cves", lot[0])
+        self.assertNotIn("methodes", lot[0])
+        self.assertEqual([(x["cve"], x["lien"]) for x in lot[1]["cves"]], [("CVE-2022-43939", "citée")])
+        self.assertTrue(lot[1]["methodes"][0]["pirate"])
+
     def test_score(self):
         fiche = {"containers": {"cna": {"metrics": [{"cvssV3_1": {"baseScore": 9}}]}, "adp": [{"metrics": [{"cvssV4_0": {"baseScore": 8.7}}]}]}}
         self.assertEqual(c.failles.score_de(fiche), (8.7, "4.0"))
