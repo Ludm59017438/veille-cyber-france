@@ -23,7 +23,7 @@ function dessiner() {
     cellule(l, 'td', lien(EN ? phraseAnglaise(i) : i.resume || art.titre, art.url));
     cellule(l, 'td', (i.donnees || []).map(mot).join(', '));
     const qui = cellule(l, 'td');
-    for (const a of i.attaquants || []) { const d = document.createElement('div'), p = document.createElement('small'); p.append(t('selon ', 'according to '), lien(a.source, a.url)); d.append(a.nom, p); qui.append(d); }
+    for (const a of i.attaquants || []) { const d = document.createElement('div'), p = document.createElement('small'); p.append(t('selon ', 'according to '), lien(a.source, a.url)); const n = document.createElement('a'); n.textContent = a.nom; n.href = pageAttaquant(cleAttaquant(a.nom)); d.append(n, p); qui.append(d); }
     const comment = cellule(l, 'td');
     for (const m of i.methodes || []) { const d = document.createElement('div'); d.append(mot(m.nom), m.pirate ? t(' (selon le pirate)', ' (attacker’s claim)') : ''); if (m.technique) d.append(' ', lien(m.technique, attackUrl(m.technique))); comment.append(d); }
     for (const c of i.cves || []) { const d = document.createElement('div'); d.append(lien(c.cve, 'https://www.cve.org/CVERecord?id=' + c.cve)); comment.append(d); }

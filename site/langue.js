@@ -3,6 +3,9 @@
 const EN = document.documentElement.lang === 'en', LOC = EN ? 'en-GB' : 'fr-FR', BASE = document.currentScript.dataset.base ?? (EN ? '../' : '');
 // La page d'un incident, dans la langue courante.
 const pageIncident = (id) => (EN ? BASE + 'en/' : BASE) + 'incident/' + encodeURIComponent(id) + '.html';
+// Même règle que cle_attaquant() dans collecte/attaquants.py. Les noms reçus sont déjà unifiés, d'où un seul alias.
+const cleAttaquant = (nom) => { const k = nom.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, ''); return k === 'cl0p' ? 'clop' : k; };
+const pageAttaquant = (cle) => (EN ? BASE + 'en/' : BASE) + 'attaquant/' + cle + '.html';
 // Même règle que cle() dans collecte/pages.py, qui nomme les fichiers.
 const pagePrestataire = (nom) => (EN ? BASE + 'en/' : BASE) + 'prestataire/' + (nom.toLowerCase().replaceAll('œ', 'oe').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70) || 'x') + '.html';
 const t = (fr, en) => (EN ? en : fr);

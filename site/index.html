@@ -16,7 +16,7 @@
 <header class="bande nuit tete">
   <div class="large">
     <a class="nom" href="index.html">Veille cyber France</a>
-    <nav aria-label="Menu"><a href="concerne.html">Suis-je concerné ?</a><a href="#journal">Incidents</a><a href="#analyse">Analyse</a><a href="#chiffres">Chiffres</a><a href="#actualites">Actualités</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a><a href="bilans.html">Bilans</a><a href="a-propos.html">À propos</a></nav>
+    <nav aria-label="Menu"><a href="concerne.html">Suis-je concerné ?</a><a href="#journal">Incidents</a><a href="#analyse">Analyse</a><a href="#chiffres">Chiffres</a><a href="#actualites">Actualités</a><a href="attaquants.html">Attaquants</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a><a href="bilans.html">Bilans</a><a href="a-propos.html">À propos</a></nav>
     <div class="langues"><strong>FR</strong><a href="en/index.html" hreflang="en" lang="en" title="English version">EN</a></div>
   </div>
 </header>
@@ -98,15 +98,26 @@
   </div>
 </section>
 
+<section id="attaquants" class="bande lavande" hidden>
+  <div class="large">
+    <h2>Les attaquants les plus actifs</h2>
+    <p id="attaquants-texte" class="intro"></p>
+    <div class="colonnes ecart">
+      <div><h3>Le plus de victimes</h3><div id="attaquants-actifs" class="lignes"></div></div>
+      <div><h3>Le plus de personnes touchées</h3><div id="attaquants-gros" class="lignes"></div><p id="attaquants-volumes" class="note"></p></div>
+    </div>
+    <p class="note">Ces noms et ces chiffres viennent de revendications ou d'articles. Un pirate peut mentir ou gonfler ses chiffres. Victimes revendiquées : <a href="https://www.ransomware.live">Ransomware.live</a>.</p>
+    <p><a class="bouton" href="attaquants.html">Voir tous les attaquants</a></p>
+  </div>
+</section>
+
 <section id="methodes" class="bande" hidden>
   <div class="large">
     <h2>Comment ils sont entrés</h2>
     <p id="methodes-texte" class="intro"></p>
     <div class="colonnes ecart">
       <div><h3>Méthodes citées, sur un an</h3><div id="methodes-barres" class="lignes"></div>
-        <p class="note">Un incident peut en cumuler plusieurs. Les organismes disent rarement comment l'attaquant est entré. Le code, comme T1190, est la technique correspondante du référentiel <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, déduite de la méthode.</p>
-        <div id="attaquants" hidden><h3>Attaquants les plus cités, sur un an</h3><ul id="attaquants-liste" class="liees"></ul>
-        <p class="note">Ces noms viennent de revendications ou d'articles. Un pirate peut mentir ou s'attribuer l'attaque d'un autre.</p></div></div>
+        <p class="note">Un incident peut en cumuler plusieurs. Les organismes disent rarement comment l'attaquant est entré. Le code, comme T1190, est la technique correspondante du référentiel <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, déduite de la méthode.</p></div>
       <div><h3>Fuites reliées à une faille connue</h3><ul id="failles-liees" class="liees"></ul>
         <h3>Dernières failles exploitées dans le monde</h3><ul id="failles-recentes" class="liees"></ul>
         <p id="failles-texte" class="note"></p>

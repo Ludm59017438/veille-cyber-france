@@ -56,7 +56,7 @@ function methodeDe(i) {
   return r;
 }
 // « Revendiqué par » : le site rapporte un nom et sa source, il ne désigne pas un coupable.
-const attaquantDe = (i) => (i.attaquants || []).flatMap((a, n) => [n ? ', ' : '', el('strong', {}, a.nom), t(' selon ', ' according to '), lien(a.source, a.url)]);
+const attaquantDe = (i) => (i.attaquants || []).flatMap((a, n) => [n ? ', ' : '', el('a', { href: pageAttaquant(cleAttaquant(a.nom)) }, a.nom), t(' selon ', ' according to '), lien(a.source, a.url)]);
 
 // « Marne : les données… » sous le titre « Marne » : le nom n'est pas répété.
 function sansNom(titre, nom) {
@@ -248,9 +248,22 @@ function methodes(c) {
   $('failles-recentes').replaceChildren(...f.recentes.slice(0, 5).map((x) => el('li', {}, el('strong', {}, `${x.editeur} ${x.produit}`.trim()), ' ', lien(x.cve, 'https://www.cve.org/CVERecord?id=' + x.cve), gravite(x))));
   $('failles-texte').textContent = t(`« Rapprochée » : l'article nomme le logiciel, pas la faille exacte. ${nombre(f.sur_30_jours)} failles ajoutées en 30 jours au catalogue américain des failles exploitées, qui en compte ${nombre(f.total)}.`,
     `"Possible match": the article names the software, not the exact vulnerability. ${nombre(f.sur_30_jours)} vulnerabilities were added in 30 days to the US catalogue of exploited vulnerabilities, which lists ${nombre(f.total)}.`);
-  const a = c.attaquants || [];
-  $('attaquants').hidden = !a.length;
-  $('attaquants-liste').replaceChildren(...a.slice(0, 8).map((x) => el('li', {}, el('strong', {}, x.nom), ` ${x.n} incident${x.n > 1 ? 's' : ''}`, el('div', {}, x.victimes.map((v) => v.nom).join(', ')), el('small', {}, t('Source : ', 'Source: '), lien(x.source, x.url)))));
+}
+
+// Les deux classements des attaquants. Un chiffre absent n'est pas un zéro : l'attaquant n'apparaît simplement pas dans ce classement.
+const grand = (v) => { if (v < 1e6) return nombre(v); const [x, m] = v >= 1e9 ? [v / 1e9, t('milliard', 'billion')] : [v / 1e6, 'million'], r = x.toLocaleString(LOC, { maximumFractionDigits: 1 }); return `${r} ${m}${!EN && x >= 2 ? 's' : ''}`; };
+function attaquants(c) {
+  const a = (c.attaquants || []).filter((x) => x.cle), su = c.attaquants_connus;
+  if (!a.length || !su) return;
+  $('attaquants').hidden = false;
+  $('attaquants-texte').textContent = t(`En France, sur douze mois. Un attaquant est nommé pour ${nombre(su.avec)} incidents sur ${nombre(su.incidents)} : on voit ici ceux qui se font connaître, pas tous ceux qui attaquent.`,
+    `In France, over twelve months. An attacker is named for ${nombre(su.avec)} of ${nombre(su.incidents)} incidents: these are the ones who make themselves known, not everyone who attacks.`);
+  const nom = (x) => (x.fiche ? el('a', { href: pageAttaquant(x.cle) }, x.nom) : lien(x.nom, x.url));
+  const classer = (id, l, cle, dire) => $(id).replaceChildren(...l.map((x) => el('div', {}, el('div', {}, el('span', {}, nom(x)), el('strong', {}, dire(x[cle]))), el('i', { style: `width:${x[cle] / l[0][cle] * 100}%` }))));
+  classer('attaquants-actifs', a.slice(0, 6), 'n', nombre);
+  classer('attaquants-gros', a.filter((x) => x.personnes).sort((x, y) => y.personnes - x.personnes).slice(0, 6), 'personnes', grand);
+  const v = a.filter((x) => x.lignes).sort((x, y) => y.lignes - x.lignes).slice(0, 3).map((x) => t(`${x.nom} ${grand(x.lignes)}`, `${x.nom} ${grand(x.lignes)}`));
+  $('attaquants-volumes').textContent = v.length ? t(`En lignes de données, qui ne sont pas des personnes : ${v.join(', ')}.`, `In records, which are not people: ${v.join(', ')}.`) : '';
 }
 
 // « 5 millions d'euros », « 500 000 euros »
@@ -263,6 +276,7 @@ function sanctions(liste) {
 function chiffres(c) {
   methodes(c);
   sanctions(c.sanctions);
+  attaquants(c);
   const mois = Object.entries(c.cnil?.mois || {}).slice(-6);
   if (mois.length) {
     const nomMois = (m, o) => jourDe(m + '-01').toLocaleDateString(LOC, o);
