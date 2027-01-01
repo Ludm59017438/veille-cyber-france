@@ -788,37 +788,37 @@
    "2026-04": 44,
    "2026-05": 37,
    "2026-06": 35,
-   "2026-07": 24,
+   "2026-07": 23,
    "2026-08": 28,
    "2026-09": 40,
    "2026-10": 52,
    "2026-11": 82,
-   "2026-12": 190,
+   "2026-12": 189,
    "2027-01": 0
   },
-  "total": 901,
-  "sur_un_an": 705,
-  "avec_donnees": 619,
+  "total": 899,
+  "sur_un_an": 703,
+  "avec_donnees": 617,
   "types": [
    {
     "nom": "Nom et prénom",
-    "n": 554
+    "n": 552
    },
    {
     "nom": "E-mail",
-    "n": 453
+    "n": 452
    },
    {
     "nom": "Téléphone",
-    "n": 383
+    "n": 382
    },
    {
     "nom": "Adresse postale",
-    "n": 341
+    "n": 340
    },
    {
     "nom": "Commandes et contrats",
-    "n": 192
+    "n": 191
    },
    {
     "nom": "Date de naissance",
@@ -851,6 +851,7 @@
     "n": 29000000,
     "date": "2026-01-28",
     "statut": "Revendiqué",
+    "id": "20260128-o-tacos",
     "url": "https://bonjourlafuite.eu.org/img/o-tacos.png"
    },
    {
@@ -858,6 +859,7 @@
     "n": 15000000,
     "date": "2026-02-27",
     "statut": "Signalé",
+    "id": "20260227-cegedim",
     "url": "https://www.cegedim.fr/Communique/Cegedim_Communique26022026.pdf"
    },
    {
@@ -865,6 +867,7 @@
     "n": 14000000,
     "date": "2026-01-07",
     "statut": "Confirmé",
+    "id": "20260107-easycash",
     "url": "https://bonjourlafuite.eu.org/img/easycash-1.jpg"
    },
    {
@@ -872,6 +875,7 @@
     "n": 11000000,
     "date": "2026-02-21",
     "statut": "Confirmé",
+    "id": "20260221-federation-francaise-d-athletisme",
     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-federation-francaise-d-athletisme-victime-d-une-cyberattaque_7820777.html"
    },
    {
@@ -879,6 +883,7 @@
     "n": 9926266,
     "date": "2026-01-12",
     "statut": "Confirmé",
+    "id": "20260112-relais-colis",
     "url": "https://bonjourlafuite.eu.org/img/relaiscolis.png"
    },
    {
@@ -886,6 +891,7 @@
     "n": 8000000,
     "date": "2026-08-20",
     "statut": "Signalé",
+    "id": "20260820-alaxione",
     "url": "https://actu.orange.fr/france/cyberattaque-un-site-medical-cible-6-8-millions-de-personnes-concernees-magic-CNT000002rqCsI.html"
    },
    {
@@ -893,6 +899,7 @@
     "n": 6215150,
     "date": "2026-01-12",
     "statut": "Signalé",
+    "id": "20260112-instagram",
     "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
    },
    {
@@ -900,19 +907,20 @@
     "n": 5900000,
     "date": "2026-05-22",
     "statut": "Confirmé",
+    "id": "20260522-atol",
     "url": "https://www.cyberattaque.org/atol-mon-opticien-59-millions-de-clients-exposes-dans-une-fuite-massive-de-donnees/"
    }
   ],
   "version": 2
  },
  "methodes": {
-  "incidents": 762,
-  "avec": 172,
-  "articles_lus": 178,
+  "incidents": 759,
+  "avec": 173,
+  "articles_lus": 212,
   "methodes": [
    {
     "nom": "Prestataire piraté",
-    "n": 148,
+    "n": 149,
     "technique": "T1199"
    },
    {
@@ -1128,11 +1136,25 @@
     "cvss": "3.1",
     "lu": "2027-01-01",
     "publiee": "2023-04-03"
+   },
+   "CVE-2021-35587": {
+    "cve": "CVE-2021-35587",
+    "editeur": "Oracle",
+    "produit": "Fusion Middleware",
+    "ajout": "2022-11-28",
+    "genre": "Désérialisation",
+    "rancon": false,
+    "epss": 96.3,
+    "score": 9.8,
+    "cvss": "3.1",
+    "lu": "2027-01-01",
+    "publiee": "2022-01-19"
    }
   },
   "liees": [
    {
     "nom": "France Titres (ANTS)",
+    "id": "france-titres-ants-2026-12-31",
     "date": "2026-12-31",
     "cves": [
      {
@@ -1149,6 +1171,20 @@
      }
     ],
     "pirate": true
+   },
+   {
+    "nom": "Oracle Cloud",
+    "id": "20250327-oracle-cloud",
+    "date": "2025-03-27",
+    "cves": [
+     {
+      "cve": "CVE-2021-35587",
+      "lien": "citée",
+      "source": "Bonjour la fuite",
+      "url": "https://www.lemondeinformatique.fr/actualites/lire-des-clients-confirment-la-fuite-de-donnees-oracle-cloud-96454.html"
+     }
+    ],
+    "pirate": false
    }
   ]
  },
@@ -1328,5 +1364,70 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/group/direwolf"
   }
- ]
+ ],
+ "sanctions": [
+  {
+   "organisme": "Hôpital privé de la Loire",
+   "date": "2026-07-21",
+   "montant": 500000,
+   "url": "https://www.cnil.fr/fr/sanction-hopital-prive-loire",
+   "incidents": [
+    "20250621-hopital-prive-de-la-loire"
+   ],
+   "pages": [
+    "20250621-hopital-prive-de-la-loire"
+   ]
+  },
+  {
+   "organisme": "France Travail",
+   "date": "2026-01-22",
+   "montant": 5000000,
+   "url": "https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail",
+   "incidents": [
+    "20240308-france-travail"
+   ],
+   "pages": [
+    "20240308-france-travail"
+   ]
+  },
+  {
+   "organisme": "Free Mobile",
+   "date": "2026-01-08",
+   "montant": 27000000,
+   "url": "https://www.cnil.fr/fr/sanction-free-2026",
+   "incidents": [
+    "20241025-free-mobile"
+   ],
+   "pages": [
+    "20241025-free-mobile"
+   ]
+  },
+  {
+   "organisme": "Free",
+   "date": "2026-01-08",
+   "montant": 15000000,
+   "url": "https://www.cnil.fr/fr/sanction-free-2026",
+   "incidents": [
+    "20241025-free"
+   ],
+   "pages": [
+    "20241025-free"
+   ]
+  },
+  {
+   "organisme": "Nexpublica France",
+   "date": "2025-12-22",
+   "montant": 1700000,
+   "url": "https://www.cnil.fr/fr/securite-des-donnees-sanction-de-1-700-000-euros-lencontre-de-la-societe-nexpublica-france",
+   "pages": []
+  },
+  {
+   "organisme": "Mobius Solutions, ancien prestataire de Deezer",
+   "date": "2025-12-11",
+   "montant": 1000000,
+   "url": "https://www.cnil.fr/fr/violation-de-donnees-sanction-dun-million-deuros-lencontre-de-la-societe-mobius-solutions-ltd",
+   "pages": []
+  }
+ ],
+ "pannes": {}
 }

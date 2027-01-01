@@ -1,6 +1,23 @@
 {
  "incidents": [
   {
+   "id": "skello-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T13:19:00+00:00",
+   "organisme": "Skello",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Skello : Piratage de Skello, des IBAN et des numéros de Sécurité sociale de salariés concernés",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ]
+  },
+  {
    "id": "eaux-de-l-est-2027-01-01",
    "date": "2027-01-01",
    "dernier": "2027-01-01T13:08:00+00:00",
@@ -70,8 +87,8 @@
    "date": "2027-01-01",
    "dernier": "2027-01-01T11:26:23+00:00",
    "organisme": "JCDecaux",
-   "secteur": "Autre",
-   "statut": "Signalé",
+   "secteur": "Industrie et services",
+   "statut": "Confirmé",
    "articles": [
     {
      "titre": "JCDecaux touché par une cyberattaque, cinq sociétés du groupe concernées",
@@ -80,6 +97,22 @@
      "date": "2027-01-01",
      "lu": 1
     }
+   ],
+   "via": "Basware",
+   "siege": {
+    "lieu": "Neuilly-sur-Seine",
+    "x": 50.6,
+    "y": 24.9,
+    "dep": "Hauts-de-Seine"
+   },
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/",
+     "technique": "T1199"
+    }
    ]
   },
   {
@@ -87,8 +120,8 @@
    "date": "2027-01-01",
    "dernier": "2027-01-01T10:49:00+00:00",
    "organisme": "CEVA Logistics",
-   "secteur": "Autre",
-   "statut": "Signalé",
+   "secteur": "Transport",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "CEVA Logistics : La maison mère de Colis Privé visée par des pirates, 1,7 million de numéros de téléphone menacés Adresses postales, numéros de téléphone,…",
@@ -104,24 +137,13 @@
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/blackledger"
     }
-   ]
-  },
-  {
-   "id": "plaud-2027-01-01",
-   "date": "2027-01-01",
-   "dernier": "2027-01-01T03:42:10+00:00",
-   "organisme": "Plaud",
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cyberattaque de Plaud : des enregistrements audio et des conversations confidentielles compromis",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
-     "date": "2027-01-01",
-     "lu": 1
-    }
-   ]
+   ],
+   "siege": {
+    "lieu": "Marseille",
+    "x": 72.8,
+    "y": 81.6,
+    "dep": "Bouches-du-Rhône"
+   }
   },
   {
    "id": "banque-populaire-2026-12-31",
@@ -149,7 +171,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "via": "iPaidThat",
    "methodes": [
@@ -168,7 +191,7 @@
    "dernier": "2027-01-01T10:18:00+00:00",
    "organisme": "France Titres (ANTS)",
    "secteur": "État",
-   "statut": "Revendiqué",
+   "statut": "Confirmé",
    "articles": [
     {
      "titre": "Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués",
@@ -223,7 +246,8 @@
    "siege": {
     "lieu": "Charleville-Mézières",
     "x": 66.4,
-    "y": 15.6
+    "y": 15.6,
+    "dep": "Ardennes"
    },
    "attaquants": [
     {
@@ -262,7 +286,7 @@
    "dernier": "2027-01-01T06:45:06+00:00",
    "organisme": "Mairie de Bourges",
    "secteur": "Collectivité",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "resume": "Page d'accueil du site modifiée par un pirate. Aucune fuite de données confirmée.",
    "articles": [
     {
@@ -422,21 +446,7 @@
      "url": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav",
      "date": "2026-12-31",
      "lu": 1
-    }
-   ],
-   "lieu": "Suippes",
-   "x": 65.3,
-   "y": 22.3,
-   "dep": "Marne"
-  },
-  {
-   "id": "marne-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T15:34:02+00:00",
-   "organisme": "Marne",
-   "secteur": "Sport et associations",
-   "statut": "Signalé",
-   "articles": [
+    },
     {
      "titre": "Marne : les données personnelles de jeunes sapeurs-pompiers en fuite",
      "source": "Cyberattaque.org",
@@ -445,10 +455,13 @@
      "lu": 1
     }
    ],
-   "lieu": "Marne",
-   "x": 63.8,
-   "y": 23.6,
-   "dep": "Marne"
+   "lieu": "Suippes",
+   "x": 65.3,
+   "y": 22.3,
+   "dep": "Marne",
+   "anciens": [
+    "marne-2026-12-31"
+   ]
   },
   {
    "id": "alptis-2026-12-31",
@@ -476,7 +489,8 @@
    "siege": {
     "lieu": "Lyon",
     "x": 68.2,
-    "y": 56.9
+    "y": 56.9,
+    "dep": "Rhône"
    }
   },
   {
@@ -505,7 +519,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -523,7 +538,14 @@
      "date": "2026-12-31",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Tremblay-en-France",
+    "x": 52.6,
+    "y": 24.3,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "enac-2026-12-31",
@@ -544,7 +566,8 @@
    "siege": {
     "lieu": "Toulouse",
     "x": 44.4,
-    "y": 79.1
+    "y": 79.1,
+    "dep": "Haute-Garonne"
    }
   },
   {
@@ -675,7 +698,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "attaquants": [
     {
@@ -757,12 +781,33 @@
    ]
   },
   {
+   "id": "ville-de-paris-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T16:51:00+00:00",
+   "organisme": "Ville de Paris",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Ville de Paris (Decider Paris) : La plateforme citoyenne Décider pour Paris visée par une revendication de vol de données",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
+     "date": "2026-12-30",
+     "lu": 1
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2,
+   "dep": "Paris"
+  },
+  {
    "id": "interflora-2026-12-30",
    "date": "2026-12-30",
    "dernier": "2026-12-30T16:47:00+00:00",
    "organisme": "Interflora",
    "secteur": "Commerce",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "Interflora : Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora",
@@ -775,7 +820,8 @@
    "siege": {
     "lieu": "Lyon",
     "x": 68.2,
-    "y": 56.9
+    "y": 56.9,
+    "dep": "Rhône"
    }
   },
   {
@@ -848,7 +894,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "refs": [
     "20261230_caisse_d_epargne"
@@ -982,7 +1029,7 @@
    "dernier": "2026-12-30T10:51:00+00:00",
    "organisme": "Sanofi",
    "secteur": "Santé",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français",
@@ -995,7 +1042,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "attaquants": [
     {
@@ -1057,7 +1105,14 @@
      "date": "2026-12-30",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Nantes",
+    "x": 24.9,
+    "y": 41.3,
+    "dep": "Loire-Atlantique",
+    "annuaire": true
+   }
   },
   {
    "id": "synlab-france-2026-12-30",
@@ -1074,7 +1129,14 @@
      "date": "2026-12-30",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "monoprix-2026-12-29",
@@ -1122,27 +1184,11 @@
    "siege": {
     "lieu": "Clichy",
     "x": 50.9,
-    "y": 24.8
+    "y": 24.8,
+    "dep": "Hauts-de-Seine"
    },
    "refs": [
     "20261229_monoprix"
-   ]
-  },
-  {
-   "id": "france-alumni-2026-12-29",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T18:29:52+00:00",
-   "organisme": "France Alumni",
-   "secteur": "Éducation",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "France Alumni victime d’un vol de données personnelles",
-     "source": "ZATAZ",
-     "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
-     "date": "2026-12-29",
-     "lu": 1
-    }
    ]
   },
   {
@@ -1150,8 +1196,8 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T16:42:00+00:00",
    "organisme": "Plombier.in",
-   "secteur": "Autre",
-   "statut": "Signalé",
+   "secteur": "Industrie et services",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "Plombier.in : Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées",
@@ -1181,7 +1227,8 @@
      "titre": "FIP Syndic : Fuite de données dans l’immobilier : FIP Syndic alerte ses copropriétaires",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     }
    ]
   },
@@ -1197,7 +1244,8 @@
      "titre": "Alumni INSA Lyon : INSA Lyon : les anciens élèves alertés après le piratage du prestataire de leur association",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Alumni Insa Lyon : données touchées : Nom, prénom, Adresse email, Numéro de téléphone",
@@ -1241,7 +1289,8 @@
      "titre": "Hôtel 37 Lodge (Courbevoie, Paris La Défense) : Fuite de données dans un hôtel près de Paris : attention aux faux messages concernant votre réservation",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/hotel-37-lodge-courbevoie-paris-fuite-donnees-reservations-my8rbhvjy0q42mn1z1q",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Hôtel 37 Lodge : données touchées : Nom, prénom, Adresse email, Numéro de téléphone, Données de réservation",
@@ -1276,7 +1325,8 @@
      "titre": "KDDI France : Cyberattaque chez KDDI France : les données de connexion de tous les comptes du domaine principal copiées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "KDDI France : données touchées : Comptes administrateurs, Hyperviseurs, Serveurs de sauvegarde, Mots de passe hashés…",
@@ -1290,7 +1340,14 @@
    ],
    "refs": [
     "20261229_kddi_france"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "oney-trust-2026-12-29",
@@ -1362,7 +1419,14 @@
     "Adresse postale",
     "IBAN ou carte bancaire",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20261229-canal",
@@ -1390,7 +1454,8 @@
    "siege": {
     "lieu": "Issy-les-Moulineaux",
     "x": 50.7,
-    "y": 25.6
+    "y": 25.6,
+    "dep": "Hauts-de-Seine"
    },
    "methodes": [
     {
@@ -1497,7 +1562,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T12:00:00+00:00",
    "organisme": "Virtual Regatta",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1514,7 +1579,14 @@
     "Adresse postale",
     "Date de naissance",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Villeneuve-d'Ascq",
+    "x": 56.4,
+    "y": 7.1,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "grande-loge-de-france-gldf-2026-12-29",
@@ -1550,15 +1622,48 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
+  },
+  {
+   "id": "campus-france-2026-12-28",
+   "date": "2026-12-28",
+   "dernier": "2026-12-29T18:29:52+00:00",
+   "organisme": "Campus France",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Campus France : Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
+     "date": "2026-12-28"
+    },
+    {
+     "titre": "France Alumni victime d’un vol de données personnelles",
+     "source": "ZATAZ",
+     "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+     "date": "2026-12-29",
+     "lu": 1
+    }
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris"
+   },
+   "anciens": [
+    "france-alumni-2026-12-29"
+   ]
   },
   {
    "id": "magnolia-2026-12-28",
    "date": "2026-12-28",
    "dernier": "2026-12-28T19:40:00+00:00",
    "organisme": "Magnolia",
-   "secteur": "Immobilier",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1570,33 +1675,12 @@
    ]
   },
   {
-   "id": "campus-france-2026-12-28",
-   "date": "2026-12-28",
-   "dernier": "2026-12-28T19:30:00+00:00",
-   "organisme": "Campus France",
-   "secteur": "État",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Campus France : Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
-     "date": "2026-12-28"
-    }
-   ],
-   "siege": {
-    "lieu": "Paris",
-    "x": 51.2,
-    "y": 25.2
-   }
-  },
-  {
    "id": "xefi-grand-lyon-2026-12-28",
    "date": "2026-12-28",
    "dernier": "2026-12-28T16:49:00+00:00",
    "organisme": "XEFI Grand Lyon",
    "secteur": "Numérique",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "XEFI Grand Lyon : Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates",
@@ -1662,7 +1746,8 @@
    "siege": {
     "lieu": "Levallois-Perret",
     "x": 50.8,
-    "y": 24.8
+    "y": 24.8,
+    "dep": "Hauts-de-Seine"
    },
    "methodes": [
     {
@@ -1693,7 +1778,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -1882,7 +1968,7 @@
    "date": "2026-12-27",
    "dernier": "2026-12-27T18:13:00+00:00",
    "organisme": "Deboisec",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -1901,7 +1987,14 @@
      "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Cyr",
+    "x": 67.5,
+    "y": 62.1,
+    "dep": "Ardèche",
+    "annuaire": true
+   }
   },
   {
    "id": "cmtra-2026-12-27",
@@ -1909,7 +2002,7 @@
    "dernier": "2026-12-27T17:46:00+00:00",
    "organisme": "CMTRA",
    "secteur": "Sport et associations",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "CMTRA : Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés",
@@ -1925,7 +2018,7 @@
    "dernier": "2026-12-27T17:39:00+00:00",
    "organisme": "Twimmo",
    "secteur": "Immobilier",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "Twimmo : Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile",
@@ -1933,7 +2026,14 @@
      "url": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq",
      "date": "2026-12-27"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Antibes",
+    "x": 85.0,
+    "y": 78.4,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "savoir-faire-decouverte-2026-12-27",
@@ -1941,7 +2041,7 @@
    "dernier": "2026-12-27T15:16:00+00:00",
    "organisme": "Savoir Faire & Découverte",
    "secteur": "Éducation",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "articles": [
     {
      "titre": "Savoir Faire & Découverte : Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente",
@@ -1990,45 +2090,19 @@
    "siege": {
     "lieu": "Neuilly-sur-Seine",
     "x": 50.6,
-    "y": 24.9
+    "y": 24.9,
+    "dep": "Hauts-de-Seine"
    },
    "refs": [
     "20261229_sephora"
    ]
   },
   {
-   "id": "ville-de-paris-2026-12-30",
-   "date": "2026-12-26",
-   "dernier": "2026-12-30T16:51:00+00:00",
-   "organisme": "Ville de Paris",
-   "secteur": "Collectivité",
-   "statut": "Revendiqué",
-   "articles": [
-    {
-     "titre": "Ville de Paris (Decider Paris) : La plateforme citoyenne Décider pour Paris visée par une revendication de vol de données",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149",
-     "date": "2026-12-26",
-     "lu": 1
-    }
-   ],
-   "lieu": "Paris",
-   "x": 51.2,
-   "y": 25.2,
-   "dep": "Paris"
-  },
-  {
    "id": "novencia-2026-12-26",
    "date": "2026-12-26",
    "dernier": "2026-12-26T19:19:00+00:00",
    "organisme": "Novencia",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2047,7 +2121,13 @@
      "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris"
+   }
   },
   {
    "id": "technology-strategy-2026-12-26",
@@ -2073,7 +2153,14 @@
      "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Schiltigheim",
+    "x": 86.4,
+    "y": 26.6,
+    "dep": "Bas-Rhin",
+    "annuaire": true
+   }
   },
   {
    "id": "mr-bricolage-2026-12-26",
@@ -2106,7 +2193,14 @@
    ],
    "refs": [
     "20261228_mr_bricolage"
-   ]
+   ],
+   "siege": {
+    "lieu": "La Chapelle-Saint-Mesmin",
+    "x": 47.7,
+    "y": 35.2,
+    "dep": "Loiret",
+    "annuaire": true
+   }
   },
   {
    "id": "20261226-banque-centrale-du-luxembourg",
@@ -2157,6 +2251,27 @@
    ]
   },
   {
+   "id": "un-grand-cabinet-d-avocats-2026-12-26",
+   "date": "2026-12-26",
+   "dernier": "2026-12-26T12:00:00+00:00",
+   "organisme": "Un grand cabinet d'avocats",
+   "secteur": "Industrie et services",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
+     "source": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149",
+     "date": "2026-12-26",
+     "lu": 1
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2,
+   "dep": "Paris"
+  },
+  {
    "id": "suez-2026-12-31",
    "date": "2026-12-25",
    "dernier": "2026-12-31T15:29:18+00:00",
@@ -2177,7 +2292,14 @@
      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
      "date": "2026-12-25"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Puteaux",
+    "x": 50.4,
+    "y": 24.9,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "mairie-de-la-ciotat-2026-12-25",
@@ -2185,7 +2307,7 @@
    "dernier": "2026-12-25T12:00:00+00:00",
    "organisme": "Mairie de La Ciotat",
    "secteur": "Collectivité",
-   "statut": "Signalé",
+   "statut": "Revendiqué",
    "resume": "Cyberattaque « probable » selon la mairie. Un pirate revendique plus de 11 Go, dont des pièces d'identité.",
    "articles": [
     {
@@ -2492,7 +2614,14 @@
      "date": "2026-12-24",
      "lu": 0
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Rennes",
+    "x": 24.6,
+    "y": 32.1,
+    "dep": "Ille-et-Vilaine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261229-simulassur",
@@ -2535,7 +2664,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -2663,7 +2793,8 @@
    "siege": {
     "lieu": "Aix-en-Provence",
     "x": 73.1,
-    "y": 79.6
+    "y": 79.6,
+    "dep": "Bouches-du-Rhône"
    },
    "methodes": [
     {
@@ -2785,7 +2916,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -2845,7 +2977,8 @@
    "siege": {
     "lieu": "Lyon",
     "x": 68.2,
-    "y": 56.9
+    "y": 56.9,
+    "dep": "Rhône"
    }
   },
   {
@@ -2890,7 +3023,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -2912,7 +3046,8 @@
    "siege": {
     "lieu": "Boulogne-Billancourt",
     "x": 50.5,
-    "y": 25.4
+    "y": 25.4,
+    "dep": "Hauts-de-Seine"
    }
   },
   {
@@ -2946,7 +3081,14 @@
      "url": "https://bonjourlafuite.eu.org/img/linvosges.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Gérardmer",
+    "x": 81.0,
+    "y": 32.5,
+    "dep": "Vosges",
+    "annuaire": true
+   }
   },
   {
    "id": "20261222-screwfix",
@@ -2980,7 +3122,14 @@
      "url": "https://bonjourlafuite.eu.org/img/screwfix.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Templemars",
+    "x": 55.7,
+    "y": 7.5,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261222-stars-music",
@@ -3006,7 +3155,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -3163,7 +3313,8 @@
    "siege": {
     "lieu": "Ivry-sur-Seine",
     "x": 51.4,
-    "y": 25.6
+    "y": 25.6,
+    "dep": "Val-de-Marne"
    }
   },
   {
@@ -3241,7 +3392,14 @@
    "donnees": [
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261221-institut-superieur-de-formation-de-l-enseignement-catholique",
@@ -3319,7 +3477,8 @@
    "siege": {
     "lieu": "Clichy",
     "x": 50.9,
-    "y": 24.8
+    "y": 24.8,
+    "dep": "Hauts-de-Seine"
    },
    "methodes": [
     {
@@ -3407,7 +3566,8 @@
    "siege": {
     "lieu": "Saint-Ouen-sur-Seine",
     "x": 51.1,
-    "y": 24.7
+    "y": 24.7,
+    "dep": "Seine-Saint-Denis"
    },
    "methodes": [
     {
@@ -3443,7 +3603,8 @@
    "siege": {
     "lieu": "Issy-les-Moulineaux",
     "x": 50.7,
-    "y": 25.6
+    "y": 25.6,
+    "dep": "Hauts-de-Seine"
    },
    "methodes": [
     {
@@ -3478,7 +3639,8 @@
    "siege": {
     "lieu": "Nantes",
     "x": 24.9,
-    "y": 41.3
+    "y": 41.3,
+    "dep": "Loire-Atlantique"
    },
    "methodes": [
     {
@@ -3536,7 +3698,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "refs": [
     "20261221_sumeria"
@@ -3610,7 +3773,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -3654,7 +3818,8 @@
    "siege": {
     "lieu": "Ivry-sur-Seine",
     "x": 51.4,
-    "y": 25.6
+    "y": 25.6,
+    "dep": "Val-de-Marne"
    },
    "refs": [
     "20261219_leclerc"
@@ -3681,7 +3846,14 @@
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261219-cycle-tyres",
@@ -3780,7 +3952,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -3836,7 +4009,14 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "alwaysdata-2026-12-18",
@@ -3871,7 +4051,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "refs": [
     "20261218_alwaysdata"
@@ -3899,7 +4080,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -4006,7 +4188,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4040,7 +4223,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -4070,7 +4254,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -4096,7 +4281,8 @@
    "siege": {
     "lieu": "Saint-Denis",
     "x": 51.2,
-    "y": 24.4
+    "y": 24.4,
+    "dep": "Seine-Saint-Denis"
    },
    "methodes": [
     {
@@ -4148,7 +4334,14 @@
      "url": "https://bonjourlafuite.eu.org/img/club-med.jpeg",
      "date": "2026-12-18"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261226-louvre-hotels-group",
@@ -4170,7 +4363,14 @@
     "E-mail",
     "Nom et prénom",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Puteaux",
+    "x": 50.4,
+    "y": 24.9,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-akkodis",
@@ -4192,7 +4392,14 @@
     "Nom et prénom",
     "Adresse postale",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Villeurbanne",
+    "x": 68.4,
+    "y": 56.8,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-assurimo",
@@ -4269,7 +4476,14 @@
      "url": "https://bonjourlafuite.eu.org/img/coucou-suzette.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-domifa",
@@ -4321,7 +4535,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4356,7 +4571,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -4409,7 +4625,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4450,7 +4667,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4489,7 +4707,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4530,7 +4749,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -4623,7 +4843,8 @@
    "siege": {
     "lieu": "Annecy",
     "x": 77.0,
-    "y": 55.0
+    "y": 55.0,
+    "dep": "Haute-Savoie"
    },
    "methodes": [
     {
@@ -4694,7 +4915,8 @@
    "siege": {
     "lieu": "Bordeaux",
     "x": 30.4,
-    "y": 66.0
+    "y": 66.0,
+    "dep": "Gironde"
    }
   },
   {
@@ -4808,7 +5030,8 @@
    "siege": {
     "lieu": "Bordeaux",
     "x": 30.4,
-    "y": 66.0
+    "y": 66.0,
+    "dep": "Gironde"
    }
   },
   {
@@ -4817,7 +5040,7 @@
    "date": "2026-12-15",
    "dernier": "2026-12-15T12:00:00+00:00",
    "organisme": "Cotral Lab",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4832,7 +5055,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Condé-en-Normandie",
+    "x": 32.3,
+    "y": 24.9,
+    "dep": "Calvados",
+    "annuaire": true
+   }
   },
   {
    "id": "20261215-darjeeling",
@@ -4954,7 +5184,8 @@
    "siege": {
     "lieu": "Châteaufort",
     "x": 49.5,
-    "y": 26.4
+    "y": 26.4,
+    "dep": "Yvelines"
    },
    "methodes": [
     {
@@ -4993,7 +5224,8 @@
    "siege": {
     "lieu": "Dieppe",
     "x": 43.1,
-    "y": 14.2
+    "y": 14.2,
+    "dep": "Seine-Maritime"
    },
    "methodes": [
     {
@@ -5036,7 +5268,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "COS Méditerranée",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5052,7 +5284,14 @@
     "Téléphone",
     "Date de naissance",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Toulon",
+    "x": 76.7,
+    "y": 83.6,
+    "dep": "Var",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-linxo",
@@ -5079,7 +5318,8 @@
    "siege": {
     "lieu": "Aix-en-Provence",
     "x": 73.1,
-    "y": 79.6
+    "y": 79.6,
+    "dep": "Bouches-du-Rhône"
    }
   },
   {
@@ -5140,7 +5380,8 @@
    "siege": {
     "lieu": "Rungis",
     "x": 51.2,
-    "y": 26.4
+    "y": 26.4,
+    "dep": "Val-de-Marne"
    },
    "methodes": [
     {
@@ -5179,7 +5420,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -5240,7 +5482,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -5310,7 +5553,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -5354,7 +5598,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -5380,7 +5625,8 @@
    "siege": {
     "lieu": "Auxerre",
     "x": 59.2,
-    "y": 36.0
+    "y": 36.0,
+    "dep": "Yonne"
    }
   },
   {
@@ -5429,7 +5675,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -5503,7 +5750,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "Clarens Automobiles",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5516,7 +5763,14 @@
    "donnees": [
     "E-mail",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Essarts-en-Bocage",
+    "x": 26.9,
+    "y": 46.0,
+    "dep": "Vendée",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-Nestle",
@@ -5542,7 +5796,14 @@
      "lu": 1
     }
    ],
-   "personnes": 1048287
+   "personnes": 1048287,
+   "siege": {
+    "lieu": "Issy-les-Moulineaux",
+    "x": 50.7,
+    "y": 25.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-biopath-laboratoires",
@@ -5696,7 +5957,7 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "via": "Mon Club",
+   "via": "MonClub",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -5705,7 +5966,14 @@
      "url": "https://bonjourlafuite.eu.org/img/cercle-marais.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261213-you-vape",
@@ -5884,23 +6152,7 @@
      "source": "Bonjour la fuite",
      "url": "https://bonjourlafuite.eu.org/img/family-wall.png",
      "date": "2026-12-09"
-    }
-   ],
-   "donnees": [
-    "E-mail",
-    "Nom et prénom",
-    "Date de naissance"
-   ]
-  },
-  {
-   "id": "20261230-familywall",
-   "ref": "20261230_familywall",
-   "date": "2026-12-09",
-   "dernier": "2026-12-09T12:00:00+00:00",
-   "organisme": "FamilyWall",
-   "secteur": "Numérique",
-   "statut": "Confirmé",
-   "articles": [
+    },
     {
      "titre": "FamilyWall : données touchées : Nom, prénom, Adresse email, Photo de profil",
      "source": "Bonjour la fuite",
@@ -5910,7 +6162,14 @@
    ],
    "donnees": [
     "E-mail",
-    "Nom et prénom"
+    "Nom et prénom",
+    "Date de naissance"
+   ],
+   "refs": [
+    "20261230_familywall"
+   ],
+   "anciens": [
+    "20261230-familywall"
    ]
   },
   {
@@ -6134,7 +6393,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -6370,7 +6630,8 @@
    "siege": {
     "lieu": "Niort",
     "x": 31.9,
-    "y": 50.8
+    "y": 50.8,
+    "dep": "Deux-Sèvres"
    }
   },
   {
@@ -6842,7 +7103,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -7145,7 +7407,8 @@
    "siege": {
     "lieu": "Nantes",
     "x": 24.9,
-    "y": 41.3
+    "y": 41.3,
+    "dep": "Loire-Atlantique"
    }
   },
   {
@@ -7339,7 +7602,8 @@
    "siege": {
     "lieu": "Faches-Thumesnil",
     "x": 55.8,
-    "y": 7.4
+    "y": 7.4,
+    "dep": "Nord"
    }
   },
   {
@@ -7444,7 +7708,8 @@
    "siege": {
     "lieu": "Décines-Charpieu",
     "x": 69.0,
-    "y": 56.7
+    "y": 56.7,
+    "dep": "Rhône"
    },
    "methodes": [
     {
@@ -7538,7 +7803,8 @@
    "siege": {
     "lieu": "Villeneuve-d'Ascq",
     "x": 56.4,
-    "y": 7.1
+    "y": 7.1,
+    "dep": "Nord"
    },
    "attaquants": [
     {
@@ -7644,7 +7910,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -7877,7 +8144,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "attaquants": [
     {
@@ -7934,7 +8202,8 @@
    "siege": {
     "lieu": "Toulouse",
     "x": 44.4,
-    "y": 79.1
+    "y": 79.1,
+    "dep": "Haute-Garonne"
    }
   },
   {
@@ -8047,7 +8316,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -8084,7 +8354,8 @@
    "siege": {
     "lieu": "Éloyes",
     "x": 79.2,
-    "y": 32.3
+    "y": 32.3,
+    "dep": "Vosges"
    },
    "methodes": [
     {
@@ -8245,7 +8516,8 @@
    "siege": {
     "lieu": "Niort",
     "x": 31.9,
-    "y": 50.8
+    "y": 50.8,
+    "dep": "Deux-Sèvres"
    },
    "methodes": [
     {
@@ -8279,7 +8551,8 @@
    "siege": {
     "lieu": "Strasbourg",
     "x": 86.4,
-    "y": 26.9
+    "y": 26.9,
+    "dep": "Bas-Rhin"
    }
   },
   {
@@ -8332,7 +8605,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -8482,7 +8756,7 @@
      "date": "2026-11-10"
     }
    ],
-   "via": "Softway Madical",
+   "via": "Softway Medical",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -8698,7 +8972,8 @@
    "siege": {
     "lieu": "Strasbourg",
     "x": 86.4,
-    "y": 26.9
+    "y": 26.9,
+    "dep": "Bas-Rhin"
    },
    "methodes": [
     {
@@ -8789,7 +9064,8 @@
    "siege": {
     "lieu": "Périgueux",
     "x": 39.6,
-    "y": 62.8
+    "y": 62.8,
+    "dep": "Dordogne"
    }
   },
   {
@@ -8970,7 +9246,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -9130,7 +9407,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -9254,7 +9532,8 @@
    "siege": {
     "lieu": "Strasbourg",
     "x": 86.4,
-    "y": 26.9
+    "y": 26.9,
+    "dep": "Bas-Rhin"
    }
   },
   {
@@ -9302,7 +9581,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -9416,7 +9696,8 @@
    "siege": {
     "lieu": "Nantes",
     "x": 24.9,
-    "y": 41.3
+    "y": 41.3,
+    "dep": "Loire-Atlantique"
    }
   },
   {
@@ -9936,7 +10217,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -10052,7 +10334,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    }
   },
   {
@@ -10230,7 +10513,8 @@
    "siege": {
     "lieu": "Limonest",
     "x": 67.7,
-    "y": 56.0
+    "y": 56.0,
+    "dep": "Rhône"
    }
   },
   {
@@ -10348,7 +10632,8 @@
    "siege": {
     "lieu": "Lyon",
     "x": 68.2,
-    "y": 56.9
+    "y": 56.9,
+    "dep": "Rhône"
    }
   },
   {
@@ -10419,7 +10704,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -10483,7 +10769,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {
@@ -10682,7 +10969,8 @@
    "siege": {
     "lieu": "Limoges",
     "x": 43.4,
-    "y": 56.2
+    "y": 56.2,
+    "dep": "Haute-Vienne"
    }
   },
   {
@@ -10732,7 +11020,8 @@
    "siege": {
     "lieu": "Paris",
     "x": 51.2,
-    "y": 25.2
+    "y": 25.2,
+    "dep": "Paris"
    },
    "methodes": [
     {

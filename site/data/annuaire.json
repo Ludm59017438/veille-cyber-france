@@ -1,0 +1,477 @@
+{
+ "version": 1,
+ "noms": {
+  "eauxest": {
+   "vu": "2027-01-01"
+  },
+  "jcdecaux": {
+   "vu": "2027-01-01",
+   "nom": "JCDECAUX FRANCE",
+   "siren": "622044501",
+   "commune": "NEUILLY-SUR-SEINE",
+   "secteur": "Industrie et services"
+  },
+  "cevalogistics": {
+   "vu": "2027-01-01"
+  },
+  "parcoursup": {
+   "vu": "2027-01-01"
+  },
+  "fitnesspark": {
+   "vu": "2027-01-01"
+  },
+  "ixina": {
+   "vu": "2027-01-01",
+   "nom": "IXINA FRANCE",
+   "siren": "488051756",
+   "commune": "TREMBLAY-EN-FRANCE",
+   "secteur": "Commerce"
+  },
+  "regiejanin": {
+   "vu": "2027-01-01"
+  },
+  "ekobutiks": {
+   "vu": "2027-01-01",
+   "nom": "EKOBUTIKS",
+   "siren": "538275462",
+   "commune": "PRUNIERES",
+   "secteur": "Commerce"
+  },
+  "ultrapremiumdirect": {
+   "vu": "2027-01-01"
+  },
+  "pixmania": {
+   "vu": "2027-01-01"
+  },
+  "b2cimmobilier": {
+   "vu": "2027-01-01"
+  },
+  "neoness": {
+   "vu": "2027-01-01"
+  },
+  "federationfrancaisepetanqueetjeuprovencal": {
+   "vu": "2027-01-01"
+  },
+  "keepcool": {
+   "vu": "2027-01-01"
+  },
+  "iadvize": {
+   "vu": "2027-01-01",
+   "nom": "IADVIZE",
+   "siren": "519698914",
+   "commune": "NANTES",
+   "secteur": "Numérique"
+  },
+  "synlab": {
+   "vu": "2027-01-01",
+   "nom": "SYNLAB FRANCE",
+   "siren": "752317107",
+   "commune": "PARIS",
+   "secteur": "Industrie et services"
+  },
+  "plombierin": {
+   "vu": "2027-01-01"
+  },
+  "fipsyndic": {
+   "vu": "2027-01-01"
+  },
+  "kddi": {
+   "vu": "2027-01-01",
+   "nom": "KDDI FRANCE",
+   "siren": "409445848",
+   "commune": "PARIS",
+   "secteur": "Numérique"
+  },
+  "oneytrust": {
+   "vu": "2027-01-01"
+  },
+  "aboonline": {
+   "vu": "2027-01-01"
+  },
+  "audiophonics": {
+   "vu": "2027-01-01",
+   "nom": "AUDIOPHONICS",
+   "siren": "484107412",
+   "commune": "BORDEAUX",
+   "secteur": "Commerce"
+  },
+  "fundingbox": {
+   "vu": "2027-01-01"
+  },
+  "hoteldivaopera": {
+   "vu": "2027-01-01"
+  },
+  "latroupe": {
+   "vu": "2027-01-01"
+  },
+  "serviceconsultationplancadastral": {
+   "vu": "2027-01-01"
+  },
+  "virtualregatta": {
+   "vu": "2027-01-01",
+   "nom": "VIRTUAL REGATTA",
+   "siren": "442178786",
+   "commune": "VILLENEUVE-D'ASCQ",
+   "secteur": "Numérique"
+  },
+  "grandeloge": {
+   "vu": "2027-01-01"
+  },
+  "magnolia": {
+   "vu": "2027-01-01"
+  },
+  "lojii": {
+   "vu": "2027-01-01"
+  },
+  "grandhotelabbatialebenobet": {
+   "vu": "2027-01-01"
+  },
+  "hotellitterairegustaveflaubert": {
+   "vu": "2027-01-01"
+  },
+  "hotelpashmina": {
+   "vu": "2027-01-01"
+  },
+  "lodgein": {
+   "vu": "2027-01-01"
+  },
+  "timhotellouvre": {
+   "vu": "2027-01-01"
+  },
+  "deboisec": {
+   "vu": "2027-01-01",
+   "nom": "DEBOISEC",
+   "siren": "440351997",
+   "commune": "SAINT-CYR",
+   "secteur": "Industrie et services"
+  },
+  "cmtra": {
+   "vu": "2027-01-01"
+  },
+  "twimmo": {
+   "vu": "2027-01-01",
+   "nom": "TWIMMO",
+   "siren": "504667189",
+   "commune": "ANTIBES",
+   "secteur": "Numérique"
+  },
+  "savoirfairedecouverte": {
+   "vu": "2027-01-01"
+  },
+  "novencia": {
+   "vu": "2027-01-01"
+  },
+  "technologystrategy": {
+   "vu": "2027-01-01",
+   "nom": "TECHNOLOGY & STRATEGY GROUPE",
+   "siren": "810321992",
+   "commune": "SCHILTIGHEIM",
+   "secteur": null
+  },
+  "mrbricolage": {
+   "vu": "2027-01-01",
+   "nom": "MR.BRICOLAGE",
+   "siren": "348033473",
+   "commune": "LA CHAPELLE-SAINT-MESMIN",
+   "secteur": "Commerce"
+  },
+  "banquecentraleluxembourg": {
+   "vu": "2027-01-01"
+  },
+  "hotelquartierbercysquare": {
+   "vu": "2027-01-01"
+  },
+  "suez": {
+   "vu": "2027-01-01",
+   "nom": "SUEZ",
+   "siren": "901644989",
+   "commune": "PUTEAUX",
+   "secteur": "Industrie et services"
+  },
+  "hotelgrandtetras": {
+   "vu": "2027-01-01"
+  },
+  "essorgendarmerie": {
+   "vu": "2027-01-01"
+  },
+  "sostrenegrene": {
+   "vu": "2027-01-01"
+  },
+  "antaiamendesgouvfr": {
+   "vu": "2027-01-01"
+  },
+  "ankamashop": {
+   "vu": "2027-01-01"
+  },
+  "heymondo": {
+   "vu": "2027-01-01"
+  },
+  "agencenationaletraitementautomatiseinfractions": {
+   "vu": "2027-01-01",
+   "nom": "AGENCE NATIONALE DE TRAITEMENT AUTOMATISE DES INFRACTIONS",
+   "siren": "130014541",
+   "commune": "RENNES",
+   "secteur": null
+  },
+  "simulassur": {
+   "vu": "2027-01-01"
+  },
+  "emma": {
+   "vu": "2027-01-01"
+  },
+  "ikea": {
+   "vu": "2027-01-01"
+  },
+  "myvariations": {
+   "vu": "2027-01-01"
+  },
+  "speedo": {
+   "vu": "2027-01-01"
+  },
+  "libertic": {
+   "vu": "2027-01-01"
+  },
+  "linvosges": {
+   "vu": "2027-01-01",
+   "nom": "LINVOSGES",
+   "siren": "475682480",
+   "commune": "GERARDMER",
+   "secteur": "Commerce"
+  },
+  "screwfix": {
+   "vu": "2027-01-01",
+   "nom": "SCREWFIX",
+   "siren": "539527556",
+   "commune": "TEMPLEMARS",
+   "secteur": "Commerce"
+  },
+  "onthatass": {
+   "vu": "2027-01-01"
+  },
+  "centrenationaluvresuniversitairesetscolaires": {
+   "vu": "2027-01-01"
+  },
+  "brasimmobilier": {
+   "vu": "2027-01-01"
+  },
+  "alphatango": {
+   "vu": "2027-01-01"
+  },
+  "alternativeseconomiques": {
+   "vu": "2027-01-01"
+  },
+  "euroguitar": {
+   "vu": "2027-01-01"
+  },
+  "fulli": {
+   "vu": "2027-01-01"
+  },
+  "hypersuperstdah": {
+   "vu": "2027-01-01",
+   "nom": "HYPERSUPERS - TDAH FRANCE",
+   "siren": "448613158",
+   "commune": "PARIS",
+   "secteur": "Sport et associations"
+  },
+  "institutsuperieurformationenseignementcatholique": {
+   "vu": "2027-01-01"
+  },
+  "monclub": {
+   "vu": "2027-01-01"
+  },
+  "commissioncarteidentitejournalistesprofessionnels": {
+   "vu": "2027-01-01"
+  },
+  "trmnl": {
+   "vu": "2027-01-01"
+  },
+  "zerotier": {
+   "vu": "2027-01-01"
+  },
+  "itchio": {
+   "vu": "2027-01-01"
+  },
+  "meet5": {
+   "vu": "2027-01-01"
+  },
+  "birkenstock": {
+   "vu": "2027-01-01",
+   "nom": "BIRKENSTOCK FRANCE",
+   "siren": "889913265",
+   "commune": "PARIS 03",
+   "secteur": "Commerce"
+  },
+  "cycletyres": {
+   "vu": "2027-01-01"
+  },
+  "cyclo": {
+   "vu": "2027-01-01"
+  },
+  "patagonia": {
+   "vu": "2027-01-01"
+  },
+  "rolex": {
+   "vu": "2027-01-01",
+   "nom": "ROLEX FRANCE",
+   "siren": "542073366",
+   "commune": "PARIS",
+   "secteur": "Commerce"
+  },
+  "heelys": {
+   "vu": "2027-01-01"
+  },
+  "julesverne": {
+   "vu": "2027-01-01"
+  },
+  "nativeinstruments": {
+   "vu": "2027-01-01"
+  },
+  "playbacpresse": {
+   "vu": "2027-01-01"
+  },
+  "clubmed": {
+   "vu": "2027-01-01",
+   "nom": "CLUB MED",
+   "siren": "572185684",
+   "commune": "PARIS",
+   "secteur": "Commerce"
+  },
+  "louvrehotelsgroup": {
+   "vu": "2027-01-01",
+   "nom": "LOUVRE HOTELS GROUP",
+   "siren": "309071942",
+   "commune": "PUTEAUX",
+   "secteur": null
+  },
+  "akkodis": {
+   "vu": "2027-01-01",
+   "nom": "AKKODIS FRANCE SAS",
+   "siren": "391136108",
+   "commune": "VILLEURBANNE",
+   "secteur": "Industrie et services"
+  },
+  "assurimo": {
+   "vu": "2027-01-01"
+  },
+  "booking": {
+   "vu": "2027-01-01"
+  },
+  "coucousuzette": {
+   "vu": "2027-01-01",
+   "nom": "COUCOU SUZETTE",
+   "siren": "820527042",
+   "commune": "PARIS",
+   "secteur": "Commerce"
+  },
+  "domifa": {
+   "vu": "2027-01-01"
+  },
+  "grist": {
+   "vu": "2027-01-01"
+  },
+  "associationancienselevesprytaneenationalmilitaire": {
+   "vu": "2027-01-01"
+  },
+  "dayuse": {
+   "vu": "2027-01-01"
+  },
+  "deferlante": {
+   "vu": "2027-01-01"
+  },
+  "luminairefr": {
+   "vu": "2027-01-01"
+  },
+  "nocodb": {
+   "vu": "2027-01-01"
+  },
+  "sensilab": {
+   "vu": "2027-01-01"
+  },
+  "cotrallab": {
+   "vu": "2027-01-01",
+   "nom": "COTRAL LAB",
+   "siren": "402960637",
+   "commune": "CONDE-EN-NORMANDIE",
+   "secteur": "Commerce"
+  },
+  "darjeeling": {
+   "vu": "2027-01-01"
+  },
+  "primotexto": {
+   "vu": "2027-01-01"
+  },
+  "123magnet": {
+   "vu": "2027-01-01"
+  },
+  "cerballiance": {
+   "vu": "2027-01-01"
+  },
+  "cosmediterranee": {
+   "vu": "2027-01-01",
+   "nom": "COS MEDITERRANEE",
+   "siren": "775713696",
+   "commune": "TOULON",
+   "secteur": "Santé"
+  },
+  "remarkable": {
+   "vu": "2027-01-01"
+  },
+  "atida": {
+   "vu": "2027-01-01"
+  },
+  "nudiejeans": {
+   "vu": "2027-01-01"
+  },
+  "9gag": {
+   "vu": "2027-01-01"
+  },
+  "brandshelter": {
+   "vu": "2027-01-01"
+  },
+  "haix": {
+   "vu": "2027-01-01"
+  },
+  "leocare": {
+   "vu": "2027-01-01"
+  },
+  "clarensautomobiles": {
+   "vu": "2027-01-01",
+   "nom": "CLARENS AUTOMOBILES",
+   "siren": "414954743",
+   "commune": "ESSARTS-EN-BOCAGE",
+   "secteur": "Commerce"
+  },
+  "nestle": {
+   "vu": "2027-01-01",
+   "nom": "NESTLE FRANCE",
+   "siren": "542014428",
+   "commune": "ISSY-LES-MOULINEAUX",
+   "secteur": "Industrie et services"
+  },
+  "biopathlaboratoires": {
+   "vu": "2027-01-01"
+  },
+  "clermontmetropole": {
+   "vu": "2027-01-01"
+  },
+  "clickoutil": {
+   "vu": "2027-01-01"
+  },
+  "snipes": {
+   "vu": "2027-01-01"
+  },
+  "cerclemarais": {
+   "vu": "2027-01-01",
+   "nom": "CERCLE DU MARAIS",
+   "siren": "420327652",
+   "commune": "PARIS",
+   "secteur": "Sport et associations"
+  },
+  "youvape": {
+   "vu": "2027-01-01"
+  },
+  "quadlock": {
+   "vu": "2027-01-01"
+  }
+ }
+}
