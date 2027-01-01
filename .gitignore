@@ -3,3 +3,17 @@ __pycache__/
 site/data/etat.json
 site/feed.xml
 site/data/incidents.csv
+# Pages et flux fabriqués à chaque passage
+site/incident/
+site/prestataire/
+site/bilan/
+site/flux/
+site/prestataires.html
+site/bilans.html
+site/flux.html
+site/en/incident/
+site/en/prestataire/
+site/en/bilan/
+site/en/prestataires.html
+site/en/bilans.html
+site/en/flux.html
