@@ -114,6 +114,7 @@ def lire_flux(corps):
         if titre and lien and quand:
             articles.append({"titre": titre, "url": lien, "date": quand,
                              "chapo": propre(champs.get("description") or champs.get("summary"), 600),
+                             "entete": propre((champs.get("description") or "").strip().split("\n")[0], 600),
                              "categorie": plat(propre(champs.get("category")))})
     if not articles:
         raise ValueError("aucun article lisible dans le flux")
@@ -333,15 +334,21 @@ def analyser(article, source, rep):
             "statut": STATUT_SOURCE.get(article.get("categorie"), "Revendiqué" if "revendi" in chapo else "Signalé") if liste else statut(titre)}
 
 
+COLLE = re.compile(
+    r"(?<=[\w»)]) (?=(?:Le|La|Les|Un|Une|Des|Du|Dans|Selon|Après|Même|Nouvelle?s?|Spécialisée?|Ce|Cette|Ironie|Décidément|INTERVIEW|[LD][’'][A-ZÉ]\w+) )"
+    r"|(?<!\b[dDlL]e)(?<!\bdu)(?<!\bdes)(?<!\bla)(?<!\bles)(?<!\bchez)(?<!\bet)(?<!\bà)(?<!\bpar)(?<!\bpour)(?<=[a-zà-ÿ0-9»)]) "
+    r"(?=[A-ZÉÈ][\w’'.&+-]+(?:,| informe| confirme| et [a-z]| de [a-z]| d['’][a-z]))")
+
+
 def premiere_phrase(texte, nom=""):
     """Le titre placé en tête du chapô, sans la suite de l'article collée derrière."""
     while nom and plat(texte).startswith(plat(nom) + " : "):
         texte = texte[len(nom) + 3:]
     phrase = re.split(r"\s*(?:…|\.\.\.|[.!?] |Mise à jour|Mis à jour|\[Mise)", texte)[0]
-    # Une majuscule d'article en pleine phrase, sans ponctuation avant : une autre phrase commence.
-    suite = re.search(r"(?<=[\w»)]) (?=(?:Le|La|Les|Un|Une|Des|Du|Dans|Selon|Après|Nouvelle?|Spécialisée?|Ce|Cette|L[’']\w+) )", phrase[35:])
+    # Une majuscule en pleine phrase, sans ponctuation avant : la suite de l'article est collée au titre.
+    suite = COLLE.search(phrase, 35)
     if suite:
-        phrase = phrase[:35 + suite.start()]
+        phrase = phrase[:suite.start()]
     return phrase if len(phrase) <= 150 else phrase[:150].rsplit(" ", 1)[0] + "…"
 
 
@@ -558,7 +565,7 @@ def principal(maintenant=None, charger=telecharger):
                 if trouve:
                     if s.get("titre_organisme") and a["chapo"]:      # le titre n'est qu'un nom : on montre le début du chapô
                         nom = nettoyer_organisme(a["titre"]) or a["titre"]
-                        a["titre"] = nom + " : " + premiere_phrase(a["chapo"], nom)
+                        a["titre"] = nom + " : " + premiere_phrase(a["entete"] or a["chapo"], nom)
                     ajouter(incidents, a, s, trouve)
                     connus.add(a["url"])
                     nouveaux += 1
