@@ -1,0 +1,75 @@
+import datetime as dt
+import json
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "collecte"))
+import collecte as c
+
+REP = c.Reperes(c.lire(c.ICI / "lieux.json", {}), c.lire(c.ICI / "organismes.json", {}))
+FR, AUTRE = {"nom": "A", "france": True}, {"nom": "B"}
+T0 = dt.datetime(2026, 12, 31, 12, tzinfo=c.UTC)
+
+
+def voir(titre, source=FR):
+    r = c.analyser({"titre": titre, "chapo": ""}, source, REP)
+    return r and (r["organisme"], r["lieu"] and r["lieu"]["nom"], r["statut"])
+
+
+class Tri(unittest.TestCase):
+    def test_incidents(self):
+        for titre, attendu in {
+            "Ville de Yerres : fuite de données revendiquée, environ 36 000 personnes": ("Ville de Yerres", "Yerres", "Revendiqué"),
+            "Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués": ("France Titres (ANTS)", None, "Revendiqué"),
+            "La Banque Populaire alerte ses clients après une cyberattaque": ("Banque populaire", None, "Confirmé"),
+            "Cyberattaque à Bourges : le site de la mairie piraté, aucune fuite de données confirmée": ("Bourges", "Bourges", "Signalé"),
+            "Jeunes sapeurs-pompiers de Suippes : fuite revendiquée, environ 466 personnes concernées": ("Jeunes sapeurs-pompiers de Suippes", "Suippes", "Revendiqué"),
+            "Cartes d’identité, données personnelles : la mairie de La Ciotat victime d’une cyberattaque": ("Mairie de La Ciotat", "La Ciotat", "Signalé"),
+        }.items():
+            with self.subTest(titre):
+                self.assertEqual(voir(titre), attendu)
+
+    def test_hors_sujet(self):
+        for titre in ("Crypto.com, 2,9 millions d'adresses électroniques à vendre",
+                      "Gemini : du code de Google dérobé lors d'une cyberattaque",
+                      "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+                      "Cyberattaques en France : que disent vraiment les chiffres de 2026 ?",
+                      "Guerre des forums pirates : DarkForums pris pour cible",
+                      "Voiture électrique : quelle enseigne propose les meilleurs prix ?"):
+            with self.subTest(titre):
+                self.assertIsNone(voir(titre, AUTRE))
+
+    def test_regroupement(self):
+        incidents = []
+        for titre in ("Le hacker 0xRuby pirate Bourges pour provoquer le ministre", "Cyberattaque à Bourges : le site de la mairie piraté",
+                      "ANTS : une nouvelle cyberattaque confirmée", "Cyberattaque de France Titres : 120 millions de lignes revendiquées"):
+            a = {"titre": titre, "chapo": "", "url": "https://x.fr/" + str(len(titre)), "date": T0}
+            c.ajouter(incidents, a, FR, c.analyser(a, FR, REP))
+        self.assertEqual([len(i["articles"]) for i in incidents], [2, 2])
+        self.assertEqual(incidents[1]["statut"], "Confirmé")
+
+
+class Donnees(unittest.TestCase):
+    def test_flux(self):
+        rss = b"""\n<?xml version="1.0"?><rss version="2.0"><channel><item><title>A &amp; B</title><link>https://a.fr/1</link>
+        <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate></item><item><title>X</title><link>javascript:alert(1)</link>
+        <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate></item></channel></rss>"""
+        self.assertEqual([a["titre"] for a in c.lire_flux(rss)], ["A & B"])
+        with self.assertRaises(ValueError):
+            c.lire_flux(b'<!DOCTYPE r [<!ENTITY a "b">]><rss/>')
+
+    def test_cnil(self):
+        for d in ("2026-05", "15/05/2026", "05/2026", "2026-05-15"):
+            self.assertEqual(c.cnil_par_mois("Date de réception;Secteur\n" + f"{d};x\n" * 1200), {"2026-05": 1200})
+        with self.assertRaises(ValueError):
+            c.cnil_par_mois("Date;Secteur\n" + "n/a;x\n" * 1200)
+
+    def test_rancongiciels_sans_nom(self):
+        r = c.totaux_rancongiciels([{"post_title": "SECRET SA", "website": "secret.fr", "group_name": "g", "discovered": "2026-12-29T07:26:20.491500+00:00"}], T0)
+        self.assertNotIn("secret", json.dumps(r).lower())
+        self.assertEqual((r["total_annee"], r["semaines"][-1]["n"]), (1, 1))
+
+
+if __name__ == "__main__":
+    unittest.main()
