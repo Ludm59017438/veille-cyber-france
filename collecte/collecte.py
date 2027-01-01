@@ -742,7 +742,7 @@ def corriger(incidents, corrections, rep):
             continue
         for cle in adresses | {i["id"]}:
             c = corrections.get("modifier", {}).get(cle, {})
-            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep", "methodes", "cves", "attaquants")})
+            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep", "donnees", "methodes", "cves", "attaquants")})
             if "lieu" in c:
                 for k in ("lieu", "x", "y"):
                     i.pop(k, None)
@@ -1158,6 +1158,15 @@ def maj_sanctions(chiffres, fil, incidents):
     chiffres["sanctions"] = sorted(liste, key=lambda s: s["date"], reverse=True)
 
 
+def version_du_site():
+    """Le numéro en tête de CHANGELOG.md, affiché sur la page « À propos »."""
+    try:
+        m = re.search(r"^## (\d+\.\d+\.\d+) - ", (ICI.parent / "CHANGELOG.md").read_text(encoding="utf-8"), re.M)
+    except OSError:
+        m = None
+    return m and m.group(1)
+
+
 def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     maintenant = maintenant or dt.datetime.now(UTC)
     config = lire(ICI / "sources.json", {})
@@ -1183,7 +1192,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         if a["rubrique"] == "Actualité" and a.get("langue") != "en":
             a["rubrique"] = rubrique(a, {}) or "Actualité"
     connus = {a["url"]: i for i in incidents for a in i["articles"]}
-    etat = {"maj": maintenant.isoformat(timespec="seconds"), "sources": [], "alerte": None}
+    etat = {"maj": maintenant.isoformat(timespec="seconds"), "sources": [], "alerte": None, "version": version_du_site()}
 
     def essai(nom, site, action):
         ligne = {"nom": nom, "site": site, "ok": True}

@@ -13,6 +13,11 @@
   },
   "geodis-groupe-sncf-2026-12-28": {
    "statut": "Confirmé"
+  },
+  "regie-janin-2026-12-31": {
+   "donnees": [
+    "E-mail"
+   ]
   }
  },
  "detacher": {
