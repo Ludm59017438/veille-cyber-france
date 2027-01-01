@@ -561,9 +561,10 @@ def repartition(lignes, mois_des_lignes, retenus, entete, motif):
     compte = Counter()
     for l, m in zip(lignes, mois_des_lignes):
         if m in retenus and len(l) > col:
-            for v in re.split(r"\s*[|;]\s*", l[col]):
-                if v.strip():
-                    compte[propre(v, 90)] += 1
+            # « Commerce ; réparation d''automobiles… » est un seul secteur : on garde sa première partie.
+            v = propre(re.split(r"\s*;\s*", l[col])[0].replace("''", "'"), 90)
+            if v:
+                compte[v] += 1
     return [{"nom": v, "n": n} for v, n in compte.most_common(8)] if 2 <= len(compte) <= 400 and not any(mois_de(v) for v in compte) else []
 
 
@@ -602,11 +603,11 @@ def cnil_par_mois(texte, details=None):
 
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 6:
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 7:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
-    if res["url"] != bloc.get("fichier") or bloc.get("version") != 6:
+    if res["url"] != bloc.get("fichier") or bloc.get("version") != 7:
         corps = charger(res["url"], limite=80_000_000)
         if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
             texte = corps.decode("utf-16")
@@ -617,7 +618,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("cp1252")
         details = {}
         mois = cnil_par_mois(texte, details)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=6, **details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=7, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
