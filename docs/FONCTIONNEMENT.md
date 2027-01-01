@@ -92,6 +92,10 @@ Un article devient un incident s'il annonce une attaque ou une fuite, qu'il touc
 
 Les fiches que Bonjour la fuite juge douteuses sont écartées.
 
+**Dates impossibles.** Un incident ne peut pas dater de demain. Un jour ou deux d'avance viennent d'un décalage horaire : la date devient celle du jour. Au-delà, c'est une faute d'année dans la source (« 28 décembre 2027 » lu le 1er janvier 2027) : le site recule d'un an.
+
+**Ce que compte l'accueil.** L'histogramme a une barre par jour sur 7 et 30 jours, une barre par semaine sur 90 jours. La somme des barres est toujours le total affiché au-dessus. Un clic sur une barre, un secteur, un département ou une ville filtre exactement les incidents comptés. Le bouton rose annule le filtre. « Une attaque, plusieurs victimes » porte sur 90 jours ; la page de chaque prestataire, elle, remonte à 2024.
+
 ## Les méthodes d'attaque et les failles
 
 Le code est dans `collecte/failles.py`.
