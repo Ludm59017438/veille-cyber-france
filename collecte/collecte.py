@@ -169,8 +169,8 @@ REVENDIQUE = re.compile(r"revendi[qc]|affirme|pretend|\baurait|\bseraient?\b|pou
 SECTEURS = [
     ("Santé", r"hopital|hospitali|\bchu\b|clinique|sante\b|medica|laboratoire|pharma|ophtalmo|dentaire|patients"),
     ("Éducation", r"lycee|universit|\becoles?\b|college|campus|etudiant|academie|eleves|parcoursup|formation"),
-    ("Collectivité", r"\bmairie|\bville de|commune\b|departement|\bregion\b|metropole|agglomeration|municipal|collectivite"),
-    ("État", r"ministere|prefecture|\.gouv\.|impots|gendarmerie|police nationale|agence nationale"),
+    ("Collectivité", r"\bmairie|\bville d[e']|commune\b|communal|departement|\bregion\b|metropole|agglomeration|municipal|collectivite"),
+    ("État", r"ministere|prefecture|\.gouv\.|impots|gendarmerie|police nationale|agence nationale|chambre de commerce"),
     ("Immobilier", r"immobili|syndic|copropri|loyers|logement|bailleur"),
     ("Banque et assurance", r"banque|banc?aire|assuranc|mutuelle|credit |fraude|transactions"),
     ("Sport et associations", r"federation|association|\bclub\b|sapeurs-pompiers|\bstade\b|loge |salles? de sport|gymnast|licencies|sportive"),
@@ -195,7 +195,9 @@ class Reperes:
         self.sans_tiret = {k.replace("'", "-").replace(" ", "-"): v for k, v in self.lieux.items()}
         self.deps = {plat(n): {"nom": n, "x": x, "y": y, "pop": 0, "dep": ""} for n, (x, y) in lieux["departements"].items()}
         self.organismes = []
-        self.sieges = {n: self.lieux.get(plat(v)) for n, v in organismes.get("sieges", {}).items()}
+        self.noms = {plat(n): v for n, v in organismes.get("noms", {}).items()}
+        self.sieges = {plat(n): self.lieux.get(plat(v)) for n, v in organismes.get("sieges", {}).items()}
+        self.sieges.update({n: self.lieux.get(plat(v[1])) for n, v in self.noms.items() if v[1]})
         for nom, secteur, autres in organismes["organismes"]:
             for a in {nom, *autres}:
                 court = len(a) <= 7      # noms courts (Free, Caf, Orange) : la casse doit être exacte
@@ -505,14 +507,16 @@ def enrichir(i, rep):
     """Ce qui se déduit des titres : secteur, département, nombre de personnes, prestataire."""
     titres = " . ".join([i.get("resume") or ""] + [a["titre"] for a in i["articles"]])
     i["secteur"] = SECTEUR_UNIQUE.get(i["secteur"], i["secteur"])
+    if plat(i.get("organisme") or "") in rep.noms:
+        i["secteur"] = rep.noms[plat(i["organisme"])][0]
     if i["secteur"] == "Autre":
         i["secteur"] = secteur_de((i.get("organisme") or "") + " " + titres)
     if i.get("lieu"):
         cle = plat(i["lieu"])
         v = rep.lieux.get(cle)
         i["dep"] = rep.deps[cle]["nom"] if cle in rep.deps and cle != "paris" else rep.codes.get(v["dep"]) if v else None
-    elif rep.sieges.get(i.get("organisme")):      # aucune ville citée : on place l'organisme à son siège, et on le dit
-        v = rep.sieges[i["organisme"]]
+    elif rep.sieges.get(plat(i.get("organisme") or "")):      # aucune ville citée : on place l'organisme à son siège, et on le dit
+        v = rep.sieges[plat(i["organisme"])]
         i["siege"] = {"lieu": v["nom"], "x": v["x"], "y": v["y"]}
     if i.get("lieu"):
         i.pop("siege", None)
@@ -580,7 +584,7 @@ def repartition(lignes, mois_des_lignes, retenus, entete, motif, plusieurs=False
             # « Commerce ; réparation d''automobiles… » est un seul secteur : on garde sa première partie.
             brut = l[col].replace("''", "'")
             if plusieurs:      # plusieurs réponses séparées par des virgules, chacune avec ses exemples entre parenthèses
-                valeurs = {propre(v, 90) for v in re.split(r"[,;]", re.sub(r"\([^)]*\)?", "", brut))}
+                valeurs = {propre(v, 90) for v in re.split(r";|,\s*(?=[A-ZÉÈÀÊ])", re.sub(r"\([^)]*\)?", "", brut))}
             else:
                 valeurs = {propre(re.split(r"\s*;\s*", brut)[0], 90)}
             for v in valeurs:
@@ -625,7 +629,7 @@ def cnil_par_mois(texte, details=None):
 
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 8:
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 9:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
@@ -640,7 +644,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("cp1252")
         details = {}
         mois = cnil_par_mois(texte, details)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=8, **details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=9, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
@@ -821,10 +825,10 @@ def integrer_fuites(incidents, fiches, rep):
             i = {"id": ref.replace("_", "-")[:70], "ref": ref, "date": jour, "dernier": jour + "T12:00:00+00:00", "organisme": organisme, "secteur": secteur,
                  "statut": etat_fuite, "articles": [article]}
             lieu = trouver_lieu(nom + " :", rep)
-            sans_tiret = plat(re.sub(r"^(?:mairie|ville|commune) (?:de |d')", "", nom, flags=re.I)).replace(" ", "-")
-            if genre == "public_authority" or plat(nom).startswith(("saint", "mairie", "ville de", "commune")):
+            sans_tiret = plat(re.sub(r"^(?:mairie|ville|commune) (?:de |d')", "", nom.replace("’", "'"), flags=re.I)).replace(" ", "-").replace("'", "-")
+            if genre == "public_authority" or plat(nom).startswith(("saint", "mairie", "ville d", "commune")):
                 exact = rep.sans_tiret.get(sans_tiret)
-                lieu = exact or lieu
+                lieu = exact or (None if plat(nom).startswith(("saint", "mairie", "commune")) else lieu)      # jamais une commune au nom voisin
                 if exact and i["secteur"] == "Autre":
                     i["secteur"] = "Collectivité"
             elif lieu and plat(lieu["nom"]) == plat(nom):      # une marque peut porter le nom d'une ville
@@ -969,6 +973,13 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     def bonjour_la_fuite():
         bloc = chiffres.setdefault("fuites", {})
         avant = date_de(bloc.get("maj"))
+        if bloc.get("version") != 2:      # règles de lecture changées : on relit toutes les fiches
+            avant = None
+            for i in incidents:
+                i["articles"] = [a for a in i["articles"] if a["source"] != "Bonjour la fuite"]
+                i.pop("ref", None)
+                i.pop("refs", None)
+            incidents[:] = [i for i in incidents if i["articles"]]
         if avant and maintenant - avant < dt.timedelta(hours=6):
             return {"lus": bloc.get("fiches", 0)}
         with tempfile.TemporaryDirectory() as dossier:
@@ -976,7 +987,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         if len(fiches) < 100:
             raise ValueError("trop peu de fiches lues")
         nouveaux, illisibles = integrer_fuites(incidents, fiches, rep)
-        bloc.update(maj=maintenant.isoformat(timespec="seconds"), fiches=len(fiches), illisibles=illisibles)
+        bloc.update(version=2, maj=maintenant.isoformat(timespec="seconds"), fiches=len(fiches), illisibles=illisibles)
         return {"lus": len(fiches), "nouveaux": nouveaux}
     essai("Bonjour la fuite", "https://bonjourlafuite.eu.org", bonjour_la_fuite)
     # Une source à l'essai qui ne répond pas est notée à part, sans encombrer la page.
