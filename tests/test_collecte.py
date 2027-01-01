@@ -62,6 +62,14 @@ class Tri(unittest.TestCase):
         self.assertEqual(c.rubrique({"titre": "Deux hackers interpellés à Lille"}, AUTRE), "Justice")
         self.assertIsNone(c.rubrique({"titre": "Cinq applications pour le Nouvel An"}, AUTRE))
 
+    def test_presse_generale(self):
+        self.assertEqual(voir("IA : Le Français Mistral confirme avoir été victime d’une cyberattaque", AUTRE), ("Mistral AI", None, "Confirmé"))
+        self.assertEqual(voir("Cyberattaque : Le site de la ville de Bourges piraté, le hacker interpelle Laurent Nuñez", AUTRE)[1], "Bourges")
+        for titre in ("Cyberattaques : le gouvernement français prend une décision radicale pour protéger ses sites",
+                      "Après Mistral et Google, Anthropic dans le viseur des pirates",
+                      "Les bons réflexes à avoir en cas de fuite de données"):
+            self.assertIsNone(voir(titre, AUTRE))
+
     def test_hors_sujet(self):
         for titre in ("Crypto.com, 2,9 millions d'adresses électroniques à vendre",
                       "Gemini : du code de Google dérobé lors d'une cyberattaque",
