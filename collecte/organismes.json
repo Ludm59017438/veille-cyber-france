@@ -1,6 +1,7 @@
 {
   "_aide": "Organismes français connus : nom affiché, secteur, autres noms. Ajouter une ligne aide le site à reconnaître un organisme et à réunir les articles qui parlent de lui. 'sieges' : la ville du siège, utilisée sur la carte quand aucun article ne cite de ville.",
   "organismes": [
+    ["Ministère du Logement", "État", ["Ministère de la Ville et du Logement", "Ministère chargé du Logement"]],
     ["France Titres (ANTS)", "État", ["France Titres", "ANTS", "Agence nationale des titres sécurisés"]],
     ["Antai, amendes.gouv.fr", "État", ["Antai", "amendes.gouv.fr"]],
     ["Parcoursup", "État", []],
@@ -78,6 +79,7 @@
   "_aide_noms": "Secteur et siège des noms exacts ci-dessous. Ils ne servent pas à repérer un organisme dans un titre de presse.",
   "prestataires": {"Softway Madical": "Softway Medical", "Mon Club": "MonClub", "EXALTO": "Exalto", "Resamania et MaSalleDeSport": "Resamania"},
   "noms": {
+    "Grand Paris Grand Est": ["Collectivité", null],
     "Skello": ["Numérique", null],
     "Maileva": ["Numérique", null],
     "Carvivo": ["Numérique", null],
