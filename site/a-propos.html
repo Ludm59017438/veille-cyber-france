@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>À propos, Veille cyber France</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a></nav><div class="langues"><strong>FR</strong><a href="en/a-propos.html" hreflang="en" lang="en" title="English version">EN</a></div></div></header>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour à l'accueil</a><a href="concerne.html">Suis-je concerné ?</a><a href="failles.html">Failles</a><a href="registre.html">Registre</a><a href="bilans.html">Bilans</a></nav><div class="langues"><strong>FR</strong><a href="en/a-propos.html" hreflang="en" lang="en" title="English version">EN</a></div></div></header>
 <main class="bande"><div class="large"><div class="texte">
 <h1>À propos</h1>
 <p>Ce site réunit les cyberattaques et fuites de données signalées en France. Chaque incident renvoie vers les articles qui en parlent.</p>
@@ -45,17 +45,26 @@
 <p>Les secteurs, départements, prestataires et nombres de personnes sont déduits des titres d'articles. Ils montrent ce que ces sources racontent, pas l'ensemble des attaques. Un nombre annoncé par un pirate peut être exagéré.</p>
 <p>« Inhabituel » veut dire plus du double du niveau médian, sur 13 semaines pour les rançongiciels et sur 90 jours pour les attaques web.</p>
 
+<h2>Siège et secteur des organismes</h2>
+<p>Quand aucune source ne donne la ville ou le métier d'un organisme, le site cherche son nom dans l'annuaire public des entreprises. Il ne retient une société que si elle est la seule à pouvoir correspondre. L'information est alors signalée sur la page de l'incident.</p>
+
+<h2>Sanctions de la CNIL</h2>
+<p>Le site relie une amende à une fuite quand la CNIL nomme l'organisme et que sa décision porte sur cette fuite. La plupart des sanctions sont anonymes : elles ne sont pas reprises, même quand la presse avance un nom.</p>
+
+<h2>Bilans mensuels</h2>
+<p>Ils sont écrits automatiquement à partir du registre. Depuis décembre 2026, le site lit bien plus de sources qu'avant. L'évolution d'un mois à l'autre est donc mesurée sur le seul recensement Bonjour la fuite.</p>
+
 <h2 id="erreur">Signaler une erreur</h2>
 <p>Un organisme mal nommé, une ville fausse, un incident à retirer ? <a id="lien-erreur" href="https://github.com">Écrivez-nous sur GitHub</a>, avec le nom de l'incident et ce qu'il faut corriger.</p>
 
 <h2>Vie privée</h2>
-<p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Le choix de la langue est gardé dans votre navigateur, et n'est envoyé nulle part. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
+<p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Les noms tapés dans « Suis-je concerné ? » restent dans votre navigateur. Le choix de la langue est gardé dans votre navigateur, et n'est envoyé nulle part. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
 
 <h2>Mentions légales</h2>
 <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 
 <h2>Crédits</h2>
-<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. ATT&amp;CK® : <span lang="en">© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Nombre de comptes : <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. Alertes britanniques : NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Fiches de fuites : <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, licence MIT. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Failles : <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">catalogue KEV de la CISA</a>, CC0, <a href="https://www.cve.org">programme CVE</a> et <a href="https://www.first.org/epss">EPSS de FIRST</a> ; ces organismes ne cautionnent pas ce site. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
+<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. ATT&amp;CK® : <span lang="en">© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Nombre de comptes : <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. Alertes britanniques : NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Fiches de fuites : <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, licence MIT. Siège et secteur : <a href="https://recherche-entreprises.api.gouv.fr">API Recherche d'entreprises</a>, Licence Ouverte 2.0. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> et <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Failles : <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">catalogue KEV de la CISA</a>, CC0, <a href="https://www.cve.org">programme CVE</a> et <a href="https://www.first.org/epss">EPSS de FIRST</a> ; ces organismes ne cautionnent pas ce site. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
 </div></div></main>
 <script src="langue.js"></script>
 <script src="a-propos.js"></script>

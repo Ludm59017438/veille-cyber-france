@@ -6,6 +6,7 @@
 <title>Veille cyber France</title>
 <meta name="description" content="Les cyberattaques et fuites de données signalées en France par la presse : qui, où et quand. Mis à jour toutes les 30 minutes.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta property="og:type" content="website"><meta property="og:title" content="Veille cyber France"><meta property="og:description" content="Les cyberattaques et fuites de données signalées en France par la presse : qui, où et quand. Mis à jour toutes les 30 minutes."><meta property="og:url" content="https://ludm59017438.github.io/veille-cyber-france/"><meta property="og:image" content="https://ludm59017438.github.io/veille-cyber-france/partage.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="en/index.html">
@@ -17,11 +18,13 @@
     <strong class="nom">Veille cyber France</strong>
     <nav aria-label="Sections">
       <a href="#incidents">Incidents</a>
+      <a href="concerne.html">Suis-je concerné ?</a>
       <a href="#analyse">Analyse</a>
       <a href="#chiffres">Chiffres</a>
       <a href="#actualites">Actualités</a>
       <a href="failles.html">Failles</a>
       <a href="registre.html">Registre</a>
+      <a href="bilans.html">Bilans</a>
       <a href="a-propos.html">À propos</a>
     </nav>
     <div class="langues"><strong>FR</strong><a href="en/index.html" hreflang="en" lang="en" title="English version">EN</a></div>
@@ -95,6 +98,7 @@
     <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Voici ceux qui reviennent plusieurs fois.</p>
     <div id="cascades" class="colonnes"></div>
     <p id="autres-presta" class="note"></p>
+    <p><a class="bouton" href="prestataires.html">Voir tous les prestataires</a></p>
   </div>
 </section>
 
@@ -142,6 +146,11 @@
       <p class="note">Ce sont des revendications de criminels, souvent fausses. Les techniques habituelles décrivent le groupe, pas chaque attaque. Le nom des victimes n'est pas repris dans ces totaux. En orange : plus du double d'une semaine habituelle. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
     </div>
   </div>
+    <div id="sanctions" class="sous" hidden>
+      <h2>Amendes de la CNIL liées à la sécurité</h2>
+      <ul id="sanctions-liste" class="liees"></ul>
+      <p class="note">Seulement les décisions où la CNIL nomme l'organisme. <a href="bilans.html">Voir les bilans mensuels</a></p>
+    </div>
   </div>
 </section>
 
@@ -167,7 +176,7 @@
 <footer class="bande nuit pied">
   <div class="large">
     <p>Les incidents sont rapportés par la presse et ne sont pas vérifiés par ce site. Le tri est automatique et peut se tromper : <a href="a-propos.html#erreur">signaler une erreur</a>.</p>
-    <p>Aucun cookie, aucune mesure d'audience. <a href="failles.html">Failles exploitées</a> · <a href="registre.html">Registre complet</a> · <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
+    <p>Aucun cookie, aucune mesure d'audience. <a href="failles.html">Failles exploitées</a> · <a href="registre.html">Registre complet</a> · <a href="prestataires.html">Prestataires</a> · <a href="bilans.html">Bilans mensuels</a> · <a href="flux.html">Flux RSS ciblés</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
     <p>Inspiré de <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée.</p>
   </div>
 </footer>

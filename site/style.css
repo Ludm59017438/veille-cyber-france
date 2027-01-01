@@ -138,3 +138,15 @@ html{overflow-x:clip}
 .langues{display:flex;gap:2px;font-size:15px;margin-left:auto}.langues>*{min-width:36px;min-height:32px;display:flex;align-items:center;justify-content:center;border-radius:4px}.langues strong{background:#fff;color:var(--nuit)}.langues a{color:inherit}
 .attack{font-size:.85em;white-space:nowrap}.habitudes{margin:4px 0 0;font-size:14px;color:var(--gris)}.lignes div .habitudes{display:block}
 .origine{color:var(--gris);font-size:15px}#attaquants{margin-top:32px}
+.retard{margin:0;padding:12px max(4vw,16px);background:var(--corail);color:var(--encre);font-weight:700}
+.ligne-titre h3 a,.reg th a{color:inherit;text-decoration-color:#a9b2da;text-underline-offset:3px}
+.fil-ariane{margin:0 0 8px;font-size:15px}.avis{margin:0 0 24px}.avis .statut{margin-right:8px}
+.faits{margin:0;border-top:1px solid var(--trait)}.faits div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:2px 20px;padding:10px 0;border-bottom:1px solid var(--trait)}
+.faits dt{color:var(--gris)}.faits dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.chrono{list-style:none;margin:0;padding:0}.chrono li{padding:10px 0;border-top:1px solid var(--trait)}.chrono li:first-child{border:0}.chrono time,.chrono small{display:block;font-size:14px;color:var(--gris)}
+.conseils{margin:0;padding-left:20px}.conseils li{margin:0 0 12px}
+.liees.colonnes{gap:0 40px}.liees.colonnes li:first-child{border-top:1px solid var(--trait);padding-top:9px}.liees .statut{margin-left:4px;white-space:nowrap}.liees small.donnees{display:block}
+.bilan h2{font-size:22px}.apres{margin-top:48px}
+.puces{list-style:none;margin:0 0 30px;padding:0;display:flex;flex-wrap:wrap;gap:8px}.puces a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid #a9b2da;border-radius:4px;text-decoration:none}.puces a:hover{text-decoration:underline}
+.reponse{margin:28px 0}.reponse h2{font-size:24px}.reponse h3{margin:20px 0 8px}
+@media(max-width:600px){.faits div{grid-template-columns:minmax(0,1fr)}}

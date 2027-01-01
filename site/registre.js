@@ -18,7 +18,8 @@ function dessiner() {
     const l = document.createElement('tr'), jour = document.createElement('time'), etat = document.createElement('span'), art = premier(i);
     jour.dateTime = i.date; jour.textContent = i.date.split('-').reverse().join('/');
     etat.className = 'statut ' + plat(i.statut); etat.textContent = mot(i.statut);
-    cellule(l, 'td', jour); cellule(l, 'th', i.organisme || i.lieu || mot('Organisme non précisé')).scope = 'row';
+    cellule(l, 'td', jour); const nom = document.createElement('a'); nom.href = pageIncident(i.id); nom.textContent = i.organisme || i.lieu || mot('Organisme non précisé');
+    cellule(l, 'th', nom).scope = 'row';
     cellule(l, 'td', lien(EN ? phraseAnglaise(i) : i.resume || art.titre, art.url));
     cellule(l, 'td', (i.donnees || []).map(mot).join(', '));
     const qui = cellule(l, 'td');

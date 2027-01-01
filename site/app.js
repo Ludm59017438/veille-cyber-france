@@ -72,7 +72,7 @@ function fiche(i) {
   if (i.attaquants) p.prepend(el('span', { class: 'donnees' }, t('Attribué à ', 'Attributed to '), ...attaquantDe(i)));
   i.articles.filter((a) => !vus.has(a.source) && vus.add(a.source)).forEach((a, n) => p.append(n ? ', ' : '', lien(a.source, a.url)));
   return el('article', {}, el('time', { datetime: i.date }, court(i.date)), el('div', {},
-    el('div', { class: 'ligne-titre' }, el('h3', {}, nomDe(i)), el('span', { class: 'statut ' + plat(i.statut) }, mot(i.statut))),
+    el('div', { class: 'ligne-titre' }, el('h3', {}, el('a', { href: pageIncident(i.id) }, nomDe(i))), el('span', { class: 'statut ' + plat(i.statut) }, mot(i.statut))),
     ...(EN ? [el('p', {}, phraseAnglaise(i)), el('p', { class: 'origine', lang: premier(i).langue || 'fr' }, sansNom(premier(i).titre, nomDe(i)), premier(i).langue === 'en' ? '' : el('small', { lang: 'en' }, ' (in French)'))]
       : [el('p', {}, i.resume || sansNom(premier(i).titre, nomDe(i)))]), p));
 }
@@ -179,7 +179,7 @@ function analyse() {
   const sans = mois.filter((i) => !i.dep).length;
   $('dep-note').textContent = sans ? t(`${sans} incidents sur ${mois.length} ne citent aucune ville. Les sièges ne sont pas comptés ici.`, `${sans} of ${mois.length} incidents name no town. Headquarters are not counted here.`) : '';
   const fuites = mois.filter((i) => i.personnes).sort((a, b) => b.personnes - a.personnes).slice(0, 6);
-  $('fuites').replaceChildren(...fuites.map((i) => el('li', {}, el('b', {}, nombre(i.personnes)), lien(nomDe(i), premier(i).url), `, ${mot(i.statut).toLowerCase()}`)));
+  $('fuites').replaceChildren(...fuites.map((i) => el('li', {}, el('b', {}, nombre(i.personnes)), el('a', { href: pageIncident(i.id) }, nomDe(i)), `, ${mot(i.statut).toLowerCase()}`)));
   const presta = compter(incidents.filter((i) => age(i.date) < 60), (i) => i.via);
   const plusieurs = presta.filter(([, l]) => l.length > 1).slice(0, 6), seuls = presta.filter(([, l]) => l.length === 1).map(([v, l]) => `${mot(v)} (${nomDe(l[0])})`);
   $('cascade').hidden = !plusieurs.length;
@@ -222,7 +222,7 @@ function fuites(f) {
   $('recens-mois').replaceChildren(...mois.map(([m, n]) => el('i', { title: `${nom(m)} : ${n}`, class: m === record[0] ? 'fort' : '', style: `height:${n / max * 100}%` })));
   $('recens-mois').after(el('div', { class: 'axe' }, el('span', {}, nom(mois[0][0])), el('span', {}, `maximum ${nombre(max)}`), el('span', {}, nom(mois.at(-1)[0]))));
   lignes($('recens-types'), f.types.slice(0, 11).map((t) => ({ nom: t.nom, n: Math.round(t.n / f.avec_donnees * 100) })), null, t(' %', '%'));
-  $('recens-records').replaceChildren(...f.records.slice(0, 6).map((r) => el('li', {}, el('b', {}, nombre(r.n)), lien(r.nom, r.url), `, ${court(r.date)} ${r.date.slice(0, 4)}, ${mot(r.statut).toLowerCase()}`)));
+  $('recens-records').replaceChildren(...f.records.slice(0, 6).map((r) => el('li', {}, el('b', {}, nombre(r.n)), el('a', { href: r.id ? pageIncident(r.id) : r.url }, r.nom), `, ${court(r.date)} ${r.date.slice(0, 4)}, ${mot(r.statut).toLowerCase()}`)));
 }
 
 function methodes(c) {
@@ -233,7 +233,7 @@ function methodes(c) {
   $('methodes-texte').textContent = t(`La méthode est connue pour ${nombre(m.avec)} incidents sur ${nombre(m.incidents)} en un an. Elle vient des titres et des articles accessibles, que le site lit peu à peu (${nombre(m.articles_lus)} lus).`,
     `The method is known for ${nombre(m.avec)} of ${nombre(m.incidents)} incidents in a year. It comes from headlines and from the articles this site can read (${nombre(m.articles_lus)} so far).`);
   lignes($('methodes-barres'), m.methodes);
-  $('failles-liees').replaceChildren(...(f.liees.length ? f.liees.slice(0, 6).map((l) => el('li', {}, el('strong', {}, l.nom), `, ${court(l.date)} ${l.date.slice(0, 4)}${l.pirate ? t(', selon le pirate', ', according to the attacker') : ''}`,
+  $('failles-liees').replaceChildren(...(f.liees.length ? f.liees.slice(0, 6).map((l) => el('li', {}, el('strong', {}, l.id ? el('a', { href: pageIncident(l.id) }, l.nom) : l.nom), `, ${court(l.date)} ${l.date.slice(0, 4)}${l.pirate ? t(', selon le pirate', ', according to the attacker') : ''}`,
     ...l.cves.map((x) => el('div', {}, citees[x.cve]?.produit ? citees[x.cve].produit + t(' : ', ': ') : '', failleLien(x))), el('small', {}, t('Source : ', 'Source: '), lien(l.cves[0].source, l.cves[0].url)))) : [el('li', {}, t("Aucune pour l'instant : les articles ne nomment presque jamais la faille.", 'None yet: articles almost never name the vulnerability.'))]));
   $('failles-recentes').replaceChildren(...f.recentes.slice(0, 5).map((x) => el('li', {}, el('strong', {}, `${x.editeur} ${x.produit}`.trim()), ' ', lien(x.cve, 'https://www.cve.org/CVERecord?id=' + x.cve), gravite(x))));
   $('failles-texte').textContent = t(`« Rapprochée » : l'article nomme le logiciel, pas la faille exacte. ${nombre(f.sur_30_jours)} failles ajoutées en 30 jours au catalogue américain des failles exploitées, qui en compte ${nombre(f.total)}.`,
@@ -243,8 +243,16 @@ function methodes(c) {
   $('attaquants-liste').replaceChildren(...a.slice(0, 8).map((x) => el('li', {}, el('strong', {}, x.nom), ` ${x.n} incident${x.n > 1 ? 's' : ''}`, el('div', {}, x.victimes.map((v) => v.nom).join(', ')), el('small', {}, t('Source : ', 'Source: '), lien(x.source, x.url)))));
 }
 
+// « 5 millions d'euros », « 500 000 euros »
+const euros = (v) => (v >= 1e6 ? t(`${(v / 1e6).toLocaleString(LOC)} million${v >= 2e6 ? 's' : ''} d'euros`, `€${(v / 1e6).toLocaleString(LOC)} million`) : t(`${nombre(v)} euros`, `€${nombre(v)}`));
+function sanctions(liste) {
+  $('sanctions').hidden = !liste?.length;
+  $('sanctions-liste').replaceChildren(...(liste || []).slice(0, 5).map((s) => el('li', {}, el('strong', {}, s.pages?.length ? el('a', { href: pageIncident(s.pages[0]) }, s.organisme) : s.organisme), ', ', lien(euros(s.montant), s.url), `, ${court(s.date)} ${s.date.slice(0, 4)}`)));
+}
+
 function chiffres(c) {
   methodes(c);
+  sanctions(c.sanctions);
   const mois = Object.entries(c.cnil?.mois || {}).slice(-6);
   if (mois.length) {
     const nomMois = (m, o) => jourDe(m + '-01').toLocaleDateString(LOC, o);

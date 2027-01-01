@@ -1,6 +1,8 @@
 // Français par défaut ; les pages du dossier en/ sont en anglais et utilisent les mêmes programmes et les mêmes données.
 'use strict';
-const EN = document.documentElement.lang === 'en', LOC = EN ? 'en-GB' : 'fr-FR', BASE = EN ? '../' : '';
+const EN = document.documentElement.lang === 'en', LOC = EN ? 'en-GB' : 'fr-FR', BASE = document.currentScript.dataset.base ?? (EN ? '../' : '');
+// La page d'un incident, dans la langue courante.
+const pageIncident = (id) => (EN ? BASE + 'en/' : BASE) + 'incident/' + encodeURIComponent(id) + '.html';
 const t = (fr, en) => (EN ? en : fr);
 // Les valeurs rangées dans les données sont en français : voici leur nom anglais.
 const MOTS = {
@@ -50,3 +52,13 @@ try {
   const interne = document.referrer.startsWith(location.origin + '/');
   if (!EN && !interne && localStorage.getItem('langue') === 'en') { const a = document.querySelector('.langues a[hreflang=en]'); if (a) location.replace(a.href + location.hash); }
 } catch { /* navigation privée */ }
+
+// Si la mise à jour s'arrête, le visiteur doit le savoir : un bandeau apparaît quand les données ont plus de trois heures.
+fetch(BASE + 'data/etat.json', { cache: 'no-cache' }).then((r) => r.json()).then((e) => {
+  const heures = Math.floor((Date.now() - new Date(e.maj)) / 36e5);
+  if (!(heures >= 3)) return;
+  const p = document.createElement('p'), duree = heures < 48 ? t(`${heures} heures`, `${heures} hours`) : t(`${Math.floor(heures / 24)} jours`, `${Math.floor(heures / 24)} days`);
+  p.className = 'retard'; p.setAttribute('role', 'status');
+  p.textContent = t(`La mise à jour est interrompue depuis ${duree}. Des incidents récents peuvent manquer.`, `Updates stopped ${duree} ago. Recent incidents may be missing.`);
+  document.querySelector('header').after(p);
+}).catch(() => { /* hors ligne */ });
