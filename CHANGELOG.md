@@ -8,6 +8,23 @@ Les données, mises à jour deux fois par heure, n'ont pas de numéro de version
 
 Les versions 1.0.0 à 1.5.0 ont été reconstituées le 1er janvier 2027 à partir de l'historique du dépôt. Elles datent toutes de ce jour, celui de la mise en ligne.
 
+## 1.9.0 - 2027-01-01
+
+Une page montre les attaquants les plus actifs et ceux qui touchent le plus de personnes.
+
+### Ajouté
+
+- Page « Attaquants », dans le menu : classement par nombre de victimes et par nombre de personnes touchées en France, sur douze mois, puis la liste de tous les attaquants connus.
+- Une fiche par attaquant : incidents attribués, secteurs visés, données volées, méthodes et techniques habituelles.
+- Les deux classements sur l'accueil, avec un lien vers chaque fiche.
+- Le volume annoncé (lignes de données, gigaoctets) sur les pages d'incident.
+
+### Modifié
+
+- Un même groupe écrit de plusieurs façons, comme « clop » et « Cl0p », est maintenant compté une seule fois.
+- Dans l'accueil, ce bloc remplace la courte liste « Attaquants les plus cités ».
+- Menu anglais : « Monthly reports » devient « Reports ».
+
 ## 1.8.0 - 2027-01-01
 
 Le bandeau du haut reste visible pendant la lecture, avec le même menu sur toutes les pages.
