@@ -6741,7 +6741,11 @@
    "ajout": "2025-06-16",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 41.9
+   "epss": 41.9,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-06-07"
   },
   {
    "cve": "CVE-2025-33053",
@@ -6750,7 +6754,11 @@
    "ajout": "2025-06-10",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 84.5
+   "epss": 84.5,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-06-10"
   },
   {
    "cve": "CVE-2025-24016",
@@ -6759,7 +6767,11 @@
    "ajout": "2025-06-10",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 96.6
+   "epss": 96.6,
+   "score": 9.9,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-10"
   },
   {
    "cve": "CVE-2025-32433",
@@ -6768,7 +6780,11 @@
    "ajout": "2025-06-09",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 98.8
+   "epss": 98.8,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-16"
   },
   {
    "cve": "CVE-2024-42009",
@@ -6777,7 +6793,11 @@
    "ajout": "2025-06-09",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 80.7
+   "epss": 80.7,
+   "score": 9.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-05"
   },
   {
    "cve": "CVE-2025-5419",
@@ -6786,7 +6806,11 @@
    "ajout": "2025-06-05",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 7.6
+   "epss": 7.6,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-06-02"
   },
   {
    "cve": "CVE-2025-27038",
@@ -6795,7 +6819,11 @@
    "ajout": "2025-06-03",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 1.0
+   "epss": 1.0,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-06-03"
   },
   {
    "cve": "CVE-2025-21480",
@@ -6804,7 +6832,11 @@
    "ajout": "2025-06-03",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 0.4
+   "epss": 0.4,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-06-03"
   },
   {
    "cve": "CVE-2025-21479",
@@ -6813,7 +6845,11 @@
    "ajout": "2025-06-03",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 0.8
+   "epss": 0.8,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-06-03"
   },
   {
    "cve": "CVE-2025-3935",
@@ -6822,7 +6858,11 @@
    "ajout": "2025-06-02",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 3.6
+   "epss": 3.6,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-25"
   },
   {
    "cve": "CVE-2025-35939",
@@ -6831,7 +6871,11 @@
    "ajout": "2025-06-02",
    "genre": null,
    "rancon": false,
-   "epss": 3.5
+   "epss": 3.5,
+   "score": 6.9,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-07"
   },
   {
    "cve": "CVE-2024-56145",
@@ -6840,7 +6884,11 @@
    "ajout": "2025-06-02",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 97.3
+   "epss": 97.3,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-18"
   },
   {
    "cve": "CVE-2023-39780",
@@ -6849,7 +6897,11 @@
    "ajout": "2025-06-02",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 39.5
+   "epss": 39.5,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-09-11"
   },
   {
    "cve": "CVE-2021-32030",
@@ -6858,7 +6910,11 @@
    "ajout": "2025-06-02",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 99.4
+   "epss": 99.4,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-05-06"
   },
   {
    "cve": "CVE-2025-4632",
@@ -6867,7 +6923,11 @@
    "ajout": "2025-05-22",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 22.8
+   "epss": 22.8,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-4428",
@@ -6876,7 +6936,11 @@
    "ajout": "2025-05-19",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 88.3
+   "epss": 88.3,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-4427",
@@ -6885,7 +6949,11 @@
    "ajout": "2025-05-19",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 5.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-27920",
@@ -6894,7 +6962,11 @@
    "ajout": "2025-05-19",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 1.9
+   "epss": 1.9,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-05"
   },
   {
    "cve": "CVE-2024-27443",
@@ -6903,7 +6975,11 @@
    "ajout": "2025-05-19",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 37.6
+   "epss": 37.6,
+   "score": 6.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-12"
   },
   {
    "cve": "CVE-2024-11182",
@@ -6912,7 +6988,11 @@
    "ajout": "2025-05-19",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 33.5
+   "epss": 33.5,
+   "score": 5.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-15"
   },
   {
    "cve": "CVE-2023-38950",
@@ -6921,7 +7001,11 @@
    "ajout": "2025-05-19",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 94.4
+   "epss": 94.4,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-08-03"
   },
   {
    "cve": "CVE-2025-42999",
@@ -6930,7 +7014,11 @@
    "ajout": "2025-05-15",
    "genre": "Désérialisation",
    "rancon": true,
-   "epss": 29.2
+   "epss": 29.2,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2024-12987",
@@ -6939,7 +7027,11 @@
    "ajout": "2025-05-15",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 98.2
+   "epss": 98.2,
+   "score": 6.9,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-27"
   },
   {
    "cve": "CVE-2025-32756",
@@ -6948,7 +7040,11 @@
    "ajout": "2025-05-14",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 30.9
+   "epss": 30.9,
+   "score": 9.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-32709",
@@ -6957,7 +7053,11 @@
    "ajout": "2025-05-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.4
+   "epss": 3.4,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-32706",
@@ -6966,7 +7066,11 @@
    "ajout": "2025-05-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.0
+   "epss": 3.0,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-32701",
@@ -6975,7 +7079,11 @@
    "ajout": "2025-05-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.6
+   "epss": 2.6,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-30400",
@@ -6984,7 +7092,11 @@
    "ajout": "2025-05-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.6
+   "epss": 3.6,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-30397",
@@ -6993,7 +7105,11 @@
    "ajout": "2025-05-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 27.5
+   "epss": 27.5,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-13"
   },
   {
    "cve": "CVE-2025-47729",
@@ -7002,7 +7118,11 @@
    "ajout": "2025-05-12",
    "genre": null,
    "rancon": false,
-   "epss": 0.5
+   "epss": 0.5,
+   "score": 1.9,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-05-08"
   },
   {
    "cve": "CVE-2024-6047",
@@ -7011,7 +7131,11 @@
    "ajout": "2025-05-07",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 10.1
+   "epss": 10.1,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-17"
   },
   {
    "cve": "CVE-2024-11120",
@@ -7020,7 +7144,11 @@
    "ajout": "2025-05-07",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 28.2
+   "epss": 28.2,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-15"
   },
   {
    "cve": "CVE-2025-27363",
@@ -7029,7 +7157,11 @@
    "ajout": "2025-05-06",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 28.3
+   "epss": 28.3,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-3248",
@@ -7038,7 +7170,11 @@
    "ajout": "2025-05-05",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-07"
   },
   {
    "cve": "CVE-2025-34028",
@@ -7047,7 +7183,11 @@
    "ajout": "2025-05-02",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 97.6
+   "epss": 97.6,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-22"
   },
   {
    "cve": "CVE-2024-58136",
@@ -7056,7 +7196,11 @@
    "ajout": "2025-05-02",
    "genre": null,
    "rancon": false,
-   "epss": 91.8
+   "epss": 91.8,
+   "score": 9.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-10"
   },
   {
    "cve": "CVE-2024-38475",
@@ -7065,7 +7209,11 @@
    "ajout": "2025-05-01",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-01"
   },
   {
    "cve": "CVE-2023-44221",
@@ -7074,7 +7222,11 @@
    "ajout": "2025-05-01",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 73.3
+   "epss": 73.3,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-12-05"
   },
   {
    "cve": "CVE-2025-31324",
@@ -7083,7 +7235,11 @@
    "ajout": "2025-04-29",
    "genre": "Envoi de fichier piégé",
    "rancon": true,
-   "epss": 99.7
+   "epss": 99.7,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-24"
   },
   {
    "cve": "CVE-2025-42599",
@@ -7092,7 +7248,11 @@
    "ajout": "2025-04-28",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.4
+   "epss": 3.4,
+   "score": 9.8,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-18"
   },
   {
    "cve": "CVE-2025-3928",
@@ -7101,7 +7261,11 @@
    "ajout": "2025-04-28",
    "genre": null,
    "rancon": false,
-   "epss": 2.6
+   "epss": 2.6,
+   "score": 8.7,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-25"
   },
   {
    "cve": "CVE-2025-1976",
@@ -7110,7 +7274,11 @@
    "ajout": "2025-04-28",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 0.7
+   "epss": 0.7,
+   "score": 8.6,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-24"
   },
   {
    "cve": "CVE-2025-31201",
@@ -7119,7 +7287,11 @@
    "ajout": "2025-04-17",
    "genre": null,
    "rancon": false,
-   "epss": 14.0
+   "epss": 14.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-16"
   },
   {
    "cve": "CVE-2025-31200",
@@ -7128,7 +7300,11 @@
    "ajout": "2025-04-17",
    "genre": null,
    "rancon": false,
-   "epss": 20.9
+   "epss": 20.9,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-16"
   },
   {
    "cve": "CVE-2025-24054",
@@ -7137,7 +7313,11 @@
    "ajout": "2025-04-17",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 48.3
+   "epss": 48.3,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2021-20035",
@@ -7146,7 +7326,11 @@
    "ajout": "2025-04-16",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 4.4
+   "epss": 4.4,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-09-27"
   },
   {
    "cve": "CVE-2024-53197",
@@ -7155,7 +7339,11 @@
    "ajout": "2025-04-09",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 4.1
+   "epss": 4.1,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-27"
   },
   {
    "cve": "CVE-2024-53150",
@@ -7164,7 +7352,11 @@
    "ajout": "2025-04-09",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 1.4
+   "epss": 1.4,
+   "score": 7.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-24"
   },
   {
    "cve": "CVE-2025-30406",
@@ -7173,7 +7365,11 @@
    "ajout": "2025-04-08",
    "genre": "Secret écrit dans le code",
    "rancon": false,
-   "epss": 98.0
+   "epss": 98.0,
+   "score": 9.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-03"
   },
   {
    "cve": "CVE-2025-29824",
@@ -7182,7 +7378,11 @@
    "ajout": "2025-04-08",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 19.3
+   "epss": 19.3,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-08"
   },
   {
    "cve": "CVE-2025-31161",
@@ -7191,7 +7391,11 @@
    "ajout": "2025-04-07",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-03"
   },
   {
    "cve": "CVE-2025-22457",
@@ -7200,7 +7404,11 @@
    "ajout": "2025-04-04",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-04-03"
   },
   {
    "cve": "CVE-2025-24813",
@@ -7209,7 +7417,11 @@
    "ajout": "2025-04-01",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 99.8
+   "epss": 99.8,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-10"
   },
   {
    "cve": "CVE-2024-20439",
@@ -7218,7 +7430,11 @@
    "ajout": "2025-03-31",
    "genre": null,
    "rancon": false,
-   "epss": 97.1
+   "epss": 97.1,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-04"
   },
   {
    "cve": "CVE-2025-2783",
@@ -7227,7 +7443,11 @@
    "ajout": "2025-03-27",
    "genre": null,
    "rancon": false,
-   "epss": 10.6
+   "epss": 10.6,
+   "score": 8.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-26"
   },
   {
    "cve": "CVE-2019-9875",
@@ -7236,7 +7456,11 @@
    "ajout": "2025-03-26",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 25.6
+   "epss": 25.6,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2019-05-31"
   },
   {
    "cve": "CVE-2019-9874",
@@ -7245,7 +7469,11 @@
    "ajout": "2025-03-26",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 83.7
+   "epss": 83.7,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2019-05-31"
   },
   {
    "cve": "CVE-2025-30154",
@@ -7254,7 +7482,11 @@
    "ajout": "2025-03-24",
    "genre": null,
    "rancon": false,
-   "epss": 2.4
+   "epss": 2.4,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-19"
   },
   {
    "cve": "CVE-2025-1316",
@@ -7263,7 +7495,11 @@
    "ajout": "2025-03-19",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 74.3
+   "epss": 74.3,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-04"
   },
   {
    "cve": "CVE-2024-48248",
@@ -7272,7 +7508,11 @@
    "ajout": "2025-03-19",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 95.8
+   "epss": 95.8,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-04"
   },
   {
    "cve": "CVE-2017-12637",
@@ -7281,7 +7521,11 @@
    "ajout": "2025-03-19",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 95.1
+   "epss": 95.1,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2017-08-07"
   },
   {
    "cve": "CVE-2025-30066",
@@ -7290,7 +7534,11 @@
    "ajout": "2025-03-18",
    "genre": null,
    "rancon": false,
-   "epss": 77.6
+   "epss": 77.6,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-15"
   },
   {
    "cve": "CVE-2025-24472",
@@ -7299,7 +7547,11 @@
    "ajout": "2025-03-18",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 7.2
+   "epss": 7.2,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-11"
   },
   {
    "cve": "CVE-2025-24201",
@@ -7308,7 +7560,11 @@
    "ajout": "2025-03-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.9
+   "epss": 3.9,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-21590",
@@ -7317,7 +7573,11 @@
    "ajout": "2025-03-13",
    "genre": null,
    "rancon": false,
-   "epss": 1.8
+   "epss": 1.8,
+   "score": 6.7,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-12"
   },
   {
    "cve": "CVE-2025-26633",
@@ -7326,7 +7586,11 @@
    "ajout": "2025-03-11",
    "genre": null,
    "rancon": true,
-   "epss": 32.9
+   "epss": 32.9,
+   "score": 7.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-24993",
@@ -7335,7 +7599,11 @@
    "ajout": "2025-03-11",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.3
+   "epss": 2.3,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-24991",
@@ -7344,7 +7612,11 @@
    "ajout": "2025-03-11",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.1
+   "epss": 2.1,
+   "score": 5.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-24985",
@@ -7353,7 +7625,11 @@
    "ajout": "2025-03-11",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 5.4
+   "epss": 5.4,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-24984",
@@ -7362,7 +7638,11 @@
    "ajout": "2025-03-11",
    "genre": "Fuite d'information",
    "rancon": false,
-   "epss": 2.0
+   "epss": 2.0,
+   "score": 4.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-24983",
@@ -7371,7 +7651,11 @@
    "ajout": "2025-03-11",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.4
+   "epss": 2.4,
+   "score": 7.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-11"
   },
   {
    "cve": "CVE-2025-25181",
@@ -7380,7 +7664,11 @@
    "ajout": "2025-03-10",
    "genre": "Injection SQL",
    "rancon": false,
-   "epss": 94.9
+   "epss": 94.9,
+   "score": 5.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-03"
   },
   {
    "cve": "CVE-2024-57968",
@@ -7389,7 +7677,11 @@
    "ajout": "2025-03-10",
    "genre": "Envoi de fichier piégé",
    "rancon": false,
-   "epss": 48.2
+   "epss": 48.2,
+   "score": 9.9,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-03"
   },
   {
    "cve": "CVE-2024-13161",
@@ -7398,7 +7690,11 @@
    "ajout": "2025-03-10",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 89.8
+   "epss": 89.8,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2024-13160",
@@ -7407,7 +7703,11 @@
    "ajout": "2025-03-10",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 91.0
+   "epss": 91.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2024-13159",
@@ -7416,7 +7716,11 @@
    "ajout": "2025-03-10",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2025-22226",
@@ -7425,7 +7729,11 @@
    "ajout": "2025-03-04",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.4
+   "epss": 2.4,
+   "score": 7.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-04"
   },
   {
    "cve": "CVE-2025-22225",
@@ -7434,7 +7742,11 @@
    "ajout": "2025-03-04",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 1.0
+   "epss": 1.0,
+   "score": 8.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-04"
   },
   {
    "cve": "CVE-2025-22224",
@@ -7443,7 +7755,11 @@
    "ajout": "2025-03-04",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.4
+   "epss": 2.4,
+   "score": 9.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-03-04"
   },
   {
    "cve": "CVE-2024-50302",
@@ -7452,7 +7768,11 @@
    "ajout": "2025-03-04",
    "genre": null,
    "rancon": false,
-   "epss": 1.2
+   "epss": 1.2,
+   "score": 5.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-19"
   },
   {
    "cve": "CVE-2024-4885",
@@ -7461,7 +7781,11 @@
    "ajout": "2025-03-03",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 99.3
+   "epss": 99.3,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-25"
   },
   {
    "cve": "CVE-2023-20118",
@@ -7470,7 +7794,11 @@
    "ajout": "2025-03-03",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 54.1
+   "epss": 54.1,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-04-05"
   },
   {
    "cve": "CVE-2022-43939",
@@ -7505,7 +7833,11 @@
    "ajout": "2025-03-03",
    "genre": null,
    "rancon": true,
-   "epss": 22.3
+   "epss": 22.3,
+   "score": 8.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2018-12-12"
   },
   {
    "cve": "CVE-2024-49035",
@@ -7514,7 +7846,11 @@
    "ajout": "2025-02-25",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 1.4
+   "epss": 1.4,
+   "score": 8.7,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-26"
   },
   {
    "cve": "CVE-2023-34192",
@@ -7523,7 +7859,11 @@
    "ajout": "2025-02-25",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 77.3
+   "epss": 77.3,
+   "score": 9.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-07-06"
   },
   {
    "cve": "CVE-2024-20953",
@@ -7532,7 +7872,11 @@
    "ajout": "2025-02-24",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 3.9
+   "epss": 3.9,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-02-17"
   },
   {
    "cve": "CVE-2017-3066",
@@ -7541,7 +7885,11 @@
    "ajout": "2025-02-24",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 90.6
+   "epss": 90.6,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2017-04-27"
   },
   {
    "cve": "CVE-2025-24989",
@@ -7550,7 +7898,11 @@
    "ajout": "2025-02-21",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 1.6
+   "epss": 1.6,
+   "score": 8.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-19"
   },
   {
    "cve": "CVE-2025-23209",
@@ -7559,7 +7911,11 @@
    "ajout": "2025-02-20",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 23.5
+   "epss": 23.5,
+   "score": 8.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-18"
   },
   {
    "cve": "CVE-2025-0111",
@@ -7568,7 +7924,11 @@
    "ajout": "2025-02-20",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 2.0
+   "epss": 2.0,
+   "score": 7.1,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-12"
   },
   {
    "cve": "CVE-2025-0108",
@@ -7577,7 +7937,11 @@
    "ajout": "2025-02-18",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 99.4
+   "epss": 99.4,
+   "score": 8.8,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-12"
   },
   {
    "cve": "CVE-2024-53704",
@@ -7586,7 +7950,11 @@
    "ajout": "2025-02-18",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 95.3
+   "epss": 95.3,
+   "score": 8.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-09"
   },
   {
    "cve": "CVE-2024-57727",
@@ -7595,7 +7963,11 @@
    "ajout": "2025-02-13",
    "genre": "Lecture de fichiers interdits",
    "rancon": true,
-   "epss": 96.9
+   "epss": 96.9,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-15"
   },
   {
    "cve": "CVE-2025-24200",
@@ -7604,7 +7976,11 @@
    "ajout": "2025-02-12",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 4.5
+   "epss": 4.5,
+   "score": 6.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-10"
   },
   {
    "cve": "CVE-2024-41710",
@@ -7613,7 +7989,11 @@
    "ajout": "2025-02-12",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 41.4
+   "epss": 41.4,
+   "score": 6.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-12"
   },
   {
    "cve": "CVE-2025-21418",
@@ -7622,7 +8002,11 @@
    "ajout": "2025-02-11",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.1
+   "epss": 2.1,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-11"
   },
   {
    "cve": "CVE-2025-21391",
@@ -7631,7 +8015,11 @@
    "ajout": "2025-02-11",
    "genre": null,
    "rancon": false,
-   "epss": 2.3
+   "epss": 2.3,
+   "score": 7.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-11"
   },
   {
    "cve": "CVE-2024-40891",
@@ -7640,7 +8028,11 @@
    "ajout": "2025-02-11",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 23.6
+   "epss": 23.6,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-04"
   },
   {
    "cve": "CVE-2024-40890",
@@ -7649,7 +8041,11 @@
    "ajout": "2025-02-11",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 21.6
+   "epss": 21.6,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-04"
   },
   {
    "cve": "CVE-2025-0994",
@@ -7658,7 +8054,11 @@
    "ajout": "2025-02-07",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 37.9
+   "epss": 37.9,
+   "score": 8.6,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-02-06"
   },
   {
    "cve": "CVE-2025-0411",
@@ -7667,7 +8067,11 @@
    "ajout": "2025-02-06",
    "genre": null,
    "rancon": false,
-   "epss": 46.0
+   "epss": 46.0,
+   "score": 7.0,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-25"
   },
   {
    "cve": "CVE-2024-21413",
@@ -7676,7 +8080,11 @@
    "ajout": "2025-02-06",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 94.7
+   "epss": 94.7,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-02-13"
   },
   {
    "cve": "CVE-2022-23748",
@@ -7685,7 +8093,11 @@
    "ajout": "2025-02-06",
    "genre": null,
    "rancon": false,
-   "epss": 8.4
+   "epss": 8.4,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-11-17"
   },
   {
    "cve": "CVE-2020-29574",
@@ -7694,7 +8106,11 @@
    "ajout": "2025-02-06",
    "genre": "Injection SQL",
    "rancon": true,
-   "epss": 4.7
+   "epss": 4.7,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-12-11"
   },
   {
    "cve": "CVE-2020-15069",
@@ -7703,7 +8119,11 @@
    "ajout": "2025-02-06",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 10.4
+   "epss": 10.4,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-06-29"
   },
   {
    "cve": "CVE-2024-53104",
@@ -7712,7 +8132,11 @@
    "ajout": "2025-02-05",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 3.4
+   "epss": 3.4,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-02"
   },
   {
    "cve": "CVE-2024-45195",
@@ -7721,7 +8145,11 @@
    "ajout": "2025-02-04",
    "genre": null,
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-04"
   },
   {
    "cve": "CVE-2024-29059",
@@ -7730,7 +8158,11 @@
    "ajout": "2025-02-04",
    "genre": "Fuite d'information",
    "rancon": false,
-   "epss": 98.6
+   "epss": 98.6,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-03-22"
   },
   {
    "cve": "CVE-2018-9276",
@@ -7739,7 +8171,11 @@
    "ajout": "2025-02-04",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 87.0
+   "epss": 87.0,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2018-07-02"
   },
   {
    "cve": "CVE-2018-19410",
@@ -7748,7 +8184,11 @@
    "ajout": "2025-02-04",
    "genre": null,
    "rancon": false,
-   "epss": 97.9
+   "epss": 97.9,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2018-11-21"
   },
   {
    "cve": "CVE-2025-24085",
@@ -7757,7 +8197,11 @@
    "ajout": "2025-01-29",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 17.5
+   "epss": 17.5,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-27"
   },
   {
    "cve": "CVE-2025-23006",
@@ -7766,7 +8210,11 @@
    "ajout": "2025-01-24",
    "genre": "Désérialisation",
    "rancon": true,
-   "epss": 26.9
+   "epss": 26.9,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-23"
   },
   {
    "cve": "CVE-2020-11023",
@@ -7775,7 +8223,11 @@
    "ajout": "2025-01-23",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 85.5
+   "epss": 85.5,
+   "score": 6.9,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-04-29"
   },
   {
    "cve": "CVE-2024-50603",
@@ -7784,7 +8236,11 @@
    "ajout": "2025-01-16",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 98.5
+   "epss": 98.5,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-08"
   },
   {
    "cve": "CVE-2025-21335",
@@ -7793,7 +8249,11 @@
    "ajout": "2025-01-14",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 1.4
+   "epss": 1.4,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2025-21334",
@@ -7802,7 +8262,11 @@
    "ajout": "2025-01-14",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 1.6
+   "epss": 1.6,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2025-21333",
@@ -7811,7 +8275,11 @@
    "ajout": "2025-01-14",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 10.1
+   "epss": 10.1,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2024-55591",
@@ -7820,7 +8288,11 @@
    "ajout": "2025-01-14",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 96.1
+   "epss": 96.1,
+   "score": 9.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-14"
   },
   {
    "cve": "CVE-2024-12686",
@@ -7829,7 +8301,11 @@
    "ajout": "2025-01-13",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 34.7
+   "epss": 34.7,
+   "score": 6.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-18"
   },
   {
    "cve": "CVE-2023-48365",
@@ -7838,7 +8314,11 @@
    "ajout": "2025-01-13",
    "genre": null,
    "rancon": true,
-   "epss": 48.6
+   "epss": 48.6,
+   "score": 9.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-11-15"
   },
   {
    "cve": "CVE-2025-0282",
@@ -7847,7 +8327,11 @@
    "ajout": "2025-01-08",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2025-01-08"
   },
   {
    "cve": "CVE-2024-55550",
@@ -7856,7 +8340,11 @@
    "ajout": "2025-01-07",
    "genre": "Lecture de fichiers interdits",
    "rancon": true,
-   "epss": 53.8
+   "epss": 53.8,
+   "score": 4.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-10"
   },
   {
    "cve": "CVE-2024-41713",
@@ -7865,7 +8353,11 @@
    "ajout": "2025-01-07",
    "genre": "Lecture de fichiers interdits",
    "rancon": true,
-   "epss": 97.2
+   "epss": 97.2,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-21"
   },
   {
    "cve": "CVE-2020-2883",
@@ -7874,7 +8366,11 @@
    "ajout": "2025-01-07",
    "genre": null,
    "rancon": false,
-   "epss": 94.9
+   "epss": 94.9,
+   "score": 9.8,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2020-04-15"
   },
   {
    "cve": "CVE-2024-3393",
@@ -7883,7 +8379,11 @@
    "ajout": "2024-12-30",
    "genre": null,
    "rancon": false,
-   "epss": 30.2
+   "epss": 30.2,
+   "score": 8.7,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-27"
   },
   {
    "cve": "CVE-2021-44207",
@@ -7892,7 +8392,11 @@
    "ajout": "2024-12-23",
    "genre": "Secret écrit dans le code",
    "rancon": false,
-   "epss": 17.4
+   "epss": 17.4,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-12-21"
   },
   {
    "cve": "CVE-2024-12356",
@@ -7901,7 +8405,11 @@
    "ajout": "2024-12-19",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 87.4
+   "epss": 87.4,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-17"
   },
   {
    "cve": "CVE-2022-23227",
@@ -7910,7 +8418,11 @@
    "ajout": "2024-12-18",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 48.5
+   "epss": 48.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-01-14"
   },
   {
    "cve": "CVE-2021-40407",
@@ -7919,7 +8431,11 @@
    "ajout": "2024-12-18",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 47.9
+   "epss": 47.9,
+   "score": 9.1,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2022-01-28"
   },
   {
    "cve": "CVE-2019-11001",
@@ -7928,7 +8444,11 @@
    "ajout": "2024-12-18",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 37.5
+   "epss": 37.5,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2019-04-08"
   },
   {
    "cve": "CVE-2018-14933",
@@ -7937,7 +8457,11 @@
    "ajout": "2024-12-18",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 95.2
+   "epss": 95.2,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2018-08-04"
   },
   {
    "cve": "CVE-2024-55956",
@@ -7946,7 +8470,11 @@
    "ajout": "2024-12-17",
    "genre": null,
    "rancon": true,
-   "epss": 94.0
+   "epss": 94.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-13"
   },
   {
    "cve": "CVE-2024-35250",
@@ -7955,7 +8483,11 @@
    "ajout": "2024-12-16",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 25.2
+   "epss": 25.2,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-11"
   },
   {
    "cve": "CVE-2024-20767",
@@ -7964,7 +8496,11 @@
    "ajout": "2024-12-16",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 98.5
+   "epss": 98.5,
+   "score": 7.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-03-18"
   },
   {
    "cve": "CVE-2024-50623",
@@ -7973,7 +8509,11 @@
    "ajout": "2024-12-13",
    "genre": "Envoi de fichier piégé",
    "rancon": true,
-   "epss": 98.6
+   "epss": 98.6,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-27"
   },
   {
    "cve": "CVE-2024-49138",
@@ -7982,7 +8522,11 @@
    "ajout": "2024-12-10",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 32.3
+   "epss": 32.3,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-12-10"
   },
   {
    "cve": "CVE-2024-51378",
@@ -7991,7 +8535,11 @@
    "ajout": "2024-12-04",
    "genre": null,
    "rancon": true,
-   "epss": 94.0
+   "epss": 94.0,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-29"
   },
   {
    "cve": "CVE-2024-11680",
@@ -8000,7 +8548,11 @@
    "ajout": "2024-12-03",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 91.9
+   "epss": 91.9,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-26"
   },
   {
    "cve": "CVE-2024-11667",
@@ -8009,7 +8561,11 @@
    "ajout": "2024-12-03",
    "genre": "Lecture de fichiers interdits",
    "rancon": true,
-   "epss": 3.0
+   "epss": 3.0,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-27"
   },
   {
    "cve": "CVE-2023-45727",
@@ -8018,7 +8574,11 @@
    "ajout": "2024-12-03",
    "genre": null,
    "rancon": false,
-   "epss": 4.8
+   "epss": 4.8,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-10-18"
   },
   {
    "cve": "CVE-2023-28461",
@@ -8027,7 +8587,11 @@
    "ajout": "2024-11-25",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 68.1
+   "epss": 68.1,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-03-15"
   },
   {
    "cve": "CVE-2024-44309",
@@ -8036,7 +8600,11 @@
    "ajout": "2024-11-21",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 21.9
+   "epss": 21.9,
+   "score": 6.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-19"
   },
   {
    "cve": "CVE-2024-44308",
@@ -8045,7 +8613,11 @@
    "ajout": "2024-11-21",
    "genre": null,
    "rancon": false,
-   "epss": 9.9
+   "epss": 9.9,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-19"
   },
   {
    "cve": "CVE-2024-21287",
@@ -8054,7 +8626,11 @@
    "ajout": "2024-11-21",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 1.7
+   "epss": 1.7,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-18"
   },
   {
    "cve": "CVE-2024-38813",
@@ -8063,7 +8639,11 @@
    "ajout": "2024-11-20",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 17.4
+   "epss": 17.4,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-17"
   },
   {
    "cve": "CVE-2024-38812",
@@ -8072,7 +8652,11 @@
    "ajout": "2024-11-20",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 54.6
+   "epss": 54.6,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-17"
   },
   {
    "cve": "CVE-2024-9474",
@@ -8081,7 +8665,11 @@
    "ajout": "2024-11-18",
    "genre": "Injection de commandes",
    "rancon": true,
-   "epss": 93.8
+   "epss": 93.8,
+   "score": 6.9,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-18"
   },
   {
    "cve": "CVE-2024-1212",
@@ -8090,7 +8678,11 @@
    "ajout": "2024-11-18",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 95.4
+   "epss": 95.4,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-02-21"
   },
   {
    "cve": "CVE-2024-0012",
@@ -8099,7 +8691,11 @@
    "ajout": "2024-11-18",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 99.8
+   "epss": 99.8,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-18"
   },
   {
    "cve": "CVE-2024-9465",
@@ -8108,7 +8704,11 @@
    "ajout": "2024-11-14",
    "genre": "Injection SQL",
    "rancon": false,
-   "epss": 99.6
+   "epss": 99.6,
+   "score": 9.2,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-09"
   },
   {
    "cve": "CVE-2024-9463",
@@ -8117,7 +8717,11 @@
    "ajout": "2024-11-14",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 98.5
+   "epss": 98.5,
+   "score": 9.9,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-09"
   },
   {
    "cve": "CVE-2024-49039",
@@ -8126,7 +8730,11 @@
    "ajout": "2024-11-12",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 16.9
+   "epss": 16.9,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-12"
   },
   {
    "cve": "CVE-2024-43451",
@@ -8135,7 +8743,11 @@
    "ajout": "2024-11-12",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 84.3
+   "epss": 84.3,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-12"
   },
   {
    "cve": "CVE-2021-41277",
@@ -8144,7 +8756,11 @@
    "ajout": "2024-11-12",
    "genre": "Fuite d'information",
    "rancon": false,
-   "epss": 96.9
+   "epss": 96.9,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-11-17"
   },
   {
    "cve": "CVE-2021-26086",
@@ -8153,7 +8769,11 @@
    "ajout": "2024-11-12",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 5.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-08-16"
   },
   {
    "cve": "CVE-2014-2120",
@@ -8162,7 +8782,11 @@
    "ajout": "2024-11-12",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 22.6
+   "epss": 22.6,
+   "score": 5.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2014-03-19"
   },
   {
    "cve": "CVE-2024-5910",
@@ -8171,7 +8795,11 @@
    "ajout": "2024-11-07",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 91.8
+   "epss": 91.8,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-10"
   },
   {
    "cve": "CVE-2024-51567",
@@ -8180,7 +8808,11 @@
    "ajout": "2024-11-07",
    "genre": null,
    "rancon": true,
-   "epss": 85.5
+   "epss": 85.5,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-29"
   },
   {
    "cve": "CVE-2024-43093",
@@ -8189,7 +8821,11 @@
    "ajout": "2024-11-07",
    "genre": null,
    "rancon": false,
-   "epss": 0.9
+   "epss": 0.9,
+   "score": 7.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-11-13"
   },
   {
    "cve": "CVE-2019-16278",
@@ -8198,7 +8834,11 @@
    "ajout": "2024-11-07",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 99.2
+   "epss": 99.2,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2019-10-14"
   },
   {
    "cve": "CVE-2024-8957",
@@ -8207,7 +8847,11 @@
    "ajout": "2024-11-04",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 79.8
+   "epss": 79.8,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-17"
   },
   {
    "cve": "CVE-2024-8956",
@@ -8216,7 +8860,11 @@
    "ajout": "2024-11-04",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 59.1
+   "epss": 59.1,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-17"
   },
   {
    "cve": "CVE-2024-37383",
@@ -8225,7 +8873,11 @@
    "ajout": "2024-10-24",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 74.0
+   "epss": 74.0,
+   "score": 6.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-07"
   },
   {
    "cve": "CVE-2024-20481",
@@ -8234,7 +8886,11 @@
    "ajout": "2024-10-24",
    "genre": null,
    "rancon": false,
-   "epss": 15.9
+   "epss": 15.9,
+   "score": 5.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-23"
   },
   {
    "cve": "CVE-2024-47575",
@@ -8243,7 +8899,11 @@
    "ajout": "2024-10-23",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 96.3
+   "epss": 96.3,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-23"
   },
   {
    "cve": "CVE-2024-38094",
@@ -8252,7 +8912,11 @@
    "ajout": "2024-10-22",
    "genre": "Désérialisation",
    "rancon": true,
-   "epss": 50.9
+   "epss": 50.9,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-09"
   },
   {
    "cve": "CVE-2024-9537",
@@ -8261,7 +8925,11 @@
    "ajout": "2024-10-21",
    "genre": null,
    "rancon": false,
-   "epss": 3.9
+   "epss": 3.9,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-18"
   },
   {
    "cve": "CVE-2024-40711",
@@ -8270,7 +8938,11 @@
    "ajout": "2024-10-17",
    "genre": "Désérialisation",
    "rancon": true,
-   "epss": 97.9
+   "epss": 97.9,
+   "score": 9.8,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-07"
   },
   {
    "cve": "CVE-2024-9680",
@@ -8279,7 +8951,11 @@
    "ajout": "2024-10-15",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 23.2
+   "epss": 23.2,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-09"
   },
   {
    "cve": "CVE-2024-30088",
@@ -8288,7 +8964,11 @@
    "ajout": "2024-10-15",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 68.6
+   "epss": 68.6,
+   "score": 7.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-11"
   },
   {
    "cve": "CVE-2024-28987",
@@ -8297,7 +8977,11 @@
    "ajout": "2024-10-15",
    "genre": "Secret écrit dans le code",
    "rancon": false,
-   "epss": 93.5
+   "epss": 93.5,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-21"
   },
   {
    "cve": "CVE-2024-9380",
@@ -8306,7 +8990,11 @@
    "ajout": "2024-10-09",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 58.3
+   "epss": 58.3,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-08"
   },
   {
    "cve": "CVE-2024-9379",
@@ -8315,7 +9003,11 @@
    "ajout": "2024-10-09",
    "genre": "Injection SQL",
    "rancon": false,
-   "epss": 55.2
+   "epss": 55.2,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-08"
   },
   {
    "cve": "CVE-2024-23113",
@@ -8324,7 +9016,11 @@
    "ajout": "2024-10-09",
    "genre": null,
    "rancon": false,
-   "epss": 61.7
+   "epss": 61.7,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-02-15"
   },
   {
    "cve": "CVE-2024-43573",
@@ -8333,7 +9029,11 @@
    "ajout": "2024-10-08",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 54.4
+   "epss": 54.4,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-08"
   },
   {
    "cve": "CVE-2024-43572",
@@ -8342,7 +9042,11 @@
    "ajout": "2024-10-08",
    "genre": null,
    "rancon": false,
-   "epss": 66.9
+   "epss": 66.9,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-08"
   },
   {
    "cve": "CVE-2024-43047",
@@ -8351,7 +9055,11 @@
    "ajout": "2024-10-08",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 0.7
+   "epss": 0.7,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-07"
   },
   {
    "cve": "CVE-2024-45519",
@@ -8360,7 +9068,11 @@
    "ajout": "2024-10-03",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-10-02"
   },
   {
    "cve": "CVE-2024-29824",
@@ -8369,7 +9081,11 @@
    "ajout": "2024-10-02",
    "genre": "Injection SQL",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 9.6,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-31"
   },
   {
    "cve": "CVE-2023-25280",
@@ -8378,7 +9094,11 @@
    "ajout": "2024-09-30",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 97.9
+   "epss": 97.9,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2023-03-16"
   },
   {
    "cve": "CVE-2020-15415",
@@ -8387,7 +9107,11 @@
    "ajout": "2024-09-30",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 84.5
+   "epss": 84.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-06-30"
   },
   {
    "cve": "CVE-2019-0344",
@@ -8396,7 +9120,11 @@
    "ajout": "2024-09-30",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 7.7
+   "epss": 7.7,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2019-08-14"
   },
   {
    "cve": "CVE-2024-7593",
@@ -8405,7 +9133,11 @@
    "ajout": "2024-09-24",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-8963",
@@ -8414,7 +9146,11 @@
    "ajout": "2024-09-19",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 98.6
+   "epss": 98.6,
+   "score": 9.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-19"
   },
   {
    "cve": "CVE-2024-27348",
@@ -8423,7 +9159,11 @@
    "ajout": "2024-09-18",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 99.2
+   "epss": 99.2,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-04-22"
   },
   {
    "cve": "CVE-2022-21445",
@@ -8432,7 +9172,11 @@
    "ajout": "2024-09-18",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 86.5
+   "epss": 86.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-04-19"
   },
   {
    "cve": "CVE-2020-14644",
@@ -8441,7 +9185,11 @@
    "ajout": "2024-09-18",
    "genre": null,
    "rancon": false,
-   "epss": 94.5
+   "epss": 94.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-07-15"
   },
   {
    "cve": "CVE-2020-0618",
@@ -8450,7 +9198,11 @@
    "ajout": "2024-09-18",
    "genre": "Désérialisation",
    "rancon": true,
-   "epss": 99.0
+   "epss": 99.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-02-11"
   },
   {
    "cve": "CVE-2014-0502",
@@ -8459,7 +9211,11 @@
    "ajout": "2024-09-17",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 24.8
+   "epss": 24.8,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2014-02-21"
   },
   {
    "cve": "CVE-2014-0497",
@@ -8468,7 +9224,11 @@
    "ajout": "2024-09-17",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2014-02-05"
   },
   {
    "cve": "CVE-2013-0648",
@@ -8477,7 +9237,11 @@
    "ajout": "2024-09-17",
    "genre": null,
    "rancon": false,
-   "epss": 11.1
+   "epss": 11.1,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2013-02-27"
   },
   {
    "cve": "CVE-2013-0643",
@@ -8486,7 +9250,11 @@
    "ajout": "2024-09-17",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 10.5
+   "epss": 10.5,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2013-02-27"
   },
   {
    "cve": "CVE-2024-6670",
@@ -8495,7 +9263,11 @@
    "ajout": "2024-09-16",
    "genre": "Injection SQL",
    "rancon": true,
-   "epss": 93.4
+   "epss": 93.4,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-29"
   },
   {
    "cve": "CVE-2024-43461",
@@ -8504,7 +9276,11 @@
    "ajout": "2024-09-16",
    "genre": null,
    "rancon": false,
-   "epss": 54.5
+   "epss": 54.5,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-10"
   },
   {
    "cve": "CVE-2024-8190",
@@ -8513,7 +9289,11 @@
    "ajout": "2024-09-13",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 88.5
+   "epss": 88.5,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-10"
   },
   {
    "cve": "CVE-2024-38226",
@@ -8522,7 +9302,11 @@
    "ajout": "2024-09-10",
    "genre": null,
    "rancon": false,
-   "epss": 2.7
+   "epss": 2.7,
+   "score": 7.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-10"
   },
   {
    "cve": "CVE-2024-38217",
@@ -8531,7 +9315,11 @@
    "ajout": "2024-09-10",
    "genre": null,
    "rancon": false,
-   "epss": 10.0
+   "epss": 10.0,
+   "score": 5.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-10"
   },
   {
    "cve": "CVE-2024-38014",
@@ -8540,7 +9328,11 @@
    "ajout": "2024-09-10",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 6.3
+   "epss": 6.3,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-09-10"
   },
   {
    "cve": "CVE-2024-40766",
@@ -8549,7 +9341,11 @@
    "ajout": "2024-09-09",
    "genre": "Droits mal vérifiés",
    "rancon": true,
-   "epss": 45.3
+   "epss": 45.3,
+   "score": 9.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-23"
   },
   {
    "cve": "CVE-2017-1000253",
@@ -8558,7 +9354,11 @@
    "ajout": "2024-09-09",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 10.7
+   "epss": 10.7,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2017-10-04"
   },
   {
    "cve": "CVE-2016-3714",
@@ -8567,7 +9367,11 @@
    "ajout": "2024-09-09",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 99.0
+   "epss": 99.0,
+   "score": 8.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2016-05-05"
   },
   {
    "cve": "CVE-2024-7262",
@@ -8576,7 +9380,11 @@
    "ajout": "2024-09-03",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 3.1
+   "epss": 3.1,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-15"
   },
   {
    "cve": "CVE-2021-20124",
@@ -8585,7 +9393,11 @@
    "ajout": "2024-09-03",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 95.9
+   "epss": 95.9,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-10-13"
   },
   {
    "cve": "CVE-2021-20123",
@@ -8594,7 +9406,11 @@
    "ajout": "2024-09-03",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 90.3
+   "epss": 90.3,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-10-13"
   },
   {
    "cve": "CVE-2024-7965",
@@ -8603,7 +9419,11 @@
    "ajout": "2024-08-28",
    "genre": null,
    "rancon": false,
-   "epss": 18.5
+   "epss": 18.5,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-21"
   },
   {
    "cve": "CVE-2024-38856",
@@ -8612,7 +9432,11 @@
    "ajout": "2024-08-27",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 99.5
+   "epss": 99.5,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-05"
   },
   {
    "cve": "CVE-2024-7971",
@@ -8621,7 +9445,11 @@
    "ajout": "2024-08-26",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 21.0
+   "epss": 21.0,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-21"
   },
   {
    "cve": "CVE-2024-39717",
@@ -8630,7 +9458,11 @@
    "ajout": "2024-08-23",
    "genre": "Envoi de fichier piégé",
    "rancon": false,
-   "epss": 4.0
+   "epss": 4.0,
+   "score": 6.6,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-22"
   },
   {
    "cve": "CVE-2022-0185",
@@ -8639,7 +9471,11 @@
    "ajout": "2024-08-21",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 25.2
+   "epss": 25.2,
+   "score": 8.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-02-11"
   },
   {
    "cve": "CVE-2021-33045",
@@ -8648,7 +9484,11 @@
    "ajout": "2024-08-21",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 99.6
+   "epss": 99.6,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-09-15"
   },
   {
    "cve": "CVE-2021-33044",
@@ -8657,7 +9497,11 @@
    "ajout": "2024-08-21",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-09-15"
   },
   {
    "cve": "CVE-2021-31196",
@@ -8666,7 +9510,11 @@
    "ajout": "2024-08-21",
    "genre": null,
    "rancon": false,
-   "epss": 58.1
+   "epss": 58.1,
+   "score": 7.2,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2021-07-14"
   },
   {
    "cve": "CVE-2024-23897",
@@ -8675,7 +9523,11 @@
    "ajout": "2024-08-19",
    "genre": null,
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-01-24"
   },
   {
    "cve": "CVE-2024-28986",
@@ -8684,7 +9536,11 @@
    "ajout": "2024-08-15",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 92.5
+   "epss": 92.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38213",
@@ -8693,7 +9549,11 @@
    "ajout": "2024-08-13",
    "genre": null,
    "rancon": false,
-   "epss": 13.6
+   "epss": 13.6,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38193",
@@ -8702,7 +9562,11 @@
    "ajout": "2024-08-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 28.5
+   "epss": 28.5,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38189",
@@ -8711,7 +9575,11 @@
    "ajout": "2024-08-13",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 8.3
+   "epss": 8.3,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38178",
@@ -8720,7 +9588,11 @@
    "ajout": "2024-08-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 41.4
+   "epss": 41.4,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38107",
@@ -8729,7 +9601,11 @@
    "ajout": "2024-08-13",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 1.6
+   "epss": 1.6,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-38106",
@@ -8738,7 +9614,11 @@
    "ajout": "2024-08-13",
    "genre": null,
    "rancon": false,
-   "epss": 6.4
+   "epss": 6.4,
+   "score": 7.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-08-13"
   },
   {
    "cve": "CVE-2024-36971",
@@ -8747,7 +9627,11 @@
    "ajout": "2024-08-07",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 2.8
+   "epss": 2.8,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-10"
   },
   {
    "cve": "CVE-2024-32113",
@@ -8756,7 +9640,11 @@
    "ajout": "2024-08-07",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 9.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-08"
   },
   {
    "cve": "CVE-2018-0824",
@@ -8765,7 +9653,11 @@
    "ajout": "2024-08-05",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 73.0
+   "epss": 73.0,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2018-05-09"
   },
   {
    "cve": "CVE-2024-37085",
@@ -8774,7 +9666,11 @@
    "ajout": "2024-07-30",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 26.8
+   "epss": 26.8,
+   "score": 6.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-25"
   },
   {
    "cve": "CVE-2024-5217",
@@ -8783,7 +9679,11 @@
    "ajout": "2024-07-29",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 9.2,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-10"
   },
   {
    "cve": "CVE-2024-4879",
@@ -8792,7 +9692,11 @@
    "ajout": "2024-07-29",
    "genre": null,
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.3,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-10"
   },
   {
    "cve": "CVE-2023-45249",
@@ -8801,7 +9705,11 @@
    "ajout": "2024-07-29",
    "genre": null,
    "rancon": false,
-   "epss": 53.5
+   "epss": 53.5,
+   "score": 9.8,
+   "cvss": "3.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-24"
   },
   {
    "cve": "CVE-2024-39891",
@@ -8810,7 +9718,11 @@
    "ajout": "2024-07-23",
    "genre": "Fuite d'information",
    "rancon": false,
-   "epss": 1.7
+   "epss": 1.7,
+   "score": 5.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-02"
   },
   {
    "cve": "CVE-2012-4792",
@@ -8819,7 +9731,11 @@
    "ajout": "2024-07-23",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 78.4
+   "epss": 78.4,
+   "score": 8.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2012-12-30"
   },
   {
    "cve": "CVE-2024-34102",
@@ -8828,7 +9744,11 @@
    "ajout": "2024-07-17",
    "genre": null,
    "rancon": false,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-13"
   },
   {
    "cve": "CVE-2024-28995",
@@ -8837,7 +9757,11 @@
    "ajout": "2024-07-17",
    "genre": "Lecture de fichiers interdits",
    "rancon": false,
-   "epss": 99.6
+   "epss": 99.6,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-06"
   },
   {
    "cve": "CVE-2022-22948",
@@ -8846,7 +9770,11 @@
    "ajout": "2024-07-17",
    "genre": null,
    "rancon": false,
-   "epss": 13.3
+   "epss": 13.3,
+   "score": 6.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-03-29"
   },
   {
    "cve": "CVE-2024-36401",
@@ -8855,7 +9783,11 @@
    "ajout": "2024-07-15",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 99.8
+   "epss": 99.8,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-01"
   },
   {
    "cve": "CVE-2024-38112",
@@ -8864,7 +9796,11 @@
    "ajout": "2024-07-09",
    "genre": null,
    "rancon": false,
-   "epss": 84.3
+   "epss": 84.3,
+   "score": 7.5,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-09"
   },
   {
    "cve": "CVE-2024-38080",
@@ -8873,7 +9809,11 @@
    "ajout": "2024-07-09",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 7.1
+   "epss": 7.1,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-09"
   },
   {
    "cve": "CVE-2024-23692",
@@ -8882,7 +9822,11 @@
    "ajout": "2024-07-09",
    "genre": "Exécution de code",
    "rancon": true,
-   "epss": 99.5
+   "epss": 99.5,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-31"
   },
   {
    "cve": "CVE-2024-20399",
@@ -8891,7 +9835,11 @@
    "ajout": "2024-07-02",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 4.3
+   "epss": 4.3,
+   "score": 6.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-07-01"
   },
   {
    "cve": "CVE-2022-2586",
@@ -8900,7 +9848,11 @@
    "ajout": "2024-06-26",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 10.2
+   "epss": 10.2,
+   "score": 5.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-01-08"
   },
   {
    "cve": "CVE-2022-24816",
@@ -8909,7 +9861,11 @@
    "ajout": "2024-06-26",
    "genre": "Exécution de code",
    "rancon": false,
-   "epss": 99.9
+   "epss": 99.9,
+   "score": 10.0,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2022-04-13"
   },
   {
    "cve": "CVE-2020-13965",
@@ -8918,7 +9874,11 @@
    "ajout": "2024-06-26",
    "genre": "Page piégée (XSS)",
    "rancon": false,
-   "epss": 76.6
+   "epss": 76.6,
+   "score": 6.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2020-06-09"
   },
   {
    "cve": "CVE-2024-4358",
@@ -8927,7 +9887,11 @@
    "ajout": "2024-06-13",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 96.0
+   "epss": 96.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-29"
   },
   {
    "cve": "CVE-2024-32896",
@@ -8936,7 +9900,11 @@
    "ajout": "2024-06-13",
    "genre": null,
    "rancon": false,
-   "epss": 3.0
+   "epss": 3.0,
+   "score": 8.1,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-13"
   },
   {
    "cve": "CVE-2024-26169",
@@ -8945,7 +9913,11 @@
    "ajout": "2024-06-13",
    "genre": "Droits mal vérifiés",
    "rancon": true,
-   "epss": 4.0
+   "epss": 4.0,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-03-12"
   },
   {
    "cve": "CVE-2024-4610",
@@ -8954,7 +9926,11 @@
    "ajout": "2024-06-12",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 0.8
+   "epss": 0.8,
+   "score": 7.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-07"
   },
   {
    "cve": "CVE-2024-4577",
@@ -8963,7 +9939,11 @@
    "ajout": "2024-06-12",
    "genre": "Injection de commandes",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 9.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-06-09"
   },
   {
    "cve": "CVE-2017-3506",
@@ -8972,7 +9952,11 @@
    "ajout": "2024-06-03",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 96.3
+   "epss": 96.3,
+   "score": 7.4,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2017-04-24"
   },
   {
    "cve": "CVE-2024-24919",
@@ -8981,7 +9965,11 @@
    "ajout": "2024-05-30",
    "genre": "Fuite d'information",
    "rancon": true,
-   "epss": 100.0
+   "epss": 100.0,
+   "score": 8.6,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-28"
   },
   {
    "cve": "CVE-2024-1086",
@@ -8990,7 +9978,11 @@
    "ajout": "2024-05-30",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 28.5
+   "epss": 28.5,
+   "score": 7.8,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-01-31"
   },
   {
    "cve": "CVE-2024-4978",
@@ -8999,7 +9991,11 @@
    "ajout": "2024-05-29",
    "genre": null,
    "rancon": false,
-   "epss": 26.9
+   "epss": 26.9,
+   "score": 8.7,
+   "cvss": "4.0",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-23"
   },
   {
    "cve": "CVE-2024-5274",
@@ -9008,7 +10004,11 @@
    "ajout": "2024-05-28",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 19.9
+   "epss": 19.9,
+   "score": 8.3,
+   "cvss": "3.1",
+   "lu": "2027-01-01",
+   "publiee": "2024-05-28"
   },
   {
    "cve": "CVE-2020-17519",
@@ -19027,5 +20027,6 @@
    "rancon": false,
    "epss": 17.8
   }
- ]
+ ],
+ "version_lecture": 2
 }

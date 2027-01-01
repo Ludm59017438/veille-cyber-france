@@ -264,7 +264,7 @@
     "n": 4
    }
   ],
-  "maj": "2027-01-01T08:35:17+00:00"
+  "maj": "2027-01-01T10:36:13+00:00"
  },
  "attaques_web": {
   "jours": {
@@ -777,8 +777,8 @@
  },
  "methodes": {
   "incidents": 757,
-  "avec": 165,
-  "articles_lus": 72,
+  "avec": 162,
+  "articles_lus": 37,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -786,19 +786,15 @@
    },
    {
     "nom": "Rançongiciel",
-    "n": 14
-   },
-   {
-    "nom": "Faille logicielle",
-    "n": 5
+    "n": 12
    },
    {
     "nom": "Site défiguré",
     "n": 3
    },
    {
-    "nom": "Saturation (DDoS)",
-    "n": 1
+    "nom": "Faille logicielle",
+    "n": 2
    }
   ]
  },
@@ -1009,25 +1005,6 @@
      }
     ],
     "pirate": true
-   },
-   {
-    "nom": "Parcoursup",
-    "date": "2026-12-31",
-    "cves": [
-     {
-      "cve": "CVE-2022-43769",
-      "lien": "citée",
-      "source": "Next",
-      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
-     },
-     {
-      "cve": "CVE-2022-43939",
-      "lien": "citée",
-      "source": "Next",
-      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
-     }
-    ],
-    "pirate": false
    }
   ]
  }
