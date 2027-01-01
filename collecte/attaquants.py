@@ -155,7 +155,7 @@ def bilan(incidents, depuis, groupes_an=()):
 
     Les deux comptes se recoupent : on garde le plus grand, jamais leur somme.
     """
-    compte = {}
+    compte, avec_fiche = {}, {cle_attaquant(a["nom"]) for i in incidents for a in i.get("attaquants", [])}      # une fiche existe dès 2024, même sans rien cette année
     for i in sorted(incidents, key=lambda i: i["date"], reverse=True):
         if i["date"] >= depuis:
             for a in i.get("attaquants", []):
@@ -170,7 +170,7 @@ def bilan(incidents, depuis, groupes_an=()):
         if not k or k in ("inconnu", "unknown"):
             continue
         if k not in par_cle:
-            par_cle[k] = {"cle": k, "nom": nom_lisible(g["nom"]), "fiche": False, "n": 0, "registre": 0, "victimes": [], "source": "Ransomware.live", "url": "https://www.ransomware.live/group/" + urllib.parse.quote(g["nom"].lower())}
+            par_cle[k] = {"cle": k, "nom": nom_lisible(g["nom"]), "fiche": k in avec_fiche, "n": 0, "registre": 0, "victimes": [], "source": "Ransomware.live", "url": "https://www.ransomware.live/group/" + urllib.parse.quote(g["nom"].lower())}
             lignes.append(par_cle[k])
         x = par_cle[k]
         x["revendiquees"] = x.get("revendiquees", 0) + g["n"]
