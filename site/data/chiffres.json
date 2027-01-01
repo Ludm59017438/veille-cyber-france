@@ -15,12 +15,21 @@
    "2026-06": 1442
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "version": 3,
+  "colonnes": [
+   "Extraction générée le 25 septembre mars 2026 (nota : le 1er ",
+   "pour un total cumulé de 11 635 violations notifiées);;;;;;;;"
+  ],
+  "secteurs": [],
+  "causes": [],
+  "ampleur": []
  },
  "rancongiciels": {
   "annee": 2027,
   "total_annee": 1,
   "total_90j": 89,
+  "total_30j": 56,
   "groupes_90j": [
    {
     "nom": "Alduin",
@@ -45,6 +54,32 @@
    {
     "nom": "Booba Project",
     "n": 2
+   }
+  ],
+  "secteurs_90j": [
+   {
+    "nom": "Technology",
+    "n": 14
+   },
+   {
+    "nom": "Other",
+    "n": 13
+   },
+   {
+    "nom": "Professional Services",
+    "n": 11
+   },
+   {
+    "nom": "Retail & E-Commerce",
+    "n": 11
+   },
+   {
+    "nom": "Manufacturing",
+    "n": 10
+   },
+   {
+    "nom": "Healthcare",
+    "n": 6
    }
   ],
   "semaines": [
@@ -101,6 +136,6 @@
     "n": 4
    }
   ],
-  "maj": "2027-01-01T08:03:26+00:00"
+  "maj": "2027-01-01T08:35:17+00:00"
  }
 }
