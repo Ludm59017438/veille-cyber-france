@@ -16,7 +16,7 @@
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
   "verifie": "2027-01-01",
-  "version": 6,
+  "version": 7,
   "colonnes": [
    "Date de réception de la notification",
    "Secteur d'activité de l'organisme concerné",
@@ -42,15 +42,11 @@
     "n": 649
    },
    {
-    "nom": "Activités financières et d''assurance",
+    "nom": "Activités financières et d'assurance",
     "n": 528
    },
    {
     "nom": "Commerce",
-    "n": 465
-   },
-   {
-    "nom": "réparation d''automobiles et de motocycles",
     "n": 465
    },
    {
@@ -60,6 +56,10 @@
    {
     "nom": "Activités immobilières",
     "n": 358
+   },
+   {
+    "nom": "Information et communication",
+    "n": 322
    }
   ],
   "causes": [
