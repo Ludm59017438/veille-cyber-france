@@ -55,6 +55,9 @@ try {
   if (!EN && !interne && localStorage.getItem('langue') === 'en') { const a = document.querySelector('.langues a[hreflang=en]'); if (a) location.replace(a.href + location.hash); }
 } catch { /* navigation privée */ }
 
+// Sur petit écran, le menu défile : la page ouverte doit y être visible.
+{ const m = document.querySelector('.tete nav'), a = m?.querySelector('[aria-current]'); if (a) m.scrollLeft = a.offsetLeft - m.offsetLeft - 24; }
+
 // Si la mise à jour s'arrête, le visiteur doit le savoir : un bandeau apparaît quand les données ont plus de trois heures.
 fetch(BASE + 'data/etat.json', { cache: 'no-cache' }).then((r) => r.json()).then((e) => {
   const heures = Math.floor((Date.now() - new Date(e.maj)) / 36e5);
