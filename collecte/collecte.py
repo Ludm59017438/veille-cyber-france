@@ -333,9 +333,16 @@ def analyser(article, source, rep):
             "statut": STATUT_SOURCE.get(article.get("categorie"), "Revendiqué" if "revendi" in chapo else "Signalé") if liste else statut(titre)}
 
 
-def premiere_phrase(texte):
+def premiere_phrase(texte, nom=""):
+    """Le titre placé en tête du chapô, sans la suite de l'article collée derrière."""
+    while nom and plat(texte).startswith(plat(nom) + " : "):
+        texte = texte[len(nom) + 3:]
     phrase = re.split(r"\s*(?:…|\.\.\.|[.!?] |Mise à jour|Mis à jour|\[Mise)", texte)[0]
-    return phrase if len(phrase) <= 170 else phrase[:170].rsplit(" ", 1)[0] + "…"
+    # Une majuscule d'article en pleine phrase, sans ponctuation avant : une autre phrase commence.
+    suite = re.search(r"(?<=[\w»)]) (?=(?:Le|La|Les|Un|Une|Des|Du|Dans|Selon|Après|Nouvelle?|Spécialisée?|Ce|Cette|L[’']\w+) )", phrase[35:])
+    if suite:
+        phrase = phrase[:35 + suite.start()]
+    return phrase if len(phrase) <= 150 else phrase[:150].rsplit(" ", 1)[0] + "…"
 
 
 # ---------- Regroupement ----------
@@ -550,7 +557,8 @@ def principal(maintenant=None, charger=telecharger):
                 trouve = analyser(a, s, rep)
                 if trouve:
                     if s.get("titre_organisme") and a["chapo"]:      # le titre n'est qu'un nom : on montre le début du chapô
-                        a["titre"] = a["titre"] + " : " + premiere_phrase(a["chapo"])
+                        nom = nettoyer_organisme(a["titre"]) or a["titre"]
+                        a["titre"] = nom + " : " + premiere_phrase(a["chapo"], nom)
                     ajouter(incidents, a, s, trouve)
                     connus.add(a["url"])
                     nouveaux += 1
