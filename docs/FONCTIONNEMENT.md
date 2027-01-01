@@ -15,6 +15,7 @@
 - [Les clés](#les-clés)
 - [Sécurité du dépôt](#sécurité-du-dépôt)
 - [Les alertes](#les-alertes)
+- [Les versions](#les-versions)
 - [Quand quelque chose ne va pas](#quand-quelque-chose-ne-va-pas)
 - [Limites connues](#limites-connues)
 
@@ -206,6 +207,8 @@ Règle à tenir : ne jamais nommer un organisme que la CNIL a choisi de ne pas n
 | `.github/workflows/mise-a-jour.yml` | Étapes suivies par GitHub |
 | `.github/workflows/surveillance.yml` | Vérifie que le site avance |
 | `.github/dependabot.yml` | Propose les nouvelles versions des actions |
+| `CHANGELOG.md` | Nouveautés de chaque version |
+| `outils/versions.py`, `.github/workflows/versions.yml` | Créent les pages Releases |
 | `SECURITY.md` | Comment signaler une faille |
 
 `site/data/etat.json` (état des sources) et `site/feed.xml` (flux RSS) sont créés à chaque passage et publiés, mais pas gardés dans le dépôt.
@@ -330,6 +333,17 @@ Une clé ne s'écrit jamais dans un fichier du dépôt : il est public. En cas d
 | Échec d'une étape | Croix rouge dans **Actions** | E-mail de GitHub, si vos notifications sont actives |
 
 La surveillance dépend du calendrier de GitHub, qui peut avoir du retard.
+
+## Les versions
+
+`CHANGELOG.md` est la référence. Pour publier une version :
+
+1. ajoutez en haut du fichier, sous l'introduction, un titre `## 1.7.0 - 2027-02-15`, une phrase de résumé, puis les listes « Ajouté », « Modifié », « Corrigé », « Retiré » ou « Sécurité » utiles ;
+2. envoyez-le en dernier, après les autres fichiers de la version.
+
+`.github/workflows/versions.yml` crée alors l'étiquette `v1.7.0` et sa page Releases. Il ne touche jamais à une version déjà publiée. Le numéro s'affiche aussi sur la page « À propos ».
+
+Deuxième chiffre pour une nouveauté, troisième pour une correction, premier pour un changement en profondeur. Les données n'ont pas de version. La ligne `<!-- commit: … -->` ne sert qu'à désigner un ancien état du dépôt.
 
 ## Quand quelque chose ne va pas
 
