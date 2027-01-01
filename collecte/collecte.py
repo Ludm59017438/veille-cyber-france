@@ -15,6 +15,7 @@ import re
 import sys
 import unicodedata
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
@@ -57,6 +58,22 @@ def telecharger(url, limite=8_000_000, entetes=None):
     if len(corps) > limite:
         raise ValueError("réponse trop grosse")
     return corps
+
+
+_robots = {}
+
+
+def autorise(url, charger):
+    """Le site accepte-t-il qu'un robot lise cette adresse ? Un robots.txt absent vaut accord."""
+    hote = "/".join(url.split("/")[:3])
+    if hote not in _robots:
+        regles = urllib.robotparser.RobotFileParser()
+        try:
+            regles.parse(charger(hote + "/robots.txt", limite=1_000_000).decode("utf-8", "replace").splitlines())
+        except Exception:
+            regles.parse([])
+        _robots[hote] = regles
+    return _robots[hote].can_fetch("veille-cyber-france", url)
 
 
 @functools.lru_cache(maxsize=100_000)
@@ -145,16 +162,21 @@ CONFIRME = re.compile(r"confirm|reconnai|\balerte(?:nt)? (?:ses|les)|\binform\w+
 REVENDIQUE = re.compile(r"revendi[qc]|affirme|pretend|\baurait|\bseraient?\b|pourrait|presum|mis en vente|a vendre")
 
 SECTEURS = [
-    ("Santé", r"hopital|hospitali|\bchu\b|clinique|sante|medica|laboratoire|pharma|ophtalmo|dentaire"),
-    ("Éducation", r"lycee|universit|\becoles?\b|college|campus|etudiant|academie"),
-    ("Collectivité", r"\bmairie|\bville de|commune|departement|\bregion\b|metropole|agglomeration|municipal|collectivite"),
+    ("Santé", r"hopital|hospitali|\bchu\b|clinique|sante\b|medica|laboratoire|pharma|ophtalmo|dentaire|patients"),
+    ("Éducation", r"lycee|universit|\becoles?\b|college|campus|etudiant|academie|eleves|parcoursup|formation"),
+    ("Collectivité", r"\bmairie|\bville de|commune\b|departement|\bregion\b|metropole|agglomeration|municipal|collectivite"),
     ("État", r"ministere|prefecture|\.gouv\.|impots|gendarmerie|police nationale|agence nationale"),
-    ("Sport et associations", r"federation|association|\bclub\b|sapeurs-pompiers|\bstade\b|loge "),
-    ("Banque et assurance", r"banque|assuranc|mutuelle|credit "),
-    ("Transport", r"aeroport|transports?\b|stationnement|compagnie aerienne"),
-    ("Médias", r"journal|magazine|\bradio\b|television"),
-    ("Commerce", r"boutique|magasin|enseigne|e-commerce|hotel|restaurant"),
+    ("Immobilier", r"immobili|syndic|copropri|loyers|logement|bailleur"),
+    ("Banque et assurance", r"banque|banc?aire|assuranc|mutuelle|credit |fraude|transactions"),
+    ("Sport et associations", r"federation|association|\bclub\b|sapeurs-pompiers|\bstade\b|loge |salles? de sport|gymnast|licencies|sportive"),
+    ("Transport", r"aeroport|transports?\b|stationnement|compagnie aerienne|logistique"),
+    ("Médias", r"journal|magazine|\bradio\b|television|presse"),
+    ("Commerce", r"boutique|magasin|enseigne|commerce|hotel|restaurant|livraison|jouets|fleurs|vente|bricolage|high-tech|alimentation|commandes"),
+    ("Numérique", r"informatique|logiciel|hebergeur|plateforme|chat en ligne|editeur|numerique|en ligne|technolog"),
 ]
+# Les noms de secteur des premières versions, ramenés à une seule liste.
+SECTEUR_UNIQUE = {"Sport": "Sport et associations", "Télécoms": "Numérique", "Automobile": "Industrie et services",
+                  "Entreprise": "Industrie et services", "Droit": "Industrie et services"}
 
 
 class Reperes:
@@ -164,6 +186,7 @@ class Reperes:
         self.lieux = {}
         for nom, (x, y, pop, dep) in lieux["villes"].items():      # de la plus petite à la plus grande
             self.lieux[plat(nom)] = {"nom": nom, "x": x, "y": y, "pop": pop, "dep": dep}
+        self.codes = lieux.get("codes", {})
         self.deps = {plat(n): {"nom": n, "x": x, "y": y, "pop": 0, "dep": ""} for n, (x, y) in lieux["departements"].items()}
         self.organismes = []
         for nom, secteur, autres in organismes["organismes"]:
@@ -352,6 +375,27 @@ def premiere_phrase(texte, nom=""):
     return phrase if len(phrase) <= 150 else phrase[:150].rsplit(" ", 1)[0] + "…"
 
 
+SUJET = re.compile(r"cyber|pirat|\bhack|faille|vulnerabilit|\bcve-|phishing|hameconnage|malware|rancon|ransomware|logiciel espion|fuites? de donnees"
+                   r"|vols? de donnees|violations? de donnees|deni de service|zero-day|infostealer|botnet|chiffrement")
+PAS_SUJET = re.compile(r"iptv|streaming|film|serie|telechargement|cyberpunk|cyber ?monday|cybertruck|pirates? des caraibes|promo|bon plan")
+RUBRIQUES = [
+    ("Justice", r"condamn|interpell|arrestation|\barrete|\bproces\b|garde a vue|mis en examen|sanction|\bamende|\bjuge|parquet|enquete|demantel|prison"),
+    ("Failles", r"faille|vulnerabilit|\bcve-|correctif|zero-day|mise a jour de securite|patch"),
+    ("Analyse", r"etude|barometre|bilan|rapport|chiffres|comment |pourquoi |analyse|tribune|retour d'experience|\bselon "),
+]
+
+
+def rubrique(article, source):
+    """Classe un article cyber qui n'est pas un incident français. None s'il est hors sujet."""
+    p = plat(article["titre"])
+    if source.get("titre_organisme") or not SUJET.search(p) or PAS_SUJET.search(p):
+        return None
+    for nom, motif in RUBRIQUES:
+        if re.search(motif, p):
+            return nom
+    return "International" if ETRANGER.search(p) else "Actualité"
+
+
 # ---------- Regroupement ----------
 
 VIDES = set("le la les un une des de du d l et ou en au aux a pour par sur dans avec sans est sont apres que qui ses son sa cyberattaque fuite donnees piratage victime personnelles clients".split())
@@ -377,7 +421,8 @@ def ajouter(incidents, article, source, trouve):
     for i in incidents:
         ecart = abs((vu - date_de(i["dernier"])).days)
         meme = cle and cle == cle_incident(i.get("organisme"), i.get("lieu")) and ecart <= MEME_INCIDENT
-        if meme or (ecart <= 4 and any(proches(article["titre"], a["titre"]) for a in i["articles"])):
+        autre = cle_incident(i.get("organisme"), i.get("lieu"))
+        if meme or (ecart <= 4 and not (cle and autre) and any(proches(article["titre"], a["titre"]) for a in i["articles"])):
             i["articles"].append({"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour})
             i["dernier"] = max(i["dernier"], vu.astimezone(UTC).isoformat(timespec="seconds"))
             i["date"] = min(i["date"], jour)
@@ -388,6 +433,8 @@ def ajouter(incidents, article, source, trouve):
             if i["secteur"] == "Autre":
                 i["secteur"] = trouve["secteur"]
             i["organisme"] = i.get("organisme") or trouve["organisme"]
+            if trouve.get("via"):
+                i.setdefault("via", trouve["via"])
             return i
     i = {"id": re.sub(r"[^a-z0-9]+", "-", plat(trouve["organisme"] or article["titre"]))[:50].strip("-") + "-" + jour,
          "date": jour, "dernier": vu.astimezone(UTC).isoformat(timespec="seconds"), "organisme": trouve["organisme"],
@@ -395,12 +442,64 @@ def ajouter(incidents, article, source, trouve):
          "articles": [{"titre": article["titre"], "source": source["nom"], "url": article["url"], "date": jour}]}
     if trouve["lieu"]:
         poser_lieu(i, trouve["lieu"])
+    if trouve.get("via"):
+        i["via"] = trouve["via"]
     incidents.append(i)
     return i
 
 
 def poser_lieu(incident, lieu):
     incident.update(lieu=lieu["nom"], x=lieu["x"], y=lieu["y"])
+
+
+NOMBRE = re.compile(r"(\d{1,3}(?:[ .\u00a0\u202f]\d{3})+|\d+(?:,\d+)?)\s*(millions?|milliers)?\s*(?:de |d['’])?(?:\w+ )?"
+                    r"(?:personnes|clients|patients|usagers|abonnes|membres|licencies|utilisateurs|adherents|comptes|eleves|assures|agents)\b")
+
+
+def personnes(texte):
+    """Le plus grand nombre de personnes annoncé, ou None."""
+    trouves = []
+    for n, unite in NOMBRE.findall(plat(texte)):
+        v = float(re.sub(r"[ .\u00a0\u202f]", "", n).replace(",", "."))
+        v *= 1_000_000 if unite.startswith("million") else 1000 if unite == "milliers" else 1
+        if 20 <= v <= 70_000_000 and not (not unite and 1990 <= v <= 2100):
+            trouves.append(int(v))
+    return max(trouves, default=None)
+
+
+def prestataire(titre, organisme):
+    """« Fitness Park (via Resamania) », « piratage de son prestataire Basware », « cyberattaque chez Resamania »."""
+    t = titre.replace("’", "'")
+    m = (re.search(r"\((?:via|chez) ([^)/]{2,40})", t, re.I)
+         or re.search(r"\bprestataire,? ([A-Z][\w.&-]+(?: [A-Z][\w.&-]+)?)", t)
+         or re.search(r"\bvia ([A-Z][\w.&-]+)", t)
+         or re.search(r"(?i:attaque|piratage|sécurité|incident) (?:de|chez|contre) ([A-Z]\w[\w.&-]+|i[A-Z]\w+)", t))
+    if not m:
+        return None
+    nom = m.group(1).strip()
+    a, b = cle_organisme(nom), cle_organisme(organisme)
+    return None if not a or not b or not nom[0].isalnum() or a in b or b in a or plat(nom) in VAGUES else nom
+
+
+def enrichir(i, rep):
+    """Ce qui se déduit des titres : secteur, département, nombre de personnes, prestataire."""
+    titres = " . ".join([i.get("resume") or ""] + [a["titre"] for a in i["articles"]])
+    i["secteur"] = SECTEUR_UNIQUE.get(i["secteur"], i["secteur"])
+    if i["secteur"] == "Autre":
+        i["secteur"] = secteur_de((i.get("organisme") or "") + " " + titres)
+    if i.get("lieu"):
+        cle = plat(i["lieu"])
+        v = rep.lieux.get(cle)
+        i["dep"] = rep.deps[cle]["nom"] if cle in rep.deps and cle != "paris" else rep.codes.get(v["dep"]) if v else None
+    n = personnes(titres)
+    if n:
+        i["personnes"] = n
+    if not i.get("via"):
+        for a in i["articles"]:
+            v = prestataire(a["titre"], i.get("organisme"))
+            if v:
+                i["via"] = v
+                break
 
 
 def corriger(incidents, corrections, rep):
@@ -413,7 +512,7 @@ def corriger(incidents, corrections, rep):
             continue
         for cle in adresses | {i["id"]}:
             c = corrections.get("modifier", {}).get(cle, {})
-            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume")})
+            i.update({k: v for k, v in c.items() if k in ("organisme", "secteur", "statut", "resume", "via", "personnes", "dep")})
             if "lieu" in c:
                 for k in ("lieu", "x", "y"):
                     i.pop(k, None)
@@ -445,7 +544,21 @@ def mois_de(valeur):
     return f"{an}-{mo:02d}" if 1 <= mo <= 12 and "2018" <= an <= "2100" else None
 
 
-def cnil_par_mois(texte):
+def repartition(lignes, mois_des_lignes, retenus, entete, motif):
+    """Les valeurs les plus fréquentes d'une colonne, sur les mois retenus."""
+    col = next((n for n, c in enumerate(entete) if re.search(motif, plat(c))), None)
+    if col is None:
+        return []
+    compte = Counter()
+    for l, m in zip(lignes, mois_des_lignes):
+        if m in retenus and len(l) > col:
+            for v in re.split(r"\s*[|;]\s*", l[col]):
+                if v.strip():
+                    compte[propre(v, 90)] += 1
+    return [{"nom": v, "n": n} for v, n in compte.most_common(8)] if 2 <= len(compte) <= 400 else []
+
+
+def cnil_par_mois(texte, details=None):
     """Notifications par mois. La colonne de date se reconnaît à son contenu ; un fichier incompris est refusé."""
     debut = texte[:20_000]
     separateur = max(";,\t|", key=debut.count)
@@ -460,16 +573,25 @@ def cnil_par_mois(texte):
     illisibles = mois.pop(None, 0)
     if sum(mois.values()) < 1000 or illisibles > 0.05 * len(lignes):
         raise ValueError("dates illisibles dans le fichier CNIL")
-    return dict(sorted(mois.items()))
+    mois = dict(sorted(mois.items()))
+    if details is not None:
+        entete = lignes[0]
+        retenus, corps = set(list(mois)[-6:]), lignes[1:]
+        des_lignes = [mois_de(l[col]) if len(l) > col else None for l in corps]
+        details.update(colonnes=[propre(c, 60) for c in entete],
+                       secteurs=repartition(corps, des_lignes, retenus, entete, r"secteur|activite"),
+                       causes=repartition(corps, des_lignes, retenus, entete, r"origine|cause"),
+                       ampleur=repartition(corps, des_lignes, retenus, entete, r"nombre.*personne|personnes? (?:impact|concern)"))
+    return mois
 
 
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat():
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 3:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
-    if res["url"] != bloc.get("fichier"):
+    if res["url"] != bloc.get("fichier") or bloc.get("version") != 3:
         corps = charger(res["url"], limite=80_000_000)
         if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
             texte = corps.decode("utf-16")
@@ -478,14 +600,15 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("utf-8-sig")
             except UnicodeDecodeError:
                 texte = corps.decode("cp1252")
-        mois = cnil_par_mois(texte)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"])
+        details = {}
+        mois = cnil_par_mois(texte, details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=3, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
 def totaux_rancongiciels(victimes, maintenant):
     """Ne garde que des nombres. Le nom des victimes n'est jamais écrit : ce sont des menaces, souvent fausses."""
-    groupes, semaines, annee = Counter(), Counter(), 0
+    groupes, secteurs, semaines, annee, trente = Counter(), Counter(), Counter(), 0, 0
     lundi = maintenant.date() - dt.timedelta(days=maintenant.weekday())
     for v in victimes:
         quand = date_de(str(v.get("discovered") or v.get("published") or ""))
@@ -493,19 +616,24 @@ def totaux_rancongiciels(victimes, maintenant):
             continue
         j = quand.date()
         annee += j.year == maintenant.year
+        trente += (maintenant.date() - j).days < 30
         if (maintenant.date() - j).days < 90:
             groupes[str(v.get("group_name") or v.get("group") or "inconnu")[:40]] += 1
+            activite = propre(str(v.get("activity") or v.get("sector") or ""), 40)
+            if activite and plat(activite) not in ("not found", "unknown", "n/a", "none"):
+                secteurs[activite] += 1
         n = (lundi - (j - dt.timedelta(days=j.weekday()))).days // 7
         if 0 <= n < 13:
             semaines[n] += 1
-    return {"annee": maintenant.year, "total_annee": annee, "total_90j": sum(groupes.values()),
+    return {"annee": maintenant.year, "total_annee": annee, "total_90j": sum(groupes.values()), "total_30j": trente,
             "groupes_90j": [{"nom": g, "n": n} for g, n in groupes.most_common(6)],
+            "secteurs_90j": [{"nom": g, "n": n} for g, n in secteurs.most_common(6)],
             "semaines": [{"lundi": (lundi - dt.timedelta(weeks=n)).isoformat(), "n": semaines[n]} for n in range(12, -1, -1)]}
 
 
 def maj_rancongiciels(chiffres, maintenant, charger=telecharger):
     avant = date_de(chiffres.get("rancongiciels", {}).get("maj"))
-    if avant and maintenant - avant < dt.timedelta(hours=2):
+    if avant and maintenant - avant < dt.timedelta(hours=2) and "total_30j" in chiffres["rancongiciels"]:
         return
     jeton = os.environ.get("RANSOMWARE_LIVE_TOKEN", "").strip()
     if jeton:
@@ -518,6 +646,34 @@ def maj_rancongiciels(chiffres, maintenant, charger=telecharger):
     if not isinstance(victimes, list) or not victimes:
         raise ValueError("réponse inattendue")
     chiffres["rancongiciels"] = {**totaux_rancongiciels(victimes, maintenant), "maj": maintenant.isoformat(timespec="seconds")}
+
+
+RADAR = ("https://api.cloudflare.com/client/v4/radar/attacks/layer7/top/locations/target"
+         "?dateStart={}T00:00:00Z&dateEnd={}T00:00:00Z&limit=100&format=json")
+
+
+def maj_radar(chiffres, maintenant, charger=telecharger):
+    """Part des attaques web bloquées par Cloudflare dans le monde qui visaient la France, jour par jour."""
+    jeton = os.environ.get("RADAR_API_TOKEN", "").strip()
+    if not jeton:
+        raise ValueError("clé Cloudflare absente")
+    bloc = chiffres.setdefault("attaques_web", {"jours": {}})
+    avant = date_de(bloc.get("maj"))
+    aujourdhui = maintenant.date()
+    jours = [aujourdhui - dt.timedelta(days=n) for n in range(90, 0, -1)]
+    connus = {j: v for j, v in bloc["jours"].items() if j >= jours[0].isoformat()}
+    manquants = [j for j in jours if j.isoformat() not in connus]
+    if avant and maintenant - avant < dt.timedelta(hours=6) and not manquants:
+        return
+    # Les deux derniers jours sont relus : Cloudflare peut encore les corriger.
+    for j in sorted({*manquants, *jours[-2:]}):
+        rep = json.loads(charger(RADAR.format(j, j + dt.timedelta(days=1)), entetes={"Authorization": "Bearer " + jeton, "Accept": "application/json"}))
+        if not rep.get("success"):
+            raise ValueError("réponse refusée par Cloudflare Radar")
+        fr = next((l for l in rep["result"]["top_0"] if l.get("targetCountryAlpha2") == "FR"), None)
+        connus[j.isoformat()] = {"part": round(float(fr["value"]), 3) if fr else 0, "rang": int(fr["rank"]) if fr else None}
+        bloc["jours"] = dict(sorted(connus.items()))      # gardé même si un appel suivant échoue
+    bloc["maj"] = maintenant.isoformat(timespec="seconds")
 
 
 # ---------- Programme ----------
@@ -534,6 +690,20 @@ def flux_sortant(incidents, chemin, adresse):
                             + "".join(lignes) + "</channel></rss>\n", encoding="utf-8")
 
 
+def tableur(incidents, chemin):
+    """Le registre en CSV, lisible par Excel (point-virgule, accents)."""
+    def sur(v):
+        v = str(v if v is not None else "")
+        return "'" + v if v.startswith(("=", "+", "-", "@", "\t", "\r")) else v      # jamais une formule
+    sortie = io.StringIO()
+    w = csv.writer(sortie, delimiter=";")
+    w.writerow(["date", "organisme", "lieu", "département", "secteur", "statut", "personnes", "prestataire", "titre", "sources", "lien"])
+    for i in incidents:
+        w.writerow([sur(v) for v in (i["date"], i.get("organisme"), i.get("lieu"), i.get("dep"), i["secteur"], i["statut"], i.get("personnes"), i.get("via"),
+                                     i.get("resume") or i["articles"][0]["titre"], ", ".join(dict.fromkeys(a["source"] for a in i["articles"])), i["articles"][0]["url"])])
+    Path(chemin).write_text(sortie.getvalue(), encoding="utf-8-sig", newline="")
+
+
 def principal(maintenant=None, charger=telecharger):
     maintenant = maintenant or dt.datetime.now(UTC)
     config = lire(ICI / "sources.json", {})
@@ -541,7 +711,8 @@ def principal(maintenant=None, charger=telecharger):
     corrections = lire(ICI / "corrections.json", {})
     incidents = lire(DATA / "incidents.json", {"incidents": []})["incidents"]
     chiffres = lire(DATA / "chiffres.json", {})
-    connus = {a["url"] for i in incidents for a in i["articles"]}
+    fil = {a["url"]: a for a in lire(DATA / "actualites.json", {"articles": []})["articles"]}
+    connus = {a["url"]: i for i in incidents for a in i["articles"]}
     etat = {"maj": maintenant.isoformat(timespec="seconds"), "sources": [], "alerte": None}
 
     def essai(nom, site, action):
@@ -555,35 +726,66 @@ def principal(maintenant=None, charger=telecharger):
 
     for s in config["sources"]:
         def lecture(s=s):
+            if not autorise(s["url"], charger):
+                raise ValueError("le site refuse les robots (robots.txt)")
             articles = lire_flux(charger(s["url"]))
             nouveaux = 0
             for a in sorted(articles, key=lambda a: a["date"]):
                 age = maintenant - a["date"]
+                if s.get("titre_organisme") and a["url"] in connus:
+                    v = prestataire(a["titre"], connus[a["url"]].get("organisme"))
+                    if v:
+                        connus[a["url"]].setdefault("via", v)
                 if a["url"] in connus or age > dt.timedelta(days=AGE_MAX_ARTICLE) or age < -dt.timedelta(days=1):
                     continue
                 trouve = analyser(a, s, rep)
+                if trouve and s.get("actualites_seules"):
+                    trouve = None
+                if not trouve:
+                    genre = rubrique(a, s)
+                    if genre:
+                        fil.setdefault(a["url"], {"titre": a["titre"], "url": a["url"], "source": s["nom"], "rubrique": genre,
+                                                  "date": a["date"].astimezone(UTC).isoformat(timespec="seconds")})
                 if trouve:
+                    brut = a["titre"]
                     if s.get("titre_organisme") and a["chapo"]:      # le titre n'est qu'un nom : on montre le début du chapô
                         nom = nettoyer_organisme(a["titre"]) or a["titre"]
                         a["titre"] = nom + " : " + premiere_phrase(a["entete"] or a["chapo"], nom)
-                    ajouter(incidents, a, s, trouve)
-                    connus.add(a["url"])
+                    trouve["via"] = prestataire(brut, trouve["organisme"])
+                    connus[a["url"]] = ajouter(incidents, a, s, trouve)
+                    fil.pop(a["url"], None)
                     nouveaux += 1
             return {"lus": len(articles), "nouveaux": nouveaux}
         essai(s["nom"], s["site"], lecture)
 
     def alertes():
-        derniere = max(lire_flux(charger(config["alertes"]["url"])), key=lambda a: a["date"])
+        toutes = lire_flux(charger(config["alertes"]["url"]))
+        derniere = max(toutes, key=lambda a: a["date"])
+        for a in toutes:
+            fil.setdefault(a["url"], {"titre": a["titre"], "url": a["url"], "source": "CERT-FR", "rubrique": "Alertes",
+                                      "date": a["date"].astimezone(UTC).isoformat(timespec="seconds")})
         if maintenant - derniere["date"] < dt.timedelta(days=14):
             etat["alerte"] = {"titre": derniere["titre"], "url": derniere["url"], "date": derniere["date"].astimezone(PARIS).date().isoformat()}
     essai(config["alertes"]["nom"], config["alertes"]["site"], alertes)
     essai("CNIL", "https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be", lambda: maj_cnil(chiffres, maintenant, charger))
     essai("Ransomware.live", "https://www.ransomware.live", lambda: maj_rancongiciels(chiffres, maintenant, charger))
+    essai("Cloudflare Radar", "https://radar.cloudflare.com/security/fr", lambda: maj_radar(chiffres, maintenant, charger))
+    # Une source à l'essai qui ne répond pas est notée à part, sans encombrer la page.
+    a_essai = {s["nom"] for s in config["sources"] if s.get("essai")}
+    etat["essais_rates"] = [l for l in etat["sources"] if l["nom"] in a_essai and not l["ok"]]
+    etat["sources"] = [l for l in etat["sources"] if l not in etat["essais_rates"]]
 
     limite = (maintenant - dt.timedelta(days=GARDE_JOURS)).date().isoformat()
     incidents = [i for i in corriger(incidents, corrections, rep) if i["date"] >= limite]
+    for i in incidents:
+        enrichir(i, rep)
+    incidents = corriger(incidents, corrections, rep)
     incidents.sort(key=lambda i: (i["date"], i["dernier"]), reverse=True)
     ecrire(DATA / "incidents.json", {"incidents": incidents, "cascades": corrections.get("cascades", [])})
+    recents = (maintenant - dt.timedelta(days=30)).isoformat()
+    fil = sorted((a for a in fil.values() if a["date"] >= recents and a["url"] not in connus), key=lambda a: a["date"], reverse=True)
+    ecrire(DATA / "actualites.json", {"articles": fil[:200]})
+    tableur(incidents, DATA / "incidents.csv")
     ecrire(DATA / "chiffres.json", chiffres)
     ecrire(DATA / "etat.json", etat)
     proprio, _, nom = DEPOT.partition("/")

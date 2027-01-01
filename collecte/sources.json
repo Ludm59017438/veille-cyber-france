@@ -1,5 +1,5 @@
 {
-  "_aide": "Une source par ligne. 'france': true = la source ne parle que de cas qui touchent la France. 'titre_organisme': true = le titre du flux est seulement le nom de l'organisme. Pour retirer une source, effacez sa ligne.",
+  "_aide": "Une source par ligne. 'france': true = la source ne parle que de cas qui touchent la France. 'titre_organisme': true = le titre du flux est seulement le nom de l'organisme. Pour retirer une source, effacez sa ligne. 'essai': true = source testée, affichée seulement si elle répond. 'actualites_seules': true = ne sert qu'au fil d'actualité.",
   "sources": [
     {"nom": "Fuites Infos", "url": "https://fuitesinfos.fr/feed.xml", "site": "https://fuitesinfos.fr", "france": true},
     {"nom": "Cyberattaque.org", "url": "https://www.cyberattaque.org/feed/", "site": "https://www.cyberattaque.org", "france": true},
@@ -12,7 +12,29 @@
     {"nom": "Clubic", "url": "https://www.clubic.com/feed/news.rss", "site": "https://www.clubic.com"},
     {"nom": "LeMagIT", "url": "https://www.lemagit.fr/rss/ContentSyndication.xml", "site": "https://www.lemagit.fr"},
     {"nom": "Le Monde Informatique", "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml", "site": "https://www.lemondeinformatique.fr"},
-    {"nom": "UnderNews", "url": "https://www.undernews.fr/feed", "site": "https://www.undernews.fr"}
+    {"nom": "UnderNews", "url": "https://www.undernews.fr/feed", "site": "https://www.undernews.fr"},
+    {"nom": "Silicon", "url": "https://www.silicon.fr/feed", "site": "https://www.silicon.fr"},
+    {"nom": "CNIL (actualités)", "url": "https://www.cnil.fr/fr/rss.xml", "site": "https://www.cnil.fr", "actualites_seules": true},
+    {"nom": "Le Monde", "url": "https://www.lemonde.fr/pixels/rss_full.xml", "site": "https://www.lemonde.fr", "essai": true},
+    {"nom": "franceinfo", "url": "https://www.franceinfo.fr/titres.rss", "site": "https://www.franceinfo.fr", "essai": true},
+    {"nom": "20 Minutes", "url": "https://www.20minutes.fr/feeds/rss-high-tech.xml", "site": "https://www.20minutes.fr", "essai": true},
+    {"nom": "Le Figaro", "url": "https://www.lefigaro.fr/rss/figaro_secteur_high-tech.xml", "site": "https://www.lefigaro.fr", "essai": true},
+    {"nom": "Le Parisien", "url": "https://feeds.leparisien.fr/leparisien/rss", "site": "https://www.leparisien.fr", "essai": true},
+    {"nom": "BFM Tech", "url": "https://www.bfmtv.com/rss/tech/", "site": "https://www.bfmtv.com", "essai": true},
+    {"nom": "Numerama", "url": "https://www.numerama.com/feed/", "site": "https://www.numerama.com", "essai": true},
+    {"nom": "01net", "url": "https://www.01net.com/feed/", "site": "https://www.01net.com", "essai": true},
+    {"nom": "La Dépêche", "url": "https://www.ladepeche.fr/rss.xml", "site": "https://www.ladepeche.fr", "essai": true},
+    {"nom": "Sud Ouest", "url": "https://www.sudouest.fr/rss.xml", "site": "https://www.sudouest.fr", "essai": true},
+    {"nom": "Midi Libre", "url": "https://www.midilibre.fr/rss.xml", "site": "https://www.midilibre.fr", "essai": true},
+    {"nom": "La Montagne", "url": "https://www.lamontagne.fr/rss.xml", "site": "https://www.lamontagne.fr", "essai": true},
+    {"nom": "Le Télégramme", "url": "https://www.letelegramme.fr/rss.xml", "site": "https://www.letelegramme.fr", "essai": true},
+    {"nom": "La Voix du Nord", "url": "https://www.lavoixdunord.fr/rss.xml", "site": "https://www.lavoixdunord.fr", "essai": true},
+    {"nom": "Nice-Matin", "url": "https://www.nicematin.com/rss", "site": "https://www.nicematin.com", "essai": true},
+    {"nom": "Le Progrès", "url": "https://www.leprogres.fr/rss", "site": "https://www.leprogres.fr", "essai": true},
+    {"nom": "Le Dauphiné", "url": "https://www.ledauphine.com/rss", "site": "https://www.ledauphine.com", "essai": true},
+    {"nom": "DNA", "url": "https://www.dna.fr/rss", "site": "https://www.dna.fr", "essai": true},
+    {"nom": "Le Bien public", "url": "https://www.bienpublic.com/rss", "site": "https://www.bienpublic.com", "essai": true},
+    {"nom": "actu.fr", "url": "https://actu.fr/rss.xml", "site": "https://actu.fr", "essai": true}
   ],
   "alertes": {"nom": "CERT-FR", "url": "https://cert.cyber.gouv.fr/alerte/feed/", "site": "https://cert.cyber.gouv.fr"}
 }
