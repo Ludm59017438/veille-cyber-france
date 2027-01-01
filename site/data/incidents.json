@@ -48,18 +48,6 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
      "date": "2026-12-31"
-    },
-    {
-     "titre": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
-     "date": "2027-01-01"
     }
    ],
    "lieu": "Bourges",
@@ -84,26 +72,6 @@
    ]
   },
   {
-   "id": "assemblee-et-parcoursup-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T18:13:34+00:00",
-   "organisme": "Assemblée et Parcoursup",
-   "secteur": "Éducation",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemblée et Parcoursup",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/actualites/un-meme-acteur-malveillant-le-parquet-de-paris-sur-la-piste-d-un-seul-hacker-apres-les-cyberattaques-contre-l-assemblee-et-parcoursup_AD-202612310439.html",
-     "date": "2026-12-31"
-    }
-   ],
-   "lieu": "Paris",
-   "x": 51.2,
-   "y": 25.2,
-   "dep": "Paris"
-  },
-  {
    "id": "parcoursup-2026-12-31",
    "date": "2026-12-31",
    "dernier": "2026-12-31T18:00:13+00:00",
@@ -115,36 +83,6 @@
      "titre": "Parcoursup : Cyberattaque : Parcoursup à son tour dans le viseur du pirate présumé du cadastre",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "[Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
-     "source": "Next",
-     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
-     "source": "IT-Connect",
-     "url": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Cyberattaque : Un même hacker à l’origine du piratage de Parcoursup, l’Assemblée, l’ANTS et du cadastre",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4272970-20261231-cyberattaque-hacker-origine-piratage-parcoursup-assemblee-ants-cadastre?at_medium=display&at_campaign=149",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "\"Aucune donnée personnelle de candidat n'est concernée\": victime d'une cyberattaque, le site d'information publique de Parcoursup inaccessible jusqu'à la semaine prochaine",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/aucune-donnee-personnelle-de-candidat-n-est-concernee-victime-d-une-cyberattaque-le-site-d-information-publique-de-parcoursup-inaccessible-jusqu-a-la-semaine-prochaine_AV-202612310349.html",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Parcoursup visé par un vol de données : les identifiants d’une soixantaine d’administrateurs et contributeurs exposés",
-     "source": "Midi Libre",
-     "url": "https://www.midilibre.fr/2026/12/31/parcoursup-vise-par-un-vol-de-donnees-les-identifiants-dune-soixantaine-dadministrateurs-et-contributeurs-exposes-13726374.php",
      "date": "2026-12-31"
     }
    ]
@@ -173,30 +111,6 @@
      "titre": "France Titres (ANTS) : Piratage de France Titres (ANTS) : 120 millions d'enregistrements revendiqués, des données de santé dans le viseur",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Cyberattaques : Cartes d’identité, passeports… Le site France Titres suspendu à son tour",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Nouvelle cyberattaque contre l'ANTS : cartes d'identité, passeports, permis de conduire… France Titres suspend tous ses services après un vol de données",
-     "source": "Midi Libre",
-     "url": "https://www.midilibre.fr/2026/12/31/nouvelle-cyberattaque-contre-lants-cartes-didentite-passeports-permis-de-conduire-france-titres-suspend-tous-ses-services-apres-un-vol-de-donnees-13726585.php",
      "date": "2026-12-31"
     }
    ]
@@ -269,22 +183,6 @@
      "titre": "Service (useservice.app) : fuite revendiquée visant des clients de restaurants",
      "source": "Fuites Infos",
      "url": "https://fuitesinfos.fr/article/2026-12-31-service-useservice-app",
-     "date": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "cadastre-assemblee-nationale-parcoursup-permis-de-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T16:16:02+00:00",
-   "organisme": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire",
-   "secteur": "Éducation",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
-     "source": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php",
      "date": "2026-12-31"
     }
    ]
@@ -420,22 +318,6 @@
    ]
   },
   {
-   "id": "cyberattaques-le-gouvernement-francais-prend-une-d-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T11:32:53+00:00",
-   "organisme": null,
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cyberattaques : le gouvernement français prend une décision radicale pour protéger ses sites",
-     "source": "01net",
-     "url": "https://www.01net.com/actualites/cyberattaques-le-gouvernement-francais-prend-une-decision-radicale-pour-proteger-ses-sites.html",
-     "date": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "regie-janin-2026-12-31",
    "date": "2026-12-31",
    "dernier": "2026-12-31T10:45:00+00:00",
@@ -453,22 +335,6 @@
    "via": "Neoteem"
   },
   {
-   "id": "fuites-de-donnees-se-sont-multipliees-en-france-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T09:18:41+00:00",
-   "organisme": "Fuites de données se sont multipliées en France",
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "\"Nous avons beaucoup numérisé sans faire évoluer la sécurité au même rythme\": pourquoi les cyberattaques accompagnées de fuites de données se sont multipliées en France",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-beaucoup-numerise-sans-faire-evoluer-la-securite-au-meme-rythme-pourquoi-les-cyberattaques-accompagnees-de-fuites-de-donnees-se-sont-multipliees-en-france_AV-202612310244.html",
-     "date": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "assemblee-nationale-2026-12-30",
    "date": "2026-12-30",
    "dernier": "2027-01-01T08:15:00+00:00",
@@ -481,102 +347,6 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v",
      "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque : le site de l’Assemblée nationale défiguré",
-     "source": "ZATAZ",
-     "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
-     "source": "Next",
-     "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-     "source": "IT-Connect",
-     "url": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Des données de visiteurs de l'Assemblée nationale auraient été volées et mises en vente par le pirate présumé du cadastre",
-     "source": "Clubic",
-     "url": "https://www.clubic.com/actualite-646228-assemblee-nationale-piratage-donnees-visiteurs-pirate-cadastre.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
-     "source": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives toujours inaccessibles ; une enquête ouverte",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Cyberattaque des sites de l'Assemblée nationale: Yaël Braun-Pivet annonce qu'une plainte sera déposée \"à l'issue des investigations\"",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/cyberattaque-des-sites-de-l-assemblee-nationale-yael-braun-pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations_AD-202612300429.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "« Défiguré par 0xRuby » : les sites de l’Assemblée nationale et des élections législatives victimes d’un piratage",
-     "source": "01net",
-     "url": "https://www.01net.com/actualites/defigure-par-0xruby-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dun-piratage.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque de l’Assemblée nationale : des données sensibles potentiellement volées, le gouvernement prend la parole",
-     "source": "01net",
-     "url": "https://www.01net.com/actualites/cyberattaque-de-lassemblee-nationale-des-donnees-sensibles-potentiellement-volees-le-gouvernement-prend-la-parole.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaques : face à une vague sans précédent qui a touché jusqu'à l'Assemblée nationale, Lecornu veut que la France durcisse sa cyberdéfense",
-     "source": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2026/12/31/cyberattaques-face-a-une-vague-sans-precedent-qui-a-touche-jusqua-lassemblee-nationale-lecornu-veut-que-la-france-durcisse-sa-cyberdefense-13725398.php",
-     "date": "2026-12-31"
-    },
-    {
-     "titre": "Permis de conduire, impôts, Assemblée nationale... Ce que l'on sait de la vague de cyberattaques qui vise les services publics",
-     "source": "Nice-Matin",
-     "url": "https://www.nicematin.com/societe/permis-de-conduire-impots-assemblee-nationale-ce-que-l-on-sait-de-la-vague-de-cyberattaques-qui-vise-les-services-publics-10784515",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-     "source": "Le Progrès",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-     "source": "Le Dauphiné",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-     "source": "DNA",
-     "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-     "source": "Le Bien public",
-     "url": "https://www.bienpublic.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01"
     }
    ]
   },
@@ -656,22 +426,6 @@
    ]
   },
   {
-   "id": "isoskele-2026-12-30",
-   "date": "2026-12-30",
-   "dernier": "2026-12-30T16:15:01+00:00",
-   "organisme": "Isoskèle",
-   "secteur": "Industrie et services",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
-     "date": "2026-12-30"
-    }
-   ]
-  },
-  {
    "id": "caisse-d-epargne-2026-12-30",
    "date": "2026-12-30",
    "dernier": "2026-12-30T16:15:00+00:00",
@@ -721,38 +475,6 @@
    ]
   },
   {
-   "id": "neoness-2026-12-30",
-   "date": "2026-12-30",
-   "dernier": "2026-12-30T13:27:00+00:00",
-   "organisme": "Neoness",
-   "secteur": "Sport et associations",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
-     "source": "Clubic",
-     "url": "https://www.clubic.com/actualite-646219-cyberattaque-neoness-gravement-compromise-avec-la-fuite-d-informations-bancaires-et-de-pieces-d-identite.html",
-     "date": "2026-12-30"
-    }
-   ]
-  },
-  {
-   "id": "la-france-fait-face-a-une-vague-de-cyberattaques-2026-12-30",
-   "date": "2026-12-30",
-   "dernier": "2026-12-30T12:26:41+00:00",
-   "organisme": null,
-   "secteur": "Autre",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "\"La France fait face à une vague de cyberattaques sans précédent\": le Premier ministre prévient qu'il faudra \"accepter des interruptions temporaires\" de sites gouvernementaux et va accélérer dans la cybersécurité",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html",
-     "date": "2026-12-30"
-    }
-   ]
-  },
-  {
    "id": "federation-francaise-de-petanque-et-de-jeu-provenc-2026-12-30",
    "date": "2026-12-30",
    "dernier": "2026-12-30T10:59:00+00:00",
@@ -797,15 +519,8 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
      "date": "2026-12-30"
-    },
-    {
-     "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
-     "date": "2026-12-30"
     }
-   ],
-   "via": "Neoness"
+   ]
   },
   {
    "id": "iadvize-2026-12-30",
@@ -852,34 +567,6 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly",
      "date": "2026-12-29"
-    },
-    {
-     "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
-     "source": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "Cyberattaque chez Monoprix : les données personnelles des clients potentiellement dérobées",
-     "source": "01net",
-     "url": "https://www.01net.com/actualites/cyberattaque-chez-monoprix-les-donnees-personnelles-des-clients-potentiellement-derobees.html",
-     "date": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "france-alumni-2026-12-29",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T18:29:52+00:00",
-   "organisme": "France Alumni",
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "France Alumni victime d’un vol de données personnelles",
-     "source": "ZATAZ",
-     "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
-     "date": "2026-12-29"
     }
    ]
   },
@@ -911,22 +598,6 @@
      "titre": "FIP Syndic : Fuite de données dans l’immobilier : FIP Syndic alerte ses copropriétaires",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz",
-     "date": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "id": "cyberattaques-bercy-et-la-grande-loge-de-france-vi-2026-12-29",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T14:56:49+00:00",
-   "organisme": null,
-   "secteur": "Sport et associations",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-     "source": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
      "date": "2026-12-29"
     }
    ]
@@ -1070,12 +741,6 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
      "date": "2026-12-28"
-    },
-    {
-     "titre": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
-     "source": "Clubic",
-     "url": "https://www.clubic.com/actualite-646339-cyberattaques-impots-cadastre-permis-de-conduire-services-publics-fermes.html",
-     "date": "2026-12-31"
     }
    ]
   },
@@ -1145,7 +810,8 @@
      "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
      "date": "2026-12-28"
     }
-   ]
+   ],
+   "via": "Neoteem"
   },
   {
    "id": "geodis-groupe-sncf-2026-12-28",
@@ -1163,22 +829,6 @@
     }
    ],
    "via": "Basware"
-  },
-  {
-   "id": "ia-2026-12-28",
-   "date": "2026-12-28",
-   "dernier": "2026-12-28T13:39:11+00:00",
-   "organisme": "IA",
-   "secteur": "Autre",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "IA : Le Français Mistral confirme avoir été victime d’une cyberattaque",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4272436-20261228-ia-francais-mistral-confirme-avoir-victime-cyberattaque?at_medium=display&at_campaign=149",
-     "date": "2026-12-28"
-    }
-   ]
   },
   {
    "id": "l-union-sportive-de-sartrouville-2026-12-28",
@@ -1337,12 +987,6 @@
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
      "date": "2026-12-30"
-    },
-    {
-     "titre": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149",
-     "date": "2026-12-26"
     }
    ],
    "lieu": "Paris",
@@ -1445,28 +1089,6 @@
    "dep": "Bouches-du-Rhône"
   },
   {
-   "id": "ministere-de-l-interieur-2027-01-01",
-   "date": "2026-12-24",
-   "dernier": "2027-01-01T06:37:36+00:00",
-   "organisme": "Ministère de l'Intérieur",
-   "secteur": "État",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Après différentes cyberattaques, \"tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
-     "source": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
-     "date": "2027-01-01"
-    },
-    {
-     "titre": "Ce que l’on sait de la nouvelle cyberattaque au ministère de l’Intérieur",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4271975-20261224-sait-nouvelle-cyberattaque-ministere-interieur?at_medium=display&at_campaign=149",
-     "date": "2026-12-24"
-    }
-   ]
-  },
-  {
    "id": "antai-amendes-gouv-fr-2026-12-24",
    "date": "2026-12-24",
    "dernier": "2026-12-30T15:51:32+00:00",
@@ -1480,24 +1102,6 @@
      "source": "IT for Business",
      "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
      "date": "2026-12-24"
-    },
-    {
-     "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
-     "source": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-     "date": "2026-12-24"
-    },
-    {
-     "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
-     "date": "2026-12-30"
-    },
-    {
-     "titre": "\"Aucune donnée personnelle des usagers n'a été compromise\": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque",
-     "source": "BFM Tech",
-     "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
-     "date": "2026-12-30"
     }
    ]
   },
@@ -1520,7 +1124,8 @@
    "lieu": "Lyon",
    "x": 68.2,
    "y": 56.9,
-   "dep": "Rhône"
+   "dep": "Rhône",
+   "via": "Prestataire de stationnement"
   },
   {
    "id": "diviamobilites-2026-12-24",
@@ -1541,7 +1146,8 @@
    "lieu": "Dijon",
    "x": 68.9,
    "y": 40.8,
-   "dep": "Côte-d'Or"
+   "dep": "Côte-d'Or",
+   "via": "Prestataire de stationnement"
   },
   {
    "id": "aeroport-de-nice-2026-12-24",
@@ -1563,7 +1169,7 @@
    "x": 86.0,
    "y": 77.2,
    "dep": "Alpes-Maritimes",
-   "via": "Isoskèle."
+   "via": "Isoskèle"
   },
   {
    "id": "ville-de-versailles-2026-12-23",
@@ -1584,7 +1190,8 @@
    "lieu": "Versailles",
    "x": 49.8,
    "y": 25.8,
-   "dep": "Yvelines"
+   "dep": "Yvelines",
+   "via": "Prestataire de stationnement"
   },
   {
    "id": "ville-de-gravelines-2026-12-23",
@@ -1626,23 +1233,8 @@
    "lieu": "Seine-Saint-Denis",
    "x": 51.9,
    "y": 23.9,
-   "dep": "Seine-Saint-Denis"
-  },
-  {
-   "id": "commission-de-la-carte-de-presse-2026-12-22",
-   "date": "2026-12-22",
-   "dernier": "2026-12-22T16:12:45+00:00",
-   "organisme": "Commission de la carte de presse",
-   "secteur": "Médias",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
-     "source": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
-     "date": "2026-12-22"
-    }
-   ]
+   "dep": "Seine-Saint-Denis",
+   "via": "Isoskèle"
   },
   {
    "id": "renault-2026-12-22",
