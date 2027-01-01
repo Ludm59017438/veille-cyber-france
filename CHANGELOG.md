@@ -8,6 +8,19 @@ Les données, mises à jour deux fois par heure, n'ont pas de numéro de version
 
 Les versions 1.0.0 à 1.5.0 ont été reconstituées le 1er janvier 2027 à partir de l'historique du dépôt. Elles datent toutes de ce jour, celui de la mise en ligne.
 
+## 1.8.0 - 2027-01-01
+
+Le bandeau du haut reste visible pendant la lecture, avec le même menu sur toutes les pages.
+
+### Ajouté
+
+- Le bandeau reste en haut de l'écran quand on fait défiler une page. Sur téléphone et petit écran, son menu tient sur une ligne qui défile du doigt. Sur un téléphone couché, il ne reste pas fixe, faute de place.
+- La page ouverte est soulignée dans le menu.
+
+### Modifié
+
+- Le menu a les mêmes liens, dans le même ordre, sur toutes les pages, y compris celles des incidents, des prestataires et des bilans. Le nom du site ramène à l'accueil.
+
 ## 1.7.1 - 2027-01-01
 
 Contrôle de qualité : chaque chiffre affiché correspond maintenant à ce qu'on obtient en cliquant dessus.
