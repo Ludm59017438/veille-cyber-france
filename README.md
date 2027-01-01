@@ -1,28 +1,27 @@
 # Veille cyber France
 
-Les cyberattaques et fuites de données signalées en France par la presse : qui, où et quand. Le site se met à jour tout seul, environ toutes les 30 minutes, sans serveur ni abonnement.
+Les cyberattaques et fuites de données signalées en France : qui, où, quand, et quand on le sait, comment. Le site se met à jour tout seul, environ toutes les 30 minutes, sans serveur ni abonnement.
 
-## Comment ça marche
+**Site : https://ludm59017438.github.io/veille-cyber-france/**
 
-1. GitHub lance `collecte/collecte.py` deux fois par heure (onglet **Actions**).
-2. Le programme lit les sources, garde les incidents français et les range dans `site/data`.
-3. GitHub met le dossier `site` en ligne (**GitHub Pages**).
-
-## Les fichiers à connaître
-
-| Fichier | À quoi il sert |
+| Page | Contenu |
 |---|---|
-| `collecte/sources.json` | La liste des sites lus. Une ligne par source. |
-| `collecte/corrections.json` | Vos corrections : retirer un incident, changer une ville ou un statut, relier plusieurs victimes. |
-| `collecte/organismes.json` | Les organismes que le site sait reconnaître, et la ville de leur siège. |
-| `site/data/registre.json` | Tous les incidents depuis 2024. `incidents.json` n'en garde que les 100 derniers jours, pour l'accueil. |
-| `site/a-propos.html` | La méthode et les mentions légales. |
+| Accueil | Chiffres clés, carte, incidents récents, secteurs, méthodes d'attaque, statistiques, actualité |
+| [Registre](https://ludm59017438.github.io/veille-cyber-france/registre.html) | Tous les incidents depuis 2024, avec recherche et export pour Excel |
+| [Failles](https://ludm59017438.github.io/veille-cyber-france/failles.html) | Les failles logicielles exploitées par des pirates, leur gravité, et les fuites françaises qui s'y rattachent |
+| [À propos](https://ludm59017438.github.io/veille-cyber-france/a-propos.html) | La méthode, les limites et les crédits, pour les visiteurs |
 
-Pour modifier un fichier : ouvrez-le sur GitHub, cliquez sur le crayon, puis sur **Commit changes**. Le site se met à jour dans les minutes qui suivent.
+## Comment ça marche, en bref
 
-### Exemple de correction
+1. Une horloge chez Cloudflare demande à GitHub de lancer la collecte aux minutes 13 et 43.
+2. GitHub exécute `collecte/collecte.py`, qui lit les sources et met à jour les fichiers de `site/data`.
+3. GitHub publie le dossier `site`.
 
-Dans `collecte/corrections.json`, avec l'adresse de l'article concerné :
+Tout est expliqué dans **[docs/FONCTIONNEMENT.md](docs/FONCTIONNEMENT.md)** : les sources, les règles de tri, les fichiers, les pannes, les clés.
+
+## Corriger une erreur
+
+Ouvrez `collecte/corrections.json` sur GitHub, cliquez sur le crayon, modifiez, puis **Commit changes**. Le site suit en quelques minutes.
 
 ```json
 "retirer": ["https://exemple.fr/article-hors-sujet"],
@@ -31,19 +30,20 @@ Dans `collecte/corrections.json`, avec l'adresse de l'article concerné :
 }
 ```
 
-## Si quelque chose ne va pas
-
-- **Une source est « en panne »** en bas du site : les autres continuent. Si cela dure, son adresse a sans doute changé dans `collecte/sources.json`.
-- **Une croix rouge dans Actions** : le site en ligne ne change pas. Ouvrez la ligne rouge pour lire l'erreur ; après une modification, c'est souvent une virgule ou un guillemet oublié.
+Vos corrections l'emportent toujours sur le tri automatique. [Toutes les possibilités](docs/FONCTIONNEMENT.md#corriger-le-tri).
 
 ## Essayer sur son ordinateur
 
+Python 3.11 ou plus récent et Git suffisent, rien d'autre à installer.
+
 ```
-python3 collecte/collecte.py
 python3 -m unittest discover -s tests
+python3 collecte/collecte.py
 python3 -m http.server -d site
 ```
 
 ## Crédits
 
-Inspiré de [Swiss Cyber Watch](https://github.com/Bluewal/swiss-cyber-watch), de Lucien Pannatier. Carte : [svg-maps](https://www.npmjs.com/package/@svg-maps/france.departments), CC BY 4.0, simplifiée et recolorée. Positions des villes : [GeoNames](https://www.geonames.org), CC BY 4.0. Fiches de fuites : [Bonjour la fuite](https://framagit.org/aeris/bonjour-la-fuite), d'aeris et ses contributeurs, licence MIT (texte dans `collecte/LICENCE-bonjour-la-fuite.txt`). Code sous licence MIT.
+Inspiré de [Swiss Cyber Watch](https://github.com/Bluewal/swiss-cyber-watch), de Lucien Pannatier. Fiches de fuites : [Bonjour la fuite](https://framagit.org/aeris/bonjour-la-fuite), d'aeris et ses contributeurs, licence MIT (texte dans `collecte/LICENCE-bonjour-la-fuite.txt`). Failles : catalogue KEV de la CISA (CC0), programme CVE, EPSS de FIRST. Chiffres : CNIL (Licence Ouverte 2.0), Ransomware.live, Cloudflare Radar (CC BY-NC 4.0). Carte : [svg-maps](https://www.npmjs.com/package/@svg-maps/france.departments), CC BY 4.0, simplifiée et recolorée. Positions des villes : [GeoNames](https://www.geonames.org), CC BY 4.0. Code sous licence MIT.
+
+Ransomware.live et Cloudflare Radar n'autorisent qu'un usage non commercial : le site doit rester sans publicité ni vente.
