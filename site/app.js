@@ -16,19 +16,19 @@ const nombre = (n) => n.toLocaleString('fr-FR');
 const age = (s) => Math.round((new Date().setHours(0, 0, 0, 0) - jourDe(s)) / 864e5);
 const nomDe = (i) => i.organisme || i.lieu || 'Organisme non précisé';
 
-const vue = { jours: 30, statut: 'Tous', q: '', lieu: '', tout: false };
+const vue = { jours: 30, statut: 'Tous', q: '', lieu: '', jour: '', tout: false };
 let incidents = [];
 
-function filtrer(avecLieu) {
+function filtrer(avecLieu, avecJour = true) {
   const q = plat(vue.q.trim());
-  return incidents.filter((i) => age(i.date) <= vue.jours && (vue.statut === 'Tous' || i.statut === vue.statut)
+  return incidents.filter((i) => age(i.date) < vue.jours && (!avecJour || !vue.jour || i.date === vue.jour) && (vue.statut === 'Tous' || i.statut === vue.statut)
     && (!avecLieu || !vue.lieu || i.lieu === vue.lieu) && (!q || i.cherche.includes(q)));
 }
 
 function choisir(cible, options, cle) {
   cible.replaceChildren(...options.map(([valeur, texte]) => {
     const b = el('button', { type: 'button', 'aria-pressed': vue[cle] === valeur }, texte);
-    b.addEventListener('click', () => { Object.assign(vue, { [cle]: valeur, lieu: '', tout: false }); dessiner(); cible.querySelector('[aria-pressed=true]').focus(); });
+    b.addEventListener('click', () => { Object.assign(vue, { [cle]: valeur, lieu: '', jour: '', tout: false }); dessiner(); cible.querySelector('[aria-pressed=true]').focus(); });
     return b;
   }));
 }
@@ -43,7 +43,7 @@ function sansNom(titre, nom) {
 
 function fiche(i) {
   const details = [i.lieu, i.secteur !== 'Autre' ? i.secteur : null].filter(Boolean).join(' · ');
-  const p = el('p', { class: 'detail' }, details ? details + ' · ' : '');
+  const p = el('p', { class: 'detail' }, details ? details + ' · ' : '', i.personnes ? el('span', { class: 'chiffre-pers' }, nombre(i.personnes) + ' personnes') : null, i.personnes ? ' · ' : '');
   const vus = new Set();
   i.articles.filter((a) => !vus.has(a.source) && vus.add(a.source)).forEach((a, n) => p.append(n ? ', ' : '', lien(a.source, a.url)));
   return el('article', {}, el('time', { datetime: i.date }, court(i.date)), el('div', {},
@@ -59,7 +59,7 @@ function dessinerCarte() {
   for (const i of filtrer(false)) {
     if (i.x === undefined) continue;
     const l = lieux.get(i.lieu) || { nom: i.lieu, x: i.x, y: i.y, n: 0, neuf: false };
-    l.n++; l.neuf = l.neuf || age(i.date) <= 7;
+    l.n++; l.neuf = l.neuf || age(i.date) < 7;
     lieux.set(i.lieu, l);
   }
   const carte = $('carte'), L = carte.clientWidth, H = carte.clientHeight;
@@ -95,33 +95,84 @@ function dessiner() {
   choisir($('periodes'), [[7, '7 jours'], [30, '30 jours'], [365, '1 an']], 'jours');
   choisir($('statuts'), ['Tous', 'Confirmé', 'Revendiqué', 'Signalé'].map((s) => [s, s]), 'statut');
   const liste = filtrer(true), montres = vue.tout ? liste : liste.slice(0, 6);
-  $('n-tous').textContent = nombre(liste.length);
-  $('n-conf').textContent = nombre(liste.filter((i) => i.statut === 'Confirmé').length);
-  $('n-rev').textContent = nombre(liste.filter((i) => i.statut === 'Revendiqué').length);
+  const n = (t) => liste.filter((i) => i.statut === t).length;
+  $('bilan').textContent = `${nombre(liste.length)} incident${liste.length > 1 ? 's' : ''}, dont ${n('Confirmé')} confirmé${n('Confirmé') > 1 ? 's' : ''}` + (n('Revendiqué') ? ` et ${n('Revendiqué')} revendiqué${n('Revendiqué') > 1 ? 's' : ''}` : '');
+  frise();
   $('liste').replaceChildren(...(montres.length ? montres.map(fiche) : [el('p', {}, 'Aucun incident ne correspond. Élargissez la période ou effacez la recherche.')]));
   $('plus').hidden = liste.length === montres.length;
   $('plus').textContent = `Afficher les ${liste.length - montres.length} autres incidents`;
-  $('lieu-choisi').hidden = !vue.lieu;
-  $('lieu-choisi').textContent = `${vue.lieu} : revoir toute la France`;
+  const choix = [vue.lieu, vue.jour && court(vue.jour)].filter(Boolean).join(', ');
+  $('lieu-choisi').hidden = !choix;
+  $('lieu-choisi').textContent = `${choix} : tout revoir`;
   const sans = filtrer(false).filter((i) => i.x === undefined).length;
   $('sans-lieu').textContent = sans ? `${sans} sans lieu précis, absent${sans > 1 ? 's' : ''} de la carte.` : '';
   dessinerCarte();
 }
 
-function cascades(liste) {
-  const actuelles = (liste || []).filter((c) => c.victimes.some((v) => age(v.date) <= 45));
-  $('cascade').hidden = !actuelles.length;
-  $('cascades').replaceChildren(...actuelles.map((c) => el('div', {},
-    el('div', { class: 'presta' }, el('strong', {}, c.prestataire), c.detail || ''),
-    el('div', { class: 'victimes' }, ...c.victimes.map((v) => el('div', {}, el('p', {}, el('strong', {}, v.nom), court(v.date))))),
-    c.source ? el('p', { class: 'note' }, 'Source : ', lien(c.source.nom, c.source.url)) : null)));
+const jourIso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const ilYA = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return jourIso(d); };
+const mediane = (v) => { const t = [...v].sort((a, b) => a - b); return t.length ? t[Math.floor(t.length / 2)] : 0; };
+const compter = (liste, cle) => { const m = new Map(); for (const i of liste) { const v = cle(i); if (v) m.set(v, [...(m.get(v) || []), i]); } return [...m].sort((a, b) => b[1].length - a[1].length); };
+
+// Une barre par jour, sur 30 jours au plus ; un clic ne garde que ce jour.
+function frise() {
+  const n = Math.min(30, vue.jours), base = filtrer(true, false);
+  const jours = Array.from({ length: n }, (_, k) => ilYA(n - 1 - k)).map((j) => [j, base.filter((i) => i.date === j).length]);
+  const max = Math.max(1, ...jours.map((j) => j[1]));
+  $('jours').replaceChildren(...jours.map(([j, v], k) => {
+    const b = el('button', { type: 'button', title: `${court(j)} : ${v}`, 'aria-label': `${court(j)}, ${v} incident${v > 1 ? 's' : ''}`, 'aria-pressed': vue.jour === j },
+      el('i', { style: `height:${Math.round(v / max * 62)}px` }), el('em', {}, n <= 7 || (n - 1 - k) % 7 === 0 && k < n - 2 ? court(j) : ''));
+    b.addEventListener('click', () => { vue.jour = vue.jour === j ? '' : j; vue.tout = false; dessiner(); });
+    return b;
+  }));
 }
 
-function barres(cible, donnees, hauteur, texte) {
+function lignes(cible, donnees, clic) {
+  const max = Math.max(1, ...donnees.map((d) => d.n));
+  cible.append(...donnees.map((d) => {
+    const contenu = [el('span', { class: 'rang' }, el('span', {}, d.nom), el('strong', {}, nombre(d.n))), el('i', { style: `width:${d.n / max * 100}%` })];
+    if (!clic) return el('div', {}, ...contenu);
+    const b = el('button', { type: 'button' }, ...contenu);
+    b.addEventListener('click', () => clic(d.nom));
+    return b;
+  }));
+}
+
+function chercher(texte) {
+  Object.assign(vue, { jours: 30, statut: 'Tous', q: texte, lieu: '', jour: '', tout: false });
+  $('q').value = texte; dessiner(); $('q').scrollIntoView({ block: 'center' });
+}
+
+function analyse() {
+  const mois = incidents.filter((i) => age(i.date) < 30);
+  const rangs = (cle) => compter(mois, cle).map(([nom, l]) => ({ nom, n: l.length }));
+  lignes($('secteurs'), rangs((i) => i.secteur !== 'Autre' && i.secteur).slice(0, 9), chercher);
+  lignes($('departements'), rangs((i) => i.dep).slice(0, 9), chercher);
+  const sans = mois.filter((i) => !i.dep).length;
+  $('dep-note').textContent = sans ? `${sans} incidents sur ${mois.length} ne citent aucune ville.` : '';
+  const fuites = mois.filter((i) => i.personnes).sort((a, b) => b.personnes - a.personnes).slice(0, 6);
+  $('fuites').replaceChildren(...fuites.map((i) => el('li', {}, el('b', {}, nombre(i.personnes)), lien(nomDe(i), i.articles[0].url), `, ${i.statut.toLowerCase()}`)));
+  const presta = compter(incidents.filter((i) => age(i.date) < 60), (i) => i.via);
+  const plusieurs = presta.filter(([, l]) => l.length > 1).slice(0, 6), seuls = presta.filter(([, l]) => l.length === 1).map(([v, l]) => `${v} (${nomDe(l[0])})`);
+  $('cascade').hidden = !plusieurs.length;
+  $('cascades').replaceChildren(...plusieurs.map(([v, l]) => el('div', {}, el('div', { class: 'presta' }, el('strong', {}, v), `${l.length} victimes connues`),
+    el('div', { class: 'victimes' }, ...l.slice(0, 6).map((i) => el('div', {}, el('p', {}, el('strong', {}, nomDe(i)), court(i.date))))))));
+  $('autres-presta').textContent = seuls.length ? `Autres prestataires cités une seule fois : ${seuls.join(', ')}.` : '';
+}
+
+const tuiles = {};
+function tuile(rang, titre, periode, valeur, serie, note, ancre, fort = () => false) {
+  const max = Math.max(1e-9, ...serie);
+  tuiles[rang] = el('a', { class: 'tuile', href: ancre }, el('span', {}, titre, el('span', {}, periode)), el('b', {}, valeur),
+    el('div', { class: 'mini', 'aria-hidden': 'true' }, ...serie.map((v, k) => el('i', { class: fort(v, k) ? 'fort' : '', style: `height:${Math.round(v / max * 100)}%` }))), el('small', {}, note));
+  $('tuiles').replaceChildren(...Object.keys(tuiles).sort().map((k) => tuiles[k]));
+}
+
+function barres(cible, donnees, hauteur, texte, seuil) {
   const max = Math.max(1, ...donnees.map((d) => d.n));
   cible.setAttribute('role', 'img');
   cible.setAttribute('aria-label', texte + ' : ' + donnees.map((d) => `${d.nom} ${d.n}`).join(', '));
-  cible.replaceChildren(...donnees.map((d) => el('div', { class: d.n === max ? 'haut' : '' },
+  cible.replaceChildren(...donnees.map((d) => el('div', { class: (seuil ? d.n > seuil : d.n === max) ? 'haut' : '' },
     el('b', {}, nombre(d.n)), el('i', { style: `height:${Math.round(d.n / max * hauteur)}px` }), el('span', {}, d.nom))));
 }
 
@@ -132,16 +183,50 @@ function chiffres(c) {
     const total = mois.reduce((t, [, n]) => t + n, 0);
     $('cnil').hidden = false;
     $('cnil-texte').textContent = `${nombre(total)} notifications de ${nomMois(mois[0][0], { month: 'long', year: 'numeric' })} à ${nomMois(mois.at(-1)[0], { month: 'long', year: 'numeric' })}, derniers mois publiés.`;
+    const dernier = mois.at(-1);
+    tuile(2, 'Violations déclarées', nomMois(dernier[0], { month: 'long' }), nombre(dernier[1]), mois.map((m) => m[1]), 'notifications à la CNIL', '#chiffres');
+    for (const [id, titre, d] of [['cnil-secteurs', 'Par secteur, sur la même période', c.cnil.secteurs], ['cnil-causes', 'Par origine', c.cnil.causes]]) {
+      if (d?.length) { $(id).hidden = false; $(id).append(el('h3', {}, titre)); lignes($(id), d.slice(0, 6)); }
+    }
     barres($('cnil-barres'), mois.map(([m, n]) => ({ nom: nomMois(m, { month: 'short' }), n })), 200, 'Notifications par mois');
   }
   const r = c.rancongiciels;
   if (r?.semaines) {
     $('rancon').hidden = false;
-    $('rancon-texte').textContent = `${nombre(r.total_90j)} organisations françaises revendiquées en 90 jours. Ci-dessous, le nombre par semaine.`;
-    barres($('rancon-semaines'), r.semaines.map((s) => { const d = jourDe(s.lundi); return { nom: d.getDate() + '/' + (d.getMonth() + 1), n: s.n }; }), 110, 'Revendications par semaine');
+    const sem = r.semaines.map((x) => x.n), habitude = mediane(sem);
+    $('rancon-texte').textContent = `${nombre(r.total_90j)} organisations françaises revendiquées en 90 jours. Une semaine habituelle en compte ${habitude}.`;
+    tuile(3, 'Rançongiciels', '30 jours', nombre(r.total_30j ?? r.total_90j), sem, 'organisations revendiquées', '#chiffres', (v) => v > 2 * habitude);
+    barres($('rancon-semaines'), r.semaines.map((s) => { const d = jourDe(s.lundi); return { nom: d.getDate() + '/' + (d.getMonth() + 1), n: s.n }; }), 110, 'Revendications par semaine', 2 * habitude);
     const max = Math.max(1, ...r.groupes_90j.map((g) => g.n));
     $('rancon-groupes').replaceChildren(...r.groupes_90j.map((g) => el('div', {}, el('div', {}, el('span', {}, g.nom), el('strong', {}, nombre(g.n))), el('i', { style: `width:${g.n / max * 100}%` }))));
   }
+  const jours = Object.entries(c.attaques_web?.jours || {});
+  if (jours.length > 7) {
+    const parts = jours.map(([, v]) => v.part), usuel = mediane(parts), max = Math.max(...parts, 0.001), virgule = (v) => v.toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+    const mois = jours.slice(-30), moyenne = mois.reduce((t, [, v]) => t + v.part, 0) / mois.length, rang = mediane(mois.map(([, v]) => v.rang ?? 101));
+    $('radar').hidden = false;
+    $('radar-texte').textContent = `${virgule(moyenne)} % des attaques web mondiales ces 30 derniers jours, contre ${virgule(usuel)} % d'habitude.` + (rang <= 100 ? ` Un jour typique, la France est au ${rang}${rang === 1 ? 'er' : 'e'} rang des pays visés.` : '');
+    $('radar-barres').setAttribute('role', 'img');
+    $('radar-barres').setAttribute('aria-label', `Part quotidienne des attaques, de ${virgule(Math.min(...parts))} à ${virgule(max)} %`);
+    $('radar-barres').replaceChildren(...jours.map(([j, v]) => el('i', { title: `${court(j)} : ${virgule(v.part)} %`, class: v.part > 2 * usuel ? 'fort' : '', style: `height:${v.part / max * 100}%` })), el('hr', { style: `bottom:${usuel / max * 100}%` }));
+    $('radar-barres').after(el('div', { class: 'axe' }, el('span', {}, court(jours[0][0])), el('span', {}, `maximum ${virgule(max)} %`), el('span', {}, court(jours.at(-1)[0]))));
+    tuile(4, 'Attaques web', '30 jours', rang <= 100 ? `${rang}${rang === 1 ? 'er' : 'e'}` : virgule(moyenne) + ' %', mois.map(([, v]) => v.part), rang <= 100 ? 'pays le plus visé, un jour typique' : 'des attaques mondiales', '#chiffres', (v) => v > 2 * usuel);
+  }
+}
+
+const filVue = { rubrique: 'Tout', n: 12 };
+function fil(articles) {
+  const noms = ['Tout', ...compter(articles, (a) => a.rubrique).map(([r]) => r)];
+  const liste = articles.filter((a) => filVue.rubrique === 'Tout' || a.rubrique === filVue.rubrique);
+  $('rubriques').replaceChildren(...noms.map((r) => {
+    const b = el('button', { type: 'button', 'aria-pressed': filVue.rubrique === r }, r);
+    b.addEventListener('click', () => { Object.assign(filVue, { rubrique: r, n: 12 }); fil(articles); $('rubriques').querySelector('[aria-pressed=true]').focus(); });
+    return b;
+  }));
+  $('fil').replaceChildren(...liste.slice(0, filVue.n).map((a) => el('li', {}, lien(a.titre, a.url), el('small', {}, el('b', {}, a.rubrique), ` · ${a.source} · ${court(jourIso(new Date(a.date)))}`))));
+  $('fil-plus').hidden = liste.length <= filVue.n;
+  $('fil-plus').textContent = `Afficher la suite (${liste.length - filVue.n})`;
+  $('fil-plus').onclick = () => { filVue.n += 24; fil(articles); };
 }
 
 function etat(e) {
@@ -162,12 +247,15 @@ function etat(e) {
 const charger = (nom) => fetch(`data/${nom}.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(nom); return r.json(); });
 $('q').addEventListener('input', (e) => { Object.assign(vue, { q: e.target.value, tout: false }); dessiner(); });
 $('plus').addEventListener('click', () => { vue.tout = true; dessiner(); });
-$('lieu-choisi').addEventListener('click', () => { vue.lieu = ''; dessiner(); });
+$('lieu-choisi').addEventListener('click', () => { vue.lieu = vue.jour = ''; dessiner(); });
 charger('incidents').then((d) => {
-  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.resume, ...i.articles.map((a) => a.titre)].join(' ')) }));
-  dessiner(); cascades(d.cascades);
+  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.resume, ...i.articles.map((a) => a.titre)].join(' ')) }));
+  const mois = incidents.filter((i) => age(i.date) < 30);
+  tuile(1, 'Incidents signalés', '30 jours', nombre(mois.length), Array.from({ length: 30 }, (_, k) => mois.filter((i) => i.date === ilYA(29 - k)).length), `dont ${mois.filter((i) => age(i.date) < 7).length} sur 7 jours`, '#incidents');
+  dessiner(); analyse();
   let largeur = $('carte').clientWidth;
   new ResizeObserver(() => { const l = $('carte').clientWidth; if (l !== largeur) { largeur = l; dessinerCarte(); } }).observe($('carte'));
 }).catch(() => { $('liste').textContent = 'Les incidents ne se chargent pas. Rechargez la page dans quelques minutes.'; });
 charger('chiffres').then(chiffres).catch(() => {});
+charger('actualites').then((d) => (d.articles.length ? fil(d.articles) : ($('actualites').hidden = true))).catch(() => { $('actualites').hidden = true; });
 charger('etat').then(etat).catch(() => { $('sources').hidden = true; });

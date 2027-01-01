@@ -16,8 +16,10 @@
     <strong class="nom">Veille cyber France</strong>
     <nav aria-label="Sections">
       <a href="#incidents">Incidents</a>
+      <a href="#analyse">Analyse</a>
       <a href="#chiffres">Chiffres</a>
-      <a href="#sources">Sources</a>
+      <a href="#actualites">Actualités</a>
+      <a href="registre.html">Registre</a>
       <a href="a-propos.html">À propos</a>
     </nav>
   </div>
@@ -27,17 +29,9 @@
 <section id="incidents" class="bande nuit">
   <div class="large">
     <p id="alerte" class="alerte" hidden><strong>Alerte CERT-FR</strong> <a></a></p>
-    <div class="ouverture">
-      <div>
-        <h1>Qui a été piraté en France, où et quand</h1>
-        <p class="doux">Les incidents signalés par la presse, reliés à leurs sources. <span id="maj"></span></p>
-      </div>
-      <dl class="cles" aria-live="polite">
-        <div><dt>incidents</dt><dd id="n-tous">…</dd></div>
-        <div><dt>confirmés</dt><dd id="n-conf">…</dd></div>
-        <div><dt>revendiqués</dt><dd id="n-rev" class="corail">…</dd></div>
-      </dl>
-    </div>
+    <h1>Qui a été piraté en France, où et quand</h1>
+    <p class="doux chapo">Les incidents signalés par la presse, reliés à leurs sources. <span id="maj"></span></p>
+    <div id="tuiles" class="tuiles"></div>
 
     <div class="deux">
       <div class="cote-carte">
@@ -54,6 +48,8 @@
           <div id="periodes" role="group" aria-label="Période"></div>
           <div id="statuts" role="group" aria-label="Statut"></div>
         </div>
+        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span>Cliquez sur un jour</span></div>
+        <div id="jours" class="jours" role="group" aria-label="Incidents par jour"></div>
         <label for="q">Rechercher un organisme, une ville, un secteur</label>
         <input id="q" type="search" placeholder="Lyon, santé, stationnement" autocomplete="off">
         <button id="lieu-choisi" type="button" hidden></button>
@@ -65,20 +61,42 @@
   </div>
 </section>
 
+<section id="analyse" class="bande">
+  <div class="large">
+    <h2>Qui est touché</h2>
+    <p class="intro">D'après les incidents des 30 derniers jours. Ces classements reflètent ce que la presse raconte, pas toutes les attaques.</p>
+    <div class="trois">
+      <div><h3>Secteurs</h3><div id="secteurs" class="lignes"></div></div>
+      <div><h3>Départements</h3><div id="departements" class="lignes"></div><p id="dep-note" class="note"></p></div>
+      <div><h3>Plus grosses fuites</h3><ol id="fuites" class="fuites"></ol><p class="note">Seulement quand un titre annonce un nombre de personnes, qui peut venir du pirate.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="cascade" class="bande peche" hidden>
   <div class="large">
     <h2>Une attaque, plusieurs victimes</h2>
-    <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Le site les relie pour ne pas faire passer une seule attaque pour plusieurs.</p>
+    <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Voici ceux qui reviennent plusieurs fois.</p>
     <div id="cascades" class="colonnes"></div>
+    <p id="autres-presta" class="note"></p>
   </div>
 </section>
 
 <section id="chiffres" class="bande">
-  <div class="large colonnes ecart">
+  <div class="large">
+    <div id="radar" class="radar" hidden>
+      <h2>Attaques web visant la France</h2>
+      <p id="radar-texte" class="intro"></p>
+      <div id="radar-barres" class="fil-barres"></div>
+      <p class="note">Part des attaques web bloquées par Cloudflare dans le monde qui visaient des sites français. Trait : niveau habituel sur 90 jours. En orange : plus du double. Source : <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0</p>
+    </div>
+  <div class="colonnes ecart">
     <div id="cnil" hidden>
       <h2>Violations de données déclarées à la CNIL</h2>
       <p id="cnil-texte"></p>
       <div id="cnil-barres" class="barres"></div>
+      <div id="cnil-secteurs" class="lignes sous" hidden></div>
+      <div id="cnil-causes" class="lignes sous" hidden></div>
       <p class="note">La CNIL publie ces chiffres avec au moins trois mois de retard. Une seule attaque peut donner des milliers de déclarations. Source : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL, data.gouv.fr</a>, Licence Ouverte 2.0</p>
     </div>
     <div id="rancon" hidden>
@@ -86,12 +104,23 @@
       <p id="rancon-texte"></p>
       <div id="rancon-semaines" class="barres fines"></div>
       <div id="rancon-groupes" class="lignes"></div>
-      <p class="note">Ce sont des revendications de criminels, souvent fausses. Le nom des victimes n'est pas repris dans ces totaux. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
+      <p class="note">Ce sont des revendications de criminels, souvent fausses. Le nom des victimes n'est pas repris dans ces totaux. En orange : plus du double d'une semaine habituelle. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
     </div>
+  </div>
   </div>
 </section>
 
-<section id="sources" class="bande lavande">
+<section id="actualites" class="bande lavande">
+  <div class="large">
+    <h2>Le fil de l'actualité cyber</h2>
+    <p class="intro">Alertes officielles, enquêtes, failles et études : tout ce qui n'est pas un incident français.</p>
+    <div id="rubriques" class="filtres" role="group" aria-label="Rubrique"></div>
+    <ul id="fil" class="fil"></ul>
+    <button id="fil-plus" type="button" class="plus" hidden></button>
+  </div>
+</section>
+
+<section id="sources" class="bande">
   <div class="large">
     <h2>Les sources lues</h2>
     <p id="sources-texte" class="intro"></p>
@@ -103,7 +132,7 @@
 <footer class="bande nuit pied">
   <div class="large">
     <p>Les incidents sont rapportés par la presse et ne sont pas vérifiés par ce site. Le tri est automatique et peut se tromper : <a href="a-propos.html#erreur">signaler une erreur</a>.</p>
-    <p>Aucun cookie, aucune mesure d'audience. <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
+    <p>Aucun cookie, aucune mesure d'audience. <a href="registre.html">Registre complet</a> · <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
     <p>Inspiré de <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée.</p>
   </div>
 </footer>
