@@ -1,0 +1,508 @@
+{
+ "incidents": [
+  {
+   "id": "mairie-de-bourges-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2026-12-31T12:00:00+00:00",
+   "organisme": "Mairie de Bourges",
+   "secteur": "Collectivité",
+   "statut": "Signalé",
+   "resume": "Page d'accueil du site modifiée par un pirate. Aucune fuite de données confirmée.",
+   "articles": [
+    {
+     "titre": "Mairie de Bourges : Page d'accueil du site modifiée par un pirate. Aucune fuite de données confirmée.",
+     "source": "Économie Matin",
+     "url": "https://economiematin.fr/bourges-cyberattaque-site-mairie-1-janvier-2027",
+     "date": "2026-12-31"
+    }
+   ],
+   "lieu": "Bourges",
+   "x": 51.4,
+   "y": 43.4
+  },
+  {
+   "id": "ville-de-rochefort-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T12:00:00+00:00",
+   "organisme": "Ville de Rochefort",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Données volées chez des usagers du stationnement payant.",
+   "articles": [
+    {
+     "titre": "Ville de Rochefort : Données volées chez des usagers du stationnement payant.",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
+     "date": "2026-12-30"
+    }
+   ],
+   "lieu": "Rochefort",
+   "x": 28.2,
+   "y": 54.6
+  },
+  {
+   "id": "ville-de-paris-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T12:00:00+00:00",
+   "organisme": "Ville de Paris",
+   "secteur": "Collectivité",
+   "statut": "Revendiqué",
+   "resume": "Plateforme de participation citoyenne : environ 6 300 personnes visées.",
+   "articles": [
+    {
+     "titre": "Ville de Paris : Plateforme de participation citoyenne : environ 6 300 personnes visées.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-30-ville-de-paris",
+     "date": "2026-12-30"
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2
+  },
+  {
+   "id": "darrois-villey-maillot-brochier-2026-12-29",
+   "date": "2026-12-29",
+   "dernier": "2026-12-29T12:00:00+00:00",
+   "organisme": "Darrois Villey Maillot Brochier",
+   "secteur": "Droit",
+   "statut": "Confirmé",
+   "resume": "Incident reconnu par le cabinet d'avocats. Un groupe affirme avoir volé des documents.",
+   "articles": [
+    {
+     "titre": "Darrois Villey Maillot Brochier : Incident reconnu par le cabinet d'avocats. Un groupe affirme avoir volé des documents.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-darrois-villey-maillot-brochier",
+     "date": "2026-12-29"
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2
+  },
+  {
+   "id": "ville-de-yerres-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T12:00:00+00:00",
+   "organisme": "Ville de Yerres",
+   "secteur": "Collectivité",
+   "statut": "Revendiqué",
+   "resume": "Fuite qui toucherait environ 36 000 personnes.",
+   "articles": [
+    {
+     "titre": "Ville de Yerres : Fuite qui toucherait environ 36 000 personnes.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-27-ville-de-yerres",
+     "date": "2026-12-27"
+    }
+   ],
+   "lieu": "Yerres",
+   "x": 52.1,
+   "y": 26.6
+  },
+  {
+   "id": "sephora-2026-12-27",
+   "date": "2026-12-27",
+   "dernier": "2026-12-27T12:00:00+00:00",
+   "organisme": "Sephora",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "resume": "Coordonnées d'une partie des clients exposées chez un prestataire.",
+   "articles": [
+    {
+     "titre": "Sephora : Coordonnées d'une partie des clients exposées chez un prestataire.",
+     "source": "Selectra",
+     "url": "https://selectra.info/telecom/actualites/marche/sephora-fuite-donnees-clients-decembre-2026",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "mairie-de-la-ciotat-2026-12-25",
+   "date": "2026-12-25",
+   "dernier": "2026-12-25T12:00:00+00:00",
+   "organisme": "Mairie de La Ciotat",
+   "secteur": "Collectivité",
+   "statut": "Signalé",
+   "resume": "Cyberattaque « probable » selon la mairie. Un pirate revendique plus de 11 Go, dont des pièces d'identité.",
+   "articles": [
+    {
+     "titre": "Mairie de La Ciotat : Cyberattaque « probable » selon la mairie. Un pirate revendique plus de 11 Go, dont des pièces d'identité.",
+     "source": "Var Actu",
+     "url": "https://www.varactu.fr/cartes-didentite-donnees-personnelles-la-mairie-de-la-ciotat-victime-dune-cyberattaque-a-noel/",
+     "date": "2026-12-25"
+    }
+   ],
+   "lieu": "La Ciotat",
+   "x": 74.4,
+   "y": 83.2
+  },
+  {
+   "id": "antai-amendes-gouv-fr-2026-12-24",
+   "date": "2026-12-24",
+   "dernier": "2026-12-24T12:00:00+00:00",
+   "organisme": "Antai, amendes.gouv.fr",
+   "secteur": "État",
+   "statut": "Confirmé",
+   "resume": "Données liées à 2,7 millions d’amendes diffusées, paiement en ligne suspendu.",
+   "articles": [
+    {
+     "titre": "Antai, amendes.gouv.fr : Données liées à 2,7 millions d’amendes diffusées, paiement en ligne suspendu.",
+     "source": "IT for Business",
+     "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "ville-de-lyon-2026-12-24",
+   "date": "2026-12-24",
+   "dernier": "2026-12-24T12:00:00+00:00",
+   "organisme": "Ville de Lyon",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Abonnés au stationnement résidentiel exposés, via un prestataire.",
+   "articles": [
+    {
+     "titre": "Ville de Lyon : Abonnés au stationnement résidentiel exposés, via un prestataire.",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/",
+     "date": "2026-12-24"
+    }
+   ],
+   "lieu": "Lyon",
+   "x": 68.2,
+   "y": 56.9
+  },
+  {
+   "id": "diviamobilites-2026-12-24",
+   "date": "2026-12-24",
+   "dernier": "2026-12-24T12:00:00+00:00",
+   "organisme": "DiviaMobilités",
+   "secteur": "Transport",
+   "statut": "Confirmé",
+   "resume": "Vol de données dans la filiale chargée du stationnement.",
+   "articles": [
+    {
+     "titre": "DiviaMobilités : Vol de données dans la filiale chargée du stationnement.",
+     "source": "ICI Bourgogne",
+     "url": "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-cyberattaque-a-vise-une-filiale-de-divia-mobilites-5982327",
+     "date": "2026-12-24"
+    }
+   ],
+   "lieu": "Dijon",
+   "x": 68.9,
+   "y": 40.8
+  },
+  {
+   "id": "aeroport-de-nice-2026-12-24",
+   "date": "2026-12-24",
+   "dernier": "2026-12-24T12:00:00+00:00",
+   "organisme": "Aéroport de Nice",
+   "secteur": "Transport",
+   "statut": "Confirmé",
+   "resume": "Données de clients des services en ligne exposées, via Isoskèle.",
+   "articles": [
+    {
+     "titre": "Aéroport de Nice : Données de clients des services en ligne exposées, via Isoskèle.",
+     "source": "Vernam",
+     "url": "https://vernam.fr/isoskele",
+     "date": "2026-12-24"
+    }
+   ],
+   "lieu": "Nice",
+   "x": 86.0,
+   "y": 77.2
+  },
+  {
+   "id": "ville-de-versailles-2026-12-23",
+   "date": "2026-12-23",
+   "dernier": "2026-12-23T12:00:00+00:00",
+   "organisme": "Ville de Versailles",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Abonnés au stationnement résidentiel exposés, via un prestataire.",
+   "articles": [
+    {
+     "titre": "Ville de Versailles : Abonnés au stationnement résidentiel exposés, via un prestataire.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-23-ville-de-versailles",
+     "date": "2026-12-23"
+    }
+   ],
+   "lieu": "Versailles",
+   "x": 49.8,
+   "y": 25.8
+  },
+  {
+   "id": "ville-de-gravelines-2026-12-23",
+   "date": "2026-12-23",
+   "dernier": "2026-12-23T12:00:00+00:00",
+   "organisme": "Ville de Gravelines",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Billetterie en ligne attaquée : huit services municipaux concernés.",
+   "articles": [
+    {
+     "titre": "Ville de Gravelines : Billetterie en ligne attaquée : huit services municipaux concernés.",
+     "source": "Gladiacteur",
+     "url": "https://gladiacteur.com/une-cyberattaque-expose-les-donnees-de-huit-services-municipaux-de-gravelines/",
+     "date": "2026-12-23"
+    }
+   ],
+   "lieu": "Gravelines",
+   "x": 49.9,
+   "y": 3.3
+  },
+  {
+   "id": "departement-de-la-seine-saint-denis-2026-12-23",
+   "date": "2026-12-23",
+   "dernier": "2026-12-23T12:00:00+00:00",
+   "organisme": "Département de la Seine-Saint-Denis",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Données confiées à Isoskèle touchées par la cyberattaque.",
+   "articles": [
+    {
+     "titre": "Département de la Seine-Saint-Denis : Données confiées à Isoskèle touchées par la cyberattaque.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-23-departement-de-la-seine-saint-denis",
+     "date": "2026-12-23"
+    }
+   ],
+   "lieu": "Seine-Saint-Denis",
+   "x": 51.9,
+   "y": 23.9
+  },
+  {
+   "id": "renault-2026-12-22",
+   "date": "2026-12-22",
+   "dernier": "2026-12-22T12:00:00+00:00",
+   "organisme": "Renault",
+   "secteur": "Automobile",
+   "statut": "Confirmé",
+   "resume": "Coordonnées et plaques d'immatriculation exposées chez un prestataire.",
+   "articles": [
+    {
+     "titre": "Renault : Coordonnées et plaques d'immatriculation exposées chez un prestataire.",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "sumeria-2026-12-20",
+   "date": "2026-12-20",
+   "dernier": "2026-12-20T12:00:00+00:00",
+   "organisme": "Sumeria",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "resume": "Nom, e-mail et solde de moins de 300 clients exposés.",
+   "articles": [
+    {
+     "titre": "Sumeria : Nom, e-mail et solde de moins de 300 clients exposés.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-20-sumeria",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "e-leclerc-2026-12-19",
+   "date": "2026-12-19",
+   "dernier": "2026-12-19T12:00:00+00:00",
+   "organisme": "E.Leclerc",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "resume": "Accès non autorisé à une base du programme de fidélité.",
+   "articles": [
+    {
+     "titre": "E.Leclerc : Accès non autorisé à une base du programme de fidélité.",
+     "source": "Yahoo Actualités",
+     "url": "https://fr.news.yahoo.com/cyberattaque-chez-leclerc-donn%C3%A9es-personnelles-062600968.html",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "alwaysdata-2026-12-18",
+   "date": "2026-12-18",
+   "dernier": "2026-12-18T12:00:00+00:00",
+   "organisme": "alwaysdata",
+   "secteur": "Entreprise",
+   "statut": "Confirmé",
+   "resume": "Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
+   "articles": [
+    {
+     "titre": "alwaysdata : Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "lycee-jean-moulin-2026-12-18",
+   "date": "2026-12-18",
+   "dernier": "2026-12-18T12:00:00+00:00",
+   "organisme": "Lycée Jean-Moulin",
+   "secteur": "Éducation",
+   "statut": "Signalé",
+   "resume": "Fuite de données signalée. Détails dans l'article.",
+   "articles": [
+    {
+     "titre": "Lycée Jean-Moulin : Fuite de données signalée. Détails dans l'article.",
+     "source": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-18-lycee-jean-moulin-de-beziers",
+     "date": "2026-12-18"
+    }
+   ],
+   "lieu": "Béziers",
+   "x": 57.1,
+   "y": 81.9
+  },
+  {
+   "id": "gesbac-2026-12-11",
+   "date": "2026-12-11",
+   "dernier": "2026-12-11T12:00:00+00:00",
+   "organisme": "Gesbac",
+   "secteur": "Entreprise",
+   "statut": "Signalé",
+   "resume": "Hébergeur du logiciel de collecte des déchets de Dieppe-Maritime attaqué.",
+   "articles": [
+    {
+     "titre": "Gesbac : Hébergeur du logiciel de collecte des déchets de Dieppe-Maritime attaqué.",
+     "source": "LeMagIT",
+     "url": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+     "date": "2026-12-11"
+    }
+   ],
+   "lieu": "Dieppe",
+   "x": 43.1,
+   "y": 14.2
+  },
+  {
+   "id": "mairie-de-mazamet-2026-12-09",
+   "date": "2026-12-09",
+   "dernier": "2026-12-09T12:00:00+00:00",
+   "organisme": "Mairie de Mazamet",
+   "secteur": "Collectivité",
+   "statut": "Confirmé",
+   "resume": "Services municipaux paralysés par une cyberattaque.",
+   "articles": [
+    {
+     "titre": "Mairie de Mazamet : Services municipaux paralysés par une cyberattaque.",
+     "source": "Fuite de données",
+     "url": "https://xn--fuitededonnes-lhb.fr/fuites/secteur/collectivites/",
+     "date": "2026-12-09"
+    }
+   ],
+   "lieu": "Mazamet",
+   "x": 51.1,
+   "y": 80.4
+  },
+  {
+   "id": "clinique-bizet-2026-12-07",
+   "date": "2026-12-07",
+   "dernier": "2026-12-07T12:00:00+00:00",
+   "organisme": "Clinique Bizet",
+   "secteur": "Santé",
+   "statut": "Confirmé",
+   "resume": "Rançon demandée, près de 150 opérations annulées.",
+   "articles": [
+    {
+     "titre": "Clinique Bizet : Rançon demandée, près de 150 opérations annulées.",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/",
+     "date": "2026-12-07"
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2
+  },
+  {
+   "id": "chu-de-bordeaux-2026-12-04",
+   "date": "2026-12-04",
+   "dernier": "2026-12-04T12:00:00+00:00",
+   "organisme": "CHU de Bordeaux",
+   "secteur": "Santé",
+   "statut": "Confirmé",
+   "resume": "Données de santé de près de 4 millions d'usagers dérobées.",
+   "articles": [
+    {
+     "titre": "CHU de Bordeaux : Données de santé de près de 4 millions d'usagers dérobées.",
+     "source": "Planet",
+     "url": "https://www.planet.fr/cyberattaque-geante-du-meilleur-hopital-public-de-france-4-millions-de-personnes-touchees.3000706.817023.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "lieu": "Bordeaux",
+   "x": 30.4,
+   "y": 66.0
+  },
+  {
+   "id": "gironde-numerique-2026-12-04",
+   "date": "2026-12-04",
+   "dernier": "2026-12-04T12:00:00+00:00",
+   "organisme": "Gironde Numérique",
+   "secteur": "Collectivité",
+   "statut": "Revendiqué",
+   "resume": "Un pirate affirme avoir volé 1,7 To de documents administratifs.",
+   "articles": [
+    {
+     "titre": "Gironde Numérique : Un pirate affirme avoir volé 1,7 To de documents administratifs.",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
+     "date": "2026-12-04"
+    }
+   ],
+   "lieu": "Bordeaux",
+   "x": 30.4,
+   "y": 66.0
+  }
+ ],
+ "cascades": [
+  {
+   "prestataire": "Prestataire de stationnement",
+   "detail": "Attaqué les 20 et 21 décembre",
+   "victimes": [
+    {
+     "nom": "Versailles",
+     "date": "2026-12-23"
+    },
+    {
+     "nom": "Dijon",
+     "date": "2026-12-24"
+    },
+    {
+     "nom": "Lyon",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": {
+    "nom": "Cyberiris",
+    "url": "https://cyberiris.fr/blog/cyberattaques-france-fin-decembre-2026/"
+   }
+  },
+  {
+   "prestataire": "Isoskèle, filiale de La Poste",
+   "detail": "Un client alerté dès le 16 décembre",
+   "victimes": [
+    {
+     "nom": "Seine-Saint-Denis",
+     "date": "2026-12-23"
+    },
+    {
+     "nom": "Aéroport de Nice",
+     "date": "2026-12-24"
+    }
+   ],
+   "source": {
+    "nom": "Vernam",
+    "url": "https://vernam.fr/isoskele"
+   }
+  }
+ ]
+}
