@@ -60,6 +60,9 @@ class Tri(unittest.TestCase):
 
     def test_rubrique(self):
         self.assertEqual(c.rubrique({"titre": "Deux hackers interpellés à Lille"}, AUTRE), "Justice")
+        self.assertEqual(c.rubrique({"titre": "Un adolescent arrêté après le piratage d'une banque"}, AUTRE), "Justice")
+        self.assertEqual(c.rubrique({"titre": "Sanction de 5 millions d'euros contre un opérateur"}, {"nom": "CNIL", "actualites_seules": True}), "Justice")
+        self.assertNotEqual(c.rubrique({"titre": "Cyberattaques : faut-il tout arrêter ?"}, AUTRE), "Justice")
         self.assertIsNone(c.rubrique({"titre": "Cinq applications pour le Nouvel An"}, AUTRE))
 
     def test_presse_generale(self):
@@ -112,6 +115,24 @@ class Donnees(unittest.TestCase):
         self.assertEqual(c.cnil_par_mois(texte, d), {"2026-05": 1100, "2026-06": 300})
         self.assertEqual(d["secteurs"], [{"nom": "Santé", "n": 1100}, {"nom": "Finance", "n": 300}])
         self.assertEqual(d["causes"][0]["nom"], "Vol")
+
+    def test_bonjour_la_fuite(self):
+        fiches = {
+            "20241025-free": "---\nprocessor: Free\norganization_type: private_company\ndate: 2024-10-25\nvolume: 5,1 millions de personnes\ndata:\n- nom, prénom\n- IBAN\nlinks:\n- text: Source\n  href: https://a.fr/x\n- text: Source\n  href: \"/img/free.png\"\n",
+            "20261201_saint_agreve": "---\nprocessor: Saint Agrève\norganization_type: private_company\ndate: 2026-12-01\ndata:\n- Ransomware\nlinks:\n- img/saint-agreve.png\n",
+            "20261229_canal": "processor: Canal+\nsubcontractor: Isoskèle\ndate: 2026-12-29\ndata:\n- Nom\nlinks:\n- img/canal+.png\n",
+            "x_doute": "processor: Truc\nstatus: untrusted\ndate: 2026-12-29\nlinks:\n- a\n",
+            "x_orange": "processor: Alpine\ndate: 2026-12-14\nlinks:\n- img/a.png\n"}
+        deja = [{"id": "c", "date": "2026-12-28", "dernier": "2026-12-28T10:00:00+00:00", "organisme": "Canal+", "secteur": "Médias", "statut": "Signalé",
+                 "articles": [{"titre": "Canal+ piraté", "source": "A", "url": "https://a.fr", "date": "2026-12-28"}]}]
+        self.assertEqual(c.integrer_fuites(deja, fiches, REP), (3, 0))
+        self.assertEqual(c.integrer_fuites(deja, fiches, REP)[0], 0)      # rien en double au second passage
+        par = {i["organisme"]: i for i in deja}
+        self.assertEqual((par["Free"]["personnes"], par["Free"]["donnees"], par["Free"]["articles"][0]["url"]), (5_100_000, ["Nom et prénom", "IBAN ou carte bancaire"], "https://a.fr/x"))
+        self.assertEqual(par["Saint Agrève"]["lieu"], "Saint-Agrève")
+        self.assertEqual((par["Canal+"]["via"], par["Canal+"]["statut"], len(par["Canal+"]["articles"])), ("Isoskèle", "Confirmé", 2))
+        self.assertEqual((par["Saint Agrève"]["statut"], par["Alpine"]["statut"]), ("Revendiqué", "Confirmé"))
+        self.assertEqual(c.bilan_fuites(deja, T0)["mois"]["2024-10"], 1)
 
     def test_rancongiciels_sans_nom(self):
         r = c.totaux_rancongiciels([{"post_title": "SECRET SA", "website": "secret.fr", "group_name": "g", "discovered": "2026-12-29T07:26:20.491500+00:00"}], T0)
