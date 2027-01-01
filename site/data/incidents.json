@@ -769,7 +769,8 @@
      "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "B2C immobilier : données touchées : Adresse email",
@@ -797,7 +798,8 @@
      "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
@@ -839,7 +841,8 @@
      "titre": "Fédération française de pétanque et de jeu provençal (FFPJP) : Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -855,7 +858,8 @@
      "titre": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "siege": {
@@ -876,7 +880,8 @@
      "titre": "Keepcool : Cyberattaque chez Keepcool : les clients des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Keepcool : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -912,7 +917,8 @@
      "titre": "IAdvize : Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -9222,7 +9228,8 @@
      "titre": "Solutions30 : fuite de données (10 millions de lignes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/",
-     "date": "2026-10-21"
+     "date": "2026-10-21",
+     "lu": 1
     }
    ]
   },
