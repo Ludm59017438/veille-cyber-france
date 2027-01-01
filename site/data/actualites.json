@@ -1,6 +1,27 @@
 {
  "articles": [
   {
+   "titre": "Des pirates revendiquent le vol de données chez le logisticien CEVA Logistics",
+   "url": "https://gladiacteur.com/des-pirates-revendiquent-le-vol-de-donnees-chez-le-logisticien-ceva-logistics/",
+   "source": "Gladiacteur",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T11:09:40+00:00"
+  },
+  {
+   "titre": "Bannissement de voitures chinoises, excuses de Volkswagen et MKBHD teste son Cybercab : le récap Vroom de la semaine",
+   "url": "https://www.numerama.com/vroom/2411373-bannissement-de-voitures-chinoises-excuses-de-volkswagen-et-mkbhd-teste-son-cybercab-le-recap-vroom-de-la-semaine.html",
+   "source": "Numerama",
+   "rubrique": "International",
+   "date": "2027-01-01T11:03:00+00:00"
+  },
+  {
+   "titre": "Kumulus Vape victime d’une cyberattaque après l’exploitation de deux failles PrestaShop",
+   "url": "https://www.cyberattaque.org/kumulus-vape-victime-dune-cyberattaque-apres-lexploitation-de-deux-failles-prestashop/",
+   "source": "Cyberattaque.org",
+   "rubrique": "Failles",
+   "date": "2027-01-01T11:00:56+00:00"
+  },
+  {
    "titre": "Plaud, le roi de la prise de notes assisté par IA, s'est pirater de nombreuses données",
    "url": "https://www.clubic.com/actualite-646411-plaud-le-roi-de-la-prise-de-notes-assiste-par-ia-s-est-pirater-de-nombreuses-donnees.html",
    "source": "Clubic",
@@ -23,8 +44,8 @@
   },
   {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "Le Journal de Saône-et-Loire",
+   "url": "https://www.lalsace.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "L'Alsace",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },
