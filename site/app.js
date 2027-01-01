@@ -35,7 +35,9 @@ function choisir(cible, options, cle) {
 
 // « Marne : les données… » sous le titre « Marne » : le nom n'est pas répété.
 function sansNom(titre, nom) {
-  const suite = titre.startsWith(nom + ' : ') ? titre.slice(nom.length + 3) : titre;
+  const [debut, ...fin] = titre.split(' : ');
+  const suite = fin.length && plat(debut).startsWith(plat(nom).slice(0, 12)) ? fin.join(' : ') : titre;
+  if (plat(suite) === plat(nom)) return "Fuite ou attaque signalée. Détails dans l'article.";
   return suite[0].toUpperCase() + suite.slice(1);
 }
 
