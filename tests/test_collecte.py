@@ -342,6 +342,43 @@ class Nouveautes(unittest.TestCase):
         self.assertEqual(c.version_du_site(), l[0]["numero"])
         self.assertTrue(all(v["notes"] and "<!--" not in v["notes"] and len(v["titre"]) < 120 for v in l))
 
+    def test_contacts_dpo(self):
+        entete = ";".join(c.dpo.COLONNES.values())
+        lignes = ["1;AIR SERVICES;LYON;dpo@plombier.fr;", "2;LAFORET;EYSINES;contact@boucherie.fr;", "3;NEXITY;PARIS;dpo@nexity.fr;nexity.fr/contact", "4;FLOA;BORDEAUX;mathilde.bouillet@floa.com;",
+                  "5;INDIGO;PARIS;dpo@indigo.world;", "6;INDIGO;LILLE;dpo@indigo-logiciels.com;", "7;COMMUNE DE LENS;LENS;dpomutu@cdg62.fr;", "8;LENS SARL;PAU;dpo@lens.fr;",
+                  "9;SCREWFIX;TEMPLEMARS;protectiondesdonnees@kingfisher.com;", "10;FEDERATION FRANCAISE DE TIR;PARIS;dpo@autre.fr;javascript:alert(1)", "11;ACCOR;PARIS;dpo@accor.com;"]
+        noms = ["Laforêt", "Nexity", "Floa", "Indigo", "Mairie de Lens", "Screwfix", "Fédération Française de Tir", "Inconnu", "Accor"]
+        incidents = [{"organisme": n, "secteur": "Collectivité" if n.startswith("Mairie") else "Autre"} for n in noms]
+        lus = []
+
+        def charger(u, limite=0):
+            lus.append(u)
+            return json.dumps({"resources": [{"format": "csv", "url": "https://x.fr/l.csv", "last_modified": "2026-12-07T09:00:00"}]}).encode() if u == c.dpo.JEU else (entete + "\n" + "\n".join(lignes)).encode()
+        base = {"noms": {}}
+        n = c.dpo.maj(base, incidents, {"noms": {"screwfix": {"siren": "9"}}}, {"dpo": {"Accor": None}}, T0, charger, c.cle_organisme, c.plat)
+        mails = {k: (v or {}).get("mail") for k, v in base["noms"].items()}
+        self.assertEqual(mails, {"Laforêt": None, "Nexity": "dpo@nexity.fr", "Floa": None, "Indigo": None, "Mairie de Lens": "dpomutu@cdg62.fr", "Screwfix": "protectiondesdonnees@kingfisher.com",
+                                 "Fédération Française de Tir": "dpo@autre.fr", "Inconnu": None, "Accor": None})
+        self.assertEqual((n, base["noms"]["Nexity"]["url"], "url" in base["noms"]["Fédération Française de Tir"]), (4, "https://nexity.fr/contact", False))
+        c.dpo.maj(base, incidents, {}, {}, T0 + dt.timedelta(hours=1), charger, c.cle_organisme, c.plat)      # pas de second téléchargement
+        self.assertEqual(len(lus), 2)
+        for nominative in ("jean.dupont@x.fr", "marie.dpo@x.fr", "secretariat35@x.fr", "dpo@x", "dpo@x.fr?bcc=y"):
+            self.assertFalse(c.dpo.generique(nominative, "X", c.plat), nominative)
+
+    def test_reprise_sans_fichier_neuf(self):
+        import tempfile
+        avant = c.DATA
+        with tempfile.TemporaryDirectory() as d:
+            c.DATA = Path(d)
+            try:
+                def en_ligne(u, limite=0):
+                    if "dpo" in u:
+                        raise OSError("404")
+                    return json.dumps({"maj": "2027-01-03T00:00:00+00:00", "incidents": [1]}).encode()
+                self.assertTrue(c.reprendre("https://x.fr/", en_ligne))
+            finally:
+                c.DATA = avant
+
 
 if __name__ == "__main__":
     unittest.main()
