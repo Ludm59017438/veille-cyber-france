@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploited vulnerabilities, Cyber Watch France</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="../icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Home</a><a href="registre.html">Register</a><a href="a-propos.html">About</a></nav><div class="langues"><a href="../failles.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div></div></header>
+<main class="bande"><div class="large">
+<h1>Exploited vulnerabilities</h1>
+<p class="intro">Software vulnerabilities known to have been exploited by attackers worldwide, and those named in a French breach. <span id="total"></span></p>
+<div class="outils">
+  <label>Search<input id="rq" type="search" placeholder="CVE-2026, Microsoft, Pentaho, injection" autocomplete="off"></label>
+  <label class="petit">Show<select id="filtre"><option value="">All</option><option value="france">Linked to a French breach</option><option value="rancon">Used by ransomware groups</option><option value="critique">Severity 9 and above</option></select></label>
+  <label class="petit">Sort by<select id="tri"><option value="">Date</option><option value="score">Severity</option><option value="epss">Risk</option></select></label>
+</div>
+<div class="defile"><table class="reg">
+<thead><tr><th scope="col">Listed</th><th scope="col">Vulnerability</th><th scope="col">Software</th><th scope="col">Type</th><th scope="col">Severity</th><th scope="col">Risk</th><th scope="col">Ransomware</th><th scope="col">French breaches</th></tr></thead>
+<tbody id="lignes"><tr><td>Loading…</td></tr></tbody>
+</table></div>
+<button id="suite" type="button" class="plus" hidden></button>
+<p class="note">Severity: CVSS score, from 0 to 10. Risk: likelihood of exploitation in the next 30 days, as estimated by EPSS. French breaches: "possible match" means the article names the software but not the exact vulnerability. Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalogue</a>, <a href="https://www.cve.org">CVE</a>, <a href="https://www.first.org/epss">FIRST EPSS</a>.</p>
+</div></main>
+<script src="../langue.js"></script>
+<script src="../failles.js"></script>
+</body>
+</html>

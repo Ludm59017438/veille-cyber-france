@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Watch France</title>
+<meta name="description" content="Cyberattacks and data breaches reported in France: who, where and when. Updated every 30 minutes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="../icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="fr" href="../index.html">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../feed.xml">
+</head>
+<body>
+<header class="bande nuit tete">
+  <div class="large">
+    <strong class="nom">Veille cyber France</strong>
+    <nav aria-label="Sections">
+      <a href="#incidents">Incidents</a>
+      <a href="#analyse">Analysis</a>
+      <a href="#chiffres">Figures</a>
+      <a href="#actualites">News</a>
+      <a href="failles.html">Vulnerabilities</a>
+      <a href="registre.html">Register</a>
+      <a href="a-propos.html">About</a>
+    </nav>
+    <div class="langues"><a href="../index.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div>
+  </div>
+</header>
+
+<main>
+<section id="incidents" class="bande nuit">
+  <div class="large">
+    <p id="alerte" class="alerte" hidden><strong>CERT-FR alert</strong> <a></a></p>
+    <h1>Who was hacked in France, where and when</h1>
+    <p class="doux chapo">Incidents reported by the press and specialist sites, linked to their sources. <span id="maj"></span></p>
+    <div id="tuiles" class="tuiles"></div>
+
+    <div class="deux">
+      <div class="cote-carte">
+        <div id="carte" class="carte">
+          <img src="../france.svg" alt="Map of the departments of mainland France" width="613" height="585">
+          <div id="points"></div>
+          <div class="idf"><div id="loupe" class="loupe"><img src="../france.svg" alt=""><div id="points-idf"></div></div>Paris region</div>
+        </div>
+        <p class="legende doux"><span class="neuf">Last 7 days</span><span class="vieux">Older</span><span class="siege">Headquarters, when no town is named</span><span id="sans-lieu"></span></p>
+      </div>
+
+      <div class="journal">
+        <div class="filtres">
+          <div id="periodes" role="group" aria-label="Period"></div>
+          <div id="statuts" role="group" aria-label="Status"></div>
+        </div>
+        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span>Click a day</span></div>
+        <div id="jours" class="jours" role="group" aria-label="Incidents per day"></div>
+        <label for="q">Search for an organisation, a town or a sector</label>
+        <input id="q" type="search" placeholder="Lyon, health, phishing" autocomplete="off">
+        <button id="lieu-choisi" type="button" hidden></button>
+        <div id="liste"><p>Loading incidents…</p></div>
+        <button id="plus" type="button" class="plus" hidden></button>
+        <noscript><p>This page needs JavaScript to show incidents. The <a href="../feed.xml">RSS feed</a> works without it.</p></noscript>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="analyse" class="bande">
+  <div class="large">
+    <h2>Who is affected</h2>
+    <p class="intro">Based on incidents from the last 30 days. These rankings show what the press reports, not every attack.</p>
+    <div class="trois">
+      <div><h3>Sectors</h3><div id="secteurs" class="lignes"></div></div>
+      <div><h3>Departments</h3><div id="departements" class="lignes"></div><p id="dep-note" class="note"></p></div>
+      <div><h3>Largest breaches</h3><ol id="fuites" class="fuites"></ol><p class="note">Only when a source gives a number of people, which may come from the attacker.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="recensement" class="bande lavande" hidden>
+  <div class="large">
+    <h2>Data breaches since 2024</h2>
+    <p id="recens-texte" class="intro"></p>
+    <div id="recens-mois" class="fil-barres mois"></div>
+    <div class="colonnes ecart sous">
+      <div><h3>What leaked, over a year</h3><div id="recens-types" class="lignes"></div><p class="note">Share of breaches in which each type of data is named.</p></div>
+      <div><h3>The largest, over a year</h3><ol id="recens-records" class="fuites"></ol></div>
+    </div>
+    <p class="note">Based on <a href="https://bonjourlafuite.eu.org">Bonjour la fuite</a>, a list kept by hand by aeris and contributors, completed by our sources. Part of any rise may come from better recording.</p>
+  </div>
+</section>
+
+<section id="cascade" class="bande peche" hidden>
+  <div class="large">
+    <h2>One attack, several victims</h2>
+    <p class="intro">When a supplier is hit, its clients announce it one by one. These are the suppliers that come up more than once.</p>
+    <div id="cascades" class="colonnes"></div>
+    <p id="autres-presta" class="note"></p>
+  </div>
+</section>
+
+<section id="methodes" class="bande" hidden>
+  <div class="large">
+    <h2>How they got in</h2>
+    <p id="methodes-texte" class="intro"></p>
+    <div class="colonnes ecart">
+      <div><h3>Methods named, over a year</h3><div id="methodes-barres" class="lignes"></div>
+        <p class="note">An incident can involve several. Organisations rarely say how the attacker got in. The code, such as T1190, is the matching technique in <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>, inferred from the method.</p>
+        <div id="attaquants" hidden><h3>Most named attackers, over a year</h3><ul id="attaquants-liste" class="liees"></ul>
+        <p class="note">These names come from claims or articles. An attacker may lie or take credit for someone else's attack.</p></div></div>
+      <div><h3>Breaches linked to a known vulnerability</h3><ul id="failles-liees" class="liees"></ul>
+        <h3>Latest exploited vulnerabilities worldwide</h3><ul id="failles-recentes" class="liees"></ul>
+        <p id="failles-texte" class="note"></p>
+        <a class="bouton" href="failles.html">See all vulnerabilities</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="chiffres" class="bande lavande">
+  <div class="large">
+    <div id="radar" class="radar" hidden>
+      <h2>Web attacks against France</h2>
+      <p id="radar-texte" class="intro"></p>
+      <div id="radar-barres" class="fil-barres"></div>
+      <p class="note">Share of web attacks blocked by Cloudflare worldwide that targeted French sites. Line: usual level over 90 days. Orange: more than double. Source: <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0</p>
+    </div>
+  <div class="colonnes ecart">
+    <div id="cnil" hidden>
+      <h2>Breaches reported to the French data regulator (CNIL)</h2>
+      <p id="cnil-texte"></p>
+      <div id="cnil-barres" class="barres"></div>
+      <div id="cnil-secteurs" class="lignes sous" hidden></div>
+      <div id="cnil-types" class="lignes sous" hidden></div>
+      <div id="cnil-ampleur" class="lignes sous" hidden></div>
+      <div id="cnil-causes" class="lignes sous" hidden></div>
+      <p class="note">The CNIL publishes these figures at least three months late. A single attack can lead to thousands of notifications. Source: <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL, data.gouv.fr</a>, Licence Ouverte 2.0</p>
+    </div>
+    <div id="rancon" hidden>
+      <h2>Ransomware: what the groups claim</h2>
+      <p id="rancon-texte"></p>
+      <div id="rancon-semaines" class="barres fines"></div>
+      <div id="rancon-groupes" class="lignes"></div>
+      <p class="note">These are claims by criminals, and often false. Usual techniques describe the group, not each attack. Victims' names are not repeated in these totals. Orange: more than double a usual week. Source: <a href="https://www.ransomware.live">Ransomware.live</a></p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="actualites" class="bande">
+  <div class="large">
+    <h2>Cyber news</h2>
+    <p class="intro">Official alerts, investigations, vulnerabilities and studies, in French and English: everything that is not a French incident.</p>
+    <div id="rubriques" class="filtres" role="group" aria-label="Topic"></div>
+    <ul id="fil" class="fil"></ul>
+    <button id="fil-plus" type="button" class="plus" hidden></button>
+  </div>
+</section>
+
+<section id="sources" class="bande lavande">
+  <div class="large">
+    <h2>Sources</h2>
+    <p id="sources-texte" class="intro"></p>
+    <ul id="sources-liste" class="sources"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="bande nuit pied">
+  <div class="large">
+    <p>Incidents are reported by the press and are not verified by this site. Sorting is automatic and can be wrong: <a href="a-propos.html#erreur">report an error</a>.</p>
+    <p>No cookies, no tracking. <a href="failles.html">Exploited vulnerabilities</a> · <a href="registre.html">Full register</a> · <a href="../feed.xml">RSS feed (in French)</a> · <a href="a-propos.html">Method and legal notice</a></p>
+    <p>Inspired by <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, by Lucien Pannatier. Map: <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplified and recoloured.</p>
+  </div>
+</footer>
+<script src="../langue.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

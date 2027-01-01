@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About, Cyber Watch France</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="../icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Home</a><a href="failles.html">Vulnerabilities</a><a href="registre.html">Register</a></nav><div class="langues"><a href="../a-propos.html" hreflang="fr" lang="fr" title="Version française">FR</a><strong>EN</strong></div></div></header>
+<main class="bande"><div class="large"><div class="texte">
+<h1>About</h1>
+<p>This site gathers the cyberattacks and data breaches reported in France. Every incident links to the articles that mention it.</p>
+
+<h2>How incidents are chosen</h2>
+<p>About every 30 minutes, a program reads the news feeds of the sites listed at the bottom of the home page, when they accept robots. It keeps headlines announcing an attack or breach that affects France, finds the organisation and town when the headline gives them, then groups articles about the same organisation.</p>
+<p>Sorting follows simple rules, without artificial intelligence. It can miss an incident, get a town wrong or merge two incidents. The December 2026 incidents were chosen by hand when the site was launched.</p>
+<p>The site also uses records from <a href="https://bonjourlafuite.eu.org">Bonjour la fuite</a>, a list kept by hand by aeris and contributors. They provide the history since 2024, the data involved and the suppliers at fault. Breaches that this list considers doubtful are left out.</p>
+
+<h2>What the statuses mean</h2>
+<p><strong>Confirmed</strong>: a headline says the organisation acknowledged the incident or warned the people affected.<br>
+<strong>Claimed</strong>: an attacker says they are behind it. This is not proof.<br>
+<strong>Reported</strong>: a source mentions it, without enough to decide.</p>
+<p>A Bonjour la fuite record is "confirmed" when it shows a screenshot, usually the message sent by the organisation to its customers, "claimed" when it mentions an attacker or ransomware, and "reported" when it only links to an article.</p>
+
+<h2>How the attack method is found</h2>
+<p>The program gradually reads the articles linked to incidents, when the site allows it: it follows the instructions given to robots and their delay between two visits, and does not read sites that reserve their text-mining rights. It keeps only the method, the attacker's name and the vulnerability numbers, never the text.</p>
+<p>It ignores advice and speculation. "According to the attacker" marks a method that only the attacker claims. Most organisations do not say how they were hacked, so a missing method means nothing.</p>
+<p>A vulnerability is "named" when the article gives its number. It is a "possible match" when the article names only the software and a vulnerability in that software is in the catalogue of exploited vulnerabilities. A possible match is a lead, not proof.</p>
+
+<h2>Attackers and techniques</h2>
+<p>The site reports the name of an attacker or group when an article or <a href="https://www.ransomware.live">Ransomware.live</a> gives it, always with its source. This is not proof: an attacker may lie or take credit for someone else's attack. Only pseudonyms and group names are used, never a person's identity.</p>
+<p>Ransomware.live is only used to complete incidents already reported elsewhere. Organisations named only by a criminal group are not added.</p>
+<p>Codes such as T1190 come from <a href="https://attack.mitre.org">MITRE ATT&amp;CK</a>. They are inferred from the reported method, without technical analysis of the attack.</p>
+
+<h2>French and English</h2>
+<p>Headlines from French articles stay in French, with an English sentence built from the data. English-language sources only create an incident when the article mentions France and an organisation the site already knows.</p>
+
+<h2>What the map shows</h2>
+<p>A solid dot marks the town named by the sources. A hollow dot marks the organisation's headquarters, when no town is named: the attack may have happened elsewhere. Headquarters do not count in the ranking of departments.</p>
+
+<h2>Where the charts come from</h2>
+<p>Sectors, departments, suppliers and numbers of people are taken from headlines. They show what these sources report, not every attack. A number given by an attacker may be exaggerated.</p>
+
+<h2 id="erreur">Report an error</h2>
+<p>Wrong name, wrong town, an incident to remove? <a id="lien-erreur" href="https://github.com">Write to us on GitHub</a> with the name of the incident and what needs correcting.</p>
+
+<h2>Privacy</h2>
+<p>The site uses no cookies or tracking and calls no outside service. Your language choice is kept in your browser and sent nowhere. Its host, GitHub, receives visitors' IP addresses, as any host does.</p>
+
+<h2>Legal notice</h2>
+<p>Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
+
+<h2>Credits</h2>
+<p>Original idea: <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, by Lucien Pannatier. Headlines belong to their publishers. ATT&amp;CK®: <span>© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.</span> Number of accounts: <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, CC BY 4.0. UK alerts: NCSC, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Breach records: <a href="https://framagit.org/aeris/bonjour-la-fuite">Bonjour la fuite</a>, MIT licence. Figures: <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, French Open Licence 2.0, <a href="https://www.ransomware.live">Ransomware.live</a> and <a href="https://radar.cloudflare.com/security/fr">Cloudflare Radar</a>, CC BY-NC 4.0. Vulnerabilities: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalogue</a>, CC0, <a href="https://www.cve.org">CVE Program</a> and <a href="https://www.first.org/epss">FIRST EPSS</a>; these organisations do not endorse this site. Map: <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplified and recoloured. Town locations: <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Typeface: Schibsted Grotesk, OFL licence.</p>
+</div></div></main>
+<script src="../langue.js"></script>
+<script src="../a-propos.js"></script>
+</body>
+</html>
