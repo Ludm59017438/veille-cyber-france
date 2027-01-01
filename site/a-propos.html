@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos, Veille cyber France</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bande nuit tete"><div class="large"><strong class="nom">Veille cyber France</strong><nav><a href="index.html">Retour aux incidents</a></nav></div></header>
+<main class="bande"><div class="large"><div class="texte">
+<h1>À propos</h1>
+<p>Ce site réunit les cyberattaques et fuites de données signalées en France. Chaque incident renvoie vers les articles qui en parlent.</p>
+
+<h2>Comment les incidents sont choisis</h2>
+<p>Un programme lit les flux d'actualité d'une douzaine de sites environ toutes les 30 minutes. Il garde les titres qui annoncent une attaque ou une fuite touchant la France, repère l'organisme et la ville quand le titre les donne, puis réunit les articles sur un même organisme. Il ne lit que le titre et la présentation fournis par le flux, jamais l'article entier.</p>
+<p>Ce tri suit des règles simples, sans intelligence artificielle. Il peut oublier un incident, se tromper de ville ou en réunir deux. Les incidents de décembre 2026 ont été choisis à la main au lancement du site.</p>
+
+<h2>Ce que veulent dire les statuts</h2>
+<p><strong>Confirmé</strong> : un titre indique que l'organisme a reconnu l'incident ou prévenu les personnes concernées.<br>
+<strong>Revendiqué</strong> : un pirate affirme être l'auteur de l'attaque. Ce n'est pas une preuve.<br>
+<strong>Signalé</strong> : un article en parle, sans que le titre permette de trancher.</p>
+
+<h2 id="erreur">Signaler une erreur</h2>
+<p>Un organisme mal nommé, une ville fausse, un incident à retirer ? <a id="lien-erreur" href="https://github.com">Écrivez-nous sur GitHub</a>, avec le nom de l'incident et ce qu'il faut corriger.</p>
+
+<h2>Vie privée</h2>
+<p>Le site n'utilise ni cookie ni mesure d'audience et n'appelle aucun service extérieur. Son hébergeur, GitHub, reçoit l'adresse IP des visiteurs, comme tout hébergeur.</p>
+
+<h2>Mentions légales</h2>
+<p>Éditeur : à compléter avant d'annoncer le site.<br>
+Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+
+<h2>Crédits</h2>
+<p>Idée d'origine : <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Les titres appartiennent à leurs éditeurs. Chiffres : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL</a>, Licence Ouverte 2.0, et <a href="https://www.ransomware.live">Ransomware.live</a>. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée. Position des villes : <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0. Police : Schibsted Grotesk, licence OFL.</p>
+</div></div></main>
+<script src="a-propos.js"></script>
+</body>
+</html>

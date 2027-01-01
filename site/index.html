@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille cyber France</title>
+<meta name="description" content="Les cyberattaques et fuites de données signalées en France par la presse : qui, où et quand. Mis à jour toutes les 30 minutes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="feed.xml">
+</head>
+<body>
+<header class="bande nuit tete">
+  <div class="large">
+    <strong class="nom">Veille cyber France</strong>
+    <nav aria-label="Sections">
+      <a href="#incidents">Incidents</a>
+      <a href="#chiffres">Chiffres</a>
+      <a href="#sources">Sources</a>
+      <a href="a-propos.html">À propos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="incidents" class="bande nuit">
+  <div class="large">
+    <p id="alerte" class="alerte" hidden><strong>Alerte CERT-FR</strong> <a></a></p>
+    <div class="ouverture">
+      <div>
+        <h1>Qui a été piraté en France, où et quand</h1>
+        <p class="doux">Les incidents signalés par la presse, reliés à leurs sources. <span id="maj"></span></p>
+      </div>
+      <dl class="cles" aria-live="polite">
+        <div><dt>incidents</dt><dd id="n-tous">…</dd></div>
+        <div><dt>confirmés</dt><dd id="n-conf">…</dd></div>
+        <div><dt>revendiqués</dt><dd id="n-rev" class="corail">…</dd></div>
+      </dl>
+    </div>
+
+    <div class="deux">
+      <div class="cote-carte">
+        <div id="carte" class="carte">
+          <img src="france.svg" alt="Carte des départements de France métropolitaine" width="613" height="585">
+          <div id="points"></div>
+          <div class="idf"><div id="loupe" class="loupe"><img src="france.svg" alt=""><div id="points-idf"></div></div>Île-de-France</div>
+        </div>
+        <p class="legende doux"><span class="neuf">7 derniers jours</span><span class="vieux">Plus ancien</span><span id="sans-lieu"></span></p>
+      </div>
+
+      <div class="journal">
+        <div class="filtres">
+          <div id="periodes" role="group" aria-label="Période"></div>
+          <div id="statuts" role="group" aria-label="Statut"></div>
+        </div>
+        <label for="q">Rechercher un organisme, une ville, un secteur</label>
+        <input id="q" type="search" placeholder="Lyon, santé, stationnement" autocomplete="off">
+        <button id="lieu-choisi" type="button" hidden></button>
+        <div id="liste"><p>Chargement des incidents…</p></div>
+        <button id="plus" type="button" class="plus" hidden></button>
+        <noscript><p>Cette page a besoin de JavaScript pour afficher les incidents. Le <a href="feed.xml">flux RSS</a> fonctionne sans.</p></noscript>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cascade" class="bande peche" hidden>
+  <div class="large">
+    <h2>Une attaque, plusieurs victimes</h2>
+    <p class="intro">Quand un prestataire est touché, ses clients l'annoncent un par un. Le site les relie pour ne pas faire passer une seule attaque pour plusieurs.</p>
+    <div id="cascades" class="colonnes"></div>
+  </div>
+</section>
+
+<section id="chiffres" class="bande">
+  <div class="large colonnes ecart">
+    <div id="cnil" hidden>
+      <h2>Violations de données déclarées à la CNIL</h2>
+      <p id="cnil-texte"></p>
+      <div id="cnil-barres" class="barres"></div>
+      <p class="note">La CNIL publie ces chiffres avec au moins trois mois de retard. Une seule attaque peut donner des milliers de déclarations. Source : <a href="https://www.data.gouv.fr/datasets/5cd42a86634f4147a23df1be">CNIL, data.gouv.fr</a>, Licence Ouverte 2.0</p>
+    </div>
+    <div id="rancon" hidden>
+      <h2>Rançongiciels : ce que les groupes revendiquent</h2>
+      <p id="rancon-texte"></p>
+      <div id="rancon-semaines" class="barres fines"></div>
+      <div id="rancon-groupes" class="lignes"></div>
+      <p class="note">Ce sont des revendications de criminels, souvent fausses. Le nom des victimes n'est pas repris dans ces totaux. Source : <a href="https://www.ransomware.live">Ransomware.live</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="sources" class="bande lavande">
+  <div class="large">
+    <h2>Les sources lues</h2>
+    <p id="sources-texte" class="intro"></p>
+    <ul id="sources-liste" class="sources"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="bande nuit pied">
+  <div class="large">
+    <p>Les incidents sont rapportés par la presse et ne sont pas vérifiés par ce site. Le tri est automatique et peut se tromper : <a href="a-propos.html#erreur">signaler une erreur</a>.</p>
+    <p>Aucun cookie, aucune mesure d'audience. <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
+    <p>Inspiré de <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
