@@ -632,7 +632,7 @@
   "maj": "2027-01-01T08:38:05+00:00"
  },
  "fuites": {
-  "maj": "2027-01-01T09:04:49+00:00",
+  "maj": "2027-01-01T09:07:48+00:00",
   "fiches": 920,
   "illisibles": 0,
   "mois": {
@@ -772,6 +772,7 @@
     "statut": "Signalé",
     "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
    }
-  ]
+  ],
+  "version": 2
  }
 }

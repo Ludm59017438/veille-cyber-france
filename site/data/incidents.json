@@ -407,7 +407,7 @@
    "date": "2026-12-31",
    "dernier": "2026-12-31T10:45:00+00:00",
    "organisme": "Régie Janin",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -424,11 +424,11 @@
     }
    ],
    "via": "Neoteem",
-   "refs": [
-    "20261231_regie_janin"
-   ],
    "donnees": [
     "Adresse postale"
+   ],
+   "refs": [
+    "20261231_regie_janin"
    ]
   },
   {
@@ -554,9 +554,6 @@
      "date": "2026-12-21"
     }
    ],
-   "refs": [
-    "20261230_ekobutiks"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -564,6 +561,9 @@
     "Adresse postale",
     "Mot de passe",
     "Commandes et contrats"
+   ],
+   "refs": [
+    "20261230_ekobutiks"
    ]
   },
   {
@@ -592,7 +592,7 @@
    "date": "2026-12-30",
    "dernier": "2026-12-30T16:32:00+00:00",
    "organisme": "Ultra Premium Direct",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -614,10 +614,6 @@
      "date": "2026-12-27"
     }
    ],
-   "refs": [
-    "20261217_ultra_premium_direct",
-    "20261230_ultra_premium_direct"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -625,6 +621,10 @@
     "Adresse postale",
     "Date de naissance",
     "IBAN ou carte bancaire"
+   ],
+   "refs": [
+    "20261217_ultra_premium_direct",
+    "20261230_ultra_premium_direct"
    ]
   },
   {
@@ -649,9 +649,6 @@
     }
    ],
    "via": "iPaidThat",
-   "refs": [
-    "20261230_caisse_d_epargne"
-   ],
    "donnees": [
     "IBAN ou carte bancaire"
    ],
@@ -659,7 +656,10 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "refs": [
+    "20261230_caisse_d_epargne"
+   ]
   },
   {
    "id": "pixmania-2026-12-30",
@@ -698,11 +698,11 @@
      "date": "2026-12-21"
     }
    ],
-   "refs": [
-    "20261230_b2c_immobilier"
-   ],
    "donnees": [
     "E-mail"
+   ],
+   "refs": [
+    "20261230_b2c_immobilier"
    ]
   },
   {
@@ -732,9 +732,6 @@
      "date": "2026-12-30"
     }
    ],
-   "refs": [
-    "20261230_neoness"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -744,6 +741,9 @@
     "IBAN ou carte bancaire",
     "Pièce d'identité",
     "Santé"
+   ],
+   "refs": [
+    "20261230_neoness"
    ]
   },
   {
@@ -804,9 +804,6 @@
      "date": "2026-12-30"
     }
    ],
-   "refs": [
-    "20261230_keepcool"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -817,6 +814,9 @@
     "Pièce d'identité",
     "Santé",
     "Commandes et contrats"
+   ],
+   "refs": [
+    "20261230_keepcool"
    ]
   },
   {
@@ -878,9 +878,6 @@
      "date": "2026-12-29"
     }
    ],
-   "refs": [
-    "20261229_monoprix"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -892,14 +889,17 @@
     "lieu": "Clichy",
     "x": 50.9,
     "y": 24.8
-   }
+   },
+   "refs": [
+    "20261229_monoprix"
+   ]
   },
   {
    "id": "france-alumni-2026-12-29",
    "date": "2026-12-29",
    "dernier": "2026-12-29T18:29:52+00:00",
    "organisme": "France Alumni",
-   "secteur": "Autre",
+   "secteur": "Éducation",
    "statut": "Signalé",
    "articles": [
     {
@@ -968,13 +968,13 @@
    "y": 56.9,
    "via": "Eudonet",
    "dep": "Rhône",
-   "refs": [
-    "20261229_alumni_insa_lyon"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Téléphone"
+   ],
+   "refs": [
+    "20261229_alumni_insa_lyon"
    ]
   },
   {
@@ -1002,14 +1002,14 @@
    "x": 50.6,
    "y": 24.8,
    "dep": "Hauts-de-Seine",
-   "refs": [
-    "20261229_hotel_37_lodge"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
+   ],
+   "refs": [
+    "20261229_hotel_37_lodge"
    ]
   },
   {
@@ -1017,7 +1017,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T13:40:00+00:00",
    "organisme": "KDDI France",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1033,11 +1033,11 @@
      "date": "2026-12-25"
     }
    ],
-   "refs": [
-    "20261229_kddi_france"
-   ],
    "donnees": [
     "Mot de passe"
+   ],
+   "refs": [
+    "20261229_kddi_france"
    ]
   },
   {
@@ -1061,13 +1061,13 @@
      "date": "2026-12-29"
     }
    ],
-   "refs": [
-    "20261229_oney_trust"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Commandes et contrats"
+   ],
+   "refs": [
+    "20261229_oney_trust"
    ]
   },
   {
@@ -1113,7 +1113,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T12:00:00+00:00",
    "organisme": "Audiophonics",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1238,7 +1238,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T12:00:00+00:00",
    "organisme": "Service de consultation du plan cadastral",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Signalé",
    "articles": [
     {
@@ -1390,7 +1390,7 @@
    "date": "2026-12-28",
    "dernier": "2026-12-28T15:41:00+00:00",
    "organisme": "GEODIS - Groupe SNCF",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Signalé",
    "articles": [
     {
@@ -1400,7 +1400,12 @@
      "date": "2026-12-28"
     }
    ],
-   "via": "Basware"
+   "via": "Basware",
+   "siege": {
+    "lieu": "Levallois-Perret",
+    "x": 50.8,
+    "y": 24.8
+   }
   },
   {
    "id": "mistral-ai-2026-12-28",
@@ -1449,14 +1454,14 @@
    "y": 24.3,
    "via": "MonClub",
    "dep": "Yvelines",
-   "refs": [
-    "20261228_union_sportive_de_sartrouville"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Téléphone",
     "Date de naissance"
+   ],
+   "refs": [
+    "20261228_union_sportive_de_sartrouville"
    ]
   },
   {
@@ -1696,9 +1701,6 @@
      "date": "2026-12-29"
     }
    ],
-   "refs": [
-    "20261229_sephora"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -1710,7 +1712,10 @@
     "lieu": "Neuilly-sur-Seine",
     "x": 50.6,
     "y": 24.9
-   }
+   },
+   "refs": [
+    "20261229_sephora"
+   ]
   },
   {
    "id": "ville-de-paris-2026-12-30",
@@ -1801,9 +1806,6 @@
      "date": "2026-12-18"
     }
    ],
-   "refs": [
-    "20261228_mr_bricolage"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -1811,6 +1813,9 @@
     "Adresse postale",
     "Date de naissance",
     "Commandes et contrats"
+   ],
+   "refs": [
+    "20261228_mr_bricolage"
    ]
   },
   {
@@ -1959,7 +1964,7 @@
    "date": "2026-12-25",
    "dernier": "2026-12-25T12:00:00+00:00",
    "organisme": "Sostrene Grene",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2216,14 +2221,14 @@
    "y": 25.8,
    "dep": "Yvelines",
    "via": "Prestataire de stationnement",
-   "refs": [
-    "20261223_commune_de_versailles"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
+   ],
+   "refs": [
+    "20261223_commune_de_versailles"
    ]
   },
   {
@@ -2274,14 +2279,14 @@
    "y": 23.9,
    "dep": "Seine-Saint-Denis",
    "via": "Isoskèle",
-   "refs": [
-    "20261223_departement_de_la_seine-saint-denis"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
+   ],
+   "refs": [
+    "20261223_departement_de_la_seine-saint-denis"
    ]
   },
   {
@@ -2305,7 +2310,12 @@
     "Nom et prénom",
     "Commandes et contrats"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Aix-en-Provence",
+    "x": 73.1,
+    "y": 79.6
+   }
   },
   {
    "id": "20261223-emma",
@@ -2358,7 +2368,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "MyVariations",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2381,7 +2391,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "Reporterre",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2395,7 +2405,12 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261223-speedo",
@@ -2403,7 +2418,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "Speedo",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2427,7 +2442,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "GL Events",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2441,7 +2456,12 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lyon",
+    "x": 68.2,
+    "y": 56.9
+   }
   },
   {
    "id": "20261230-libertic",
@@ -2515,7 +2535,7 @@
    "date": "2026-12-22",
    "dernier": "2026-12-22T12:00:00+00:00",
    "organisme": "Linvosges",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2539,7 +2559,7 @@
    "date": "2026-12-22",
    "dernier": "2026-12-22T12:00:00+00:00",
    "organisme": "Screwfix",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2564,7 +2584,7 @@
    "date": "2026-12-22",
    "dernier": "2026-12-22T12:00:00+00:00",
    "organisme": "Stars Music",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2578,7 +2598,12 @@
     "E-mail",
     "Téléphone",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261222-w3c",
@@ -2743,7 +2768,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Euroguitar",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2765,7 +2790,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Fulli",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2833,7 +2858,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "MonClub",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2850,7 +2875,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Simone Pérèle",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2867,7 +2892,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Clichy",
+    "x": 50.9,
+    "y": 24.8
+   }
   },
   {
    "id": "20261222-commission-de-la-carte-d-identite-des-journalistes-profession",
@@ -2899,7 +2929,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "TRMNL",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2917,7 +2947,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Nexity",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2932,7 +2962,12 @@
     "Nom et prénom",
     "Mot de passe"
    ],
-   "via": "Kaliti"
+   "via": "Kaliti",
+   "siege": {
+    "lieu": "Saint-Ouen-sur-Seine",
+    "x": 51.1,
+    "y": 24.7
+   }
   },
   {
    "id": "20261229-icade-promotion",
@@ -2940,7 +2975,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Icade Promotion",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2954,7 +2989,12 @@
     "E-mail",
     "Mot de passe"
    ],
-   "via": "Kaliti"
+   "via": "Kaliti",
+   "siege": {
+    "lieu": "Issy-les-Moulineaux",
+    "x": 50.7,
+    "y": 25.6
+   }
   },
   {
    "id": "20261230-thierry-immobilier",
@@ -2975,7 +3015,12 @@
    "donnees": [
     "E-mail"
    ],
-   "via": "Neoteem"
+   "via": "Neoteem",
+   "siege": {
+    "lieu": "Nantes",
+    "x": 24.9,
+    "y": 41.3
+   }
   },
   {
    "id": "20261230-zerotier",
@@ -2983,7 +3028,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "ZeroTier",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3022,9 +3067,6 @@
     }
    ],
    "personnes": 300,
-   "refs": [
-    "20261221_sumeria"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -3034,7 +3076,10 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "refs": [
+    "20261221_sumeria"
+   ]
   },
   {
    "id": "20261220-itch-io",
@@ -3042,7 +3087,7 @@
    "date": "2026-12-20",
    "dernier": "2026-12-20T12:00:00+00:00",
    "organisme": "Itch.io",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3065,7 +3110,7 @@
    "date": "2026-12-20",
    "dernier": "2026-12-20T12:00:00+00:00",
    "organisme": "Meet5",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3086,7 +3131,7 @@
    "date": "2026-12-20",
    "dernier": "2026-12-20T12:00:00+00:00",
    "organisme": "Qonto",
-   "secteur": "Éducation",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3099,7 +3144,12 @@
    "donnees": [
     "IBAN ou carte bancaire"
    ],
-   "via": "Cegid"
+   "via": "Cegid",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "e-leclerc-2026-12-19",
@@ -3123,9 +3173,6 @@
      "date": "2026-12-19"
     }
    ],
-   "refs": [
-    "20261219_leclerc"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -3136,7 +3183,10 @@
     "lieu": "Ivry-sur-Seine",
     "x": 51.4,
     "y": 25.6
-   }
+   },
+   "refs": [
+    "20261219_leclerc"
+   ]
   },
   {
    "id": "20261219-birkenstock",
@@ -3212,7 +3262,7 @@
    "date": "2026-12-19",
    "dernier": "2026-12-19T12:00:00+00:00",
    "organisme": "Les Jours",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3236,7 +3286,12 @@
    ],
    "refs": [
     "20261228_les_jours"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261219-patagonia",
@@ -3267,7 +3322,7 @@
    "date": "2026-12-19",
    "dernier": "2026-12-19T12:00:00+00:00",
    "organisme": "Rolex",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -3305,9 +3360,6 @@
      "date": "2026-12-15"
     }
    ],
-   "refs": [
-    "20261218_alwaysdata"
-   ],
    "donnees": [
     "E-mail",
     "Nom et prénom",
@@ -3319,7 +3371,10 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "refs": [
+    "20261218_alwaysdata"
+   ]
   },
   {
    "id": "lycee-jean-moulin-2026-12-18",
@@ -3348,7 +3403,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Direction générale de la cohésion sociale",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3360,7 +3415,12 @@
    ],
    "donnees": [
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261218-heelys",
@@ -3368,7 +3428,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Heelys",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3414,7 +3474,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Native Instruments",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3436,7 +3496,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Passage du désir",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3453,7 +3513,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261220-pour-la-science",
@@ -3461,7 +3526,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Pour la science",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3473,7 +3538,12 @@
    ],
    "donnees": [
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261221-charlie-hebdo",
@@ -3481,7 +3551,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Charlie Hebdo",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3498,7 +3568,12 @@
     "Adresse postale",
     "IBAN ou carte bancaire",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261221-l-humanite",
@@ -3506,7 +3581,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "L'Humanité",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3519,7 +3594,12 @@
    "donnees": [
     "Commandes et contrats"
    ],
-   "via": "Opper"
+   "via": "Opper",
+   "siege": {
+    "lieu": "Saint-Denis",
+    "x": 51.2,
+    "y": 24.4
+   }
   },
   {
    "id": "20261221-playback-presse",
@@ -3591,7 +3671,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Akkodis",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3613,7 +3693,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Assurimo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3636,7 +3716,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Booking",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3704,7 +3784,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Nuxe",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3720,7 +3800,12 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261217-vestiaire-collective",
@@ -3728,7 +3813,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Vestiaire Collective",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3741,7 +3826,12 @@
    "donnees": [
     "E-mail",
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261219-grist",
@@ -3749,7 +3839,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Grist",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3771,7 +3861,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Ciel & espace",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3789,7 +3879,12 @@
     "IBAN ou carte bancaire",
     "Commandes et contrats"
    ],
-   "via": "Opper"
+   "via": "Opper",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261222-la-revue-dessinee",
@@ -3797,7 +3892,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "La Revue Dessinée",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3816,7 +3911,12 @@
     "Mot de passe",
     "Commandes et contrats"
    ],
-   "via": "Opper"
+   "via": "Opper",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261222-socialter",
@@ -3824,7 +3924,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Socialter",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3841,7 +3941,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Opper"
+   "via": "Opper",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261222-topo",
@@ -3849,7 +3954,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Topo",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3868,7 +3973,12 @@
     "Mot de passe",
     "Commandes et contrats"
    ],
-   "via": "Opper"
+   "via": "Opper",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261226-association-des-anciens-eleves-du-prytanee-national-militaire",
@@ -3901,7 +4011,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "DayUse",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3923,7 +4033,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Millet",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3938,7 +4048,12 @@
     "Nom et prénom",
     "Téléphone"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Annecy",
+    "x": 77.0,
+    "y": 55.0
+   }
   },
   {
    "id": "20261228-la-deferlante",
@@ -3946,7 +4061,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "La Déferlante",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3972,7 +4087,7 @@
    "date": "2026-12-16",
    "dernier": "2026-12-16T12:00:00+00:00",
    "organisme": "Floa",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Signalé",
    "articles": [
     {
@@ -3985,7 +4100,12 @@
    "donnees": [
     "Nom et prénom",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0
+   }
   },
   {
    "id": "20261216-luminaire",
@@ -3993,7 +4113,7 @@
    "date": "2026-12-16",
    "dernier": "2026-12-16T12:00:00+00:00",
    "organisme": "Luminaire.fr",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4018,7 +4138,7 @@
    "date": "2026-12-16",
    "dernier": "2026-12-16T12:00:00+00:00",
    "organisme": "NocoDB",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4112,7 +4232,7 @@
    "date": "2026-12-15",
    "dernier": "2026-12-15T12:00:00+00:00",
    "organisme": "Darjeeling",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4135,7 +4255,7 @@
    "date": "2026-12-15",
    "dernier": "2026-12-15T12:00:00+00:00",
    "organisme": "MSI",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4152,7 +4272,7 @@
    "date": "2026-12-15",
    "dernier": "2026-12-15T12:00:00+00:00",
    "organisme": "Primotexto",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4199,7 +4319,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "Alltricks",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4213,7 +4333,12 @@
     "E-mail",
     "Commandes et contrats"
    ],
-   "via": "Bazaarvoice"
+   "via": "Bazaarvoice",
+   "siege": {
+    "lieu": "Châteaufort",
+    "x": 49.5,
+    "y": 26.4
+   }
   },
   {
    "id": "20261214-alpine",
@@ -4221,7 +4346,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "Alpine",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4238,7 +4363,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Triple Whale"
+   "via": "Triple Whale",
+   "siege": {
+    "lieu": "Dieppe",
+    "x": 43.1,
+    "y": 14.2
+   }
   },
   {
    "id": "20261214-cerballiance",
@@ -4246,7 +4376,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "Cerballiance",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4295,7 +4425,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "Linxo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4310,7 +4440,12 @@
     "Nom et prénom",
     "Adresse postale",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Aix-en-Provence",
+    "x": 73.1,
+    "y": 79.6
+   }
   },
   {
    "id": "20261220-remarkable",
@@ -4318,7 +4453,7 @@
    "date": "2026-12-14",
    "dernier": "2026-12-14T12:00:00+00:00",
    "organisme": "ReMarkable",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4341,7 +4476,7 @@
    "date": "2026-12-13",
    "dernier": "2026-12-13T12:00:00+00:00",
    "organisme": "Coopérative U",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4357,7 +4492,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Bazaarvoice"
+   "via": "Bazaarvoice",
+   "siege": {
+    "lieu": "Rungis",
+    "x": 51.2,
+    "y": 26.4
+   }
   },
   {
    "id": "20261216-oh-my-cream",
@@ -4365,7 +4505,7 @@
    "date": "2026-12-13",
    "dernier": "2026-12-13T12:00:00+00:00",
    "organisme": "Oh my cream",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4382,7 +4522,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261217-atida",
@@ -4390,7 +4535,7 @@
    "date": "2026-12-13",
    "dernier": "2026-12-13T12:00:00+00:00",
    "organisme": "Atida",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4412,7 +4557,7 @@
    "date": "2026-12-13",
    "dernier": "2026-12-13T12:00:00+00:00",
    "organisme": "Bonsoirs",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4429,7 +4574,12 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "via": "Yotpo"
+   "via": "Yotpo",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261226-nudie-jeans",
@@ -4460,7 +4610,7 @@
    "date": "2026-12-13",
    "dernier": "2026-12-13T12:00:00+00:00",
    "organisme": "Xpollens",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4476,7 +4626,12 @@
     "Téléphone",
     "Date de naissance",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261212-9gag",
@@ -4484,7 +4639,7 @@
    "date": "2026-12-12",
    "dernier": "2026-12-12T12:00:00+00:00",
    "organisme": "9gag",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4506,7 +4661,7 @@
    "date": "2026-12-12",
    "dernier": "2026-12-12T12:00:00+00:00",
    "organisme": "Direction Générale du Trésor",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4515,7 +4670,12 @@
      "url": "https://bonjourlafuite.eu.org/img/direction-generale-tresor.png",
      "date": "2026-12-12"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261212-office-tourisme-auxerrois",
@@ -4523,7 +4683,7 @@
    "date": "2026-12-12",
    "dernier": "2026-12-12T12:00:00+00:00",
    "organisme": "Office de tourisme de l'Auxerrois",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Signalé",
    "articles": [
     {
@@ -4535,7 +4695,12 @@
    ],
    "donnees": [
     "E-mail"
-   ]
+   ],
+   "siege": {
+    "lieu": "Auxerre",
+    "x": 59.2,
+    "y": 36.0
+   }
   },
   {
    "id": "gesbac-2026-12-11",
@@ -4564,7 +4729,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "Nalo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Signalé",
    "articles": [
     {
@@ -4577,7 +4742,12 @@
    "donnees": [
     "E-mail",
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261214-brandshelter",
@@ -4585,7 +4755,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "BrandShelter",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4625,7 +4795,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "Leo Care",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4671,7 +4841,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Nestlé",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -4734,7 +4904,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Click Outil",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4757,7 +4927,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Hey",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4784,7 +4954,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "SNIPES",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4808,7 +4978,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Cercle du Marais",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4833,7 +5003,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "You Vape",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4858,7 +5028,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Quad Lock",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4947,7 +5117,7 @@
    "date": "2026-12-09",
    "dernier": "2026-12-09T12:00:00+00:00",
    "organisme": "Imo Direct",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4968,7 +5138,7 @@
    "date": "2026-12-09",
    "dernier": "2026-12-09T12:00:00+00:00",
    "organisme": "La Maison des Travaux",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4985,7 +5155,7 @@
    "date": "2026-12-09",
    "dernier": "2026-12-09T12:00:00+00:00",
    "organisme": "Family Wall",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5007,7 +5177,7 @@
    "date": "2026-12-09",
    "dernier": "2026-12-09T12:00:00+00:00",
    "organisme": "FamilyWall",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5194,7 +5364,7 @@
    "date": "2026-12-06",
    "dernier": "2026-12-06T12:00:00+00:00",
    "organisme": "Sushi Shop",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5210,7 +5380,12 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "via": "Stuart"
+   "via": "Stuart",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261212-eve-online",
@@ -5239,7 +5414,7 @@
    "date": "2026-12-05",
    "dernier": "2026-12-05T12:00:00+00:00",
    "organisme": "Belledonne Chartreuse",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5313,11 +5488,11 @@
    "x": 30.4,
    "y": 66.0,
    "dep": "Gironde",
-   "refs": [
-    "20261204_gironde_numerique"
-   ],
    "donnees": [
     "IBAN ou carte bancaire"
+   ],
+   "refs": [
+    "20261204_gironde_numerique"
    ]
   },
   {
@@ -5347,7 +5522,7 @@
    "date": "2026-12-04",
    "dernier": "2026-12-04T12:00:00+00:00",
    "organisme": "Infomaniak",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5402,7 +5577,12 @@
     "Nom et prénom",
     "Date de naissance",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Niort",
+    "x": 31.9,
+    "y": 50.8
+   }
   },
   {
    "id": "20261203-tudigo",
@@ -5410,7 +5590,7 @@
    "date": "2026-12-03",
    "dernier": "2026-12-03T12:00:00+00:00",
    "organisme": "Tudigo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Signalé",
    "articles": [
     {
@@ -5428,7 +5608,7 @@
    "date": "2026-12-03",
    "dernier": "2026-12-03T12:00:00+00:00",
    "organisme": "Lendahand",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5451,7 +5631,7 @@
    "date": "2026-12-03",
    "dernier": "2026-12-03T12:00:00+00:00",
    "organisme": "Aqua Technique",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5475,7 +5655,7 @@
    "date": "2026-12-03",
    "dernier": "2026-12-03T12:00:00+00:00",
    "organisme": "RESE",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5497,7 +5677,7 @@
    "date": "2026-12-02",
    "dernier": "2026-12-02T12:00:00+00:00",
    "organisme": "EasyPara",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5518,7 +5698,7 @@
    "date": "2026-12-02",
    "dernier": "2026-12-02T12:00:00+00:00",
    "organisme": "Espace Produits Bio",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5542,7 +5722,7 @@
    "date": "2026-12-02",
    "dernier": "2026-12-02T12:00:00+00:00",
    "organisme": "Semval",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5567,7 +5747,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Devesset",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -5584,7 +5764,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Eurexpo Lyon",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5627,7 +5807,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Max Outil",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5648,7 +5828,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Pourquoi Docteur",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -5686,7 +5866,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Saint André en Vivarais",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -5695,7 +5875,11 @@
      "url": "https://bonjourlafuite.eu.org/img/saint-andre-en-vivarais.png",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "lieu": "Saint-André-en-Vivarais",
+   "x": 65.38,
+   "y": 63.55,
+   "dep": "Ardèche"
   },
   {
    "id": "20261201-saint-barthelemy-de-vals",
@@ -5724,7 +5908,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Saint Bauzile",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -5733,7 +5917,11 @@
      "url": "https://bonjourlafuite.eu.org/img/saint-bauzile.png",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "lieu": "Saint-Bauzile",
+   "x": 67.23,
+   "y": 68.05,
+   "dep": "Ardèche"
   },
   {
    "id": "20261201-saint-laurent-les-bains",
@@ -5741,7 +5929,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Saint Laurent les Bains",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -5750,7 +5938,11 @@
      "url": "https://bonjourlafuite.eu.org/img/saint-laurent-les-bains.png",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "lieu": "Saint-Laurent-les-Bains",
+   "x": 62.27,
+   "y": 68.98,
+   "dep": "Ardèche"
   },
   {
    "id": "20261202-bred",
@@ -5758,7 +5950,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "BRED",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5767,7 +5959,12 @@
      "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261203-crystal",
@@ -5792,7 +5989,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "SNCF Optim’Services",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5817,7 +6014,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "La Clusaz",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5842,7 +6039,7 @@
    "date": "2026-12-01",
    "dernier": "2026-12-01T12:00:00+00:00",
    "organisme": "Les Saisies",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5868,7 +6065,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Buffalo Grill",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5914,7 +6111,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Entoria",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5960,7 +6157,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Kubii",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5986,7 +6183,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "MaCompta.fr",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6003,7 +6200,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Naolib",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6019,7 +6216,12 @@
     "Adresse postale",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nantes",
+    "x": 24.9,
+    "y": 41.3
+   }
   },
   {
    "id": "20261209-soulet",
@@ -6027,7 +6229,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Soulet",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6052,7 +6254,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "SOS Oxygène",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6140,7 +6342,7 @@
    "date": "2026-11-28",
    "dernier": "2026-11-28T12:00:00+00:00",
    "organisme": "Bébé9",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6189,7 +6391,7 @@
    "date": "2026-11-27",
    "dernier": "2026-11-27T12:00:00+00:00",
    "organisme": "Électro Dépôt",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6207,7 +6409,12 @@
     "Date de naissance",
     "IBAN ou carte bancaire",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Faches-Thumesnil",
+    "x": 55.8,
+    "y": 7.4
+   }
   },
   {
    "id": "20261126-todoist",
@@ -6215,7 +6422,7 @@
    "date": "2026-11-26",
    "dernier": "2026-11-26T12:00:00+00:00",
    "organisme": "Todoist",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6306,7 +6513,12 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "via": "Groupama Stadium"
+   "via": "Groupama Stadium",
+   "siege": {
+    "lieu": "Décines-Charpieu",
+    "x": 69.0,
+    "y": 56.7
+   }
   },
   {
    "id": "20261215-backloggd",
@@ -6314,7 +6526,7 @@
    "date": "2026-11-25",
    "dernier": "2026-11-25T12:00:00+00:00",
    "organisme": "Backloggd",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6415,7 +6627,7 @@
    "date": "2026-11-24",
    "dernier": "2026-11-24T12:00:00+00:00",
    "organisme": "LocService",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6439,7 +6651,7 @@
    "date": "2026-11-24",
    "dernier": "2026-11-24T12:00:00+00:00",
    "organisme": "Paru Vendu",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6462,7 +6674,7 @@
    "date": "2026-11-23",
    "dernier": "2026-11-23T12:00:00+00:00",
    "organisme": "LWS",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6477,7 +6689,12 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261209-etoffe",
@@ -6485,7 +6702,7 @@
    "date": "2026-11-23",
    "dernier": "2026-11-23T12:00:00+00:00",
    "organisme": "Étoffe",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6548,7 +6765,7 @@
    "date": "2026-11-20",
    "dernier": "2026-11-20T12:00:00+00:00",
    "organisme": "Delubac",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6589,7 +6806,7 @@
    "date": "2026-11-19",
    "dernier": "2026-11-19T12:00:00+00:00",
    "organisme": "AlloBébé",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6613,7 +6830,7 @@
    "date": "2026-11-19",
    "dernier": "2026-11-19T12:00:00+00:00",
    "organisme": "1password",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -6636,7 +6853,7 @@
    "date": "2026-11-18",
    "dernier": "2026-11-18T12:00:00+00:00",
    "organisme": "Made in Bébé",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6660,7 +6877,7 @@
    "date": "2026-11-18",
    "dernier": "2026-11-18T12:00:00+00:00",
    "organisme": "Snowleader",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6677,7 +6894,7 @@
    "date": "2026-11-17",
    "dernier": "2026-11-17T12:00:00+00:00",
    "organisme": "Contabo",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6741,7 +6958,7 @@
    "date": "2026-11-16",
    "dernier": "2026-11-16T12:00:00+00:00",
    "organisme": "Decoset",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6753,7 +6970,12 @@
    ],
    "donnees": [
     "E-mail"
-   ]
+   ],
+   "siege": {
+    "lieu": "Toulouse",
+    "x": 44.4,
+    "y": 79.1
+   }
   },
   {
    "id": "20261210-dedoles",
@@ -6761,7 +6983,7 @@
    "date": "2026-11-16",
    "dernier": "2026-11-16T12:00:00+00:00",
    "organisme": "Dedoles",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6786,7 +7008,7 @@
    "date": "2026-11-15",
    "dernier": "2026-11-15T12:00:00+00:00",
    "organisme": "Trezor",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6811,7 +7033,7 @@
    "date": "2026-11-15",
    "dernier": "2026-11-15T12:00:00+00:00",
    "organisme": "TPG",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6851,7 +7073,12 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "via": "Flatchr"
+   "via": "Flatchr",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261220-maison-thiriet",
@@ -6859,7 +7086,7 @@
    "date": "2026-11-15",
    "dernier": "2026-11-15T12:00:00+00:00",
    "organisme": "Maison Thiriet",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6874,7 +7101,12 @@
     "Nom et prénom",
     "Téléphone"
    ],
-   "via": "Flatchr"
+   "via": "Flatchr",
+   "siege": {
+    "lieu": "Éloyes",
+    "x": 79.2,
+    "y": 32.3
+   }
   },
   {
    "id": "20261114-securitest",
@@ -6953,7 +7185,7 @@
    "date": "2026-11-13",
    "dernier": "2026-11-13T12:00:00+00:00",
    "organisme": "Cuisine Addict",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6976,7 +7208,7 @@
    "date": "2026-11-12",
    "dernier": "2026-11-12T12:00:00+00:00",
    "organisme": "Imagerie des 3 Rivières",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6994,7 +7226,7 @@
    "date": "2026-11-12",
    "dernier": "2026-11-12T12:00:00+00:00",
    "organisme": "Macif",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7010,7 +7242,12 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "via": "Qwertys"
+   "via": "Qwertys",
+   "siege": {
+    "lieu": "Niort",
+    "x": 31.9,
+    "y": 50.8
+   }
   },
   {
    "id": "20261114-arte-vod",
@@ -7018,7 +7255,7 @@
    "date": "2026-11-12",
    "dernier": "2026-11-12T12:00:00+00:00",
    "organisme": "Arte VOD",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7030,7 +7267,12 @@
    ],
    "donnees": [
     "E-mail"
-   ]
+   ],
+   "siege": {
+    "lieu": "Strasbourg",
+    "x": 86.4,
+    "y": 26.9
+   }
   },
   {
    "id": "20261114-ninkasi",
@@ -7062,7 +7304,7 @@
    "date": "2026-11-11",
    "dernier": "2026-11-11T12:00:00+00:00",
    "organisme": "Effy",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7078,7 +7320,12 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "via": "Airtech"
+   "via": "Airtech",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261111-garanka",
@@ -7086,7 +7333,7 @@
    "date": "2026-11-11",
    "dernier": "2026-11-11T12:00:00+00:00",
    "organisme": "Garanka",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7107,7 +7354,7 @@
    "date": "2026-11-11",
    "dernier": "2026-11-11T12:00:00+00:00",
    "organisme": "Notion",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7205,7 +7452,7 @@
    "date": "2026-11-10",
    "dernier": "2026-11-10T12:00:00+00:00",
    "organisme": "Kodekloud",
-   "secteur": "Autre",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7298,7 +7545,7 @@
    "date": "2026-11-09",
    "dernier": "2026-11-09T12:00:00+00:00",
    "organisme": "L'Encéphale Online",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7360,7 +7607,7 @@
    "date": "2026-11-08",
    "dernier": "2026-11-08T12:00:00+00:00",
    "organisme": "Chargemap",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7378,7 +7625,12 @@
     "Date de naissance",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Strasbourg",
+    "x": 86.4,
+    "y": 26.9
+   }
   },
   {
    "id": "20261226-centre-d-imagerie-medicale-de-le-port-marly",
@@ -7440,7 +7692,7 @@
    "date": "2026-11-07",
    "dernier": "2026-11-07T12:00:00+00:00",
    "organisme": "Beauty Success",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7455,7 +7707,12 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Périgueux",
+    "x": 39.6,
+    "y": 62.8
+   }
   },
   {
    "id": "20261107-burda-style",
@@ -7463,7 +7720,7 @@
    "date": "2026-11-07",
    "dernier": "2026-11-07T12:00:00+00:00",
    "organisme": "Burda Style",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7488,7 +7745,7 @@
    "date": "2026-11-07",
    "dernier": "2026-11-07T12:00:00+00:00",
    "organisme": "CodinGame",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7510,7 +7767,7 @@
    "date": "2026-11-06",
    "dernier": "2026-11-06T12:00:00+00:00",
    "organisme": "Delcampe",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7554,7 +7811,7 @@
    "date": "2026-11-05",
    "dernier": "2026-11-05T12:00:00+00:00",
    "organisme": "Bureau Vallée",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7603,7 +7860,7 @@
    "date": "2026-11-05",
    "dernier": "2026-11-05T12:00:00+00:00",
    "organisme": "Direction Générale de l’Aviation Civile",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7621,7 +7878,12 @@
     "IBAN ou carte bancaire",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261106-rassemblement-national",
@@ -7652,7 +7914,7 @@
    "date": "2026-11-03",
    "dernier": "2026-11-03T12:00:00+00:00",
    "organisme": "Smartbox",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7718,7 +7980,7 @@
    "date": "2026-11-02",
    "dernier": "2026-11-02T12:00:00+00:00",
    "organisme": "Inovie",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7741,7 +8003,7 @@
    "date": "2026-10-31",
    "dernier": "2026-10-31T12:00:00+00:00",
    "organisme": "Qare",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7756,7 +8018,12 @@
     "Nom et prénom",
     "Téléphone",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261030-ffme",
@@ -7836,7 +8103,7 @@
    "date": "2026-10-29",
    "dernier": "2026-10-29T12:00:00+00:00",
    "organisme": "Hippopotamus",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -7860,7 +8127,7 @@
    "date": "2026-10-28",
    "dernier": "2026-10-28T12:00:00+00:00",
    "organisme": "CTS",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7874,7 +8141,12 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Strasbourg",
+    "x": 86.4,
+    "y": 26.9
+   }
   },
   {
    "id": "20261229-autoplanning",
@@ -7904,7 +8176,7 @@
    "date": "2026-10-27",
    "dernier": "2026-10-27T12:00:00+00:00",
    "organisme": "Bourse Direct",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7917,7 +8189,12 @@
    "donnees": [
     "Nom et prénom",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20261024-alliance-police-nationale",
@@ -8010,7 +8287,7 @@
    "date": "2026-10-23",
    "dernier": "2026-10-23T12:00:00+00:00",
    "organisme": "Appart'City",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8025,7 +8302,12 @@
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nantes",
+    "x": 24.9,
+    "y": 41.3
+   }
   },
   {
    "id": "20261022-federation-francaise-de-tir",
@@ -8099,7 +8381,7 @@
    "date": "2026-10-21",
    "dernier": "2026-10-21T12:00:00+00:00",
    "organisme": "Solutions30",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -8157,7 +8439,7 @@
    "date": "2026-10-20",
    "dernier": "2026-10-20T12:00:00+00:00",
    "organisme": "Norisko",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8261,7 +8543,7 @@
    "date": "2026-10-15",
    "dernier": "2026-10-15T12:00:00+00:00",
    "organisme": "Climb Up",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8307,7 +8589,7 @@
    "date": "2026-10-15",
    "dernier": "2026-10-15T12:00:00+00:00",
    "organisme": "Abo Online",
-   "secteur": "Autre",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8332,7 +8614,7 @@
    "date": "2026-10-11",
    "dernier": "2026-10-11T12:00:00+00:00",
    "organisme": "O'Tacos",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8417,7 +8699,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "Eau Cœur d'Essonne",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8439,7 +8721,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "Quick",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8678,7 +8960,7 @@
    "date": "2026-10-07",
    "dernier": "2026-10-07T12:00:00+00:00",
    "organisme": "Cybertek",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8748,7 +9030,7 @@
    "date": "2026-10-06",
    "dernier": "2026-10-06T12:00:00+00:00",
    "organisme": "MGEL",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8773,7 +9055,7 @@
    "date": "2026-10-02",
    "dernier": "2026-10-02T12:00:00+00:00",
    "organisme": "LDLC",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8788,7 +9070,12 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Limonest",
+    "x": 67.7,
+    "y": 56.0
+   }
   },
   {
    "id": "20261002-region-hauts-de-france",
@@ -8842,7 +9129,7 @@
    "date": "2026-10-01",
    "dernier": "2026-10-01T12:00:00+00:00",
    "organisme": "Orkyn",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8865,7 +9152,7 @@
    "date": "2026-10-01",
    "dernier": "2026-10-01T12:00:00+00:00",
    "organisme": "Le Permis Libre",
-   "secteur": "Autre",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8883,7 +9170,12 @@
     "Date de naissance",
     "IBAN ou carte bancaire",
     "Pièce d'identité"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lyon",
+    "x": 68.2,
+    "y": 56.9
+   }
   },
   {
    "id": "20261209-indiegala",
@@ -8936,7 +9228,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "ANSSI",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Signalé",
    "articles": [
     {
@@ -8948,7 +9240,12 @@
    ],
    "donnees": [
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20260930-cookson",
@@ -8978,7 +9275,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "DINUM",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Signalé",
    "articles": [
     {
@@ -8990,7 +9287,12 @@
    ],
    "donnees": [
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20260930-scribd",
@@ -9071,7 +9373,7 @@
    "date": "2026-09-28",
    "dernier": "2026-09-28T12:00:00+00:00",
    "organisme": "Plurélya",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9134,7 +9436,7 @@
    "date": "2026-09-24",
    "dernier": "2026-09-24T12:00:00+00:00",
    "organisme": "Agence de Services et de Paiement",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9148,7 +9450,12 @@
     "Nom et prénom",
     "Adresse postale",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Limoges",
+    "x": 43.4,
+    "y": 56.2
+   }
   },
   {
    "id": "20260924-celinni",
@@ -9174,7 +9481,7 @@
    "date": "2026-09-24",
    "dernier": "2026-09-24T12:00:00+00:00",
    "organisme": "LegalStart",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9184,7 +9491,12 @@
      "date": "2026-09-24"
     }
    ],
-   "via": "Metabase"
+   "via": "Metabase",
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   }
   },
   {
    "id": "20260928-agence-nationale-pour-la-formation-professionnelle",
@@ -9212,7 +9524,7 @@
    "date": "2026-09-23",
    "dernier": "2026-09-23T12:00:00+00:00",
    "organisme": "Century 21",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
