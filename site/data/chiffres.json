@@ -16,7 +16,7 @@
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
   "verifie": "2027-01-01",
-  "version": 7,
+  "version": 8,
   "colonnes": [
    "Date de réception de la notification",
    "Secteur d'activité de l'organisme concerné",
@@ -116,6 +116,40 @@
    {
     "nom": "Entre 6 et 50 personnes",
     "n": 903
+   }
+  ],
+  "types": [
+   {
+    "nom": "Coordonnées",
+    "n": 4676
+   },
+   {
+    "nom": "Etat civil",
+    "n": 4649
+   },
+   {
+    "nom": "Données d’identification ou d’accès",
+    "n": 1548
+   },
+   {
+    "nom": "La violation concerne d'autres données",
+    "n": 1280
+   },
+   {
+    "nom": "économiques",
+    "n": 1262
+   },
+   {
+    "nom": "Données relatives à des informations financières",
+    "n": 1262
+   },
+   {
+    "nom": "NIR",
+    "n": 737
+   },
+   {
+    "nom": "Documents officiels",
+    "n": 484
    }
   ]
  },
@@ -596,5 +630,148 @@
    }
   },
   "maj": "2027-01-01T08:38:05+00:00"
+ },
+ "fuites": {
+  "maj": "2027-01-01T09:04:49+00:00",
+  "fiches": 920,
+  "illisibles": 0,
+  "mois": {
+   "2024-09": 6,
+   "2024-10": 3,
+   "2024-11": 13,
+   "2024-12": 15,
+   "2025-01": 8,
+   "2025-02": 12,
+   "2025-03": 12,
+   "2025-04": 7,
+   "2025-05": 3,
+   "2025-06": 4,
+   "2025-07": 8,
+   "2025-08": 9,
+   "2025-09": 9,
+   "2025-10": 8,
+   "2025-11": 29,
+   "2025-12": 44,
+   "2026-01": 69,
+   "2026-02": 59,
+   "2026-03": 45,
+   "2026-04": 44,
+   "2026-05": 37,
+   "2026-06": 35,
+   "2026-07": 24,
+   "2026-08": 28,
+   "2026-09": 40,
+   "2026-10": 52,
+   "2026-11": 82,
+   "2026-12": 190,
+   "2027-01": 0
+  },
+  "total": 901,
+  "sur_un_an": 705,
+  "avec_donnees": 619,
+  "types": [
+   {
+    "nom": "Nom et prénom",
+    "n": 554
+   },
+   {
+    "nom": "E-mail",
+    "n": 453
+   },
+   {
+    "nom": "Téléphone",
+    "n": 383
+   },
+   {
+    "nom": "Adresse postale",
+    "n": 341
+   },
+   {
+    "nom": "Commandes et contrats",
+    "n": 192
+   },
+   {
+    "nom": "Date de naissance",
+    "n": 186
+   },
+   {
+    "nom": "Mot de passe",
+    "n": 79
+   },
+   {
+    "nom": "IBAN ou carte bancaire",
+    "n": 73
+   },
+   {
+    "nom": "Numéro de sécurité sociale",
+    "n": 45
+   },
+   {
+    "nom": "Pièce d'identité",
+    "n": 29
+   },
+   {
+    "nom": "Santé",
+    "n": 9
+   }
+  ],
+  "records": [
+   {
+    "nom": "O’tacos",
+    "n": 29000000,
+    "date": "2026-01-28",
+    "statut": "Revendiqué",
+    "url": "https://bonjourlafuite.eu.org/img/o-tacos.png"
+   },
+   {
+    "nom": "Cegedim",
+    "n": 15000000,
+    "date": "2026-02-27",
+    "statut": "Signalé",
+    "url": "https://www.cegedim.fr/Communique/Cegedim_Communique26022026.pdf"
+   },
+   {
+    "nom": "EasyCash",
+    "n": 14000000,
+    "date": "2026-01-07",
+    "statut": "Confirmé",
+    "url": "https://bonjourlafuite.eu.org/img/easycash-1.jpg"
+   },
+   {
+    "nom": "Fédération Française d’Athlétisme",
+    "n": 11000000,
+    "date": "2026-02-21",
+    "statut": "Confirmé",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-federation-francaise-d-athletisme-victime-d-une-cyberattaque_7820777.html"
+   },
+   {
+    "nom": "Relais Colis",
+    "n": 9926266,
+    "date": "2026-01-12",
+    "statut": "Confirmé",
+    "url": "https://bonjourlafuite.eu.org/img/relaiscolis.png"
+   },
+   {
+    "nom": "Alaxione",
+    "n": 8000000,
+    "date": "2026-08-20",
+    "statut": "Signalé",
+    "url": "https://actu.orange.fr/france/cyberattaque-un-site-medical-cible-6-8-millions-de-personnes-concernees-magic-CNT000002rqCsI.html"
+   },
+   {
+    "nom": "Atol",
+    "n": 5900000,
+    "date": "2026-05-22",
+    "statut": "Confirmé",
+    "url": "https://www.cyberattaque.org/atol-mon-opticien-59-millions-de-clients-exposes-dans-une-fuite-massive-de-donnees/"
+   },
+   {
+    "nom": "Instagram",
+    "n": 5000000,
+    "date": "2026-01-12",
+    "statut": "Signalé",
+    "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
+   }
+  ]
  }
 }

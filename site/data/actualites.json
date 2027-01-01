@@ -1,9 +1,16 @@
 {
  "articles": [
   {
+   "titre": "Mister France 2027 : \"c’est humain d’avoir des vulnérabilités\"... Les confidences de Gautier Desmoulins, Mister Languedoc, avant la finale nationale",
+   "url": "https://www.midilibre.fr/2027/01/01/mister-france-2027-cest-humain-davoir-des-vulnerabilites-les-confidences-de-gautier-desmoulins-mister-languedoc-avant-la-finale-nationale-13724117.php",
+   "source": "Midi Libre",
+   "rubrique": "Failles",
+   "date": "2027-01-01T08:51:02+00:00"
+  },
+  {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "DNA",
+   "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "Le Journal de Saône-et-Loire",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },
@@ -23,8 +30,8 @@
   },
   {
    "titre": "Guyane. Orpaillage illégal, insécurité, cyberattaques : Sébastien Lecornu auprès des militaires pour le Nouvel An",
-   "url": "https://www.ledauphine.com/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
-   "source": "Le Dauphiné",
+   "url": "https://www.lejsl.com/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
+   "source": "Le Journal de Saône-et-Loire",
    "rubrique": "Actualité",
    "date": "2027-01-01T07:00:00+00:00"
   },
@@ -78,6 +85,13 @@
    "date": "2026-12-31T19:35:54+00:00"
   },
   {
+   "titre": "Cyberattaques : impôts, permis de conduire, carte d’identité… Plusieurs services publics suspendus en urgence, voici ce que l’on sait",
+   "url": "https://www.charentelibre.fr/societe/cyberattaques-impots-permis-de-conduire-carte-d-identite-plusieurs-services-publics-suspendus-en-urgence-voici-ce-que-l-on-sait-32074459.php",
+   "source": "Charente Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T18:58:37+00:00"
+  },
+  {
    "titre": "Assemblée nationale, cadastre, Parcoursup... Qui est \"0xRuby\", ce groupe \"malveillant\" soupçonné d'être derrière les cyberattaques des sites de l'État ?",
    "url": "https://www.midilibre.fr/2026/12/31/assemblee-nationale-cadastre-parcoursup-qui-est-0xruby-ce-groupe-malveillant-soupconne-detre-derriere-les-cyberattaques-des-sites-de-letat-13726701.php",
    "source": "Midi Libre",
@@ -104,6 +118,13 @@
    "source": "BFM Tech",
    "rubrique": "Actualité",
    "date": "2026-12-31T16:51:12+00:00"
+  },
+  {
+   "titre": "Nouvelle cyberattaque sur les sites gouvernementaux : plus d'accès pour l'instant aux permis de conduire, passeports et cartes d'identité",
+   "url": "https://www.centrepresseaveyron.fr/2026/12/31/nouvelle-cyberattaque-sur-les-sites-gouvernementaux-plus-dacces-pour-linstant-aux-permis-de-conduire-passeports-et-cartes-didentite-13726631.php",
+   "source": "Centre Presse Aveyron",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T16:50:32+00:00"
   },
   {
    "titre": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
@@ -153,6 +174,13 @@
    "source": "Clubic",
    "rubrique": "Actualité",
    "date": "2026-12-31T12:52:00+00:00"
+  },
+  {
+   "titre": "Si le site gouvernemental pour payer ses amendes est rouvert, celui des impôts passe le Nouvel an au chaud pour éviter les cyberattaques",
+   "url": "https://www.centrepresseaveyron.fr/2026/12/31/si-le-site-gouvernemental-pour-payer-ses-amendes-est-rouvert-celui-des-impots-passe-le-nouvel-an-au-chaud-pour-eviter-les-cyberattaques-13726363.php",
+   "source": "Centre Presse Aveyron",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T12:50:19+00:00"
   },
   {
    "titre": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
@@ -309,6 +337,13 @@
    "date": "2026-12-30T20:57:00+00:00"
   },
   {
+   "titre": "Bonne nouvelle (plus ou moins) : il est de nouveau possible de payer ses amendes en ligne après la cyberattaque contre le service de télépaiement du gouvernement",
+   "url": "https://www.centrepresseaveyron.fr/2026/12/30/bonne-nouvelle-plus-ou-moins-il-est-de-nouveau-possible-de-payer-ses-amendes-en-ligne-apres-la-cyberattaque-contre-le-service-de-telepaiement-du-13725472.php",
+   "source": "Centre Presse Aveyron",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T20:25:25+00:00"
+  },
+  {
    "titre": "Cyberattaque : vos coordonnées bancaires sont-elles vraiment à l’abri après une fuite, comme l’affirment les entreprises piratées ?",
    "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-vos-coordonnees-bancaires-sont-elles-vraiment-a-l-abri-apres-une-fuite-comme-l-affirment-les-entreprises-piratees-20261230",
    "source": "Le Figaro",
@@ -412,6 +447,13 @@
    "source": "Le Monde",
    "rubrique": "Actualité",
    "date": "2026-12-30T13:18:13+00:00"
+  },
+  {
+   "titre": "\"L'intelligence artificielle nous met à rude épreuve\" : la France est confrontée à une vague de cyberattaques \"d'une ampleur et d'une intensité sans précédent\", alerte Sébastien Lecornu",
+   "url": "https://www.lindependant.fr/2026/12/30/lintelligence-artificielle-nous-met-a-rude-epreuve-la-france-est-confrontee-a-une-vague-de-cyberattaques-dune-ampleur-et-dune-intensite-sans-precedent-13725242.php",
+   "source": "L'Indépendant",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T13:12:41+00:00"
   },
   {
    "titre": "Vague de piratages: \"C'est la réputation qui anime les hackeurs\", explique Baptiste Robert, expert en cybersécurité",
@@ -573,6 +615,13 @@
    "source": "Next",
    "rubrique": "Actualité",
    "date": "2026-12-28T08:48:59+00:00"
+  },
+  {
+   "titre": "Bilan CYBER de l'année 2026",
+   "url": "https://dsih.fr/articles/6519/bilan-cyber-de-lannee-2026",
+   "source": "DSIH",
+   "rubrique": "Analyse",
+   "date": "2026-12-28T00:00:00+00:00"
   },
   {
    "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
