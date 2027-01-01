@@ -395,8 +395,8 @@ class Qualite(unittest.TestCase):
         self.assertEqual([(a["nom"], a["source"]) for a in i["attaquants"]], [("Cl0p", "A")])
         inc = lambda id, nom, **k: {"id": id, "date": "2026-12-01", "organisme": id, "secteur": "Autre", "attaquants": [{"nom": nom, "source": "S", "url": "u"}], **k}
         lot = [inc("a", "0xRuby", personnes=100, volume={"lignes": 5000}), inc("b", "0xRuby", personnes=50), inc("c", "qilin"), {**inc("d", "akira"), "date": "2024-01-01"}]
-        r = q.bilan(lot, "2026-01-01", [{"nom": "qilin", "n": 9}, {"nom": "thegentlemen", "n": 8}, {"nom": "inconnu", "n": 99}])
-        self.assertEqual([(x["nom"], x["n"], x["fiche"]) for x in r], [("Qilin", 9, True), ("The Gentlemen", 8, False), ("0xRuby", 2, True)])      # le plus grand compte, jamais la somme
+        r = q.bilan(lot, "2026-01-01", [{"nom": "qilin", "n": 9}, {"nom": "thegentlemen", "n": 8}, {"nom": "inconnu", "n": 99}, {"nom": "akira", "n": 1}])
+        self.assertEqual([(x["nom"], x["n"], x["fiche"]) for x in r], [("Qilin", 9, True), ("The Gentlemen", 8, False), ("0xRuby", 2, True), ("Akira", 1, True)])      # le plus grand compte, jamais la somme
         self.assertEqual([x["nom"] for x in q.plus_gros(r)], ["0xRuby"])
         self.assertEqual((r[2]["personnes"], r[2]["lignes"]), (150, 5000))
         self.assertNotIn("personnes", r[0])      # inconnu n'est pas zéro
