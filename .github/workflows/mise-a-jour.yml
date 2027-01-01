@@ -3,56 +3,121 @@ name: Mise à jour du site
 on:
   schedule:
     - cron: "13,43 * * * *"   # deux fois par heure ; GitHub peut avoir du retard
-  workflow_dispatch:          # bouton « Run workflow »
+  workflow_dispatch:          # bouton « Run workflow », et horloge Cloudflare
   push:
     branches: [main]
 
-permissions:
-  contents: write    # enregistrer les nouveaux incidents
-  pages: write       # mettre le site en ligne
-  id-token: write
+# Aucun droit par défaut : chaque étape reçoit seulement celui dont elle a besoin.
+permissions: {}
 
 concurrency:
   group: site
   cancel-in-progress: false
 
+# Les actions sont désignées par leur empreinte exacte, pas par leur numéro : personne ne peut les remplacer en douce.
+# Dependabot propose les nouvelles versions (.github/dependabot.yml).
 jobs:
-  site:
+  # Lit les sources. C'est la seule étape qui manipule du contenu extérieur : elle ne peut rien écrire dans le dépôt.
+  collecte:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+    permissions:
+      contents: read
+    outputs:
+      enregistrer: ${{ steps.jour.outputs.enregistrer }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main      # toujours la dernière version, même si ce lancement a attendu
+          persist-credentials: false
 
       - name: Vérifier le tri
         run: python3 -m unittest discover -s tests
 
+      - name: Faut-il enregistrer aujourd'hui ?
+        id: jour
+        run: python3 outils/jour.py >> "$GITHUB_OUTPUT"
+
       - name: Lire les sources
         env:
+          SITE_EN_LIGNE: https://ludm59017438.github.io/veille-cyber-france/
           RANSOMWARE_LIVE_TOKEN: ${{ secrets.RANSOMWARE_LIVE_TOKEN }}   # facultatif
           RADAR_API_TOKEN: ${{ secrets.RADAR_API_TOKEN }}               # attaques web, lecture seule
         run: python3 collecte/collecte.py
 
-      - name: Enregistrer les nouveautés
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+          retention-days: 1
+
+      - name: Garder les données pour l'enregistrement et l'alerte
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: donnees
+          path: site/data
+          retention-days: 3
+
+  publier:
+    needs: collecte
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Une fois par jour, garde une copie des données dans le dépôt.
+  enregistrer:
+    needs: collecte
+    if: needs.collecte.outputs.enregistrer == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: donnees
+          path: site/data
+      - name: Enregistrer
         run: |
           git add site/data
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Nouvelles données"
+            git commit -m "Données du $(date -u +%d/%m/%Y)"
             for essai in 1 2 3; do
               git pull --rebase --autostash && git push && break
               sleep 5
             done
           fi
 
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+  # Ouvre un ticket (donc un e-mail) quand une source est en panne depuis trois jours, et le ferme quand elle revient.
+  alerter:
+    needs: [collecte, publier]
+    if: success()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          path: site
-      - id: pages
-        uses: actions/deploy-pages@v5
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: donnees
+          path: site/data
+      - name: Ouvrir ou fermer le ticket
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 outils/alerte.py sources

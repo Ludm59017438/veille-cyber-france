@@ -1,0 +1,27 @@
+name: Surveillance
+
+# Vérifie que le site avance. S'il est en retard, relance la collecte et ouvre un ticket, donc un e-mail au propriétaire.
+on:
+  schedule:
+    - cron: "27 */3 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  retard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      actions: write    # relancer la collecte
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Regarder l'âge des données en ligne
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE_EN_LIGNE: https://ludm59017438.github.io/veille-cyber-france/
+        run: python3 outils/alerte.py retard
