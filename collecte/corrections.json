@@ -1,7 +1,8 @@
 {
  "_aide": "Vos corrections, prioritaires sur le tri automatique. 'retirer' : liste d'adresses d'articles ou d'identifiants d'incidents à faire disparaître. 'modifier' : adresse d'article ou identifiant, puis organisme, lieu, secteur, statut (Confirmé, Revendiqué, Signalé) ou resume. 'cascades' : les attaques de prestataires qui font plusieurs victimes. 'detacher' : adresse d'un article rangé chez la mauvaise victime, puis le bon organisme. 'fusionner' : listes d'identifiants d'incidents à réunir, le premier est gardé. 'dpo' : nom d'organisme tel qu'affiché, puis son contact (nom, ville, mail, url), ou null pour retirer un contact faux.",
  "retirer": [
-  "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+  "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
+  "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/"
  ],
  "modifier": {
   "https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/": {
@@ -13,6 +14,12 @@
   },
   "geodis-groupe-sncf-2026-12-28": {
    "statut": "Confirmé"
+  },
+  "20251022-agences-regionales-de-sante-de-l-ile-de-france-auvergne-rhone": {
+   "organisme": "Agences régionales de santé (plusieurs régions)"
+  },
+  "20261105-grand-paris-grand-est": {
+   "lieu": "Noisy-le-Grand"
   },
   "regie-janin-2026-12-31": {
    "donnees": [
@@ -35,6 +42,30 @@
   [
    "campus-france-2026-12-28",
    "france-alumni-2026-12-29"
+  ],
+  [
+   "20250123-federation-francaise-de-la-montagne-et-de-l-escalade",
+   "20250124-federation-francaise-montagne-escalade"
+  ],
+  [
+   "20270101-alumni-imt-nord-europe",
+   "imt-nord-europe-2027-01-01"
+  ],
+  [
+   "abo-online-2026-12-29",
+   "20261229-abo-online"
+  ],
+  [
+   "direction-generale-des-finances-publiques-2026-12-28",
+   "20261229-service-de-consultation-du-plan-cadastral"
+  ],
+  [
+   "commission-de-la-carte-de-presse-2026-12-22",
+   "20261222-commission-de-la-carte-d-identite-des-journalistes-profession"
+  ],
+  [
+   "antai-amendes-gouv-fr-2026-12-24",
+   "20261226-antai"
   ]
  ],
  "cascades": [

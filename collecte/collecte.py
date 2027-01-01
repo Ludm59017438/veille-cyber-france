@@ -383,7 +383,8 @@ def trouver_organisme(titre, rep, titre_organisme=False):
 
 @functools.lru_cache(maxsize=50_000)
 def cle_organisme(nom):
-    c = re.sub(r"\([^)]*\)", "", plat(nom or ""))
+    c = re.sub(r"\([^)]*\)", "", plat(nom or "").replace("’", "'"))
+    c = re.sub(r"^(?:la )?societe d(?:e|es|u) ", "", c)      # « Société des eaux de l'Est » et « Eaux de l'Est »
     c = re.sub(r"\b(?:mairie|ville|commune|municipalite|departement)\b|\b(?:de|du|des|la|le|les|d|l|sas|sa|sarl|groupe|france)\b|[^a-z0-9]+", " ", c)
     return " ".join(c.split())
 
@@ -685,6 +686,25 @@ def reunir(a, b):
         if k in b and (k not in ("x", "y", "dep") or a.get("lieu") == b.get("lieu")):
             a.setdefault(k, b[k])
     a["anciens"] = list(dict.fromkeys([*a.get("anciens", []), b["id"], *b.get("anciens", [])]))
+
+
+def date_passee(jour, aujourdhui):
+    """Un incident ne peut pas dater de demain. « 2027-12-28 » lu le 1er janvier 2027 est une faute d'année ; un jour d'avance, un décalage horaire."""
+    if jour <= aujourdhui:
+        return jour
+    d, limite = dt.date.fromisoformat(jour), dt.date.fromisoformat(aujourdhui)
+    if (d - limite).days <= 2:
+        return aujourdhui
+    an_avant = f"{d.year - 1}{'-02-28' if jour[5:] == '02-29' else jour[4:]}"
+    return an_avant if an_avant <= aujourdhui else aujourdhui
+
+
+def dates_passees(incidents, aujourdhui):
+    for i in incidents:
+        i["date"] = date_passee(i["date"], aujourdhui)
+        i["dernier"] = date_passee(i["dernier"][:10], aujourdhui) + i["dernier"][10:]
+        for a in i["articles"]:
+            a["date"] = date_passee(a["date"], aujourdhui)
 
 
 def fusionner(incidents, corrections):
@@ -1182,6 +1202,8 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     # Le registre garde tout ; incidents.json n'est que sa partie récente, pour la page d'accueil.
     incidents = lire(DATA / "registre.json", None) or lire(DATA / "incidents.json", {"incidents": []})
     incidents = incidents["incidents"]
+    aujourdhui = maintenant.astimezone(PARIS).date().isoformat()
+    dates_passees(incidents, aujourdhui)
     detacher(incidents, corrections, rep)
     print("doublons réunis :", fusionner(incidents, corrections))
     # Sources retirées, parce que leurs conditions l'exigent : tout ce qui en venait disparaît aussi.
@@ -1323,6 +1345,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
 
     limite = (maintenant - dt.timedelta(days=GARDE_JOURS)).date().isoformat()
     incidents = [i for i in corriger(incidents, corrections, rep) if i["date"] >= limite]
+    dates_passees(incidents, aujourdhui)
     fusionner(incidents, corrections)
     repertoire = lire(DATA / "annuaire.json", {})
     try:
@@ -1354,7 +1377,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
         "recentes": [f for f in base.get("failles", []) if f.get("ajout")][:12],
         "citees": {c["cve"]: connues[c["cve"]] for i in incidents for c in i.get("cves", []) if c["cve"] in connues},
         "liees": [{"nom": i.get("organisme") or i.get("lieu"), "id": i["id"], "date": i["date"], "cves": i["cves"], "pirate": next((m["pirate"] for m in i.get("methodes", []) if m["nom"] == "Faille logicielle"), False)}
-                  for i in incidents if i.get("cves")][:30]}
+                  for i in incidents if i.get("cves")]}
     ecrire(DATA / "failles.json", base)
     debut = (maintenant - dt.timedelta(days=ACCUEIL_JOURS)).date().isoformat()
     ecrire(DATA / "annuaire.json", repertoire)
