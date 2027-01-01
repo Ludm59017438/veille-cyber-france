@@ -148,9 +148,11 @@ CYBER = re.compile(
 # Ce qui parle de sécurité sans annoncer d'incident : conseils, études, justice, failles logicielles.
 PAS_INCIDENT = re.compile(
     r"^(?:\[[^\]]*\] )?(?:comment|pourquoi|que faire|qui |quel|faut-il|peut-on)\b|\bconseils?\b(?! (?:regional|departemental|municipal))|\bguide\b|\bbilan\b|barometre|\betude\b"
-    r"|\btops?\b|condamn|interpell|arrestation|\barrete|\bproces\b|garde a vue|mis en examen|vulnerabilit|\bcve-|correctif|\bfailles?\b"
+    r"|\btops?\b|condamn|interpellation|interpelles?\b(?! [a-z]+ [a-z]+ez\b)|arrestation|\barretes?\b|\bproces\b|garde a vue|mis en examen|ouvre une enquete|parquet|vulnerabilit|\bcve-|correctif|\bfailles?\b"
     r"|sensibilis|exercice|\bformation|projet de loi|recrute|\bforums?\b|\barnaque|\bkit\b|selon (?:kaspersky|fortiguard|une etude)"
     r"|chiffres|\bhausse des\b|se proteger|protegez|iptv|streaming|film pirate|telechargement")
+# Dans la presse générale, ces tournures annoncent un papier d'ensemble, pas un incident précis.
+ENSEMBLE = re.compile(r"cyberattaques\b|fuites de donnees\b|piratages\b|pourquoi|premier ministre|gouvernement|face a|dans le viseur|la france |vague de|que faire|bons reflexes|en cas de|comment |qui est ")
 ETRANGER = re.compile(
     r"etats-unis|americain|\busa\b|britanni|royaume-uni|\blondres\b|allemagne|allemand|espagn|itali|belg|bruxelles|suisse|geneve|lausanne"
     r"|canad|quebec|montreal|\bchin|russ|ukrain|japon|coree|\binde\b|indien|australi|pays-bas|neerland|polo[gn]|portug|bresil|mexi|iran|israel"
@@ -263,11 +265,12 @@ def trouver_lieu(titre, rep):
 ATTAQUE = (r"(?:cyber-?attaques?|piratages?|fuites? (?:massive |potentielle )?de données(?: personnelles)?|vols? de données|violations? de données|"
            r"intrusions?|attaques? informatiques?|ransomwares?|rançongiciels?|incidents? de (?:cyber)?sécurité)")
 VERBES = (r"(?:est |a été |sont |ont été |serait |aurait été )?(?:de nouveau |encore |à nouveau )?(?:victimes?|touchée?s?|piratée?s?|visée?s?|ciblée?s?|frappée?s?|paralysée?s?|"
-          r"confirment?|alerte(?:nt)?|annonce(?:nt)?|informe(?:nt)?|subi(?:t|ssent)|reconna[iî](?:t|ssent)|prévien(?:t|nent)|avertit|redoute|suspend)\b")
+          r"confirme(?:nt)?|alerte(?:nt)?|annonce(?:nt)?|informe(?:nt)?|subi(?:t|ssent)|reconna[iî](?:t|ssent)|prévien(?:t|nent)|avertit|redoute|suspend)\b")
 COUPE = r"(?= ?[:,;(«!?]| – | — |\.\s|$| après\b| qui\b| dont\b| avec\b| le \d| ce \w+di\b| : )"
 
 
-VAGUES = {"etat", "l'etat", "la france", "france", "bercy", "entreprises", "collectivites", "plusieurs villes", "hopitaux"}
+VAGUES = {"etat", "l'etat", "la france", "france", "bercy", "entreprises", "collectivites", "plusieurs villes", "hopitaux",
+          "ia", "internet", "tech", "high-tech", "info", "justice", "insolite", "economie", "faits divers", "cybersecurite", "securite", "numerique", "video", "exclusif"}
 
 
 def nettoyer_organisme(nom):
@@ -275,6 +278,7 @@ def nettoyer_organisme(nom):
     nom = re.sub(r"^(?:\[[^\]]*\]\s*)", "", nom).strip(" .«»\"'-–—:")
     nom = re.sub(r"^(?:les? clients? d(?:e|u)|le site (?:internet |web )?d(?:e |u |es ))\s*", "", nom, flags=re.I)
     nom = re.sub(r"^(?:l[’']|la |le |les )(?=(?:mairie|ville|commune|clinique|hôpital|chu|lycée|université|département|région|métropole|fédération|fabricant|hébergeur|cuisiniste)\b)", "", nom, flags=re.I)
+    nom = re.sub(r"^(?:le |la )?(?:français|française|start-up|spécialiste|éditeur) (?=[A-Z])", "", nom, flags=re.I)
     nom = re.sub(r"^(?:fabricant|hébergeur|cuisiniste|groupe|géant)\s+(?=[A-Z])", "", nom, flags=re.I)
     return nom[:1].upper() + nom[1:] if 2 <= len(nom) <= 70 else None
 
@@ -287,6 +291,8 @@ def trouver_organisme(titre, rep, titre_organisme=False):
     t = re.sub(r"^\[[^\]]*\]\s*", "", titre.replace("’", "'"))
     avant, sep, suite = t.partition(" :")
     nom = None
+    if sep and plat(avant).strip("«» ") in VAGUES:
+        t, sep = suite.strip(), ""
     if sep and len(avant) <= 70 and not CYBER.search(plat(avant)) and not re.search(r"donnees|identite|securite", plat(avant)):
         nom = avant
     elif sep and not CYBER.search(plat(avant)):
@@ -347,6 +353,9 @@ def analyser(article, source, rep):
     lieu = trouver_lieu(titre, rep)
     nom, secteur = trouver_organisme(titre, rep, liste)
     connu = secteur is not None
+    if not source.get("france") and not liste:
+        if ENSEMBLE.search(p) or not (nom or lieu):
+            return None
     chapo = plat(article.get("chapo", ""))
     if not (lieu or connu):
         if ETRANGER.search(p) or (liste and ETRANGER.search(chapo[:300])):
@@ -377,9 +386,9 @@ def premiere_phrase(texte, nom=""):
 
 SUJET = re.compile(r"cyber|pirat|\bhack|faille|vulnerabilit|\bcve-|phishing|hameconnage|malware|rancon|ransomware|logiciel espion|fuites? de donnees"
                    r"|vols? de donnees|violations? de donnees|deni de service|zero-day|infostealer|botnet|chiffrement")
-PAS_SUJET = re.compile(r"iptv|streaming|film|serie|telechargement|cyberpunk|cyber ?monday|cybertruck|pirates? des caraibes|promo|bon plan")
+PAS_SUJET = re.compile(r"cerveau|iptv|streaming|film|serie|telechargement|cyberpunk|cyber ?monday|cybertruck|pirates? des caraibes|promo|bon plan")
 RUBRIQUES = [
-    ("Justice", r"condamn|interpell|arrestation|\barrete|\bproces\b|garde a vue|mis en examen|sanction|\bamende|\bjuge|parquet|enquete|demantel|prison"),
+    ("Justice", r"condamn|interpellation|\b(?:a ete|ont ete|est|sont) interpelle|interpelles\b|arrestation|\barretes?\b|\bproces\b|garde a vue|mis en examen|sanction|\bamende|\bjuge|parquet|enquete|demantel|prison"),
     ("Failles", r"faille|vulnerabilit|\bcve-|correctif|zero-day|mise a jour de securite|patch"),
     ("Analyse", r"etude|barometre|bilan|rapport|chiffres|comment |pourquoi |analyse|tribune|retour d'experience|\bselon "),
 ]
@@ -476,7 +485,7 @@ def prestataire(titre, organisme):
          or re.search(r"(?i:attaque|piratage|sécurité|incident) (?:de|chez|contre) ([A-Z]\w[\w.&-]+|i[A-Z]\w+)", t))
     if not m:
         return None
-    nom = m.group(1).strip()
+    nom = m.group(1).strip(" .,-")
     a, b = cle_organisme(nom), cle_organisme(organisme)
     return None if not a or not b or not nom[0].isalnum() or a in b or b in a or plat(nom) in VAGUES else nom
 
@@ -575,8 +584,10 @@ def cnil_par_mois(texte, details=None):
         raise ValueError("dates illisibles dans le fichier CNIL")
     mois = dict(sorted(mois.items()))
     if details is not None:
-        entete = lignes[0]
-        retenus, corps = set(list(mois)[-6:]), lignes[1:]
+        # Le fichier commence par des notes : l'en-tête est la ligne juste avant la première donnée datée.
+        debut_donnees = next((n for n, l in enumerate(lignes) if n and len(l) > col and mois_de(l[col])), 1)
+        entete = lignes[debut_donnees - 1]
+        retenus, corps = set(list(mois)[-6:]), lignes[debut_donnees:]
         des_lignes = [mois_de(l[col]) if len(l) > col else None for l in corps]
         details.update(colonnes=[propre(c, 60) for c in entete],
                        secteurs=repartition(corps, des_lignes, retenus, entete, r"secteur|activite"),
@@ -587,11 +598,11 @@ def cnil_par_mois(texte, details=None):
 
 def maj_cnil(chiffres, maintenant, charger=telecharger):
     bloc = chiffres.setdefault("cnil", {})
-    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 3:
+    if bloc.get("verifie") == maintenant.date().isoformat() and bloc.get("version") == 4:
         return
     fiche = json.loads(charger("https://www.data.gouv.fr/api/1/datasets/5cd42a86634f4147a23df1be/"))
     res = max((r for r in fiche["resources"] if r.get("format") == "csv"), key=lambda r: r.get("last_modified") or "")
-    if res["url"] != bloc.get("fichier") or bloc.get("version") != 3:
+    if res["url"] != bloc.get("fichier") or bloc.get("version") != 4:
         corps = charger(res["url"], limite=80_000_000)
         if corps[:2] in (b"\xff\xfe", b"\xfe\xff"):
             texte = corps.decode("utf-16")
@@ -602,7 +613,7 @@ def maj_cnil(chiffres, maintenant, charger=telecharger):
                 texte = corps.decode("cp1252")
         details = {}
         mois = cnil_par_mois(texte, details)
-        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=3, **details)
+        bloc.update(mois=dict(list(mois.items())[-12:]), fichier=res["url"], version=4, **details)
     bloc["verifie"] = maintenant.date().isoformat()
 
 
@@ -783,7 +794,8 @@ def principal(maintenant=None, charger=telecharger):
     incidents.sort(key=lambda i: (i["date"], i["dernier"]), reverse=True)
     ecrire(DATA / "incidents.json", {"incidents": incidents, "cascades": corrections.get("cascades", [])})
     recents = (maintenant - dt.timedelta(days=30)).isoformat()
-    fil = sorted((a for a in fil.values() if a["date"] >= recents and a["url"] not in connus), key=lambda a: a["date"], reverse=True)
+    uniques = {plat(a["titre"]): a for a in fil.values()}      # un même article repris par plusieurs journaux d'un groupe
+    fil = sorted((a for a in uniques.values() if a["date"] >= recents and a["url"] not in connus), key=lambda a: a["date"], reverse=True)
     ecrire(DATA / "actualites.json", {"articles": fil[:200]})
     tableur(incidents, DATA / "incidents.csv")
     ecrire(DATA / "chiffres.json", chiffres)

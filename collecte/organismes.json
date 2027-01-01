@@ -21,7 +21,7 @@
     ["Veolia", "Entreprise", []],
     ["EDF", "Entreprise", []],
     ["Engie", "Entreprise", []],
-    ["Mistral AI", "Entreprise", []],
+    ["Mistral AI", "Numérique", ["Mistral"]],
     ["alwaysdata", "Entreprise", []],
     ["OVHcloud", "Entreprise", ["OVH"]],
     ["Cegedim", "Santé", []],
@@ -68,6 +68,9 @@
     ["Radio France", "Médias", []],
     ["Fitness Park", "Sport", []],
     ["Basic-Fit", "Sport", []],
+    ["Commission de la carte de presse", "Médias", ["CCIJP"]],
+    ["Keepcool", "Sport", []],
+    ["Neoness", "Sport", []],
     ["PSG", "Sport", ["Paris Saint-Germain"]]
   ]
 }
