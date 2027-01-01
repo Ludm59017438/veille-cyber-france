@@ -55,11 +55,12 @@
       </div>
 
       <div class="journal">
+        <h2 class="cache">Incidents</h2>
         <div class="filtres">
           <div id="periodes" role="group" aria-label="Period"></div>
           <div id="statuts" role="group" aria-label="Status"></div>
         </div>
-        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span>Click a day</span></div>
+        <div class="jours-titre"><strong id="bilan" aria-live="polite"></strong><span id="jours-aide"></span></div>
         <div id="jours" class="jours" role="group" aria-label="Incidents per day"></div>
         <label for="q">Search for an organisation, a town or a sector</label>
         <input id="q" type="search" placeholder="Lyon, health, phishing" autocomplete="off">
@@ -100,7 +101,7 @@
 <section id="cascade" class="bande peche" hidden>
   <div class="large">
     <h2>One attack, several victims</h2>
-    <p class="intro">When a supplier is hit, its clients announce it one by one. These are the suppliers that come up more than once.</p>
+    <p class="intro">When a supplier is hit, its clients announce it one by one. These are the suppliers that came up more than once in the last 90 days.</p>
     <div id="cascades" class="colonnes"></div>
     <p id="autres-presta" class="note"></p>
     <p><a class="bouton" href="prestataires.html">See all suppliers</a></p>
