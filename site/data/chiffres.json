@@ -16,14 +16,112 @@
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
   "verifie": "2027-01-01",
-  "version": 3,
+  "version": 4,
   "colonnes": [
-   "Extraction générée le 25 septembre mars 2026 (nota : le 1er ",
-   "pour un total cumulé de 11 635 violations notifiées);;;;;;;;"
+   "Date de réception de la notification ;Secteur d'activité de "
   ],
-  "secteurs": [],
-  "causes": [],
-  "ampleur": []
+  "secteurs": [
+   {
+    "nom": "Perte de la confidentialité",
+    "n": 4999
+   },
+   {
+    "nom": "Etat civil (ex : nom",
+    "n": 3611
+   },
+   {
+    "nom": "2026-06",
+    "n": 1442
+   },
+   {
+    "nom": "Entre 301 et 5000 personnes",
+    "n": 1221
+   },
+   {
+    "nom": "2026-03",
+    "n": 1185
+   },
+   {
+    "nom": "Santé humaine et action sociale",
+    "n": 1102
+   },
+   {
+    "nom": "Entre 0 et 5 personnes",
+    "n": 931
+   },
+   {
+    "nom": "2026-05",
+    "n": 915
+   }
+  ],
+  "causes": [
+   {
+    "nom": "Perte de la confidentialité",
+    "n": 4999
+   },
+   {
+    "nom": "Etat civil (ex : nom",
+    "n": 3611
+   },
+   {
+    "nom": "2026-06",
+    "n": 1442
+   },
+   {
+    "nom": "Entre 301 et 5000 personnes",
+    "n": 1221
+   },
+   {
+    "nom": "2026-03",
+    "n": 1185
+   },
+   {
+    "nom": "Santé humaine et action sociale",
+    "n": 1102
+   },
+   {
+    "nom": "Entre 0 et 5 personnes",
+    "n": 931
+   },
+   {
+    "nom": "2026-05",
+    "n": 915
+   }
+  ],
+  "ampleur": [
+   {
+    "nom": "Perte de la confidentialité",
+    "n": 4999
+   },
+   {
+    "nom": "Etat civil (ex : nom",
+    "n": 3611
+   },
+   {
+    "nom": "2026-06",
+    "n": 1442
+   },
+   {
+    "nom": "Entre 301 et 5000 personnes",
+    "n": 1221
+   },
+   {
+    "nom": "2026-03",
+    "n": 1185
+   },
+   {
+    "nom": "Santé humaine et action sociale",
+    "n": 1102
+   },
+   {
+    "nom": "Entre 0 et 5 personnes",
+    "n": 931
+   },
+   {
+    "nom": "2026-05",
+    "n": 915
+   }
+  ]
  },
  "rancongiciels": {
   "annee": 2027,

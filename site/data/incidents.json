@@ -54,6 +54,12 @@
      "source": "Le Monde",
      "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
      "date": "2027-01-01"
+    },
+    {
+     "titre": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
+     "source": "20 Minutes",
+     "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
+     "date": "2027-01-01"
     }
    ],
    "lieu": "Bourges",
@@ -710,6 +716,22 @@
      "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "neoness-2026-12-30",
+   "date": "2026-12-30",
+   "dernier": "2026-12-30T13:27:00+00:00",
+   "organisme": "Neoness",
+   "secteur": "Sport et associations",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
+     "source": "Clubic",
+     "url": "https://www.clubic.com/actualite-646219-cyberattaque-neoness-gravement-compromise-avec-la-fuite-d-informations-bancaires-et-de-pieces-d-identite.html",
      "date": "2026-12-30"
     }
    ]
