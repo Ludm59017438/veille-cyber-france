@@ -34,6 +34,18 @@ function choisir(cible, options, cle) {
   }));
 }
 
+// Comment l'attaquant est entré, et les failles en cause, avec leur gravité.
+let citees = {};
+const virguleUn = (v) => v.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const gravite = (f) => (f?.score ? ` (gravité ${virguleUn(f.score)} sur 10)` : '');
+function failleLien(c) { return el('span', {}, lien(c.cve, 'https://www.cve.org/CVERecord?id=' + c.cve), gravite(citees[c.cve]), c.lien === 'rapprochée' ? ', rapprochée' : ''); }
+function methodeDe(i) {
+  const r = [];
+  for (const m of i.methodes || []) r.push(r.length ? ', ' : '', m.nom.toLowerCase().replace('ddos', 'DDoS') + (m.nom === 'Prestataire piraté' && i.via ? ` (${i.via})` : '') + (m.pirate ? ', selon le pirate' : ''));
+  for (const c of i.cves || []) r.push(' · ', failleLien(c));
+  return r;
+}
+
 // « Marne : les données… » sous le titre « Marne » : le nom n'est pas répété.
 function sansNom(titre, nom) {
   const [debut, ...fin] = titre.split(' : ');
@@ -47,6 +59,8 @@ function fiche(i) {
   const p = el('p', { class: 'detail' }, details ? details + ' · ' : '', i.personnes ? el('span', { class: 'chiffre-pers' }, nombre(i.personnes) + ' personnes') : null, i.personnes ? ' · ' : '');
   const vus = new Set();
   if (i.donnees) p.prepend(el('span', { class: 'donnees' }, 'Données : ' + i.donnees.join(', ').toLowerCase().replace('iban', 'IBAN')));
+  const comment = methodeDe(i);
+  if (comment.length) p.prepend(el('span', { class: 'donnees' }, 'Méthode : ', ...comment));
   i.articles.filter((a) => !vus.has(a.source) && vus.add(a.source)).forEach((a, n) => p.append(n ? ', ' : '', lien(a.source, a.url)));
   return el('article', {}, el('time', { datetime: i.date }, court(i.date)), el('div', {},
     el('div', { class: 'ligne-titre' }, el('h3', {}, nomDe(i)), el('span', { class: 'statut ' + plat(i.statut) }, i.statut)),
@@ -199,7 +213,22 @@ function fuites(f) {
   $('recens-records').replaceChildren(...f.records.slice(0, 6).map((r) => el('li', {}, el('b', {}, nombre(r.n)), lien(r.nom, r.url), `, ${court(r.date)} ${r.date.slice(0, 4)}, ${r.statut.toLowerCase()}`)));
 }
 
+function methodes(c) {
+  const m = c.methodes, f = c.failles;
+  if (!m?.avec || !f) return;
+  citees = f.citees || {};
+  $('methodes').hidden = false;
+  $('methodes-texte').textContent = `La méthode est connue pour ${nombre(m.avec)} incidents sur ${nombre(m.incidents)} en un an. Elle vient des titres et des articles accessibles, que le site lit peu à peu (${nombre(m.articles_lus)} lus).`;
+  lignes($('methodes-barres'), m.methodes);
+  $('failles-liees').replaceChildren(...(f.liees.length ? f.liees.slice(0, 6).map((l) => el('li', {}, el('strong', {}, l.nom), `, ${court(l.date)} ${l.date.slice(0, 4)}${l.pirate ? ', selon le pirate' : ''}`,
+    ...l.cves.map((x) => el('div', {}, citees[x.cve]?.produit ? citees[x.cve].produit + ' : ' : '', failleLien(x))), el('small', {}, 'Source : ', lien(l.cves[0].source, l.cves[0].url)))) : [el('li', {}, "Aucune pour l'instant : les articles ne nomment presque jamais la faille.")]));
+  $('failles-recentes').replaceChildren(...f.recentes.slice(0, 5).map((x) => el('li', {}, el('strong', {}, `${x.editeur} ${x.produit}`.trim()), ' ', lien(x.cve, 'https://www.cve.org/CVERecord?id=' + x.cve), gravite(x))));
+  $('failles-texte').textContent = `« Rapprochée » : l'article nomme le logiciel, pas la faille exacte. `
+    + `${nombre(f.sur_30_jours)} failles ajoutées en 30 jours au catalogue américain des failles exploitées, qui en compte ${nombre(f.total)}.`;
+}
+
 function chiffres(c) {
+  methodes(c);
   const mois = Object.entries(c.cnil?.mois || {}).slice(-6);
   if (mois.length) {
     const nomMois = (m, o) => jourDe(m + '-01').toLocaleDateString('fr-FR', o);
@@ -261,7 +290,7 @@ function etat(e) {
   const ok = e.sources.filter((s) => s.ok).length;
   $('sources-texte').textContent = `${ok} source${ok > 1 ? 's' : ''} sur ${e.sources.length} ${ok > 1 ? 'ont' : 'a'} répondu à la dernière lecture.`;
   $('sources-liste').replaceChildren(...e.sources.map((s) => el('li', { class: s.ok ? '' : 'panne' }, lien(s.nom, s.site),
-    el('small', {}, !s.ok ? 'En panne à la dernière lecture' : s.lus ? `${nombre(s.lus)} ${s.nom === 'Bonjour la fuite' ? 'fiches lues' : 'articles lus'}` : 'À jour'))));
+    el('small', {}, !s.ok ? 'En panne à la dernière lecture' : s.lus ? `${nombre(s.lus)} ${/^Bonjour/.test(s.nom) ? 'fiches lues' : /^Failles/.test(s.nom) ? 'failles suivies' : 'articles lus'}` : 'À jour'))));
   if (e.alerte) {
     const a = $('alerte').querySelector('a');
     a.textContent = e.alerte.titre; a.href = /^https:/.test(e.alerte.url) ? e.alerte.url : '#';
@@ -275,14 +304,14 @@ $('plus').addEventListener('click', () => { vue.tout = true; dessiner(); });
 $('lieu-choisi').addEventListener('click', () => { vue.lieu = vue.jour = ''; dessiner(); });
 const arrivees = [
 charger('incidents').then((d) => {
-  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.siege?.lieu, i.resume, ...(i.donnees || []), ...i.articles.map((a) => a.titre)].join(' ')) }));
+  incidents = d.incidents.map((i) => ({ ...i, cherche: plat([i.organisme, i.lieu, i.secteur, i.dep, i.via, i.siege?.lieu, i.resume, ...(i.donnees || []), ...(i.methodes || []).map((m) => m.nom), ...(i.cves || []).map((c) => c.cve), ...i.articles.map((a) => a.titre)].join(' ')) }));
   const mois = incidents.filter((i) => age(i.date) < 30);
   tuile(1, 'Incidents signalés', '30 jours', nombre(mois.length), Array.from({ length: 30 }, (_, k) => mois.filter((i) => i.date === ilYA(29 - k)).length), `dont ${mois.filter((i) => age(i.date) < 7).length} sur 7 jours`, '#incidents');
   dessiner(); analyse();
   let largeur = $('carte').clientWidth;
   new ResizeObserver(() => { const l = $('carte').clientWidth; if (l !== largeur) { largeur = l; dessinerCarte(); } }).observe($('carte'));
 }).catch(() => { $('liste').textContent = 'Les incidents ne se chargent pas. Rechargez la page dans quelques minutes.'; }),
-charger('chiffres').then(chiffres).catch(() => {})];
+charger('chiffres').then((c) => { chiffres(c); if (incidents.length) dessiner(); }).catch(() => {})];
 // Les graphiques allongent la page : on rejoint la section demandée une fois qu'ils sont là.
 Promise.all(arrivees).then(() => { const c = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (c) c.scrollIntoView({ behavior: 'instant' }); });
 charger('actualites').then((d) => (d.articles.length ? fil(d.articles) : ($('actualites').hidden = true))).catch(() => { $('actualites').hidden = true; });

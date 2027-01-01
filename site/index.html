@@ -19,7 +19,7 @@
       <a href="#analyse">Analyse</a>
       <a href="#chiffres">Chiffres</a>
       <a href="#actualites">Actualités</a>
-      <a href="registre.html">Registre</a>
+      <a href="failles.html">Failles</a><a href="registre.html">Registre</a>
       <a href="a-propos.html">À propos</a>
     </nav>
   </div>
@@ -95,7 +95,22 @@
   </div>
 </section>
 
-<section id="chiffres" class="bande">
+<section id="methodes" class="bande" hidden>
+  <div class="large">
+    <h2>Comment ils sont entrés</h2>
+    <p id="methodes-texte" class="intro"></p>
+    <div class="colonnes ecart">
+      <div><h3>Méthodes citées, sur un an</h3><div id="methodes-barres" class="lignes"></div>
+        <p class="note">Un incident peut en cumuler plusieurs. Les organismes disent rarement comment l'attaquant est entré.</p></div>
+      <div><h3>Fuites reliées à une faille connue</h3><ul id="failles-liees" class="liees"></ul>
+        <h3>Dernières failles exploitées dans le monde</h3><ul id="failles-recentes" class="liees"></ul>
+        <p id="failles-texte" class="note"></p>
+        <a class="bouton" href="failles.html">Voir toutes les failles</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="chiffres" class="bande lavande">
   <div class="large">
     <div id="radar" class="radar" hidden>
       <h2>Attaques web visant la France</h2>
@@ -125,7 +140,7 @@
   </div>
 </section>
 
-<section id="actualites" class="bande lavande">
+<section id="actualites" class="bande">
   <div class="large">
     <h2>Le fil de l'actualité cyber</h2>
     <p class="intro">Alertes officielles, enquêtes, failles et études : tout ce qui n'est pas un incident français.</p>
@@ -135,7 +150,7 @@
   </div>
 </section>
 
-<section id="sources" class="bande">
+<section id="sources" class="bande lavande">
   <div class="large">
     <h2>Les sources lues</h2>
     <p id="sources-texte" class="intro"></p>
@@ -147,7 +162,7 @@
 <footer class="bande nuit pied">
   <div class="large">
     <p>Les incidents sont rapportés par la presse et ne sont pas vérifiés par ce site. Le tri est automatique et peut se tromper : <a href="a-propos.html#erreur">signaler une erreur</a>.</p>
-    <p>Aucun cookie, aucune mesure d'audience. <a href="registre.html">Registre complet</a> · <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
+    <p>Aucun cookie, aucune mesure d'audience. <a href="failles.html">Failles exploitées</a> · <a href="registre.html">Registre complet</a> · <a href="feed.xml">Flux RSS</a> · <a href="a-propos.html">Méthode et mentions légales</a></p>
     <p>Inspiré de <a href="https://swisscyberwat.ch">Swiss Cyber Watch</a>, de Lucien Pannatier. Carte : <a href="https://www.npmjs.com/package/@svg-maps/france.departments">svg-maps</a>, CC BY 4.0, simplifiée et recolorée.</p>
   </div>
 </footer>

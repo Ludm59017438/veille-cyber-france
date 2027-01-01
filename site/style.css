@@ -55,6 +55,9 @@ a.tuile:hover{background:#0f1550;color:#fff}
 .legende .vieux::before{background:#fff}
 .legende .siege::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;border:2px solid #fff;margin-right:8px;vertical-align:-2px}
 .donnees{display:block}
+.liees{list-style:none;margin:0 0 24px;padding:0}.liees li{padding:9px 0;border-top:1px solid var(--trait)}.liees li:first-child{border:0;padding-top:0}.liees small{color:var(--gris);font-size:14px}
+.ecart h3+.liees{margin-top:8px}#methodes h3{font-size:20px}.ecart .bouton{margin-top:14px}.score{display:inline-block;min-width:44px;text-align:center;padding:1px 8px;border-radius:3px;font-weight:700;background:var(--lavande)}.score.critique{background:#b3261e;color:#fff}.score.elevee{background:var(--corail);color:var(--encre)}
+.reg small{display:block;color:var(--gris);font-size:14px}
 
 .journal{background:#fff;color:var(--encre);border-radius:6px;padding:20px clamp(16px,2vw,26px)}
 .filtres,.filtres div{display:flex;flex-wrap:wrap;gap:6px}.filtres{gap:10px}
@@ -131,3 +134,4 @@ h3{margin:0 0 14px;font-size:20px;font-weight:800}
 .texte{max-width:70ch}.texte h2{margin-top:36px}
 @media(max-width:480px){article{grid-template-columns:minmax(0,1fr)}.fines>div:nth-child(even) span{visibility:hidden}.barres{gap:6px}.fines{gap:3px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{overflow-x:clip}
