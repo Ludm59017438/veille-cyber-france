@@ -1,6 +1,13 @@
 {
  "articles": [
   {
+   "titre": "L'Anssi doit réévaluer la sécurité du vote électronique avant la présidentielle, après les cyberattaques contre les services publics",
+   "url": "https://www.clubic.com/actualite-646420-anssi-vote-electronique-machines-a-voter-presidentielle-2027-cyberattaques.html",
+   "source": "Clubic",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T12:40:00+00:00"
+  },
+  {
    "titre": "\"C'est un jeu du chat et de la souris\": entre outil d'\"industrialisation des attaques\" pour les hackers et menace pour le chiffrement, comment l'IA a mis à terre la cybersécurité en 2026",
    "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-jeu-du-chat-et-de-la-souris-entre-outil-d-industrialisation-des-attaques-pour-les-hackers-et-menace-pour-le-chiffrement-comment-l-ia-a-mis-a-terre-la-cybersecurite-en-2026_AV-202701010221.html",
    "source": "BFM Tech",
@@ -58,8 +65,8 @@
   },
   {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.vosgesmatin.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "Vosges Matin",
+   "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "DNA",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },

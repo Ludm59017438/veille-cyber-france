@@ -581,6 +581,13 @@
      "url": "https://www.01net.com/actualites/defigure-par-0xruby-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dun-piratage.html",
      "date": "2026-12-30",
      "lu": 0
+    },
+    {
+     "titre": "Un site web \"défiguré\": qu'est-ce que le défaçage, l'attaque qui a permis de modifier l'apparence des sites de l'Assemblée nationale et des élections législatives?",
+     "source": "BFM Tech",
+     "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/un-site-web-defigure-qu-est-ce-que-le-defacage-l-attaque-qui-a-permis-de-modifier-l-apparence-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_AN-202612300228.html",
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "siege": {
@@ -624,7 +631,8 @@
      "titre": "Ville de Rochefort : Données volées chez des usagers du stationnement payant.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "lieu": "Rochefort",
@@ -644,7 +652,8 @@
      "titre": "Ekobutiks : Le site français de jouets écologiques Ekobutiks alerte ses clients après une fuite de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Ekobutiks : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -677,7 +686,8 @@
      "titre": "Interflora : Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "siege": {
@@ -698,7 +708,8 @@
      "titre": "Ultra Premium Direct : Moins de deux semaines après une première alerte, Ultra Premium Direct annonce un nouveau vol de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Ultra Premium Direct : données touchées : Adresse email",
@@ -738,7 +749,8 @@
      "titre": "Caisse d'Épargne : Incident de sécurité chez iPaidThat : la Caisse d’Épargne alerte ses clients professionnels",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Caisse d'épargne : données touchées : Raison sociale, IBAN",
@@ -781,7 +793,8 @@
      "titre": "Pixmania : Piratage de Pixmania : le spécialiste du high-tech alerte ses clients sur une possible fuite de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -839,6 +852,13 @@
      "source": "Bonjour la fuite",
      "url": "https://bonjourlafuite.eu.org/img/neoness.png",
      "date": "2026-12-30"
+    },
+    {
+     "titre": "Numéro de pièce d'identité, coordonnées bancaires... Les données des adhérents Neoness exposées après une cyberattaque",
+     "source": "BFM Tech",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/numero-de-piece-d-identite-coordonnees-bancaires-les-donnees-des-adherents-neoness-exposees-apres-une-cyberattaque_AV-202612300281.html",
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -993,6 +1013,13 @@
      "source": "Bonjour la fuite",
      "url": "https://bonjourlafuite.eu.org/img/monoprix.png",
      "date": "2026-12-29"
+    },
+    {
+     "titre": "\"L'incident est désormais maîtrisé\": les données personnelles de clients de Monoprix compromises après une cyberattaque",
+     "source": "BFM Tech",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-incident-est-desormais-maitrise-les-donnees-personnelles-de-clients-de-monoprix-compromises-apres-une-cyberattaque_AD-202612300193.html",
+     "date": "2026-12-30",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -5894,7 +5921,8 @@
      "titre": "Clinique Bizet : Rançon demandée, près de 150 opérations annulées.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/",
-     "date": "2026-12-07"
+     "date": "2026-12-07",
+     "lu": 1
     }
    ],
    "lieu": "Paris",
@@ -6133,13 +6161,15 @@
      "titre": "Gironde Numérique : Un pirate affirme avoir volé 1,7 To de documents administratifs.",
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
-     "date": "2026-12-04"
+     "date": "2026-12-04",
+     "lu": 1
     },
     {
      "titre": "Gironde Numérique : données touchées : Extraits de casiers judiciaires contenant données personnelles, Jugements et pièces de procédures judiciaires, Requêtes devant le tribunal administratif de Bordeaux, Procès-verbaux de constat d’huissier… (1.7 To de données)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
-     "date": "2026-12-04"
+     "date": "2026-12-04",
+     "lu": 1
     }
    ],
    "lieu": "Bordeaux",
@@ -7395,7 +7425,8 @@
      "titre": "Decathlon : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone… (163 646 fiches, 255 011 suivis de commandes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/",
-     "date": "2026-11-24"
+     "date": "2026-11-24",
+     "lu": 1
     },
     {
      "titre": "Decathlon : 137 535 comptes recensés",
@@ -7417,7 +7448,14 @@
     "lieu": "Villeneuve-d'Ascq",
     "x": 56.4,
     "y": 7.1
-   }
+   },
+   "attaquants": [
+    {
+     "nom": "4me1",
+     "source": "Bonjour la fuite",
+     "url": "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/"
+    }
+   ]
   },
   {
    "id": "20261124-gotronic",
@@ -7724,7 +7762,8 @@
      "titre": "Contabo : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026",
-     "date": "2026-11-17"
+     "date": "2026-11-17",
+     "lu": 1
     }
    ]
   },
@@ -7845,7 +7884,8 @@
      "titre": "Trezor : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
-     "date": "2026-11-15"
+     "date": "2026-11-15",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8001,7 +8041,8 @@
      "titre": "CDJapan : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone… (791 111 membres, 36 0538 numéros de CB expirés (2005-2018), 490 numéros de CB va)",
      "source": "Bonjour la fuite",
      "url": "https://www.cdjapan.co.jp/info/20261118",
-     "date": "2026-11-13"
+     "date": "2026-11-13",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8025,7 +8066,8 @@
      "titre": "Entre Bièvre et Rhône : données touchées : Nom, prénom, Numéro de téléphone, Adresse email, Adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.vivre-villes.fr/vienne/vienne-a-la-une/2026/11/17/la-communaute-de-communes-entre-bievre-et-rhone-victime-dune-cyberattaque-22-565-fiches-dusagers-notamment-concernees/",
-     "date": "2026-11-13"
+     "date": "2026-11-13",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8245,7 +8287,8 @@
      "titre": "Notion : données touchées : Transcription des discussions",
      "source": "Bonjour la fuite",
      "url": "https://www.notion.com/fr/help/security-incident-involving-a-third-party-ai-vendor",
-     "date": "2026-11-11"
+     "date": "2026-11-11",
+     "lu": 1
     }
    ],
    "via": "Fireworks AI",
@@ -8272,7 +8315,8 @@
      "titre": "Parti Communiste Français : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.pcf.fr/le_parti_communiste_francais_fait_l_objet_d_une_fuite_de_donnees",
-     "date": "2026-11-11"
+     "date": "2026-11-11",
+     "lu": 1
     }
    ]
   },
@@ -8310,7 +8354,8 @@
      "titre": "Brico Dépôt : données touchées : Factures locations de véhicules, Informations relatives à la location, nom, prénom, adresse postale, adresse électronique, numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276",
-     "date": "2026-11-10"
+     "date": "2026-11-10",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8319,6 +8364,15 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -8382,7 +8436,8 @@
      "titre": "Fédération Française de Tennis de Table : données touchées : Numéro de licence, Nom, prénom, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.fftt.com/actualites/federation/la-fftt-victime-dune-cyberattaque-et-dun-vol-de-donnees/",
-     "date": "2026-11-09"
+     "date": "2026-11-09",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8486,7 +8541,8 @@
      "titre": "CHU de Reims : fuite de données (nombre inconnu de patients pris en charge au CHU entre octobre 2019 et avril 202)",
      "source": "Bonjour la fuite",
      "url": "https://www.chu-reims.fr/le-chu/chu-reims/actualites-bis/actualites-du-chu/violation-de-donnees-chez-un-editeur-de-logiciel-externe-le-chu-pleinement-mobilise-pour-assurer-la-transparence-et-la-protection-des-usagers",
-     "date": "2026-11-08"
+     "date": "2026-11-08",
+     "lu": 1
     }
    ],
    "lieu": "Reims",
@@ -8517,7 +8573,8 @@
      "titre": "Softway Medical : données touchées : Nature des donées, ni s'il s'agit des données personnelles des patients ou des collaborateurs des établissements concern (certains etablissements de santé équipés du logiciel One Manager (RIS – Radio In)",
      "source": "Bonjour la fuite",
      "url": "https://www.groupesoftwaymedical.com/mediaroom/victime-acte-de-malveillance-une-violation-de-donnees-one-manager-ris/",
-     "date": "2026-11-08"
+     "date": "2026-11-08",
+     "lu": 1
     }
    ]
   },
@@ -8534,7 +8591,8 @@
      "titre": "Chargemap : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://help.chargemap.com/fr/articles/11583170",
-     "date": "2026-11-08"
+     "date": "2026-11-08",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8550,7 +8608,16 @@
     "lieu": "Strasbourg",
     "x": 86.4,
     "y": 26.9
-   }
+   },
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://help.chargemap.com/fr/articles/11583170",
+     "technique": "T1190"
+    }
+   ]
   },
   {
    "id": "20261226-centre-d-imagerie-medicale-de-le-port-marly",
@@ -8715,7 +8782,8 @@
      "titre": "Secours Islamique France (SIF) : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/cyberattaque-sif-secours-islamique-france-les-donnees-personnelles-de-ses-donateurs-exposes/",
-     "date": "2026-11-06"
+     "date": "2026-11-06",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8891,7 +8959,8 @@
      "titre": "Flandre Opale Habitat : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://flandreopalehabitat.fr/actualites/information-incident-de-securite-chez-notre-prestataire-maileva",
-     "date": "2026-11-03"
+     "date": "2026-11-03",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -8925,7 +8994,8 @@
      "titre": "Inovie : données touchées : Nom, prénom, Adresse postale, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/inovie-les-donnees-de-patients-de-plusieurs-laboratoires-compromises-apres-la-cyberattaque-de-maileva/",
-     "date": "2026-11-02"
+     "date": "2026-11-02",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -9057,7 +9127,8 @@
      "titre": "Hippopotamus : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-643696-cyberattaque-la-bonne-app-hippopotamus-au-bureau-donnees-fidelite.html",
-     "date": "2026-10-29"
+     "date": "2026-10-29",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -9156,7 +9227,8 @@
      "titre": "Alliance Police Nationale : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.clubic.com/actualite-635839-alliance-police-nationale-previent-ses-adherents-d-un-acces-non-autorise-a-leurs-donnees.html",
-     "date": "2026-10-24"
+     "date": "2026-10-24",
+     "lu": 1
     }
    ]
   },
@@ -9314,12 +9386,22 @@
      "titre": "Luanti : données touchées : Identifiant, Adresse email, Mot de passe haché (bcrypt), Adresse IP",
      "source": "Bonjour la fuite",
      "url": "https://blog.luanti.org/2026/10/27/contentdb-security-incident/",
-     "date": "2026-10-22"
+     "date": "2026-10-22",
+     "lu": 1
     }
    ],
    "donnees": [
     "E-mail",
     "Mot de passe"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://blog.luanti.org/2026/10/27/contentdb-security-incident/",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -9352,7 +9434,8 @@
      "titre": "I-CAD : données touchées : Nom, prénom, Information d’identification de l’animal",
      "source": "Bonjour la fuite",
      "url": "https://www.i-cad.fr/articles/incident-securite-donnees-detenteurs-chats",
-     "date": "2026-10-21"
+     "date": "2026-10-21",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -9497,7 +9580,8 @@
      "titre": "Climb Up : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.climb-up.fr/fuite-de-donnees-personnelles-chez-climb-up/",
-     "date": "2026-10-15"
+     "date": "2026-10-15",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -9983,7 +10067,8 @@
      "titre": "Maileva : données touchées : Nom, prénom, Adresse postale, Adresse email, Login…",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279",
-     "date": "2026-10-06"
+     "date": "2026-10-06",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -9992,6 +10077,15 @@
     "Adresse postale",
     "IBAN ou carte bancaire",
     "Commandes et contrats"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -10223,7 +10317,8 @@
      "titre": "ANSSI : données touchées : Données statistiques d’utilisation, Identifiant, Adresse mail, Mot de passe hachés…",
      "source": "Bonjour la fuite",
      "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
-     "date": "2026-09-30"
+     "date": "2026-09-30",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -10233,7 +10328,23 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
+     "technique": "T1190"
+    },
+    {
+     "nom": "Identifiants volés",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
+     "technique": "T1078"
+    }
+   ]
   },
   {
    "id": "20260930-cookson",
@@ -10270,7 +10381,8 @@
      "titre": "DINUM : données touchées : Données statistiques d’utilisation, Identifiant, Adresse mail, Mot de passe hachés…",
      "source": "Bonjour la fuite",
      "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
-     "date": "2026-09-30"
+     "date": "2026-09-30",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -10280,7 +10392,23 @@
     "lieu": "Paris",
     "x": 51.2,
     "y": 25.2
-   }
+   },
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
+     "technique": "T1190"
+    },
+    {
+     "nom": "Identifiants volés",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-anssi-et-la-dinum-victimes-a-leur-tour-d-une-fuite-de-donnees-les-deux-agences-dediees-a-la-cybersecurite-ont-ete-compromises_AV-202609300718.html",
+     "technique": "T1078"
+    }
+   ]
   },
   {
    "id": "20260930-scribd",
@@ -10295,7 +10423,8 @@
      "titre": "Scribd : données touchées : Informations de base, Informations plus sensibles",
      "source": "Bonjour la fuite",
      "url": "https://support.scribd.com/hc/fr/articles/53787421531284-Informations-concernant-l-incident-de-s%C3%A9curit%C3%A9-r%C3%A9cent",
-     "date": "2026-09-30"
+     "date": "2026-09-30",
+     "lu": 1
     }
    ]
   },
@@ -10346,13 +10475,23 @@
      "titre": "Factuali (VosFactures.fr) : données touchées : données des comptes utilisateurs, mots de passe chiffrés, données des clients / fournisseurs des utilisateurs, comptes bancaires…",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-09-29-factuali-la-plateforme-agreee-de-facturation-electronique-vosfactures-fr-compromise-261",
-     "date": "2026-09-28"
+     "date": "2026-09-28",
+     "lu": 1
     }
    ],
    "donnees": [
     "IBAN ou carte bancaire",
     "Mot de passe",
     "Commandes et contrats"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://ewatchers.org/info/2026-09-29-factuali-la-plateforme-agreee-de-facturation-electronique-vosfactures-fr-compromise-261",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -10526,7 +10665,8 @@
      "titre": "Agence nationale pour la formation professionnelle (Afpa) : données touchées : Données d'identité, Données de contact",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-09-23-afpa-les-donnees-des-personnes-ayant-beneficie-d-un-hebergement-pendant-leur-formation-compromises-259",
-     "date": "2026-09-23"
+     "date": "2026-09-23",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -10709,7 +10849,8 @@
      "titre": "Place des salariés : données touchées : Nom, prénom, Date de naissance, Adresse email, Adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.placedessalaries.com/content/72-incident-securite",
-     "date": "2026-09-16"
+     "date": "2026-09-16",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -10877,7 +11018,8 @@
      "titre": "Revolut : données touchées : Nom, prénom, Date de naissance, Profession, Adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://ewatchers.org/info/2026-09-12-revolut-les-donnees-de-certains-clients-compromises-suite-a-de-fausses-demandes-d-informations-gouvernementales-247",
-     "date": "2026-09-12"
+     "date": "2026-09-12",
+     "lu": 1
     }
    ],
    "donnees": [

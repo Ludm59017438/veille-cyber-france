@@ -907,8 +907,8 @@
  },
  "methodes": {
   "incidents": 759,
-  "avec": 161,
-  "articles_lus": 72,
+  "avec": 168,
+  "articles_lus": 112,
   "methodes": [
    {
     "nom": "Prestataire piraté",
@@ -922,13 +922,18 @@
    },
    {
     "nom": "Faille logicielle",
-    "n": 2,
+    "n": 9,
     "technique": "T1190"
    },
    {
     "nom": "Site défiguré",
     "n": 2,
     "technique": "T1491.002"
+   },
+   {
+    "nom": "Identifiants volés",
+    "n": 2,
+    "technique": "T1078"
    }
   ]
  },
@@ -1295,6 +1300,18 @@
    "url": "https://www.ransomware.live/group/booba%20project"
   },
   {
+   "nom": "4me1",
+   "n": 1,
+   "victimes": [
+    {
+     "nom": "Decathlon",
+     "date": "2026-11-24"
+    }
+   ],
+   "source": "Bonjour la fuite",
+   "url": "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/"
+  },
+  {
    "nom": "direwolf",
    "n": 1,
    "victimes": [
@@ -1305,18 +1322,6 @@
    ],
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/group/direwolf"
-  },
-  {
-   "nom": "anubis",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "Prelys Courtage",
-     "date": "2026-08-08"
-    }
-   ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/anubis"
   }
  ]
 }
