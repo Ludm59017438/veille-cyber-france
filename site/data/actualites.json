@@ -1,1 +1,690 @@
-{"articles": []}
+{
+ "articles": [
+  {
+   "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
+   "url": "https://www.bienpublic.com/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "Le Bien public",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T08:15:00+00:00"
+  },
+  {
+   "titre": "Microsoft ouvre son modèle d’IA de recherche de failles en France",
+   "url": "https://gladiacteur.com/microsoft-ouvre-son-modele-d-ia-de-recherche-de-failles-en-france/",
+   "source": "Gladiacteur",
+   "rubrique": "Failles",
+   "date": "2027-01-01T07:22:42+00:00"
+  },
+  {
+   "titre": "Permis de conduire, impôts, Assemblée nationale... Ce que l'on sait de la vague de cyberattaques qui vise les services publics",
+   "url": "https://www.nicematin.com/societe/permis-de-conduire-impots-assemblee-nationale-ce-que-l-on-sait-de-la-vague-de-cyberattaques-qui-vise-les-services-publics-10784515",
+   "source": "Nice-Matin",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T07:01:04+00:00"
+  },
+  {
+   "titre": "Guyane. Orpaillage illégal, insécurité, cyberattaques : Sébastien Lecornu auprès des militaires pour le Nouvel An",
+   "url": "https://www.ledauphine.com/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
+   "source": "Le Dauphiné",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "titre": "Anthropic bloque une intrusion dans ses systèmes sans vol de données",
+   "url": "https://gladiacteur.com/anthropic-bloque-une-intrusion-dans-ses-systemes-sans-vol-de-donnees/",
+   "source": "Gladiacteur",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T06:59:07+00:00"
+  },
+  {
+   "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T06:51:04+00:00"
+  },
+  {
+   "titre": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
+   "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
+   "source": "Le Monde",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T06:45:06+00:00"
+  },
+  {
+   "titre": "Une faille expose des identifiants chez l’éditeur de cybersécurité ProjectDiscovery",
+   "url": "https://gladiacteur.com/une-faille-expose-des-identifiants-chez-l-editeur-de-cybersecurite/",
+   "source": "Gladiacteur",
+   "rubrique": "Failles",
+   "date": "2027-01-01T06:43:05+00:00"
+  },
+  {
+   "titre": "Après différentes cyberattaques, \"tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T06:37:36+00:00"
+  },
+  {
+   "titre": "Datadog, géant de la surveillance informatique, frappé par une cyberattaque",
+   "url": "https://www.cyberattaque.org/datadog-geant-de-la-surveillance-informatique-frappe-par-une-cyberattaque/",
+   "source": "Cyberattaque.org",
+   "rubrique": "International",
+   "date": "2027-01-01T00:04:19+00:00"
+  },
+  {
+   "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+   "url": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+   "source": "IT-Connect",
+   "rubrique": "Failles",
+   "date": "2026-12-31T19:35:54+00:00"
+  },
+  {
+   "titre": "Assemblée nationale, cadastre, Parcoursup... Qui est \"0xRuby\", ce groupe \"malveillant\" soupçonné d'être derrière les cyberattaques des sites de l'État ?",
+   "url": "https://www.midilibre.fr/2026/12/31/assemblee-nationale-cadastre-parcoursup-qui-est-0xruby-ce-groupe-malveillant-soupconne-detre-derriere-les-cyberattaques-des-sites-de-letat-13726701.php",
+   "source": "Midi Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T18:35:07+00:00"
+  },
+  {
+   "titre": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemblée et Parcoursup",
+   "url": "https://www.bfmtv.com/tech/actualites/un-meme-acteur-malveillant-le-parquet-de-paris-sur-la-piste-d-un-seul-hacker-apres-les-cyberattaques-contre-l-assemblee-et-parcoursup_AD-202612310439.html",
+   "source": "BFM Tech",
+   "rubrique": "Justice",
+   "date": "2026-12-31T18:13:34+00:00"
+  },
+  {
+   "titre": "Internet. Les cyberattaques visant les services de l'État seraient le fait d'un « même acteur malveillant »",
+   "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/31/les-cyberattaques-visant-les-services-de-l-etat-seraient-le-fait-d-un-meme-acteur-malveillant",
+   "source": "Le Dauphiné",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T17:53:00+00:00"
+  },
+  {
+   "titre": "INFO BFMTV. \"Nous sommes actuellement infiltrés dans deux grands ministères\": les révélations du hacker 0xRuby, qui revendique plusieurs cyberattaques",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/info-bfmtv-nous-sommes-actuellement-infiltres-dans-deux-grands-ministeres-les-revelations-du-hacker-0x-ruby-qui-revendique-plusieurs-cyberattaques_AN-202612310395.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T16:51:12+00:00"
+  },
+  {
+   "titre": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
+   "url": "https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php",
+   "source": "La Dépêche",
+   "rubrique": "Analyse",
+   "date": "2026-12-31T16:16:02+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Cartes d’identité, passeports… Le site France Titres suspendu à son tour",
+   "url": "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T15:50:55+00:00"
+  },
+  {
+   "titre": "Cyberattaque : le site qui gère les papiers d'identité et les permis de conduire suspendu temporairement, quelles données ont été volées ?",
+   "url": "https://www.ladepeche.fr/2026/12/31/cyberattaque-le-site-qui-gere-les-papiers-didentite-et-les-permis-de-conduire-suspendu-temporairement-quelles-donnees-ont-ete-volees-13726557.php",
+   "source": "La Dépêche",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T15:40:33+00:00"
+  },
+  {
+   "titre": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+   "url": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+   "source": "IT-Connect",
+   "rubrique": "Failles",
+   "date": "2026-12-31T15:24:39+00:00"
+  },
+  {
+   "titre": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+   "source": "Le Monde Informatique",
+   "rubrique": "Failles",
+   "date": "2026-12-31T13:15:00+00:00"
+  },
+  {
+   "titre": "Parcoursup vient à son tour d’être piraté : des millions de données exposées",
+   "url": "https://www.01net.com/actualites/parcoursup-vient-a-son-tour-detre-pirate-des-millions-de-donnees-exposees.html",
+   "source": "01net",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T13:00:48+00:00"
+  },
+  {
+   "titre": "Anthropic cible d'une tentative de hack au moment même où Gemini était piraté",
+   "url": "https://www.clubic.com/actualite-646342-anthropic-cible-d-une-tentative-de-hack-au-moment-meme-ou-gemini-etait-pirate.html",
+   "source": "Clubic",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T12:52:00+00:00"
+  },
+  {
+   "titre": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
+   "url": "https://www.clubic.com/actualite-646339-cyberattaques-impots-cadastre-permis-de-conduire-services-publics-fermes.html",
+   "source": "Clubic",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T12:15:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Les enseignes de sport Keepcool et Neoness touchées à leur tour",
+   "url": "https://www.20minutes.fr/high-tech/4272871-20261231-cyberattaques-enseignes-sport-keepcool-neoness-touchees-tour?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T11:40:04+00:00"
+  },
+  {
+   "titre": "Cyberattaques : le gouvernement français prend une décision radicale pour protéger ses sites",
+   "url": "https://www.01net.com/actualites/cyberattaques-le-gouvernement-francais-prend-une-decision-radicale-pour-proteger-ses-sites.html",
+   "source": "01net",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T11:32:53+00:00"
+  },
+  {
+   "titre": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
+   "source": "Le Monde",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T11:13:33+00:00"
+  },
+  {
+   "titre": "Cybersécurité : comment l’IA a changé la donne en 2026",
+   "url": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+   "source": "LeMagIT",
+   "rubrique": "Analyse",
+   "date": "2026-12-31T10:14:00+00:00"
+  },
+  {
+   "titre": "Site des impôts, DossierFacile... Pour renforcer la sécurité des services publics face aux cyberattaques, les opérations de maintenance s'enchaînent et elles pourraient durer plusieurs jours",
+   "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/site-des-impots-dossier-facile-pour-renforcer-la-securite-des-services-publics-face-aux-cyberattaques-les-operations-de-maintenance-s-enchainent-et-elles-pourraient-durer-plusieurs-jours_AV-202612310266.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T10:10:41+00:00"
+  },
+  {
+   "titre": "\"La menace est là, c’est sûr\" : les cyberattaques explosent… mais pourquoi sommes-nous devenus si vulnérables ?",
+   "url": "https://www.midilibre.fr/2026/12/31/la-menace-est-la-cest-sur-les-cyberattaques-explosent-mais-pourquoi-sommes-nous-devenus-si-vulnerables-13725221.php",
+   "source": "Midi Libre",
+   "rubrique": "Analyse",
+   "date": "2026-12-31T09:41:02+00:00"
+  },
+  {
+   "titre": "Les deux réseaux KeepCool et Neoness ciblés par une cyberattaque : de nombreuses données clients désormais dans la nature",
+   "url": "https://www.midilibre.fr/2026/12/31/les-deux-reseaux-keepcool-et-neoness-cibles-par-une-cyberattaque-de-nombreuses-donnees-clients-desormais-dans-la-nature-13726191.php",
+   "source": "Midi Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T09:40:01+00:00"
+  },
+  {
+   "titre": "Cyberattaque : Le site de traitement des permis de conduire est suspendu",
+   "url": "https://www.20minutes.fr/high-tech/4272860-20261231-touche-cyberattaque-site-traitement-permis-conduire-suspendu?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T09:18:52+00:00"
+  },
+  {
+   "titre": "\"Nous avons beaucoup numérisé sans faire évoluer la sécurité au même rythme\": pourquoi les cyberattaques accompagnées de fuites de données se sont multipliées en France",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-beaucoup-numerise-sans-faire-evoluer-la-securite-au-meme-rythme-pourquoi-les-cyberattaques-accompagnees-de-fuites-de-donnees-se-sont-multipliees-en-france_AV-202612310244.html",
+   "source": "BFM Tech",
+   "rubrique": "Analyse",
+   "date": "2026-12-31T09:18:41+00:00"
+  },
+  {
+   "titre": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+   "url": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+   "source": "IT-Connect",
+   "rubrique": "Failles",
+   "date": "2026-12-31T09:00:00+00:00"
+  },
+  {
+   "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
+   "source": "Le Monde",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T08:53:53+00:00"
+  },
+  {
+   "titre": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+   "source": "Le Monde Informatique",
+   "rubrique": "Failles",
+   "date": "2026-12-31T08:07:28+00:00"
+  },
+  {
+   "titre": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T07:45:00+00:00"
+  },
+  {
+   "titre": "☕️ Après Mistral et Google, Anthropic dans le viseur des pirates",
+   "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
+   "source": "Next",
+   "rubrique": "International",
+   "date": "2026-12-31T07:10:04+00:00"
+  },
+  {
+   "titre": "Cartes de fidélité en magasin, abonnements en ligne : face aux cyberattaques, faut-il devenir paranoïaque et tout arrêter ?",
+   "url": "https://www.midilibre.fr/2026/12/31/cartes-de-fidelite-en-magasin-abonnements-en-ligne-face-aux-cyberattaques-faut-il-devenir-paranoiaque-et-tout-arreter-13725209.php",
+   "source": "Midi Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T06:31:06+00:00"
+  },
+  {
+   "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+   "url": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+   "source": "IT-Connect",
+   "rubrique": "Failles",
+   "date": "2026-12-31T06:00:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : face à une vague sans précédent qui a touché jusqu'à l'Assemblée nationale, Lecornu veut que la France durcisse sa cyberdéfense",
+   "url": "https://www.ladepeche.fr/2026/12/31/cyberattaques-face-a-une-vague-sans-precedent-qui-a-touche-jusqua-lassemblee-nationale-lecornu-veut-que-la-france-durcisse-sa-cyberdefense-13725398.php",
+   "source": "La Dépêche",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T05:31:05+00:00"
+  },
+  {
+   "titre": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+   "url": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+   "source": "IT-Connect",
+   "rubrique": "Actualité",
+   "date": "2026-12-31T02:24:41+00:00"
+  },
+  {
+   "titre": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+   "url": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+   "source": "IT-Connect",
+   "rubrique": "Failles",
+   "date": "2026-12-30T22:39:00+00:00"
+  },
+  {
+   "titre": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+   "url": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+   "source": "IT-Connect",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T21:39:00+00:00"
+  },
+  {
+   "titre": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+   "url": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+   "source": "IT-Connect",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T20:57:00+00:00"
+  },
+  {
+   "titre": "Cyberattaque : vos coordonnées bancaires sont-elles vraiment à l’abri après une fuite, comme l’affirment les entreprises piratées ?",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-vos-coordonnees-bancaires-sont-elles-vraiment-a-l-abri-apres-une-fuite-comme-l-affirment-les-entreprises-piratees-20261230",
+   "source": "Le Figaro",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T19:00:00+00:00"
+  },
+  {
+   "titre": "Les bons réflexes à avoir en cas de fuite de données",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
+   "source": "Le Monde",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T18:29:05+00:00"
+  },
+  {
+   "titre": "Plus de 2 000 sites web exposent en ce moment les iPhone qui ne sont pas à jour à de redoutables kits de piratage",
+   "url": "https://www.clubic.com/actualite-646300-plus-de-2000-sites-web-exposent-en-ce-moment-les-iphone-qui-ne-sont-pas-a-jour-a-de-redoutables-kits-de-piratage.html",
+   "source": "Clubic",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T17:58:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : \"être concerné par une fuite ne veut pas dire qu’on a été piraté\"… Que faire quand nos données sont dans la nature ?",
+   "url": "https://www.midilibre.fr/2026/12/30/cyberattaques-etre-concerne-par-une-fuite-ne-veut-pas-dire-quon-a-ete-pirate-que-faire-quand-nos-donnees-sont-dans-la-nature-13725470.php",
+   "source": "Midi Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T17:43:12+00:00"
+  },
+  {
+   "titre": "Cyberguerre: enjeux étatiques, espionnage, conflits ouverts, groupes affiliés, le cyberespace est devenu un champ de bataille où se jouent les guerres d'aujourd'hui et de demain",
+   "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/cyberguerre-enjeux-etatiques-espionnage-conflits-ouverts-groupes-affilies-le-cyberespace-est-devenu-un-champ-de-bataille-ou-se-jouent-les-guerres-d-aujourd-hui-et-de-demain_DN-202606080656.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T17:24:51+00:00"
+  },
+  {
+   "titre": "Numéros de parcelles, locaux, noms: plus de 35 millions de propriétaires ont potentiellement été piratés lors de la cyberattaque du site du cadastre",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/numeros-de-parcelle-locaux-noms-plus-de-35-millions-de-proprietaires-ont-potentiellement-ete-pirates-lors-de-la-cyberattaque-du-site-du-cadastre_AD-202612300066.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T16:34:44+00:00"
+  },
+  {
+   "titre": "«La tendance ne va pas s’inverser» : après l’explosion des cyberattaques en 2026, l’IA fait craindre le pire pour 2027",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/la-tendance-ne-va-pas-s-inverser-apres-l-explosion-des-cyberattaques-en-2026-l-ia-fait-craindre-le-pire-pour-2027-20261230",
+   "source": "Le Figaro",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T16:15:06+00:00"
+  },
+  {
+   "titre": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+   "source": "Le Monde",
+   "rubrique": "Justice",
+   "date": "2026-12-30T16:15:01+00:00"
+  },
+  {
+   "titre": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",
+   "url": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/",
+   "source": "Next",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T16:11:20+00:00"
+  },
+  {
+   "titre": "Cyberattaques : adresses e-mail, mots de passe, téléphone… Vos données personnelles circulent-elles sur le Web ? Cet outil peut vous le dire",
+   "url": "https://www.midilibre.fr/2026/12/30/cyberattaques-adresses-e-mail-mots-de-passe-telephone-vos-donnees-personnelles-circulent-elles-sur-le-web-cet-outil-peut-vous-le-dire-13725432.php",
+   "source": "Midi Libre",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T15:49:27+00:00"
+  },
+  {
+   "titre": "Cyberattaque de l’Assemblée nationale : des données sensibles potentiellement volées, le gouvernement prend la parole",
+   "url": "https://www.01net.com/actualites/cyberattaque-de-lassemblee-nationale-des-donnees-sensibles-potentiellement-volees-le-gouvernement-prend-la-parole.html",
+   "source": "01net",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T14:52:15+00:00"
+  },
+  {
+   "titre": "En Inde, les banques vont devoir se pirater elles-mêmes pour se préparer aux cyberattaques dopées à l'IA",
+   "url": "https://www.clubic.com/actualite-646225-en-inde-les-banques-vont-devoir-se-pirater-elles-memes-pour-se-preparer-aux-cyberattaques-dopees-a-l-ia.html",
+   "source": "Clubic",
+   "rubrique": "International",
+   "date": "2026-12-30T14:01:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Sébastien Lecornu prévient, il faudra à l'avenir accepter les \"interruptions temporaires\" de services en ligne",
+   "url": "https://www.clubic.com/actualite-646222-cyberattaques-sebastien-lecornu-previent-il-faudra-a-l-avenir-accepter-les-interruptions-temporaires-de-services-en-ligne.html",
+   "source": "Clubic",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T13:57:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T13:35:16+00:00"
+  },
+  {
+   "titre": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+   "source": "Le Monde",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T13:18:13+00:00"
+  },
+  {
+   "titre": "Vague de piratages: \"C'est la réputation qui anime les hackeurs\", explique Baptiste Robert, expert en cybersécurité",
+   "url": "https://www.bfmtv.com/tech/video-vague-de-piratages-c-est-la-reputation-qui-anime-les-hackeurs-explique-baptiste-robert-expert-en-cybersecurite_VN-202612300328.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T13:01:42+00:00"
+  },
+  {
+   "titre": "\"La France fait face à une vague de cyberattaques sans précédent\": le Premier ministre prévient qu'il faudra \"accepter des interruptions temporaires\" de sites gouvernementaux et va accélérer dans la cybersécurité",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T12:26:41+00:00"
+  },
+  {
+   "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T11:53:13+00:00"
+  },
+  {
+   "titre": "Le site du cadastre victime d’une cyberattaque : les propriétaires immobiliers menacés par des arnaques ciblées",
+   "url": "https://www.01net.com/actualites/le-site-du-cadastre-victime-dune-cyberattaque-les-proprietaires-immobiliers-menaces-par-des-arnaques-ciblees.html",
+   "source": "01net",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T06:15:00+00:00"
+  },
+  {
+   "titre": "Guerre des forums pirates : DarkForums pris pour cible",
+   "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "source": "ZATAZ",
+   "rubrique": "Actualité",
+   "date": "2026-12-30T01:04:29+00:00"
+  },
+  {
+   "titre": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+   "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "International",
+   "date": "2026-12-29T23:36:15+00:00"
+  },
+  {
+   "titre": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+   "url": "https://www.zataz.com/voided/",
+   "source": "ZATAZ",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T23:35:51+00:00"
+  },
+  {
+   "titre": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+   "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+   "source": "ZATAZ",
+   "rubrique": "International",
+   "date": "2026-12-29T18:39:22+00:00"
+  },
+  {
+   "titre": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
+   "url": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
+   "source": "ZATAZ",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T17:15:18+00:00"
+  },
+  {
+   "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+   "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+   "source": "Next",
+   "rubrique": "International",
+   "date": "2026-12-29T15:25:11+00:00"
+  },
+  {
+   "titre": "« C’est l’Armageddon »… Les hackers profitent-ils des fêtes de fin d’année pour multiplier les cyberattaques ?",
+   "url": "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T15:10:25+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T14:56:49+00:00"
+  },
+  {
+   "titre": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "source": "Le Monde Informatique",
+   "rubrique": "Analyse",
+   "date": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "titre": "« Dans la cyber, c’est la jungle ! » : l’État et le privé à armes inégales pour recruter des experts",
+   "url": "https://www.lefigaro.fr/conjoncture/dans-la-cyber-c-est-la-jungle-l-etat-et-le-prive-a-armes-inegales-pour-recruter-des-experts-20261229",
+   "source": "Le Figaro",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T12:39:37+00:00"
+  },
+  {
+   "titre": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T12:10:15+00:00"
+  },
+  {
+   "titre": "Citrix alerte sur un piratage de son service de gestion des terminaux",
+   "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+   "source": "Next",
+   "rubrique": "Actualité",
+   "date": "2026-12-29T10:58:51+00:00"
+  },
+  {
+   "titre": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+   "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+   "source": "Next",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T20:28:14+00:00"
+  },
+  {
+   "titre": "Cyberattaque : Bercy annonce un vol de données au service de consultation du plan cadastral",
+   "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T20:00:26+00:00"
+  },
+  {
+   "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T15:18:04+00:00"
+  },
+  {
+   "titre": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "source": "Le Monde Informatique",
+   "rubrique": "Failles",
+   "date": "2026-12-28T14:32:02+00:00"
+  },
+  {
+   "titre": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T14:27:14+00:00"
+  },
+  {
+   "titre": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T14:12:00+00:00"
+  },
+  {
+   "titre": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+   "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+   "source": "Next",
+   "rubrique": "Actualité",
+   "date": "2026-12-28T08:48:59+00:00"
+  },
+  {
+   "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+   "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+   "source": "Next",
+   "rubrique": "International",
+   "date": "2026-12-24T15:06:29+00:00"
+  },
+  {
+   "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "source": "Le Monde Informatique",
+   "rubrique": "Analyse",
+   "date": "2026-12-24T08:00:00+00:00"
+  },
+  {
+   "titre": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-24T00:00:00+00:00"
+  },
+  {
+   "titre": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-ces-bons-reflexes-a-adopter-si-vous-etes-concerne-par-une-fuite-de-donnees-personnelles-20261223",
+   "source": "Le Figaro",
+   "rubrique": "Actualité",
+   "date": "2026-12-23T15:19:03+00:00"
+  },
+  {
+   "titre": "Fraude au prélèvement SEPA en France : 0,0014 % sur le papier, des failles structurelles bien réelles",
+   "url": "https://www.undernews.fr/banque-cartes-bancaires/fraude-au-prelevement-sepa-en-france-00014-sur-le-papier-des-failles-structurelles-bien-reelles.html",
+   "source": "UnderNews",
+   "rubrique": "Failles",
+   "date": "2026-12-23T15:01:34+00:00"
+  },
+  {
+   "titre": "La cybercriminalité « s’attaquera à vos comptes bancaires demain », prédit Bruno Le Maire aux particuliers",
+   "url": "https://www.20minutes.fr/high-tech/4271844-20261223-cybercriminalite-attaquera-comptes-bancaires-demain-predit-bruno-maire-particuliers?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "rubrique": "Actualité",
+   "date": "2026-12-23T13:59:37+00:00"
+  },
+  {
+   "titre": "Kaspersky découvre des attaques ciblant l’iPhone via Coruna et DarkSword pour dérober des cryptomonnaies et pirater des comptes Instagram et Telegram",
+   "url": "https://www.undernews.fr/alertes-securite/kaspersky-decouvre-des-attaques-ciblant-liphone-via-coruna-et-darksword-pour-derober-des-cryptomonnaies-et-pirater-des-comptes-instagram-et-telegram.html",
+   "source": "UnderNews",
+   "rubrique": "Actualité",
+   "date": "2026-12-22T11:24:56+00:00"
+  },
+  {
+   "titre": "Cybersécurité mobile : Zimperium alerte sur l’intensification des attaques ciblant iOS via des centaines de sites web de confiance",
+   "url": "https://www.undernews.fr/telephonie-phreaking-voip/cybersecurite-mobile-zimperium-alerte-sur-lintensification-des-attaques-ciblant-ios-via-des-centaines-de-sites-web-de-confiance.html",
+   "source": "UnderNews",
+   "rubrique": "Actualité",
+   "date": "2026-12-22T11:23:23+00:00"
+  },
+  {
+   "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-22T10:49:57+00:00"
+  },
+  {
+   "titre": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+   "source": "Le Monde Informatique",
+   "rubrique": "Actualité",
+   "date": "2026-12-22T09:14:46+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "source": "CERT-FR",
+   "rubrique": "Alertes",
+   "date": "2026-12-07T00:00:00+00:00"
+  }
+ ]
+}
