@@ -17,8 +17,8 @@
   <div class="large">
     <strong class="nom">Veille cyber France</strong>
     <nav aria-label="Sections">
-      <a href="#incidents">Incidents</a>
       <a href="concerne.html">Am I affected?</a>
+      <a href="#journal">Incidents</a>
       <a href="#analyse">Analysis</a>
       <a href="#chiffres">Figures</a>
       <a href="#actualites">News</a>
@@ -37,9 +37,14 @@
     <p id="alerte" class="alerte" hidden><strong>CERT-FR alert</strong> <a></a></p>
     <h1>Who was hacked in France, where and when</h1>
     <p class="doux chapo">Incidents reported by the press and specialist sites, linked to their sources. <span id="maj"></span></p>
+    <div class="cherche">
+      <label for="service">Has a service you use been breached?</label>
+      <div><input id="service" type="search" placeholder="Free, Boulanger, Almerys" autocomplete="off" maxlength="300"><button id="chercher" type="button">Search</button></div>
+      <p>If it has, a letter ready to send to find out whether your data is included.</p>
+    </div>
     <div id="tuiles" class="tuiles"></div>
 
-    <div class="deux">
+    <div class="deux" id="journal">
       <div class="cote-carte">
         <div id="carte" class="carte">
           <img src="../france.svg" alt="Map of the departments of mainland France" width="613" height="585">
