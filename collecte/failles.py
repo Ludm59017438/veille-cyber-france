@@ -123,7 +123,7 @@ CONSEIL = re.compile(
     r"pourrai|risque|mefie|vigilan|attention\b|eviter|se proteger|recommand|conseil|\bsi vous|\bvos\b|\bvotre\b|\bvous\b|tentatives?\b|ciblees?\b|peuvent|\bpeut\b|souvent|generalement"
     r"|sensibilis|faciliter|permettrai|servir|exploitees? (?:dans|pour|a des fins|par des)|faux |fausses? |crainte|potentiel|eventuel|rappel|en general|certains pirates|les pirates utilisent")
 NEGATION = re.compile(r"\baucune? (?:\w+ )?(?:faille|vulnerab|compte|identifiant|rancon)|n'(?:a|ont|est|etait|y a) (?:\w+ )?(?:pas|jamais|aucun)|ne (?:s'agit|semble|precise|dit|provient|resulte)|ni (?:une |de )?(?:faille|rancon)|sans (?:faille|exploiter)|ecarte|dement")
-SELON_PIRATE = re.compile(r"\b(?:affirme|revendique|pretend|assure|declare|dit|explique)\b.{0,60}\b(?:avoir|etre)\b|selon (?:le|les|l') ?(?:pirate|hacker|attaquant|cybercriminel|auteur|vendeur|groupe)|dans sa revendication|(?:pirate|hacker|vendeur|auteur|groupe) (?:affirme|dit|pretend|explique|assure)")
+SELON_PIRATE = re.compile(r"(?:pirate|hacker|hackeur|0x\w+|vendeur)\b.{0,60}\b(?:affirm|revendiqu|expliqu|pretend)|(?:affirme|explique|pretend|assure)-t-il|\b(?:affirme|revendique|pretend|assure|declare|dit|explique)\b.{0,60}\b(?:avoir|etre)\b|selon (?:le|les|l') ?(?:pirate|hacker|attaquant|cybercriminel|auteur|vendeur|groupe)|dans sa revendication|(?:pirate|hacker|vendeur|auteur|groupe) (?:affirme|dit|pretend|explique|assure)")
 VIA = r"(?:via|grace a|a l'aide d|au moyen d|en utilisant|en exploitant|a partir d|par le biais d|par l'intermediaire d|(?:a la )?suite (?:a|d)|apres|a cause d|en raison d|du(?:e)? a|resulte d|provient d|provoquee? par|caus\w+ par|victimes? d)"
 FAILLE = r"(?:\bfailles?\b|vulnerabilit|injection sql|zero-day|\bidor\b|cve-\d{4})"
 METHODES = [
@@ -185,12 +185,19 @@ def phrases(texte):
     return [p for p in re.split(r"(?<=[.!?])\s+|\n+", re.sub(r"[ \t\u00a0\u202f]+", " ", texte)) if 15 < len(p) < 700]
 
 
-def chercher_methodes(texte):
+def dans_le_passe(p, annee):
+    """« avait déjà subi une attaque en mars 2023 » : un rappel, pas l'incident du jour. « Datant de 2022 » qualifie la faille."""
+    if re.search(r"\bavait\b.{0,25}\bdeja\b|\bdeja (?:subi|ete|victime)|par le passe|precedente? (?:attaque|cyberattaque|piratage|fuite)", p):
+        return True
+    return bool(annee) and any(a != annee for a in re.findall(r"(?<!datant de )(?<!datees de )\ben (?:[a-z]+ )?(20[12]\d)\b", p))
+
+
+def chercher_methodes(texte, annee=None):
     """{méthode: True si seul le pirate l'affirme} et les phrases qui parlent d'une faille exploitée."""
     trouve, failles = {}, []
     for phrase in phrases(texte):
         p = plat(phrase)
-        if CONSEIL.search(p) or NEGATION.search(p):
+        if CONSEIL.search(p) or NEGATION.search(p) or dans_le_passe(p, annee):
             continue
         pirate = bool(SELON_PIRATE.search(p))
         for nom, motif in METHODES:
@@ -242,8 +249,37 @@ def parle_de(organisme, page, url):
     return bool(mots) and any(re.search(rf"\b{re.escape(m)}", cible) for m in mots)
 
 
-def lire_articles(incidents, base, maintenant, charger, autorise, delai, dormir=time.sleep, horloge=time.monotonic):
+def partager(titre, morceaux, organisme, nommes):
+    """Range chaque phrase chez l'organisme dont elle parle : {None: l'incident lu, "ANTS": un autre}.
+
+    Un article en traite souvent plusieurs. Une phrase sans nom suit le dernier organisme cité ; dans le doute, elle est écartée.
+    """
+    soi = set(nommes(organisme or "")) or {organisme}
+    courant, parts = set(nommes(titre)), {}
+    for phrase in phrases("\n".join(morceaux)):
+        cites = set(nommes(phrase))
+        if organisme and plat(organisme) in plat(phrase):
+            cites |= soi
+        courant = cites or courant
+        if not courant or courant <= soi:
+            parts.setdefault(None, []).append(phrase)
+        elif len(courant) == 1:
+            parts.setdefault(next(iter(courant)), []).append(phrase)
+    return {qui: "\n".join(p) for qui, p in parts.items()}
+
+
+VERSION_LECTURE = 2      # à augmenter pour relire tous les articles quand les règles changent
+
+
+def lire_articles(incidents, base, maintenant, charger, autorise, delai, nommes=lambda t: [], dormir=time.sleep, horloge=time.monotonic):
     """Lit les articles pas encore lus, les plus récents d'abord, et note la méthode et les CVE."""
+    if base.get("version_lecture") != VERSION_LECTURE:
+        for i in incidents:
+            i.pop("methodes", None)
+            i.pop("cves", None)
+            for a in i["articles"]:
+                a.pop("lu", None)
+        base["version_lecture"] = VERSION_LECTURE
     jour, debut, lus, par_site = maintenant.date().isoformat(), horloge(), 0, {}
     for i in sorted(incidents, key=lambda i: i["date"], reverse=True):
         for a in i["articles"]:
@@ -273,12 +309,18 @@ def lire_articles(incidents, base, maintenant, charger, autorise, delai, dormir=
             if page.reserve or not parle_de(i.get("organisme") or i.get("lieu"), page.titre, a["url"]):
                 continue
             a["lu"] = 1
-            noter(i, a, "\n".join(page.morceaux), base, jour)
+            for qui, texte in partager(page.titre, page.morceaux, i.get("organisme") or i.get("lieu"), nommes).items():
+                cible = i
+                if qui:
+                    proches = [x for x in incidents if x.get("organisme") == qui and abs((dt.date.fromisoformat(x["date"]) - dt.date.fromisoformat(i["date"])).days) <= 15]
+                    cible = proches[0] if proches else None
+                if cible:
+                    noter(cible, a, texte, base, jour)
     return {"lus": lus}
 
 
 def noter(i, article, texte, base, jour):
-    trouve, parle_faille = chercher_methodes(texte)
+    trouve, parle_faille = chercher_methodes(texte, i["date"][:4])
     for nom, pirate in trouve.items():
         deja = next((m for m in i.setdefault("methodes", []) if m["nom"] == nom), None)
         if deja:
@@ -294,10 +336,10 @@ def noter(i, article, texte, base, jour):
 
 def methodes_des_titres(i):
     """Ce que disent déjà les titres et le prestataire connu."""
-    trouve, _ = chercher_methodes("\n".join([a["titre"] + "." for a in i["articles"]] + [i.get("resume") or ""]))
+    trouve, _ = chercher_methodes("\n".join([a["titre"] + "." for a in i["articles"]] + [i.get("resume") or ""]), i["date"][:4])
     a = i["articles"][0]
     if any(re.search(r"donnees touchees : .*ransomware", plat(x["titre"])) for x in i["articles"]):
-        trouve.setdefault("Rançongiciel", True)
+        trouve["Rançongiciel"] = True      # la fiche reprend une revendication
     if i.get("via"):
         trouve.setdefault("Prestataire piraté", False)
     for nom, pirate in trouve.items():

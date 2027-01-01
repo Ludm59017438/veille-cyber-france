@@ -224,6 +224,11 @@ class Reperes:
                 return nom, secteur
         return None
 
+    def nommes(self, texte):
+        """Tous les organismes connus cités dans le texte."""
+        brut, p = texte.replace("’", "'"), plat(texte)
+        return {nom for motif, court, nom, _, _ in self.organismes if motif.search(brut if court else p)}
+
 
 INSTITUTION = re.compile(
     r"(?:mairie|ville|villes|commune|hopital|hospitalier\w*|chu|ch|clinique|lycee\s?(?:[\w'-]+ ){0,3}|college|universite|metropole|agglomeration|aeroport|office|pompiers|departement|conseil \w+|prefecture)"
@@ -1018,7 +1023,7 @@ def principal(maintenant=None, charger=telecharger, fuites=telecharger_fuites):
     cites = lambda: {c["cve"] for i in incidents for c in i.get("cves", [])}
     essai("Failles (CISA, CVE, EPSS)", "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", lambda: failles.maj_failles(base, cites(), maintenant, charger))
     try:
-        print("articles lus :", failles.lire_articles(incidents, base, maintenant, charger, autorise, delai_robots)["lus"])
+        print("articles lus :", failles.lire_articles(incidents, base, maintenant, charger, autorise, delai_robots, rep.nommes)["lus"])
     except Exception as e:      # un complément, qui ne doit pas bloquer la mise à jour
         print("lecture des articles interrompue :", type(e).__name__, e)
     if any("score" not in f for f in base.get("failles", []) if f["cve"] in cites()) or cites() - {f["cve"] for f in base.get("failles", [])}:
