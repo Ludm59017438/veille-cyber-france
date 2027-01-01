@@ -774,5 +774,261 @@
    }
   ],
   "version": 2
+ },
+ "methodes": {
+  "incidents": 757,
+  "avec": 162,
+  "articles_lus": 37,
+  "methodes": [
+   {
+    "nom": "Prestataire piraté",
+    "n": 146
+   },
+   {
+    "nom": "Rançongiciel",
+    "n": 12
+   },
+   {
+    "nom": "Faille logicielle",
+    "n": 3
+   },
+   {
+    "nom": "Site défiguré",
+    "n": 3
+   },
+   {
+    "nom": "Saturation (DDoS)",
+    "n": 1
+   }
+  ]
+ },
+ "failles": {
+  "total": 1883,
+  "rancon": 366,
+  "sur_30_jours": 73,
+  "recentes": [
+   {
+    "cve": "CVE-2026-160777",
+    "editeur": "Halo Service Solutions",
+    "produit": "HaloPSA",
+    "ajout": "2026-12-31",
+    "genre": "Connexion contournée",
+    "rancon": false,
+    "score": 9.3,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-28",
+    "epss": 1.4
+   },
+   {
+    "cve": "CVE-2026-94182",
+    "editeur": "",
+    "produit": "PaperCut NG/MF",
+    "ajout": "2026-12-30",
+    "genre": "Connexion contournée",
+    "rancon": false,
+    "score": 9.3,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-10",
+    "epss": 1.7
+   },
+   {
+    "cve": "CVE-2026-160619",
+    "editeur": "PaperCut",
+    "produit": "MF",
+    "ajout": "2026-12-30",
+    "genre": "Désérialisation",
+    "rancon": false,
+    "score": 9.2,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-28",
+    "epss": 3.9
+   },
+   {
+    "cve": "CVE-2026-160618",
+    "editeur": "PaperCut",
+    "produit": "NG/MF",
+    "ajout": "2026-12-30",
+    "genre": "Lecture de fichiers interdits",
+    "rancon": false,
+    "score": 5.9,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-28",
+    "epss": 1.0
+   },
+   {
+    "cve": "CVE-2026-160616",
+    "editeur": "",
+    "produit": "PaperCut NG/MF",
+    "ajout": "2026-12-30",
+    "genre": null,
+    "rancon": false,
+    "score": 7.1,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-28",
+    "epss": 1.0
+   },
+   {
+    "cve": "CVE-2026-149566",
+    "editeur": "Broadcom",
+    "produit": "VMware vCenter",
+    "ajout": "2026-12-30",
+    "genre": "Injection de commandes",
+    "rancon": false,
+    "score": 7.2,
+    "cvss": "3.1",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-17",
+    "epss": 2.2
+   },
+   {
+    "cve": "CVE-2026-13403",
+    "editeur": "",
+    "produit": "Trellix HX Console",
+    "ajout": "2026-12-30",
+    "genre": "Requête détournée (SSRF)",
+    "rancon": false,
+    "score": 10.0,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-14",
+    "epss": 1.7
+   },
+   {
+    "cve": "CVE-2026-107105",
+    "editeur": "",
+    "produit": "Trellix HX Console",
+    "ajout": "2026-12-30",
+    "genre": "Connexion contournée",
+    "rancon": false,
+    "score": 9.2,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-14",
+    "epss": 1.4
+   },
+   {
+    "cve": "CVE-2026-107101",
+    "editeur": "",
+    "produit": "Trellix HX Console",
+    "ajout": "2026-12-30",
+    "genre": "Connexion contournée",
+    "rancon": false,
+    "score": 9.2,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-14",
+    "epss": 1.3
+   },
+   {
+    "cve": "CVE-2026-52728",
+    "editeur": "pluginsGLPI",
+    "produit": "GenericObject",
+    "ajout": "2026-12-29",
+    "genre": "Injection de commandes",
+    "rancon": false,
+    "score": 8.9,
+    "cvss": "4.0",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-23",
+    "epss": 2.1
+   },
+   {
+    "cve": "CVE-2026-161211",
+    "editeur": "Validator",
+    "produit": "Nu.Validator",
+    "ajout": "2026-12-29",
+    "genre": "Lecture de fichiers interdits",
+    "rancon": false,
+    "score": 9.8,
+    "cvss": "3.1",
+    "lu": "2027-01-01",
+    "publiee": "2026-12-28",
+    "epss": 6.3
+   },
+   {
+    "cve": "CVE-2026-149358",
+    "editeur": "CAREL",
+    "produit": "boss Supervisors",
+    "ajout": "2026-12-29",
+    "genre": null,
+    "rancon": false,
+    "score": null,
+    "lu": "2027-01-01",
+    "epss": null
+   }
+  ],
+  "citees": {
+   "CVE-2022-43769": {
+    "cve": "CVE-2022-43769",
+    "editeur": "Hitachi Vantara",
+    "produit": "Pentaho Business Analytics (BA) Server",
+    "ajout": "2025-03-03",
+    "genre": "Données mal contrôlées",
+    "rancon": false,
+    "epss": 97.7,
+    "score": 8.8,
+    "cvss": "3.1",
+    "lu": "2027-01-01",
+    "publiee": "2023-04-03"
+   },
+   "CVE-2022-43939": {
+    "cve": "CVE-2022-43939",
+    "editeur": "Hitachi Vantara",
+    "produit": "Pentaho Business Analytics (BA) Server",
+    "ajout": "2025-03-03",
+    "genre": null,
+    "rancon": false,
+    "epss": 92.3,
+    "score": 8.6,
+    "cvss": "3.1",
+    "lu": "2027-01-01",
+    "publiee": "2023-04-03"
+   }
+  },
+  "liees": [
+   {
+    "nom": "France Titres (ANTS)",
+    "date": "2026-12-31",
+    "cves": [
+     {
+      "cve": "CVE-2022-43769",
+      "lien": "rapprochée",
+      "source": "Cyberattaque.org",
+      "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
+     },
+     {
+      "cve": "CVE-2022-43939",
+      "lien": "rapprochée",
+      "source": "Cyberattaque.org",
+      "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
+     }
+    ],
+    "pirate": true
+   },
+   {
+    "nom": "Parcoursup",
+    "date": "2026-12-31",
+    "cves": [
+     {
+      "cve": "CVE-2022-43769",
+      "lien": "citée",
+      "source": "Next",
+      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+     },
+     {
+      "cve": "CVE-2022-43939",
+      "lien": "citée",
+      "source": "Next",
+      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+     }
+    ],
+    "pirate": false
+   }
+  ]
  }
 }
