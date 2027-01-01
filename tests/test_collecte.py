@@ -34,7 +34,7 @@ class Tri(unittest.TestCase):
         src = {"nom": "S", "titre_organisme": True}
         voir = lambda t, cat: c.analyser({"titre": t, "chapo": "Une fuite touche des clients français", "categorie": cat}, src, REP)
         self.assertEqual(voir("Fitness Park (Via Resamania)", "confirmed")["statut"], "Confirmé")
-        self.assertEqual(voir("Ville de Bourges", "credible")["statut"], "Signalé")
+        self.assertEqual(voir("Ville de Bourges", "credible")["statut"], "Revendiqué")
         self.assertIsNone(voir("Ville de Bourges", "false"))
         self.assertEqual(voir("GEODIS - Groupe SNCF (via Basware)", "confirmed")["organisme"], "GEODIS - Groupe SNCF")
         self.assertEqual(voir("Hôtel 37 Lodge (Courbevoie, Paris La Défense)", "")["lieu"]["nom"], "Courbevoie")
@@ -235,6 +235,103 @@ class Donnees(unittest.TestCase):
         r = c.totaux_rancongiciels([{"post_title": "SECRET SA", "website": "secret.fr", "group_name": "g", "discovered": "2026-12-29T07:26:20.491500+00:00"}], T0)
         self.assertNotIn("secret", json.dumps(r).lower())
         self.assertEqual((r["total_annee"], r["semaines"][-1]["n"]), (1, 1))
+
+
+class Nouveautes(unittest.TestCase):
+    def inc(self, nom, jour, **k):
+        return {"id": c.plat(nom).replace(" ", "-") + "-" + jour, "date": jour, "dernier": jour + "T12:00:00+00:00", "organisme": nom, "secteur": "Autre", "statut": "Signalé",
+                "articles": [{"titre": nom + " : fuite de données", "source": "S", "url": "https://a.fr/" + c.plat(nom).replace(" ", "") + jour + str(len(nom)), "date": jour}], **k}
+
+    def test_doublons(self):
+        l = [self.inc("Family Wall", "2026-12-09", ref="a"), self.inc("FamilyWall", "2026-12-09", ref="b", personnes=50), self.inc("FamilyWall", "2026-06-01")]
+        self.assertEqual(c.fusionner(l, {}), 1)
+        self.assertEqual(len(l), 2)
+        self.assertEqual((l[0]["personnes"], l[0]["refs"], l[0]["anciens"]), (50, ["b"], ["familywall-2026-12-09"]))
+        l = [self.inc("A un", "2026-12-09"), self.inc("B deux", "2026-12-10")]
+        self.assertEqual(c.fusionner(l, {"fusionner": [["a-un-2026-12-09", "b-deux-2026-12-10"]]}), 1)
+        self.assertEqual(c.fusionner(l, {"fusionner": [["a-un-2026-12-09", "b-deux-2026-12-10"]]}), 0)
+
+    def test_victime_anonyme(self):
+        self.assertEqual(c.trouver_organisme("Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque", REP)[0], "Un grand cabinet d'avocats")
+
+    def test_statuts(self):
+        self.assertEqual(c.statut("Interflora : un pirate affirme détenir des données"), "Revendiqué")
+        self.assertEqual(c.statut("Sanofi : des pirates menacent de divulguer des données"), "Revendiqué")
+        i = self.inc("X", "2026-12-09")
+        i["articles"][0]["titre"] = "X alerte ses clients après une fuite"
+        c.statut_des_titres(i)
+        self.assertEqual(i["statut"], "Confirmé")
+
+    def test_adresses(self):
+        for bon in ("https://www.lemonde.fr/rss", "http://a.fr:8080/x"):
+            self.assertTrue(c.adresse_permise(bon), bon)
+        for mauvais in ("file:///etc/passwd", "http://localhost/", "http://127.0.0.1/", "http://169.254.169.254/latest", "http://10.0.0.1/", "http://[::1]/", "http://2130706433/", "ftp://a.fr/", "http://x.internal/"):
+            self.assertFalse(c.adresse_permise(mauvais), mauvais)
+        r = c.urllib.request.Request("https://api.exemple.fr/x", headers={"X-API-KEY": "secret"})
+        with self.assertRaises(ValueError):      # une clé ne suit jamais une redirection
+            c.Redirection().redirect_request(r, None, 302, "", {}, "https://ailleurs.fr/")
+
+    def test_annuaire(self):
+        cle = lambda n: c.cle_organisme(n).replace(" ", "") == "nexity"
+        e = lambda nom, ville, taille: {"nom_raison_sociale": nom, "tranche_effectif_salarie": taille, "siege": {"libelle_commune": ville}, "activite_principale": "68.32A", "section_activite_principale": "L"}
+        self.assertEqual(c.annuaire.choisir([e("NEXITY", "SAINT-OUEN", "32"), e("NEXITY", "MARSEILLE", "NN")], cle)["siege"]["libelle_commune"], "SAINT-OUEN")
+        self.assertIsNone(c.annuaire.choisir([e("NEXITY", "LYON", "22"), e("NEXITY", "PARIS", "11")], cle))      # deux sociétés possibles
+        self.assertIsNone(c.annuaire.choisir([e("NEXITY", "LYON", "01"), e("NEXITY", "PARIS", "NN")], cle))      # trop petite pour trancher
+        self.assertEqual(REP.commune("MARSEILLE 13EME")["nom"], "Marseille")
+        self.assertEqual(REP.commune("NEUILLY-SUR-SEINE")["nom"], "Neuilly-sur-Seine")
+
+    def test_sanctions(self):
+        k = {}
+        fil = {"u": {"titre": "Violation de données : sanction de 2,5 millions d’euros à l’encontre de la société EXEMPLE", "source": "CNIL (actualités)", "url": "https://www.cnil.fr/fr/x", "date": "2027-02-01T00:00:00+00:00"},
+               "v": {"titre": "Cookies : sanction de 7 millions d’euros à l’encontre de la société AUTRE", "source": "CNIL (actualités)", "url": "https://www.cnil.fr/fr/y", "date": "2027-02-01T00:00:00+00:00"}}
+        l = [self.inc("Free", "2024-10-25")]
+        l[0]["id"] = "20241025-free"
+        c.maj_sanctions(k, fil, l)
+        self.assertEqual([(s["organisme"], s["montant"]) for s in k["sanctions"] if s.get("auto")], [("EXEMPLE", 2500000)])
+        self.assertEqual(l[0]["sanction"]["montant"], 15000000)
+
+    def test_reprise(self):
+        import tempfile
+        avant = c.DATA
+        with tempfile.TemporaryDirectory() as d:
+            c.DATA = Path(d)
+            try:
+                c.ecrire(c.DATA / "registre.json", {"maj": "2027-01-02T00:00:00+00:00", "incidents": [1] * 10})
+                en_ligne = lambda maj, n: lambda u, limite=0: json.dumps({"maj": maj, "incidents": [1] * n}).encode()
+                self.assertFalse(c.reprendre("https://x.fr/", en_ligne("2027-01-01T00:00:00+00:00", 10)))      # plus vieux
+                self.assertFalse(c.reprendre("https://x.fr/", en_ligne("2027-01-03T00:00:00+00:00", 3)))       # il manque des incidents
+                self.assertTrue(c.reprendre("https://x.fr/", en_ligne("2027-01-03T00:00:00+00:00", 11)))
+            finally:
+                c.DATA = avant
+
+    def test_pages_sans_code(self):
+        import shutil
+        import tempfile
+        piege = "<script>alert(1)</script>"
+        i = self.inc("Méchant " + piege, "2026-12-09", via=piege, donnees=["E-mail"])
+        i["id"] = "piege-2026-12-09"
+        i["articles"][0].update(titre=piege, url="javascript:alert(1)")
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            for f in ("langue.js", "conseils.json"):
+                shutil.copy(c.ICI.parent / "site" / f, d / f)
+            c.pages.ecrire(d, [i], {}, "https://x.fr/", "a/b", T0, ["Nord"])
+            toutes = [f.read_text(encoding="utf-8") for f in d.rglob("*.html")] + [f.read_text(encoding="utf-8") for f in d.rglob("*.xml")]
+            self.assertGreater(len(toutes), 15)
+            self.assertFalse(any("<script>" in p or 'href="javascript' in p for p in toutes))
+            c.ET.parse(d / "feed.xml")
+            i["id"] = "../../dehors"
+            with self.assertRaises(ValueError):
+                c.pages.ecrire(d, [i], {}, "https://x.fr/", "a/b", T0, ["Nord"])
+
+    def test_alertes(self):
+        sys.path.insert(0, str(c.ICI.parent / "outils"))
+        import alerte
+        t = dt.datetime(2027, 1, 5, 12, tzinfo=c.UTC)
+        self.assertIsNone(alerte.message_retard("2027-01-05T10:00:00+00:00", t))
+        self.assertIn("5 heures", alerte.message_retard("2027-01-05T07:00:00+00:00", t))
+        self.assertIsNone(alerte.message_sources({"A": "2027-01-04T00:00:00+00:00"}, t))
+        self.assertIn("- A x", alerte.message_sources({"A@x": "2027-01-01T00:00:00+00:00"}, t))
 
 
 if __name__ == "__main__":
