@@ -1,6 +1,71 @@
 {
  "incidents": [
   {
+   "id": "eaux-de-l-est-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T13:08:00+00:00",
+   "organisme": "Eaux de l'Est",
+   "secteur": "Numérique",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "via": "Suez",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "technique": "T1199"
+    }
+   ]
+  },
+  {
+   "id": "ecole-de-navigation-francaise-enf-paris-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T13:05:00+00:00",
+   "organisme": "École de Navigation Française (ENF Paris)",
+   "secteur": "Éducation",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "École de Navigation Française (ENF Paris) : École de Navigation Française, les dates de naissance servaient souvent de codes d’accès Vous avez passé votre permis bateau à Paris",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/permis-bateau-enf-paris-naviforma-fuite-donnees-myd0bxvku9rq6eihmyh",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2,
+   "dep": "Paris"
+  },
+  {
+   "id": "zapier-revele-une-cyberattaque-qui-a-dure-pres-de-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T12:43:39+00:00",
+   "organisme": null,
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Zapier révèle une cyberattaque qui a duré près de quatre mois",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/",
+     "date": "2027-01-01",
+     "lu": 0
+    }
+   ]
+  },
+  {
    "id": "jcdecaux-2027-01-01",
    "date": "2027-01-01",
    "dernier": "2027-01-01T11:26:23+00:00",
@@ -55,6 +120,45 @@
      "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
      "date": "2027-01-01",
      "lu": 1
+    }
+   ]
+  },
+  {
+   "id": "banque-populaire-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2027-01-01T13:00:00+00:00",
+   "organisme": "Banque populaire",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Banque Populaire : Banque Populaire, des IBAN ont pu être exposés le jour de Noël sur le service de facturation",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   },
+   "via": "iPaidThat",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+     "technique": "T1199"
     }
    ]
   },
@@ -420,28 +524,6 @@
      "lu": 1
     }
    ]
-  },
-  {
-   "id": "banque-populaire-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T12:17:34+00:00",
-   "organisme": "Banque populaire",
-   "secteur": "Banque et assurance",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
-     "date": "2026-12-31",
-     "lu": 1
-    }
-   ],
-   "siege": {
-    "lieu": "Paris",
-    "x": 51.2,
-    "y": 25.2
-   }
   },
   {
    "id": "enac-2026-12-31",
@@ -810,7 +892,8 @@
      "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "B2C immobilier : données touchées : Adresse email",
@@ -838,7 +921,8 @@
      "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
@@ -887,7 +971,8 @@
      "titre": "Fédération française de pétanque et de jeu provençal (FFPJP) : Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -9417,7 +9502,8 @@
      "titre": "Solutions30 : fuite de données (10 millions de lignes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/",
-     "date": "2026-10-21"
+     "date": "2026-10-21",
+     "lu": 1
     }
    ]
   },

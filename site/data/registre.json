@@ -1,6 +1,71 @@
 {
  "incidents": [
   {
+   "id": "eaux-de-l-est-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T13:08:00+00:00",
+   "organisme": "Eaux de l'Est",
+   "secteur": "Numérique",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "via": "Suez",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "technique": "T1199"
+    }
+   ]
+  },
+  {
+   "id": "ecole-de-navigation-francaise-enf-paris-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T13:05:00+00:00",
+   "organisme": "École de Navigation Française (ENF Paris)",
+   "secteur": "Éducation",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "École de Navigation Française (ENF Paris) : École de Navigation Française, les dates de naissance servaient souvent de codes d’accès Vous avez passé votre permis bateau à Paris",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/permis-bateau-enf-paris-naviforma-fuite-donnees-myd0bxvku9rq6eihmyh",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "lieu": "Paris",
+   "x": 51.2,
+   "y": 25.2,
+   "dep": "Paris"
+  },
+  {
+   "id": "zapier-revele-une-cyberattaque-qui-a-dure-pres-de-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T12:43:39+00:00",
+   "organisme": null,
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Zapier révèle une cyberattaque qui a duré près de quatre mois",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/",
+     "date": "2027-01-01",
+     "lu": 0
+    }
+   ]
+  },
+  {
    "id": "jcdecaux-2027-01-01",
    "date": "2027-01-01",
    "dernier": "2027-01-01T11:26:23+00:00",
@@ -55,6 +120,45 @@
      "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
      "date": "2027-01-01",
      "lu": 1
+    }
+   ]
+  },
+  {
+   "id": "banque-populaire-2026-12-31",
+   "date": "2026-12-31",
+   "dernier": "2027-01-01T13:00:00+00:00",
+   "organisme": "Banque populaire",
+   "secteur": "Banque et assurance",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Banque Populaire : Banque Populaire, des IBAN ont pu être exposés le jour de Noël sur le service de facturation",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2
+   },
+   "via": "iPaidThat",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+     "technique": "T1199"
     }
    ]
   },
@@ -420,28 +524,6 @@
      "lu": 1
     }
    ]
-  },
-  {
-   "id": "banque-populaire-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T12:17:34+00:00",
-   "organisme": "Banque populaire",
-   "secteur": "Banque et assurance",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "La Banque Populaire alerte ses clients après une cyberattaque",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
-     "date": "2026-12-31",
-     "lu": 1
-    }
-   ],
-   "siege": {
-    "lieu": "Paris",
-    "x": 51.2,
-    "y": 25.2
-   }
   },
   {
    "id": "enac-2026-12-31",
@@ -810,7 +892,8 @@
      "titre": "B2C Immobilier : Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "B2C immobilier : données touchées : Adresse email",
@@ -838,7 +921,8 @@
      "titre": "Neoness : Cyberattaque chez Neoness : les adhérents des salles de sport alertés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     },
     {
      "titre": "Cyberattaque : Neoness gravement compromise, avec la fuite d'informations bancaires et de pièces d'identité",
@@ -887,7 +971,8 @@
      "titre": "Fédération française de pétanque et de jeu provençal (FFPJP) : Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "lu": 1
     }
    ]
   },
@@ -9417,7 +9502,8 @@
      "titre": "Solutions30 : fuite de données (10 millions de lignes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/",
-     "date": "2026-10-21"
+     "date": "2026-10-21",
+     "lu": 1
     }
    ]
   },
@@ -11172,7 +11258,8 @@
      "titre": "Tisseo : fuite de données (1.22Go, 13 446 enregistrements, 2 877 personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.ladepeche.fr/2026/09/04/cyberattaque-dampleur-a-toulouse-des-donnees-sensibles-de-tisseo-concernant-pres-de-3-000-personnes-ont-fuite-une-plainte-deposee-13535414.php",
-     "date": "2026-09-04"
+     "date": "2026-09-04",
+     "lu": 0
     }
    ],
    "personnes": 2877,
@@ -11455,7 +11542,8 @@
      "titre": "Alaxione : données touchées : Alaxione ment dans sa communication en soutenant qu’il s’agit exclusivement de données de test. Les propres données de l (6.8 millions de patients)",
      "source": "Bonjour la fuite",
      "url": "https://actu.orange.fr/france/cyberattaque-un-site-medical-cible-6-8-millions-de-personnes-concernees-magic-CNT000002rqCsI.html",
-     "date": "2026-08-20"
+     "date": "2026-08-20",
+     "lu": 0
     }
    ],
    "personnes": 8000000
@@ -11586,7 +11674,8 @@
      "titre": "Direction générale des finances publiques : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/22783127765661/apres-deux-intrusions-le-fisc-reconnait-une-troisieme-fuite-de-donnees",
-     "date": "2026-08-18"
+     "date": "2026-08-18",
+     "lu": 0
     }
    ],
    "siege": {
@@ -11608,7 +11697,8 @@
      "titre": "Mutuelle Générale de Prévoyance : données touchées : Données d’identification et de contact, IBAN",
      "source": "Bonjour la fuite",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-donnees-personnelles-et-des-iban-d-adherents-de-la-mutuelle-generale-de-prevoyance-extraits-lors-d-une-cyberattaque-une-enquete-ouverte_8152268.html",
-     "date": "2026-08-18"
+     "date": "2026-08-18",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -11695,7 +11785,8 @@
      "titre": "Santé publique France : données touchées : Adresse email, Adresse postale, Numéro de téléphone (80 000 personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-prestataire-de-sante-publique-france-victime-d-une-cyberattaque-pres-de-80-000-donnees-de-contact-concernees_8146196.html",
-     "date": "2026-08-13"
+     "date": "2026-08-13",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -11901,7 +11992,8 @@
      "titre": "Prelys Courtage : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse électronique…",
      "source": "Bonjour la fuite",
      "url": "https://www.prelys-courtage.com/faq-incident-de-cybersecurite/",
-     "date": "2026-08-08"
+     "date": "2026-08-08",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -11933,13 +12025,23 @@
      "titre": "Bloctel : données touchées : Numéro de téléphone (3 millions de personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.universfreebox.com/article/596529/piratage-de-bloctel-juste-avant-son-arret-jusqua-3-millions-de-numeros-de-telephone-auraient-fuite",
-     "date": "2026-08-07"
+     "date": "2026-08-07",
+     "lu": 1
     }
    ],
    "donnees": [
     "Téléphone"
    ],
-   "personnes": 3000000
+   "personnes": 3000000,
+   "methodes": [
+    {
+     "nom": "Identifiants volés",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://www.universfreebox.com/article/596529/piratage-de-bloctel-juste-avant-son-arret-jusqua-3-millions-de-numeros-de-telephone-auraient-fuite",
+     "technique": "T1078"
+    }
+   ]
   },
   {
    "id": "20261210-optic-2000",
@@ -12077,13 +12179,15 @@
      "titre": "Éducation Nationale : données touchées : Nom, prénom, Statut, fonction, Adresse postale, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.education.gouv.fr/incident-de-securite-affectant-les-donnees-de-personnels-de-l-education-nationale-505407",
-     "date": "2026-07-31"
+     "date": "2026-07-31",
+     "lu": 0
     },
     {
      "titre": "Éducation Nationale : fuite de données (4.35 millions d’enseignants, 1.22 millions d’étudiants)",
      "source": "Bonjour la fuite",
      "url": "https://www.lesnumeriques.com/societe-numerique/l-education-nationale-se-fait-pirater-par-le-hackeur-des-impots-43-go-de-donnees-dans-la-nature-personnels-eleves-n260530.html",
-     "date": "2026-08-18"
+     "date": "2026-08-18",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -12671,7 +12775,8 @@
      "titre": "Direction générale des finances publiques : données touchées : État civil, Numéro SPI, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-des-finances-publiques/",
-     "date": "2026-06-30"
+     "date": "2026-06-30",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -12722,7 +12827,8 @@
      "titre": "INSEE : fuite de données (13 000 agents)",
      "source": "Bonjour la fuite",
      "url": "https://www.insee.fr/fr/information/9016741",
-     "date": "2026-06-26"
+     "date": "2026-06-26",
+     "lu": 1
     }
    ],
    "personnes": 13000,
@@ -12767,7 +12873,8 @@
      "titre": "Fédération Sportive de la Police Nationale : fuite de données (224 000 membres)",
      "source": "Bonjour la fuite",
      "url": "https://www.lemondeinformatique.fr/actualites/lire-la-federation-sportive-de-la-police-nationale-enquete-sur-une-fuite-de-donnees-100522.html",
-     "date": "2026-06-22"
+     "date": "2026-06-22",
+     "lu": 0
     }
    ],
    "personnes": 224000
@@ -12893,7 +13000,8 @@
      "titre": "Fortigate : fuite de données (73 932 pare-feux)",
      "source": "Bonjour la fuite",
      "url": "https://www.lemondeinformatique.fr/actualites/lire-fortibleed-les-identifiants-de-75-000-pare-feux-fortinet-exposes-100492.html",
-     "date": "2026-06-18"
+     "date": "2026-06-18",
+     "lu": 0
     }
    ]
   },
@@ -13026,7 +13134,8 @@
      "titre": "Service de Santé au Travail en Région Nantaise : données touchées : Adresse email, Numéro de téléphone, Nom, prénom, Date de visite…",
      "source": "Bonjour la fuite",
      "url": "https://www.sstrn.fr/actualites/incident-securite-concernant-donnees-nos-adherents",
-     "date": "2026-06-15"
+     "date": "2026-06-15",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -13048,7 +13157,8 @@
      "titre": "Conseil de l'Europe : données touchées : Bulletin de salaire, CV",
      "source": "Bonjour la fuite",
      "url": "https://pace.coe.int/fr/verbatim/2026-06-23/am/en#speech-38379",
-     "date": "2026-06-13"
+     "date": "2026-06-13",
+     "lu": 0
     }
    ],
    "siege": {
@@ -13663,7 +13773,8 @@
      "titre": "ByMyCar : données touchées : Nom et prénom, Adresse électronique, Adresse postale, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://www.bymycar.fr/communication-juin-2026",
-     "date": "2026-05-27"
+     "date": "2026-05-27",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -13945,7 +14056,8 @@
      "titre": "Vivinter : données touchées : Nom, prénom, Date de naissance, Rang de naissance, Numéro de sécurité sociale…",
      "source": "Bonjour la fuite",
      "url": "https://www.vivinter.fr/blog/sante-et-prevention/incident-de-securite-provenant-de-notre-prestataire-de-tiers-payant-almerys/",
-     "date": "2026-05-24"
+     "date": "2026-05-24",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -13978,7 +14090,8 @@
      "titre": "Alan : données touchées : Nom, prénom, date de naissance, Rang de naissance, Numéro de sécurité sociale…",
      "source": "Bonjour la fuite",
      "url": "https://alan.com/fr-fr/blog/tout-alan/a/incident-securite-almerys",
-     "date": "2026-05-23"
+     "date": "2026-05-23",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14040,7 +14153,8 @@
      "titre": "Atol : données touchées : Nom et Prénom, Date de naissance, Adresse e-mail, Numéro de téléphone… (5,9 Millions de clients)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/atol-mon-opticien-59-millions-de-clients-exposes-dans-une-fuite-massive-de-donnees/",
-     "date": "2026-05-22"
+     "date": "2026-05-22",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14115,7 +14229,8 @@
      "titre": "McDonald's France : données touchées : Compte fidélité débité",
      "source": "Bonjour la fuite",
      "url": "https://www.lefigaro.fr/secteur/high-tech/mcdonald-s-france-victime-d-une-fuite-de-donnees-des-comptes-fidelite-debites-20260521",
-     "date": "2026-05-21"
+     "date": "2026-05-21",
+     "lu": 0
     }
    ],
    "siege": {
@@ -14137,7 +14252,8 @@
      "titre": "Néméa : données touchées : Nom, prénom, Adresse email, Adresse postale, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://news.nemea-residence-etudiante.com/optiext/optiextension.dll?ID=qFMyDowG0UYlcd7-SCGy6ehVeJRJwNp6dQ9SN5AqVSQwWrFEOXpDp_nTubtsoHUmJK40aDMW3kfzNOpoPOzDNZa0hwJD4oq_687ldSfI",
-     "date": "2026-05-21"
+     "date": "2026-05-21",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -14217,7 +14333,8 @@
      "titre": "Gîtes de France : données touchées : Nom, prénom, Adresse postale, Adresse mail, Numéro de téléphone…",
      "source": "Bonjour la fuite",
      "url": "https://www.tf1info.fr/justice-faits-divers/vol-de-donnees-gites-de-france-vise-a-son-tour-par-une-cyberattaque-pres-de-400-000-clients-potentiellement-concernes-2442055.html",
-     "date": "2026-05-18"
+     "date": "2026-05-18",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -14259,7 +14376,8 @@
      "titre": "Pierre et Vacances Center Parcs : données touchées : Numéro de réservation, Dates et lieu de séjour, Noms, Numéro de téléphone… (1.6 millions de réservations)",
      "source": "Bonjour la fuite",
      "url": "https://www.lemonde.fr/pixels/article/2026/05/15/fuite-de-donnees-chez-pierre-et-vacances-center-parcs-1-6-million-de-reservations-concernees_6689486_4408996.html",
-     "date": "2026-05-15"
+     "date": "2026-05-15",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14310,7 +14428,8 @@
      "titre": "Kiosque famille de la ville de Roubaix : données touchées : Nom, prénom, Situation familiale, École de rattachement",
      "source": "Bonjour la fuite",
      "url": "https://www.roubaixxl.fr/incident-securite-kiosque-famille-service-education/",
-     "date": "2026-05-12"
+     "date": "2026-05-12",
+     "lu": 1
     }
    ],
    "lieu": "Roubaix",
@@ -14334,7 +14453,8 @@
      "titre": "Enercoop : données touchées : Envoi frauduleux d’email",
      "source": "Bonjour la fuite",
      "url": "https://www.faq.enercoop.fr/hc/fr/articles/35519628613266-Information-incident-de-s%C3%A9curit%C3%A9-11-mai-2026",
-     "date": "2026-05-11"
+     "date": "2026-05-11",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -14408,7 +14528,8 @@
      "titre": "Ville de Roubaix : données touchées : Nom, prénom, Situation familiale, École de rattachement",
      "source": "Bonjour la fuite",
      "url": "https://www.roubaixxl.fr/incident-securite-kiosque-famille-service-education/",
-     "date": "2026-05-09"
+     "date": "2026-05-09",
+     "lu": 1
     }
    ],
    "lieu": "Roubaix",
@@ -14503,7 +14624,8 @@
      "titre": "Agence du Service Civique : données touchées : Nom, prénom, Adresse email, Adresse postale, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://hubtr.service-civique.gouv.fr/mirror28/3182/397?k=65677301a478b90e4b549d48d88cca84",
-     "date": "2026-05-06"
+     "date": "2026-05-06",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14531,7 +14653,8 @@
      "titre": "West Pharmaceutical : données touchées : Ransomware",
      "source": "Bonjour la fuite",
      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/aisne/piratage-informatique-de-l-usine-west-pharmaceutical-la-mesure-des-cyberattaques-n-est-pas-prise-en-serieux-en-france-3349204.html",
-     "date": "2026-05-04"
+     "date": "2026-05-04",
+     "lu": 0
     }
    ],
    "methodes": [
@@ -14557,7 +14680,8 @@
      "titre": "Fédération Française de Basketball : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse électronique…",
      "source": "Bonjour la fuite",
      "url": "https://www.ffbb.com/actualites/la-ffbb-informe-dun-acces-non-autorise-a-ses-donnees-licencies",
-     "date": "2026-05-03"
+     "date": "2026-05-03",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14808,7 +14932,8 @@
      "titre": "EduConnect : données touchées : Nom, prénom, Identifiant ÉduConnect, Établissement, classe, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://educonnect.education.gouv.fr/educt-aide/violation_donnees_educonnect.html",
-     "date": "2026-04-25"
+     "date": "2026-04-25",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -14905,7 +15030,8 @@
      "titre": "Parcoursup : données touchées : Nom, prénom, Nationalité, Date de naissance, Adresse postale…",
      "source": "Bonjour la fuite",
      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/incident-de-securite-affectant-les-donnees-de-certains-candidats-des-sessions-parcoursup-2023-et-101350",
-     "date": "2026-04-23"
+     "date": "2026-04-23",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -15513,7 +15639,8 @@
      "titre": "AlumnForce : données touchées : Identité : nom, prénom, Contact : email, numéro de téléphone, Localisation : ville, code postal, lieu de travail, Poste actuel : fonction occupée… (2,7 millions de personnes)",
      "source": "Bonjour la fuite",
      "url": "https://www.cyberattaque.org/alumnforce-2-7-millions-etudiants-exposes/",
-     "date": "2026-04-06"
+     "date": "2026-04-06",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -16013,7 +16140,8 @@
      "titre": "CROUS : données touchées : Nom, prénom, Adresse email, Date et objet du rendez-vous, Pièces jointes (774 000 personnes dont 139 000 plus sérieusement)",
      "source": "Bonjour la fuite",
      "url": "https://www.lescrous.fr/2026/03/exfiltration-de-donnees-provenant-du-site-mesrdv-etudiant-gouv-fr/",
-     "date": "2026-03-24"
+     "date": "2026-03-24",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -16035,13 +16163,15 @@
      "titre": "Crunchyroll : données touchées : Nom, prénom, Adresse email, Adresse IP, Données bancaires",
      "source": "Bonjour la fuite",
      "url": "https://www.tomsguide.fr/piratage-de-crunchyroll-des-cartes-bancaires-de-clients-seraient-compromises/",
-     "date": "2026-03-24"
+     "date": "2026-03-24",
+     "lu": 1
     },
     {
      "titre": "Crunchyroll : 1 195 684 comptes recensés",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Crunchyroll",
-     "date": "2026-04-04"
+     "date": "2026-04-04",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -16049,7 +16179,14 @@
     "Nom et prénom",
     "IBAN ou carte bancaire"
    ],
-   "personnes": 1195684
+   "personnes": 1195684,
+   "attaquants": [
+    {
+     "nom": "ShinyHunters",
+     "source": "Bonjour la fuite",
+     "url": "https://www.tomsguide.fr/piratage-de-crunchyroll-des-cartes-bancaires-de-clients-seraient-compromises/"
+    }
+   ]
   },
   {
    "id": "20260324-education-nationale",
@@ -16064,13 +16201,15 @@
      "titre": "Éducation Nationale : données touchées : Nom, prénom, Adresse postale, Numéro de téléphone, Périodes d’absence… (243 000 agents)",
      "source": "Bonjour la fuite",
      "url": "https://www.education.gouv.fr/incident-de-securite-affectant-les-donnees-de-certains-personnels-de-l-education-nationale-470657",
-     "date": "2026-03-24"
+     "date": "2026-03-24",
+     "lu": 0
     },
     {
      "titre": "Éducation Nationale (ÉduConnect) : données touchées : Nom, prénom, Identifiant ÉduConnect, Établissement et classe, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.education.gouv.fr/incident-de-securite-affectant-les-donnees-de-certains-eleves-de-l-education-nationale-504443",
-     "date": "2026-04-14"
+     "date": "2026-04-14",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -16102,7 +16241,8 @@
      "titre": "Europa (Commission Européenne) : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_748",
-     "date": "2026-03-24"
+     "date": "2026-03-24",
+     "lu": 1
     }
    ]
   },
@@ -16160,7 +16300,8 @@
      "titre": "I-Cad : données touchées : Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://www.i-cad.fr/articles/communication-publique-usagers-incident-securite",
-     "date": "2026-03-23"
+     "date": "2026-03-23",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -16204,7 +16345,8 @@
      "titre": "La Mutuelle Familiale : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.argusdelassurance.com/assurance-de-personnes/cyber-attaque-une-mutuelle-victime-dune-intrusion-plus-113-000-assures-potentiellement-concernes.VNWUABFCXBFHRMZZXKFNZW7R3Q.html",
-     "date": "2026-03-20"
+     "date": "2026-03-20",
+     "lu": 0
     }
    ]
   },
@@ -16911,7 +17053,8 @@
      "titre": "ESPCI : données touchées : Civilité, nom et prénom d’usage, Courriel pro, et éventuellement personnel s’il a été renseigné, Données d’identification: nom d’utilisateur, mais pas le mot de passe, Fonction et affectation…",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/brief_article/fuite-de-donnees-personnelles-a-lecole-dingenieurs-espci/",
-     "date": "2026-02-27"
+     "date": "2026-02-27",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -17091,7 +17234,8 @@
      "titre": "Alinto : données touchées : Émetteur et destinataire SMTP, Statistiques (40 millions d’enregistrements)",
      "source": "Bonjour la fuite",
      "url": "https://cybernews.com/security/alinto-email-data-leak-exposes-traffic/",
-     "date": "2026-02-24"
+     "date": "2026-02-24",
+     "lu": 0
     }
    ]
   },
@@ -17168,7 +17312,8 @@
      "titre": "Olympique de Marseille : données touchées : nom, prénom, adresse postale, date de naissance, numéro de téléphone… (400 000 supporters)",
      "source": "Bonjour la fuite",
      "url": "https://www.butfootballclub.fr/1649828-om-le-club-victime-dune-cyberattaque-400-000-supporters-impactes/",
-     "date": "2026-02-23"
+     "date": "2026-02-23",
+     "lu": 0
     }
    ],
    "lieu": "Marseille",
@@ -17299,7 +17444,8 @@
      "titre": "Fédération Française d’Athlétisme : données touchées : Nom, prénom, Adresse postale, Adresse email, Date et lieu de naissance… (11 millions d’adhérents)",
      "source": "Bonjour la fuite",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-federation-francaise-d-athletisme-victime-d-une-cyberattaque_7820777.html",
-     "date": "2026-02-21"
+     "date": "2026-02-21",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -17373,7 +17519,8 @@
      "titre": "Réglo Mobile : données touchées : Nom, prénom, Adresse postale, Adresse email, Date de naissance…",
      "source": "Bonjour la fuite",
      "url": "https://www.reglomobile.fr/information-clients-B",
-     "date": "2026-02-21"
+     "date": "2026-02-21",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -17456,7 +17603,8 @@
      "titre": "CFDT : fuite de données",
      "source": "Bonjour la fuite",
      "url": "https://www.cfdt.fr/sinformer/communiques-de-presse/securite-informatique-la-cfdt-victime-d-une-cyberattaque",
-     "date": "2026-02-19"
+     "date": "2026-02-19",
+     "lu": 1
     }
    ],
    "attaquants": [
@@ -17501,7 +17649,8 @@
      "titre": "IDMerit : données touchées : Nom, prénom, Adresse postale, Date de naissance, NIR… (3 milliards d’entrées)",
      "source": "Bonjour la fuite",
      "url": "https://www.01net.com/actualites/1milliard-donnees-ultra-sensibles-exposees-internet.html",
-     "date": "2026-02-19"
+     "date": "2026-02-19",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -17547,7 +17696,8 @@
      "titre": "Direction générale des finances publiques : données touchées : Identité des détenteurs, Adresse postale, Identifiant fiscal, IBAN (1.2 millions de comptes)",
      "source": "Bonjour la fuite",
      "url": "https://presse.economie.gouv.fr/acces-illegitimes-au-fichier-national-des-comptes-bancaires-ficoba/",
-     "date": "2026-02-18"
+     "date": "2026-02-18",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -17777,7 +17927,8 @@
      "titre": "Commission Européenne : données touchées : Nom, prénom, Numéro de téléphone",
      "source": "Bonjour la fuite",
      "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_342",
-     "date": "2026-02-09"
+     "date": "2026-02-09",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -17868,7 +18019,8 @@
      "titre": "Sumsub : données touchées : Nom, prénom, Numéro de téléphone, Adresse email",
      "source": "Bonjour la fuite",
      "url": "https://cryptoast.fr/bitget-bybit-moonpay-bitpanda-donnees-personnelles-clients-pourraient-avoir-fuite-a-cause-fournisseur-kyc/",
-     "date": "2026-02-09"
+     "date": "2026-02-09",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -17890,7 +18042,8 @@
      "titre": "Office Français de la Biodiversité : données touchées : Nom, prénoms, Date et ville de naissance, Adresse postale, Numéros de téléphone fixe et portable…",
      "source": "Bonjour la fuite",
      "url": "https://ofb.gouv.fr/actualites/cyberattaque-visant-application-du-permis-de-chasser-ofb-informe-ses-usagers",
-     "date": "2026-02-07"
+     "date": "2026-02-07",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -17991,7 +18144,8 @@
      "titre": "Fédération Française de Voile : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse email…",
      "source": "Bonjour la fuite",
      "url": "https://www.letelegramme.fr/sports/voile/la-federation-francaise-de-voile-victime-dune-fuite-de-donnees-de-ses-licencies-6978517.php",
-     "date": "2026-02-06"
+     "date": "2026-02-06",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -18233,7 +18387,8 @@
      "titre": "Substack : données touchées : Adresse mail, Numéro de téléphone, Métadonnées internes",
      "source": "Bonjour la fuite",
      "url": "https://lorichristian.substack.com/p/notice-of-data-breach",
-     "date": "2026-02-05"
+     "date": "2026-02-05",
+     "lu": 0
     }
    ],
    "donnees": [
@@ -18563,7 +18718,8 @@
      "titre": "Lyleoo : données touchées : Nom, prénom, Date de naissance, Adresse postale, Adresse email (900 000 clients)",
      "source": "Bonjour la fuite",
      "url": "https://www.acuite.fr/actualite/profession/328405/lyleoo-victime-dune-cyberattaque-une-fuite-de-donnees-personnelles",
-     "date": "2026-01-28"
+     "date": "2026-01-28",
+     "lu": 1
     }
    ],
    "donnees": [
@@ -18572,7 +18728,14 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 900000
+   "personnes": 900000,
+   "attaquants": [
+    {
+     "nom": "Dumpsec",
+     "source": "Bonjour la fuite",
+     "url": "https://www.acuite.fr/actualite/profession/328405/lyleoo-victime-dune-cyberattaque-une-fuite-de-donnees-personnelles"
+    }
+   ]
   },
   {
    "id": "20260128-o-tacos",
@@ -18893,7 +19056,8 @@
      "titre": "Fédération Française de Chasse : données touchées : Nom, prénom, Adresse postale, Numéro de permis, Assurance…",
      "source": "Bonjour la fuite",
      "url": "https://www.chasseurdefrance.com/actualites/la-fnc-victime-dun-incident-de-securite-informatique/",
-     "date": "2026-01-23"
+     "date": "2026-01-23",
+     "lu": 1
     }
    ],
    "donnees": [
