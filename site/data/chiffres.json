@@ -1,13 +1,21 @@
 {
  "cnil": {
   "mois": {
+   "2025-07": 501,
+   "2025-08": 479,
+   "2025-09": 529,
+   "2025-10": 541,
+   "2025-11": 9724,
+   "2025-12": 608,
    "2026-01": 888,
    "2026-02": 685,
    "2026-03": 1185,
    "2026-04": 769,
    "2026-05": 915,
    "2026-06": 1442
-  }
+  },
+  "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
+  "verifie": "2027-01-01"
  },
  "rancongiciels": {
   "annee": 2027,
