@@ -1,12 +1,216 @@
 {
- "maj": "2027-01-01T13:23:15+00:00",
+ "maj": "2027-01-02T00:13:15+00:00",
  "incidents": [
+  {
+   "id": "sellsy-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T20:45:00+00:00",
+   "organisme": "Sellsy",
+   "secteur": "Numérique",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Sellsy : Sellsy victime d’une cyberattaque : des données bancaires exposées, la plateforme fermée jusqu’au 4 janvier",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "siege": {
+    "lieu": "La Rochelle",
+    "x": 27.1,
+    "y": 52.3,
+    "dep": "Charente-Maritime",
+    "annuaire": true
+   }
+  },
+  {
+   "id": "ministere-du-logement-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T19:48:37+00:00",
+   "organisme": "Ministère du Logement",
+   "secteur": "État",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Ministère de la Ville et du Logement (DGALN) : Ministère du Logement : le pirate présumé du cadastre revendique une fuite massive de données",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Un pirate affirme avoir volé 1,45 milliard de données liées au ministère du Logement",
+     "source": "Gladiacteur",
+     "url": "https://gladiacteur.com/un-pirate-affirme-avoir-vole-1-45-milliard-de-donnees-liees-au-ministere-du/",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+    }
+   ],
+   "personnes": 13300000,
+   "anciens": [
+    "ministere-de-la-ville-et-du-logement-dgaln-2027-01-01"
+   ],
+   "volume": {
+    "lignes": 1450000000
+   }
+  },
+  {
+   "id": "accor-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:30:00+00:00",
+   "organisme": "Accor",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Accor : Cyberattaque chez Accor, les pirates ont accédé aux réservations et aux informations de paiement de clients",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ]
+  },
+  {
+   "id": "vinci-autoroutes-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:15:00+00:00",
+   "organisme": "VINCI Autoroutes",
+   "secteur": "Transport",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "VINCI Autoroutes : Cyberattaque chez VINCI Autoroutes, les coordonnées bancaires de ses fournisseurs potentiellement compromises",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "via": "Basware",
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "technique": "T1190"
+    },
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "technique": "T1199"
+    }
+   ]
+  },
+  {
+   "id": "michelin-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:03:00+00:00",
+   "organisme": "Michelin",
+   "secteur": "Industrie et services",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Michelin : Michelin confirme une cyberattaque détectée dès le 27 décembre Michelin commence l'année 2027 sous tension",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Michelin victime d’une cyberattaque : le géant français du pneumatique alerte ses clients sur de possibles perturbations de ses services",
+     "source": "Midi Libre",
+     "url": "https://www.midilibre.fr/2027/01/01/michelin-victime-dune-cyberattaque-le-geant-francais-du-pneumatique-alerte-ses-clients-sur-de-possibles-perturbations-de-ses-services-13727473.php",
+     "date": "2027-01-01",
+     "lu": 0
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Rançongiciel",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
+     "technique": "T1486"
+    }
+   ],
+   "siege": {
+    "lieu": "Clermont-Ferrand",
+    "x": 56.1,
+    "y": 56.8,
+    "dep": "Puy-de-Dôme"
+   }
+  },
+  {
+   "id": "clementine-fr-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T15:00:32+00:00",
+   "organisme": "Clementine.fr",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ]
+  },
   {
    "id": "skello-2027-01-01",
    "date": "2027-01-01",
    "dernier": "2027-01-01T13:19:00+00:00",
    "organisme": "Skello",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15,34 +219,33 @@
      "url": "https://frenchbreaches.com/alertes/skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h",
      "date": "2027-01-01",
      "lu": 1
-    }
-   ]
-  },
-  {
-   "id": "eaux-de-l-est-2027-01-01",
-   "date": "2027-01-01",
-   "dernier": "2027-01-01T13:08:00+00:00",
-   "organisme": "Eaux de l'Est",
-   "secteur": "Numérique",
-   "statut": "Confirmé",
-   "articles": [
+    },
     {
-     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
-     "date": "2027-01-01",
-     "lu": 1
+     "titre": "Skello : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/skello.jpg",
+     "date": "2026-12-28"
     }
    ],
-   "via": "Suez",
-   "methodes": [
-    {
-     "nom": "Prestataire piraté",
-     "pirate": false,
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
-     "technique": "T1199"
-    }
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   },
+   "refs": [
+    "20270101_skello"
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "IBAN ou carte bancaire",
+    "Mot de passe",
+    "Numéro de sécurité sociale",
+    "Commandes et contrats"
    ]
   },
   {
@@ -65,23 +268,6 @@
    "x": 51.2,
    "y": 25.2,
    "dep": "Paris"
-  },
-  {
-   "id": "zapier-revele-une-cyberattaque-qui-a-dure-pres-de-2027-01-01",
-   "date": "2027-01-01",
-   "dernier": "2027-01-01T12:43:39+00:00",
-   "organisme": null,
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Zapier révèle une cyberattaque qui a duré près de quatre mois",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/",
-     "date": "2027-01-01",
-     "lu": 0
-    }
-   ]
   },
   {
    "id": "jcdecaux-2027-01-01",
@@ -144,7 +330,47 @@
     "x": 72.8,
     "y": 81.6,
     "dep": "Bouches-du-Rhône"
+   },
+   "volume": {
+    "lignes": 1700000
    }
+  },
+  {
+   "id": "20270101-societe-des-eaux-de-l-est",
+   "ref": "20270101_societe_des_eaux_de_l_est",
+   "date": "2026-12-31",
+   "dernier": "2027-01-01T13:08:00+00:00",
+   "organisme": "Société des eaux de l’est",
+   "secteur": "Industrie et services",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Société des eaux de l’est : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/societe-eaux-est.png",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "technique": "T1199"
+    }
+   ],
+   "via": "Suez",
+   "anciens": [
+    "eaux-de-l-est-2027-01-01"
+   ]
   },
   {
    "id": "banque-populaire-2026-12-31",
@@ -167,6 +393,12 @@
      "url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m",
      "date": "2027-01-01",
      "lu": 1
+    },
+    {
+     "titre": "Banque populaire : données touchées : Raison sociale, IBAN",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/banque-populaire.jpeg",
+     "date": "2026-12-25"
     }
    ],
    "siege": {
@@ -184,6 +416,12 @@
      "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
      "technique": "T1199"
     }
+   ],
+   "refs": [
+    "20270101_banque_populaire"
+   ],
+   "donnees": [
+    "IBAN ou carte bancaire"
    ]
   },
   {
@@ -242,6 +480,13 @@
      "url": "https://www.clubic.com/actualite-646414-france-titres-ants-piratage-permis-carte-grise-passeport-sites-fermes-trois-jours.html",
      "date": "2027-01-01",
      "lu": 1
+    },
+    {
+     "titre": "France Titres (ANTS) : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "siege": {
@@ -279,7 +524,13 @@
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
     }
-   ]
+   ],
+   "refs": [
+    "20270101_ants"
+   ],
+   "volume": {
+    "lignes": 120000000
+   }
   },
   {
    "id": "mairie-de-bourges-2026-12-31",
@@ -389,6 +640,13 @@
      "url": "https://www.midilibre.fr/2026/12/31/parcoursup-vise-par-un-vol-de-donnees-les-identifiants-dune-soixantaine-dadministrateurs-et-contributeurs-exposes-13726374.php",
      "date": "2026-12-31",
      "lu": 0
+    },
+    {
+     "titre": "Parcoursup : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "attaquants": [
@@ -397,41 +655,13 @@
      "source": "Next",
      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
     }
-   ]
-  },
-  {
-   "id": "fitness-park-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T16:40:45+00:00",
-   "organisme": "Fitness Park",
-   "secteur": "Sport et associations",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
-     "date": "2026-12-31",
-     "lu": 1
-    },
-    {
-     "titre": "Fitness Park : Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
-     "date": "2026-12-31",
-     "lu": 1
-    }
    ],
-   "via": "Resamania",
-   "methodes": [
-    {
-     "nom": "Prestataire piraté",
-     "pirate": false,
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
-     "technique": "T1199"
-    }
-   ]
+   "refs": [
+    "20270101_parcoursup"
+   ],
+   "volume": {
+    "lignes": 2000000
+   }
   },
   {
    "id": "jeunes-sapeurs-pompiers-de-suippes-2026-12-31",
@@ -515,6 +745,12 @@
      "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
      "date": "2026-12-31",
      "lu": 1
+    },
+    {
+     "titre": "Galeries Lafayette : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/galeries-lafayette.png",
+     "date": "2026-12-29"
     }
    ],
    "siege": {
@@ -522,7 +758,17 @@
     "x": 51.2,
     "y": 25.2,
     "dep": "Paris"
-   }
+   },
+   "refs": [
+    "20270101_galeries_lafayette"
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Commandes et contrats"
+   ]
   },
   {
    "id": "ixina-france-2026-12-31",
@@ -595,7 +841,7 @@
    ],
    "via": "Neoteem",
    "donnees": [
-    "Adresse postale"
+    "E-mail"
    ],
    "refs": [
     "20261231_regie_janin"
@@ -724,7 +970,11 @@
      "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
      "technique": "T1491.002"
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 35000000,
+    "go": 1.69
+   }
   },
   {
    "id": "ville-de-rochefort-2026-12-30",
@@ -795,12 +1045,26 @@
      "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
      "date": "2026-12-30",
      "lu": 1
+    },
+    {
+     "titre": "Ville de Paris : données touchées : Nom, prénom, Numéro de téléphone, Identifiant technique (6 400 utilisateurs)",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/ville-paris.png",
+     "date": "2026-12-30"
     }
    ],
    "lieu": "Paris",
    "x": 51.2,
    "y": 25.2,
-   "dep": "Paris"
+   "dep": "Paris",
+   "refs": [
+    "20270101_ville_de_paris"
+   ],
+   "donnees": [
+    "Nom et prénom",
+    "Téléphone"
+   ],
+   "personnes": 6400
   },
   {
    "id": "interflora-2026-12-30",
@@ -1362,7 +1626,8 @@
      "titre": "Oney Trust : Cyberattaque : un spécialiste français de la lutte contre la fraude confirme le vol de milliers de transactions",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Oney Trust : données touchées : Identitées, Coordonnées, Information de commande, Résultat de l’analyse… (10 000 à 46 000 transactions)",
@@ -1379,22 +1644,6 @@
    ],
    "refs": [
     "20261229_oney_trust"
-   ]
-  },
-  {
-   "id": "abo-online-2026-12-29",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T12:57:00+00:00",
-   "organisme": "Abo-Online",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Abo-Online : Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
-     "date": "2026-12-29"
-    }
    ]
   },
   {
@@ -1443,6 +1692,12 @@
      "source": "Bonjour la fuite",
      "url": "https://bonjourlafuite.eu.org/img/canal+.png",
      "date": "2026-12-29"
+    },
+    {
+     "titre": "Canal+ : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/canal+-2.png",
+     "date": "2026-12-31"
     }
    ],
    "donnees": [
@@ -1466,6 +1721,9 @@
      "url": "https://bonjourlafuite.eu.org/img/canal+.png",
      "technique": "T1199"
     }
+   ],
+   "refs": [
+    "20270101_canal"
    ]
   },
   {
@@ -1522,7 +1780,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T12:00:00+00:00",
    "organisme": "Latroupe",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1537,24 +1795,6 @@
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
-   ]
-  },
-  {
-   "id": "20261229-service-de-consultation-du-plan-cadastral",
-   "ref": "20261229_service_de_consultation_du_plan_cadastral",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T12:00:00+00:00",
-   "organisme": "Service de consultation du plan cadastral",
-   "secteur": "État",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Service de consultation du plan cadastral : données touchées : Données cadastrales",
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html",
-     "date": "2026-12-29",
-     "lu": 1
-    }
    ]
   },
   {
@@ -1601,8 +1841,63 @@
      "titre": "Grande Loge De France (GLDF) : Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     }
+   ]
+  },
+  {
+   "id": "fitness-park-2026-12-31",
+   "date": "2026-12-28",
+   "dernier": "2026-12-31T16:40:45+00:00",
+   "organisme": "Fitness Park",
+   "secteur": "Sport et associations",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Fitness Park : Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Fitness Park : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/fitness-park.png",
+     "date": "2026-12-28"
+    }
+   ],
+   "via": "Resamania",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "technique": "T1199"
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance",
+    "Commandes et contrats"
+   ],
+   "refs": [
+    "20270101_fitness_park"
+   ],
+   "anciens": [
+    "20270101-fitness-park"
    ]
   },
   {
@@ -1617,7 +1912,15 @@
      "titre": "Cadastre (DGFiP) : Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français et aux données des propriétaires",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 0
+    },
+    {
+     "titre": "Service de consultation du plan cadastral : données touchées : Données cadastrales",
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html",
+     "date": "2026-12-29",
+     "lu": 1
     }
    ],
    "siege": {
@@ -1625,7 +1928,13 @@
     "x": 51.2,
     "y": 25.2,
     "dep": "Paris"
-   }
+   },
+   "refs": [
+    "20261229_service_de_consultation_du_plan_cadastral"
+   ],
+   "anciens": [
+    "20261229-service-de-consultation-du-plan-cadastral"
+   ]
   },
   {
    "id": "campus-france-2026-12-28",
@@ -1639,7 +1948,8 @@
      "titre": "Campus France : Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     },
     {
      "titre": "France Alumni victime d’un vol de données personnelles",
@@ -1671,7 +1981,17 @@
      "titre": "Magnolia : Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
+     "technique": "T1190"
     }
    ]
   },
@@ -1687,7 +2007,8 @@
      "titre": "XEFI Grand Lyon : Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "lieu": "Lyon",
@@ -1714,7 +2035,8 @@
      "titre": "Lojii (Neoteem) : Cyberattaque dans l'immobilier : des adresses e-mail dérobées et de fausses demandes de paiement de loyers signalées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "via": "Neoteem",
@@ -1734,13 +2056,14 @@
    "dernier": "2026-12-28T15:41:00+00:00",
    "organisme": "GEODIS - Groupe SNCF",
    "secteur": "Transport",
-   "statut": "Signalé",
+   "statut": "Confirmé",
    "articles": [
     {
      "titre": "GEODIS - Groupe SNCF : Cyberattaque : des données de GEODIS dérobées chez son prestataire Basware",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "via": "Basware",
@@ -1795,7 +2118,8 @@
      "titre": "L'Union Sportive de Sartrouville : Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     },
     {
      "titre": "Union sportive de Sartrouville : données touchées : Nom, prénom, Adresse email, Numéro de téléphone, Date de naissance",
@@ -1956,13 +2280,17 @@
      "titre": "Ville de Yerres : Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "lieu": "Yerres",
    "x": 52.1,
    "y": 26.6,
-   "dep": "Essonne"
+   "dep": "Essonne",
+   "volume": {
+    "lignes": 273000
+   }
   },
   {
    "id": "deboisec-2026-12-27",
@@ -1976,7 +2304,8 @@
      "titre": "Deboisec : Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "via": "Arobases",
@@ -2009,7 +2338,8 @@
      "titre": "CMTRA : Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/cmtra-piratage-fuite-donnees-1779-mots-de-passe-my656jqxyrht8auzjwk",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ]
   },
@@ -2025,7 +2355,8 @@
      "titre": "Twimmo : Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "siege": {
@@ -2034,6 +2365,9 @@
     "y": 78.4,
     "dep": "Alpes-Maritimes",
     "annuaire": true
+   },
+   "volume": {
+    "lignes": 1200000
    }
   },
   {
@@ -2048,9 +2382,13 @@
      "titre": "Savoir Faire & Découverte : Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/savoir-faire-decouverte-piratage-50000-donnees-mots-de-passe-my644cq2r33ovivx5q",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 50000
+   }
   },
   {
    "id": "sephora-2026-12-27",
@@ -2072,7 +2410,8 @@
      "titre": "Sephora : Cyberattaque : Sephora alerte ses clients français après une fuite de données personnelles",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     },
     {
      "titre": "Séphora : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -2110,11 +2449,19 @@
      "titre": "Novencia : Cyberattaque : Novencia confirme une compromission de données personnelles",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     }
    ],
    "via": "Maileva",
    "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
+     "technique": "T1190"
+    },
     {
      "nom": "Prestataire piraté",
      "pirate": false,
@@ -2142,7 +2489,8 @@
      "titre": "Technology & Strategy : Cyberattaque : des données personnelles et des courriers du groupe Technology & Strategy exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     }
    ],
    "via": "Maileva",
@@ -2175,7 +2523,8 @@
      "titre": "Mr.Bricolage : Cyberattaque chez un prestataire de Mr.Bricolage : quelles données de vos achats ont été exposées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     },
     {
      "titre": "Mr Bricolage : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -2291,7 +2640,14 @@
      "titre": "SUEZ : Cyberattaque chez SUEZ : 29 portails web perturbés, votre commune est-elle concernée",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "lu": 1
+    },
+    {
+     "titre": "Suez : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/suez-2.png",
+     "date": "2026-12-31"
     }
    ],
    "siege": {
@@ -2300,7 +2656,10 @@
     "y": 24.9,
     "dep": "Hauts-de-Seine",
     "annuaire": true
-   }
+   },
+   "refs": [
+    "20270101_suez"
+   ]
   },
   {
    "id": "mairie-de-la-ciotat-2026-12-25",
@@ -2322,7 +2681,10 @@
    "lieu": "La Ciotat",
    "x": 74.4,
    "y": 83.2,
-   "dep": "Bouches-du-Rhône"
+   "dep": "Bouches-du-Rhône",
+   "volume": {
+    "go": 11.0
+   }
   },
   {
    "id": "20261226-hotel-grand-tetras",
@@ -2354,7 +2716,7 @@
    "date": "2026-12-25",
    "dernier": "2026-12-25T12:00:00+00:00",
    "organisme": "L’Essor de la Gendarmerie",
-   "secteur": "État",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2438,6 +2800,13 @@
      "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
      "date": "2026-12-30",
      "lu": 1
+    },
+    {
+     "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
+     "source": "Bonjour la fuite",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+     "date": "2026-12-24",
+     "lu": 0
     }
    ],
    "attaquants": [
@@ -2446,7 +2815,16 @@
      "source": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
     }
-   ]
+   ],
+   "refs": [
+    "20261226_antai"
+   ],
+   "anciens": [
+    "20261226-antai"
+   ],
+   "volume": {
+    "lignes": 2700000
+   }
   },
   {
    "id": "ville-de-lyon-2026-12-24",
@@ -2559,7 +2937,7 @@
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Ankama Shop",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2583,7 +2961,7 @@
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Heymondo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2600,37 +2978,12 @@
    ]
   },
   {
-   "id": "20261226-antai",
-   "ref": "20261226_antai",
-   "date": "2026-12-24",
-   "dernier": "2026-12-24T12:00:00+00:00",
-   "organisme": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI)",
-   "secteur": "État",
-   "statut": "Revendiqué",
-   "articles": [
-    {
-     "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
-     "source": "Bonjour la fuite",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-     "date": "2026-12-24",
-     "lu": 0
-    }
-   ],
-   "siege": {
-    "lieu": "Rennes",
-    "x": 24.6,
-    "y": 32.1,
-    "dep": "Ille-et-Vilaine",
-    "annuaire": true
-   }
-  },
-  {
    "id": "20261229-simulassur",
    "ref": "20261229_simulassur",
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Simulassur",
-   "secteur": "Éducation",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2845,7 +3198,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "Ikea",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3006,27 +3359,25 @@
    ]
   },
   {
-   "id": "commission-de-la-carte-de-presse-2026-12-22",
-   "date": "2026-12-22",
-   "dernier": "2026-12-22T16:12:45+00:00",
-   "organisme": "Commission de la carte de presse",
-   "secteur": "Médias",
-   "statut": "Signalé",
+   "id": "20270101-my-little-box",
+   "ref": "20270101_my_little_box",
+   "date": "2026-12-23",
+   "dernier": "2026-12-23T12:00:00+00:00",
+   "organisme": "My Little Box",
+   "secteur": "Autre",
+   "statut": "Confirmé",
    "articles": [
     {
-     "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
-     "source": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
-     "date": "2026-12-22",
-     "lu": 0
+     "titre": "My Little Box : données touchées : Adresse email, Mot de passe chiffré (🤷)",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/my-little-box.png",
+     "date": "2026-12-23"
     }
    ],
-   "siege": {
-    "lieu": "Paris",
-    "x": 51.2,
-    "y": 25.2,
-    "dep": "Paris"
-   }
+   "donnees": [
+    "E-mail",
+    "Mot de passe"
+   ]
   },
   {
    "id": "renault-2026-12-22",
@@ -3041,7 +3392,8 @@
      "titre": "Renault : Coordonnées et plaques d'immatriculation exposées chez un prestataire.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x",
-     "date": "2026-12-22"
+     "date": "2026-12-22",
+     "lu": 1
     }
    ],
    "siege": {
@@ -3187,7 +3539,7 @@
    "date": "2026-12-22",
    "dernier": "2026-12-22T12:00:00+00:00",
    "organisme": "On That Ass",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3247,12 +3599,88 @@
    ]
   },
   {
+   "id": "20270101-alumni-imt-nord-europe",
+   "ref": "20270101_alumni_imt_nord_europe",
+   "date": "2026-12-21",
+   "dernier": "2027-01-01T13:23:00+00:00",
+   "organisme": "Alumni IMT Nord Europe",
+   "secteur": "Éducation",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Alumni IMT Nord Europe : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/imt.png",
+     "date": "2026-12-21"
+    },
+    {
+     "titre": "IMT Nord Europe : IMT Nord Europe, des données personnelles d'anciens élèves potentiellement dérobées L'association des anciens élèves de l'école d'ingénieurs IMT Nord…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/imt-nord-europe-alumni-donnees-personnelles-prestataire-cnil-myd0x65w79793ol2tqd",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance"
+   ],
+   "anciens": [
+    "imt-nord-europe-2027-01-01"
+   ]
+  },
+  {
+   "id": "commission-de-la-carte-de-presse-2026-12-22",
+   "date": "2026-12-21",
+   "dernier": "2026-12-22T16:12:45+00:00",
+   "organisme": "Commission de la carte de presse",
+   "secteur": "Médias",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
+     "source": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
+     "date": "2026-12-22",
+     "lu": 0
+    },
+    {
+     "titre": "Commission de la carte d'identité des journalistes professionnels : données touchées : Noms, prénoms, noms d'usage, pseudonymes, Photos, Dates et lieux de naissance, Nationalité…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/ccijp.png",
+     "date": "2026-12-21"
+    }
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris"
+   },
+   "donnees": [
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance",
+    "Pièce d'identité"
+   ],
+   "refs": [
+    "20261222_commission_de_la_carte_d_identite_des_journalistes_professionnels"
+   ],
+   "anciens": [
+    "20261222-commission-de-la-carte-d-identite-des-journalistes-profession"
+   ]
+  },
+  {
    "id": "20261221-alphatango-dsac",
    "ref": "20261221_alphatango_dsac",
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "AlphaTango (Direction de la sécurité de l'aviation civile)",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3276,7 +3704,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Alternatives Économiques",
-   "secteur": "Sport et associations",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3492,30 +3920,6 @@
    ]
   },
   {
-   "id": "20261222-commission-de-la-carte-d-identite-des-journalistes-profession",
-   "ref": "20261222_commission_de_la_carte_d_identite_des_journalistes_professionnels",
-   "date": "2026-12-21",
-   "dernier": "2026-12-21T12:00:00+00:00",
-   "organisme": "Commission de la carte d'identité des journalistes professionnels",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Commission de la carte d'identité des journalistes professionnels : données touchées : Noms, prénoms, noms d'usage, pseudonymes, Photos, Dates et lieux de naissance, Nationalité…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ccijp.png",
-     "date": "2026-12-21"
-    }
-   ],
-   "donnees": [
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale",
-    "Date de naissance",
-    "Pièce d'identité"
-   ]
-  },
-  {
    "id": "20261222-trmnl",
    "ref": "20261222_trmnl",
    "date": "2026-12-21",
@@ -3673,6 +4077,36 @@
     "E-mail",
     "Nom et prénom",
     "Mot de passe"
+   ]
+  },
+  {
+   "id": "20270101-l-atrium-event",
+   "ref": "20270101_l_atrium_event",
+   "date": "2026-12-21",
+   "dernier": "2026-12-21T12:00:00+00:00",
+   "organisme": "L’Atrium Event",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "L’Atrium Event : données touchées : Adresse email",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/atrium-event.png",
+     "date": "2026-12-21"
+    }
+   ],
+   "donnees": [
+    "E-mail"
+   ],
+   "via": "Neoteem",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/atrium-event.png",
+     "technique": "T1199"
+    }
    ]
   },
   {
@@ -4024,7 +4458,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "alwaysdata",
-   "secteur": "Industrie et services",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "resume": "Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
    "articles": [
@@ -4032,7 +4466,8 @@
      "titre": "alwaysdata : Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
-     "date": "2026-12-18"
+     "date": "2026-12-18",
+     "lu": 1
     },
     {
      "titre": "alwaysdata : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -4057,6 +4492,15 @@
    },
    "refs": [
     "20261218_alwaysdata"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -4326,7 +4770,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Club Med",
-   "secteur": "Sport et associations",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4492,7 +4936,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Domifa",
-   "secteur": "Collectivité",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5709,7 +6153,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "Haix",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6007,7 +6451,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Quad Lock",
-   "secteur": "Numérique",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6329,7 +6773,7 @@
    "date": "2026-12-07",
    "dernier": "2026-12-07T12:00:00+00:00",
    "organisme": "Montbell",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6350,7 +6794,7 @@
    "date": "2026-12-06",
    "dernier": "2026-12-06T12:00:00+00:00",
    "organisme": "Avatacar",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6413,7 +6857,7 @@
    "date": "2026-12-05",
    "dernier": "2026-12-05T12:00:00+00:00",
    "organisme": "Eve Online",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6498,7 +6942,10 @@
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/scarlettgroup"
     }
-   ]
+   ],
+   "volume": {
+    "go": 30.0
+   }
   },
   {
    "id": "gironde-numerique-2026-12-04",
@@ -6533,7 +6980,10 @@
    ],
    "refs": [
     "20261204_gironde_numerique"
-   ]
+   ],
+   "volume": {
+    "go": 1700.0
+   }
   },
   {
    "id": "20261204-coupon-network",
@@ -6541,7 +6991,7 @@
    "date": "2026-12-04",
    "dernier": "2026-12-04T12:00:00+00:00",
    "organisme": "Coupon Network",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6588,7 +7038,7 @@
    "date": "2026-12-04",
    "dernier": "2026-12-04T12:00:00+00:00",
    "organisme": "Yazio",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6652,7 +7102,14 @@
      "lu": 1
     }
    ],
-   "personnes": 433490
+   "personnes": 433490,
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20261209-lendahand",
@@ -6833,7 +7290,14 @@
      "url": "https://bonjourlafuite.eu.org/img/devesset.png",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Devesset",
+    "x": 65.27,
+    "y": 63.98,
+    "dep": "Ardèche",
+    "annuaire": true
+   }
   },
   {
    "id": "20261201-eurexpo-lyon",
@@ -6932,7 +7396,14 @@
      "url": "https://bonjourlafuite.eu.org/img/pourquoi-docteur.png",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Nanterre",
+    "x": 50.2,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261201-saint-agreve",
@@ -7158,7 +7629,14 @@
      "url": "https://bonjourlafuite.eu.org/img/sncf-optim-services.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Denis",
+    "x": 51.2,
+    "y": 24.4,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20261219-la-clusaz",
@@ -7192,7 +7670,14 @@
      "url": "https://bonjourlafuite.eu.org/img/la-clusaz.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "La Clusaz",
+    "x": 79.1,
+    "y": 54.9,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20261222-les-saisies",
@@ -7260,7 +7745,14 @@
      "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montrouge",
+    "x": 50.9,
+    "y": 25.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-direct-optic",
@@ -7315,7 +7807,14 @@
     "IBAN ou carte bancaire",
     "Numéro de sécurité sociale",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Levallois-Perret",
+    "x": 50.8,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-institut-national-du-cancer",
@@ -7323,7 +7822,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Institut National du Cancer",
-   "secteur": "Éducation",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7337,7 +7836,14 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Boulogne-Billancourt",
+    "x": 50.5,
+    "y": 25.4,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-kubii",
@@ -7363,7 +7869,14 @@
     "Date de naissance",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Dardilly",
+    "x": 67.6,
+    "y": 56.4,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261202-macompta-fr",
@@ -7380,7 +7893,14 @@
      "url": "https://bonjourlafuite.eu.org/img/macompta.jpeg",
      "date": "2026-11-30"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lagord",
+    "x": 27.1,
+    "y": 52.0,
+    "dep": "Charente-Maritime",
+    "annuaire": true
+   }
   },
   {
    "id": "20261204-naolib",
@@ -7459,7 +7979,14 @@
     "Téléphone",
     "Adresse postale",
     "Numéro de sécurité sociale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nice",
+    "x": 86.0,
+    "y": 77.2,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20261203-murano",
@@ -7510,7 +8037,7 @@
    "date": "2026-11-28",
    "dernier": "2026-11-28T12:00:00+00:00",
    "organisme": "CominGaïa",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7524,7 +8051,14 @@
     "Nom et prénom",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Maussane-les-Alpilles",
+    "x": 68.4,
+    "y": 77.8,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261216-bebe9",
@@ -7557,7 +8091,7 @@
    "date": "2026-11-27",
    "dernier": "2026-11-27T12:00:00+00:00",
    "organisme": "Change Vivienne",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7573,7 +8107,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-electro-depot",
@@ -7680,7 +8221,14 @@
     "Adresse postale",
     "Date de naissance",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-olympique-lyonnais",
@@ -7821,7 +8369,7 @@
    "date": "2026-11-24",
    "dernier": "2026-11-24T12:00:00+00:00",
    "organisme": "Go Tronic",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7837,7 +8385,14 @@
     "Téléphone",
     "Adresse postale",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Blagny",
+    "x": 69.4,
+    "y": 17.1,
+    "dep": "Ardennes",
+    "annuaire": true
+   }
   },
   {
    "id": "20261124-locservice",
@@ -7942,7 +8497,7 @@
    "date": "2026-11-22",
    "dernier": "2026-11-22T12:00:00+00:00",
    "organisme": "Septeo",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7951,7 +8506,14 @@
      "url": "https://bonjourlafuite.eu.org/img/septeo.png",
      "date": "2026-11-22"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lattes",
+    "x": 62.0,
+    "y": 79.5,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20261120-seazon",
@@ -7959,7 +8521,7 @@
    "date": "2026-11-20",
    "dernier": "2026-11-20T12:00:00+00:00",
    "organisme": "Seazon",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8001,7 +8563,7 @@
    "date": "2026-11-20",
    "dernier": "2026-11-20T12:00:00+00:00",
    "organisme": "Pagès",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8106,7 +8668,14 @@
      "url": "https://bonjourlafuite.eu.org/img/snowleader.png",
      "date": "2026-11-18"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Epagny Metz-Tessy",
+    "x": 76.7,
+    "y": 54.7,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20261117-contabo",
@@ -8124,7 +8693,14 @@
      "date": "2026-11-17",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lauterbourg",
+    "x": 89.0,
+    "y": 22.7,
+    "dep": "Bas-Rhin",
+    "annuaire": true
+   }
   },
   {
    "id": "20261116-ipsos",
@@ -8150,7 +8726,7 @@
    },
    "attaquants": [
     {
-     "nom": "qilin",
+     "nom": "Qilin",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/qilin"
     }
@@ -8162,7 +8738,7 @@
    "date": "2026-11-16",
    "dernier": "2026-11-16T12:00:00+00:00",
    "organisme": "La fabrique à filets",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8374,7 +8950,7 @@
    "date": "2026-11-14",
    "dernier": "2026-11-14T12:00:00+00:00",
    "organisme": "Securitest",
-   "secteur": "Sport et associations",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8397,7 +8973,7 @@
    "date": "2026-11-13",
    "dernier": "2026-11-13T12:00:00+00:00",
    "organisme": "CDJapan",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -8422,7 +8998,7 @@
    "date": "2026-11-13",
    "dernier": "2026-11-13T12:00:00+00:00",
    "organisme": "Entre Bièvre et Rhône",
-   "secteur": "Sport et associations",
+   "secteur": "Collectivité",
    "statut": "Signalé",
    "articles": [
     {
@@ -8489,7 +9065,14 @@
      "url": "https://bonjourlafuite.eu.org/img/2026-11-12-i3r.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montauban",
+    "x": 43.9,
+    "y": 74.9,
+    "dep": "Tarn-et-Garonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261112-macif",
@@ -8562,7 +9145,7 @@
    "date": "2026-11-12",
    "dernier": "2026-11-12T12:00:00+00:00",
    "organisme": "Ninkasi",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8578,7 +9161,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bergues",
+    "x": 51.8,
+    "y": 3.5,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261111-effy",
@@ -8705,7 +9295,14 @@
    "donnees": [
     "E-mail",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Mireval",
+    "x": 61.3,
+    "y": 80.1,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20261110-bricodepot",
@@ -8713,7 +9310,7 @@
    "date": "2026-11-10",
    "dernier": "2026-11-10T12:00:00+00:00",
    "organisme": "Brico Dépôt",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -8739,7 +9336,14 @@
      "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276",
      "technique": "T1190"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Longpont-sur-Orge",
+    "x": 50.8,
+    "y": 27.4,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261110-grim",
@@ -8813,7 +9417,14 @@
     "Adresse postale",
     "Pièce d'identité",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261117-nord-chauffage-services",
@@ -8821,7 +9432,7 @@
    "date": "2026-11-09",
    "dernier": "2026-11-09T12:00:00+00:00",
    "organisme": "Nord Chauffage Services",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8836,7 +9447,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Wambrechies",
+    "x": 55.6,
+    "y": 6.4,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261124-tsume-art",
@@ -8844,7 +9462,7 @@
    "date": "2026-11-09",
    "dernier": "2026-11-09T12:00:00+00:00",
    "organisme": "Tsume Art",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8942,7 +9560,14 @@
      "date": "2026-11-08",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Fuveau",
+    "x": 73.9,
+    "y": 80.3,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261118-chargemap",
@@ -9190,7 +9815,7 @@
    "date": "2026-11-05",
    "dernier": "2026-11-05T12:00:00+00:00",
    "organisme": "Grand Paris Grand Est",
-   "secteur": "Sport et associations",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9200,15 +9825,12 @@
      "date": "2026-11-05"
     }
    ],
-   "lieu": "Paris",
-   "x": 51.2,
-   "y": 25.2,
    "donnees": [
     "E-mail",
     "Téléphone"
    ],
    "via": "SEPUR",
-   "dep": "Paris",
+   "dep": "Seine-Saint-Denis",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -9217,7 +9839,10 @@
      "url": "https://bonjourlafuite.eu.org/img/grand-paris-grand-est.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "lieu": "Noisy-le-Grand",
+   "x": 52.5,
+   "y": 25.3
   },
   {
    "id": "20261124-direction-generale-de-l-aviation-civile",
@@ -9272,7 +9897,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261107-smartbox",
@@ -9321,7 +9953,7 @@
    "date": "2026-11-03",
    "dernier": "2026-11-03T12:00:00+00:00",
    "organisme": "Flandre Opale Habitat",
-   "secteur": "Sport et associations",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9440,7 +10072,7 @@
    "date": "2026-10-30",
    "dernier": "2026-10-30T12:00:00+00:00",
    "organisme": "La halle du sommeil",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9592,7 +10224,7 @@
    "date": "2026-10-24",
    "dernier": "2026-10-24T12:00:00+00:00",
    "organisme": "Alliance Police Nationale",
-   "secteur": "État",
+   "secteur": "Sport et associations",
    "statut": "Signalé",
    "articles": [
     {
@@ -9626,7 +10258,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "La Garenne-Colombes",
+    "x": 50.5,
+    "y": 24.7,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261023-la-compagnie-des-sens",
@@ -9720,7 +10359,14 @@
    "donnees": [
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261022-printerpix",
@@ -9752,7 +10398,7 @@
    "date": "2026-10-22",
    "dernier": "2026-10-22T12:00:00+00:00",
    "organisme": "Luanti",
-   "secteur": "Sport et associations",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -9793,7 +10439,10 @@
      "date": "2026-10-21",
      "lu": 1
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 10000000
+   }
   },
   {
    "id": "20261023-i-cad",
@@ -9801,7 +10450,7 @@
    "date": "2026-10-21",
    "dernier": "2026-10-21T12:00:00+00:00",
    "organisme": "I-CAD",
-   "secteur": "Éducation",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9822,7 +10471,7 @@
    "date": "2026-10-20",
    "dernier": "2026-10-20T12:00:00+00:00",
    "organisme": "Love and vibes",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9877,7 +10526,14 @@
    ],
    "donnees": [
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261017-diocese-92",
@@ -9925,7 +10581,7 @@
    "date": "2026-10-16",
    "dernier": "2026-10-16T12:00:00+00:00",
    "organisme": "Y8",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9939,6 +10595,43 @@
     "Nom et prénom",
     "Date de naissance",
     "Mot de passe"
+   ]
+  },
+  {
+   "id": "abo-online-2026-12-29",
+   "date": "2026-10-15",
+   "dernier": "2026-12-29T12:57:00+00:00",
+   "organisme": "Abo-Online",
+   "secteur": "Médias",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Abo-Online : Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
+     "date": "2026-12-29",
+     "lu": 1
+    },
+    {
+     "titre": "Abo Online : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/abo-online.png",
+     "date": "2026-10-15"
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "IBAN ou carte bancaire",
+    "Commandes et contrats"
+   ],
+   "refs": [
+    "20261229_abo_online"
+   ],
+   "anciens": [
+    "20261229-abo-online"
    ]
   },
   {
@@ -9979,7 +10672,7 @@
    "date": "2026-10-15",
    "dernier": "2026-10-15T12:00:00+00:00",
    "organisme": "Thule",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9992,31 +10685,6 @@
    "donnees": [
     "E-mail",
     "Nom et prénom",
-    "Commandes et contrats"
-   ]
-  },
-  {
-   "id": "20261229-abo-online",
-   "ref": "20261229_abo_online",
-   "date": "2026-10-15",
-   "dernier": "2026-10-15T12:00:00+00:00",
-   "organisme": "Abo Online",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Abo Online : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/abo-online.png",
-     "date": "2026-10-15"
-    }
-   ],
-   "donnees": [
-    "E-mail",
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale",
-    "IBAN ou carte bancaire",
     "Commandes et contrats"
    ]
   },
@@ -10069,7 +10737,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "ASOS",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10089,7 +10757,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "Distinxion",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10277,7 +10945,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Voiron",
+    "x": 73.4,
+    "y": 60.7,
+    "dep": "Isère",
+    "annuaire": true
+   }
   },
   {
    "id": "20261008-trainme",
@@ -10285,7 +10960,7 @@
    "date": "2026-10-08",
    "dernier": "2026-10-08T12:00:00+00:00",
    "organisme": "TrainMe",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10306,11 +10981,18 @@
    ],
    "attaquants": [
     {
-     "nom": "direwolf",
+     "nom": "Dire Wolf",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/direwolf"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Mandé",
+    "x": 51.6,
+    "y": 25.4,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261007-cnam",
@@ -10365,7 +11047,7 @@
    "date": "2026-10-07",
    "dernier": "2026-10-07T12:00:00+00:00",
    "organisme": "Swedish Fit",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10405,7 +11087,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-hesperide",
@@ -10428,7 +11117,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Agen",
+    "x": 38.7,
+    "y": 72.9,
+    "dep": "Lot-et-Garonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-maileva",
@@ -10436,7 +11132,7 @@
    "date": "2026-10-06",
    "dernier": "2026-10-06T12:00:00+00:00",
    "organisme": "Maileva",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10462,7 +11158,14 @@
      "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279",
      "technique": "T1190"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Ivry-sur-Seine",
+    "x": 51.4,
+    "y": 25.6,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-mgel",
@@ -10547,7 +11250,14 @@
      "url": "https://bonjourlafuite.eu.org/img/hauts-de-france.jpg",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lille",
+    "x": 55.7,
+    "y": 6.9,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261002-rue-du-commerce",
@@ -10643,7 +11353,7 @@
    "date": "2026-10-01",
    "dernier": "2026-10-01T12:00:00+00:00",
    "organisme": "IndieGala",
-   "secteur": "Banque et assurance",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10731,7 +11441,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "Cookson-CLAL",
-   "secteur": "Banque et assurance",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10796,7 +11506,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "Scribd",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -10814,7 +11524,7 @@
    "date": "2026-09-29",
    "dernier": "2026-09-29T12:00:00+00:00",
    "organisme": "Aqua Store",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10848,7 +11558,7 @@
    "date": "2026-09-28",
    "dernier": "2026-09-28T12:00:00+00:00",
    "organisme": "Factuali (VosFactures.fr)",
-   "secteur": "Banque et assurance",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -10889,7 +11599,14 @@
      "url": "https://bonjourlafuite.eu.org/img/plurelya.png",
      "date": "2026-09-28"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lille",
+    "x": 55.7,
+    "y": 6.9,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-cabinet-ophtalmologique-des-jacobins",
@@ -11076,7 +11793,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lisses",
+    "x": 51.6,
+    "y": 27.8,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260922-paymium",
@@ -11109,7 +11833,14 @@
      "url": "https://bonjourlafuite.eu.org/img/paymium.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Boulogne-Billancourt",
+    "x": 50.5,
+    "y": 25.4,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260921-academie-de-creteil",
@@ -11199,7 +11930,14 @@
     "Adresse postale",
     "Date de naissance",
     "Numéro de sécurité sociale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260918-total-energies",
@@ -11207,7 +11945,7 @@
    "date": "2026-09-18",
    "dernier": "2026-09-18T12:00:00+00:00",
    "organisme": "Total Énergies",
-   "secteur": "Banque et assurance",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11279,7 +12017,14 @@
    ],
    "refs": [
     "20261023_point_vision"
-   ]
+   ],
+   "siege": {
+    "lieu": "Rodez",
+    "x": 52.5,
+    "y": 71.5,
+    "dep": "Aveyron",
+    "annuaire": true
+   }
   },
   {
    "id": "20260914-bouteilles-et-bocaux",
@@ -11339,7 +12084,7 @@
    "date": "2026-09-13",
    "dernier": "2026-09-13T12:00:00+00:00",
    "organisme": "Digit Re Group",
-   "secteur": "Autre",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11362,7 +12107,14 @@
    ],
    "refs": [
     "20261004_digit_re_group"
-   ]
+   ],
+   "siege": {
+    "lieu": "Castelnau-le-Lez",
+    "x": 62.0,
+    "y": 78.8,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20260913-naturabuy",
@@ -11386,7 +12138,14 @@
     "Téléphone",
     "Adresse postale",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260912-revolut",
@@ -11490,7 +12249,14 @@
     "E-mail",
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Créteil",
+    "x": 51.9,
+    "y": 25.9,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260908-association-des-maires-de-france",
@@ -11526,7 +12292,7 @@
    "date": "2026-09-08",
    "dernier": "2026-09-08T12:00:00+00:00",
    "organisme": "Répar'stores",
-   "secteur": "Sport et associations",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11566,6 +12332,10 @@
     "x": 44.4,
     "y": 79.1,
     "dep": "Haute-Garonne"
+   },
+   "volume": {
+    "lignes": 13446,
+    "go": 1.22
    }
   },
   {
@@ -11574,7 +12344,7 @@
    "date": "2026-09-03",
    "dernier": "2026-09-03T12:00:00+00:00",
    "organisme": "LiveTrail",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11619,7 +12389,7 @@
    "date": "2026-09-02",
    "dernier": "2026-09-02T12:00:00+00:00",
    "organisme": "Snexi",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11634,7 +12404,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Tours",
+    "x": 40.1,
+    "y": 40.1,
+    "dep": "Indre-et-Loire",
+    "annuaire": true
+   }
   },
   {
    "id": "20260901-agiris",
@@ -11642,7 +12419,7 @@
    "date": "2026-09-01",
    "dernier": "2026-09-01T12:00:00+00:00",
    "organisme": "Agiris",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11694,7 +12471,7 @@
    "date": "2026-09-01",
    "dernier": "2026-09-01T12:00:00+00:00",
    "organisme": "Armurerie Centrale",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11735,7 +12512,14 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Ivry-sur-Seine",
+    "x": 51.4,
+    "y": 25.6,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260828-freres-toque",
@@ -11759,7 +12543,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Angers",
+    "x": 31.7,
+    "y": 39.0,
+    "dep": "Maine-et-Loire",
+    "annuaire": true
+   }
   },
   {
    "id": "20260826-easypara",
@@ -11811,7 +12602,7 @@
    "date": "2026-08-23",
    "dernier": "2026-08-23T12:00:00+00:00",
    "organisme": "Solimut",
-   "secteur": "Éducation",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -11846,7 +12637,14 @@
      "lu": 0
     }
    ],
-   "personnes": 8000000
+   "personnes": 8000000,
+   "siege": {
+    "lieu": "Le Soler",
+    "x": 54.1,
+    "y": 88.7,
+    "dep": "Pyrénées-Orientales",
+    "annuaire": true
+   }
   },
   {
    "id": "20260820-sport-2000",
@@ -12012,7 +12810,14 @@
    ],
    "donnees": [
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Annecy",
+    "x": 77.0,
+    "y": 55.0,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20260816-samboat",
@@ -12020,7 +12825,7 @@
    "date": "2026-08-16",
    "dernier": "2026-08-16T12:00:00+00:00",
    "organisme": "SamBoat",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12055,7 +12860,14 @@
    ],
    "donnees": [
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Boulogne-Billancourt",
+    "x": 50.5,
+    "y": 25.4,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260813-france-vae",
@@ -12111,7 +12923,7 @@
    "date": "2026-08-12",
    "dernier": "2026-08-12T12:00:00+00:00",
    "organisme": "Actis Location",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12127,7 +12939,14 @@
     "Téléphone",
     "IBAN ou carte bancaire",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Herblain",
+    "x": 24.3,
+    "y": 41.3,
+    "dep": "Loire-Atlantique",
+    "annuaire": true
+   }
   },
   {
    "id": "20260812-clenet",
@@ -12257,7 +13076,14 @@
      "url": "https://bonjourlafuite.eu.org/img/steam.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montpellier",
+    "x": 61.8,
+    "y": 79.1,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20260809-greengo",
@@ -12265,7 +13091,7 @@
    "date": "2026-08-09",
    "dernier": "2026-08-09T12:00:00+00:00",
    "organisme": "GreenGo",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12320,7 +13146,14 @@
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/anubis"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Tours",
+    "x": 40.1,
+    "y": 40.1,
+    "dep": "Indre-et-Loire",
+    "annuaire": true
+   }
   },
   {
    "id": "20260807-bloctel",
@@ -12422,7 +13255,7 @@
    "date": "2026-08-01",
    "dernier": "2026-08-01T12:00:00+00:00",
    "organisme": "Resamania",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12544,7 +13377,7 @@
    "date": "2026-07-29",
    "dernier": "2026-07-29T12:00:00+00:00",
    "organisme": "Mistertemp' group (MisterTemp', Aquila RH, Lynx RH, Vitalis Médical)",
-   "secteur": "Santé",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12566,7 +13399,7 @@
    "date": "2026-07-29",
    "dernier": "2026-07-29T12:00:00+00:00",
    "organisme": "Vitalis Médical",
-   "secteur": "Santé",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12605,7 +13438,14 @@
     "Adresse postale",
     "Date de naissance",
     "Numéro de sécurité sociale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20260722-france-casse",
@@ -12613,7 +13453,7 @@
    "date": "2026-07-22",
    "dernier": "2026-07-22T12:00:00+00:00",
    "organisme": "France Casse",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12629,7 +13469,14 @@
     "Téléphone",
     "Adresse postale",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Jons",
+    "x": 69.8,
+    "y": 56.3,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20260717-madecostore",
@@ -12637,7 +13484,7 @@
    "date": "2026-07-17",
    "dernier": "2026-07-17T12:00:00+00:00",
    "organisme": "Madécostore",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12697,7 +13544,7 @@
    "date": "2026-07-13",
    "dernier": "2026-07-13T12:00:00+00:00",
    "organisme": "Véto Avenue",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -12749,7 +13596,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lamotte-Beuvron",
+    "x": 49.0,
+    "y": 38.1,
+    "dep": "Loir-et-Cher",
+    "annuaire": true
+   }
   },
   {
    "id": "20260710-skolae",
@@ -12897,7 +13751,14 @@
      "url": "https://bonjourlafuite.eu.org/espaces-atypiques.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260706-framework",
@@ -12951,7 +13812,14 @@
     "Nom et prénom",
     "Téléphone",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260702-red-by-sfr",
@@ -13040,7 +13908,14 @@
      "url": "https://bonjourlafuite.eu.org/img/spiko.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260701-armurerie-lavaux",
@@ -13063,7 +13938,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Neufchâteau",
+    "x": 73.1,
+    "y": 30.0,
+    "dep": "Vosges",
+    "annuaire": true
+   }
   },
   {
    "id": "20260630-direction-generale-des-finances-publiques",
@@ -13163,7 +14045,14 @@
     "Téléphone",
     "Adresse postale",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260622-federation-sportive-de-la-police-nationale",
@@ -13242,7 +14131,7 @@
    "date": "2026-06-18",
    "dernier": "2026-06-18T12:00:00+00:00",
    "organisme": "Axeo Services",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -13409,7 +14298,7 @@
    "date": "2026-06-15",
    "dernier": "2026-06-15T12:00:00+00:00",
    "organisme": "MesVaccins.net",
-   "secteur": "Sport et associations",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -13505,7 +14394,7 @@
    "date": "2026-06-11",
    "dernier": "2026-06-11T12:00:00+00:00",
    "organisme": "Beam MP",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -13552,7 +14441,14 @@
      "url": "https://bonjourlafuite.eu.org/img/mutuelle-entrain.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Marseille",
+    "x": 72.8,
+    "y": 81.6,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20260609-fossier",
@@ -13560,7 +14456,7 @@
    "date": "2026-06-09",
    "dernier": "2026-06-09T12:00:00+00:00",
    "organisme": "Fossier",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -13602,7 +14498,7 @@
    },
    "attaquants": [
     {
-     "nom": "thegentlemen",
+     "nom": "The Gentlemen",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/thegentlemen"
     }
@@ -13667,7 +14563,14 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260603-apivia",
@@ -13700,7 +14603,14 @@
      "url": "https://bonjourlafuite.eu.org/img/apivia.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Narbonne",
+    "x": 55.6,
+    "y": 83.5,
+    "dep": "Aude",
+    "annuaire": true
+   }
   },
   {
    "id": "20260603-generali",
@@ -13921,7 +14831,7 @@
    "date": "2026-06-01",
    "dernier": "2026-06-01T12:00:00+00:00",
    "organisme": "Carvivo",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -13935,7 +14845,14 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260601-poulpiquet-immobilier",
@@ -14020,7 +14937,7 @@
    "date": "2026-05-29",
    "dernier": "2026-05-29T12:00:00+00:00",
    "organisme": "IRP Auto",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14121,7 +15038,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Échirolles",
+    "x": 74.4,
+    "y": 62.9,
+    "dep": "Isère",
+    "annuaire": true
+   }
   },
   {
    "id": "20260524-aesio",
@@ -14286,7 +15210,14 @@
      "url": "https://bonjourlafuite.eu.org/img/mba.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Jacques-de-la-Lande",
+    "x": 24.2,
+    "y": 32.5,
+    "dep": "Ille-et-Vilaine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260524-sanergi-ieg",
@@ -14360,7 +15291,7 @@
    "date": "2026-05-24",
    "dernier": "2026-05-24T12:00:00+00:00",
    "organisme": "Vivinter",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14484,7 +15415,7 @@
    "date": "2026-05-22",
    "dernier": "2026-05-22T12:00:00+00:00",
    "organisme": "Camping Car Plus",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14558,7 +15489,7 @@
    "date": "2026-05-21",
    "dernier": "2026-05-21T12:00:00+00:00",
    "organisme": "Néméa",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -14612,7 +15543,7 @@
    "date": "2026-05-18",
    "dernier": "2026-05-18T12:00:00+00:00",
    "organisme": "Largo",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14714,7 +15645,7 @@
    "date": "2026-05-14",
    "dernier": "2026-05-14T12:00:00+00:00",
    "organisme": "La france du nord au sud (Maeva)",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14729,7 +15660,14 @@
     "Téléphone",
     "Date de naissance",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260512-kiosque-famille-de-la-ville-de-roubaix",
@@ -14775,7 +15713,14 @@
    ],
    "donnees": [
     "E-mail"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260511-once-for-all",
@@ -14783,7 +15728,7 @@
    "date": "2026-05-11",
    "dernier": "2026-05-11T12:00:00+00:00",
    "organisme": "Once for all",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14829,7 +15774,14 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260509-ville-de-roubaix",
@@ -15039,7 +15991,7 @@
    "date": "2026-04-30",
    "dernier": "2026-04-30T12:00:00+00:00",
    "organisme": "Ankama",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15061,7 +16013,7 @@
    "date": "2026-04-30",
    "dernier": "2026-04-30T12:00:00+00:00",
    "organisme": "Umanens",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15081,7 +16033,14 @@
     "Pièce d'identité",
     "Numéro de sécurité sociale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260429-metropole-de-bordeaux",
@@ -15220,7 +16179,7 @@
    "date": "2026-04-25",
    "dernier": "2026-04-25T12:00:00+00:00",
    "organisme": "Céram Décor",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15282,7 +16241,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Maisons-Alfort",
+    "x": 51.7,
+    "y": 25.7,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260424-systeme-u",
@@ -15319,7 +16285,7 @@
    "date": "2026-04-23",
    "dernier": "2026-04-23T12:00:00+00:00",
    "organisme": "My Piscine",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15440,7 +16406,14 @@
      "url": "https://bonjourlafuite.eu.org/img/bazar-manga.png",
      "date": "2026-04-17"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Boissy-Saint-Léger",
+    "x": 52.2,
+    "y": 26.3,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260417-brit-hotel",
@@ -15498,7 +16471,14 @@
      "url": "https://bonjourlafuite.eu.org/img/moulin-roty.png",
      "date": "2026-04-17"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Nort-sur-Erdre",
+    "x": 25.4,
+    "y": 39.0,
+    "dep": "Loire-Atlantique",
+    "annuaire": true
+   }
   },
   {
    "id": "20260416-police-nationale",
@@ -15584,7 +16564,14 @@
     "Adresse postale",
     "Date de naissance",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Wasquehal",
+    "x": 56.2,
+    "y": 6.5,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20260413-chateau-royal-de-blois-maison-de-la-magie",
@@ -15592,7 +16579,7 @@
    "date": "2026-04-13",
    "dernier": "2026-04-13T12:00:00+00:00",
    "organisme": "Chateau royal de Blois / Maison de la Magie",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15737,7 +16724,7 @@
    "date": "2026-04-10",
    "dernier": "2026-04-10T12:00:00+00:00",
    "organisme": "Easy Lounge",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -15753,7 +16740,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nice",
+    "x": 86.0,
+    "y": 77.2,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20260410-ensai-network",
@@ -15996,7 +16990,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20260404-contrat-d-integration-republicaine",
@@ -16040,7 +17041,14 @@
    "donnees": [
     "Nom et prénom"
    ],
-   "personnes": 50000
+   "personnes": 50000,
+   "siege": {
+    "lieu": "Marcoussis",
+    "x": 50.4,
+    "y": 27.4,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260404-la-quiberonnaise",
@@ -16048,7 +17056,7 @@
    "date": "2026-04-04",
    "dernier": "2026-04-04T12:00:00+00:00",
    "organisme": "La Quiberonnaise",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16063,7 +17071,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Quiberon",
+    "x": 14.6,
+    "y": 37.9,
+    "dep": "Morbihan",
+    "annuaire": true
+   }
   },
   {
    "id": "20260403-or-en-cash",
@@ -16086,7 +17101,14 @@
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260402-gold-union",
@@ -16094,7 +17116,7 @@
    "date": "2026-04-02",
    "dernier": "2026-04-02T12:00:00+00:00",
    "organisme": "Gold Union",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16131,7 +17153,14 @@
    "donnees": [
     "E-mail",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Boulogne-Billancourt",
+    "x": 50.5,
+    "y": 25.4,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260401-force-ouvriere",
@@ -16264,7 +17293,7 @@
    "date": "2026-03-30",
    "dernier": "2026-03-30T12:00:00+00:00",
    "organisme": "GDQuest",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16301,7 +17330,14 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 3000000
+   "personnes": 3000000,
+   "siege": {
+    "lieu": "Cherbourg-en-Cotentin",
+    "x": 25.8,
+    "y": 16.4,
+    "dep": "Manche",
+    "annuaire": true
+   }
   },
   {
    "id": "20260327-allo-pneus",
@@ -16333,7 +17369,7 @@
    "date": "2026-03-27",
    "dernier": "2026-03-27T12:00:00+00:00",
    "organisme": "Système d’Information sur les Armes",
-   "secteur": "Éducation",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16355,7 +17391,7 @@
    "date": "2026-03-27",
    "dernier": "2026-03-27T12:00:00+00:00",
    "organisme": "Server Part Deals",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16387,7 +17423,7 @@
    "date": "2026-03-26",
    "dernier": "2026-03-26T12:00:00+00:00",
    "organisme": "Airsoft Entrepot",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16403,7 +17439,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Melesse",
+    "x": 24.5,
+    "y": 31.0,
+    "dep": "Ille-et-Vilaine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260326-les-champs-libres",
@@ -16411,7 +17454,7 @@
    "date": "2026-03-26",
    "dernier": "2026-03-26T12:00:00+00:00",
    "organisme": "Les Champs Libres",
-   "secteur": "Autre",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16480,7 +17523,7 @@
    "date": "2026-03-24",
    "dernier": "2026-03-24T12:00:00+00:00",
    "organisme": "Crunchyroll",
-   "secteur": "Banque et assurance",
+   "secteur": "Médias",
    "statut": "Signalé",
    "articles": [
     {
@@ -16510,7 +17553,14 @@
      "source": "Bonjour la fuite",
      "url": "https://www.tomsguide.fr/piratage-de-crunchyroll-des-cartes-bancaires-de-clients-seraient-compromises/"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260324-education-nationale",
@@ -16590,7 +17640,14 @@
    "donnees": [
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nice",
+    "x": 86.0,
+    "y": 77.2,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20260324-metropole-marseille-provence",
@@ -16618,7 +17675,7 @@
    "date": "2026-03-23",
    "dernier": "2026-03-23T12:00:00+00:00",
    "organisme": "I-Cad",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Signalé",
    "articles": [
     {
@@ -16639,7 +17696,7 @@
    "date": "2026-03-21",
    "dernier": "2026-03-21T12:00:00+00:00",
    "organisme": "Enseignement Catholique",
-   "secteur": "Commerce",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16673,7 +17730,14 @@
      "date": "2026-03-20",
      "lu": 0
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260318-mingat",
@@ -16681,7 +17745,7 @@
    "date": "2026-03-18",
    "dernier": "2026-03-18T12:00:00+00:00",
    "organisme": "Mingat",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -16693,7 +17757,7 @@
    ],
    "attaquants": [
     {
-     "nom": "akira",
+     "nom": "Akira",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/akira"
     }
@@ -16762,7 +17826,7 @@
    "date": "2026-03-17",
    "dernier": "2026-03-17T12:00:00+00:00",
    "organisme": "Pierre Hermé",
-   "secteur": "Banque et assurance",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16776,7 +17840,14 @@
     "E-mail",
     "Nom et prénom",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260316-mileade",
@@ -16784,7 +17855,7 @@
    "date": "2026-03-16",
    "dernier": "2026-03-16T12:00:00+00:00",
    "organisme": "Miléade",
-   "secteur": "Collectivité",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -16798,7 +17869,14 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Brioude",
+    "x": 58.2,
+    "y": 61.8,
+    "dep": "Haute-Loire",
+    "annuaire": true
+   }
   },
   {
    "id": "20260312-medoucine",
@@ -16859,7 +17937,14 @@
     "Nom et prénom",
     "Téléphone",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Toulouse",
+    "x": 44.4,
+    "y": 79.1,
+    "dep": "Haute-Garonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260310-vivaticket",
@@ -16880,7 +17965,14 @@
    "donnees": [
     "E-mail",
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Chasseneuil-du-Poitou",
+    "x": 37.6,
+    "y": 47.7,
+    "dep": "Vienne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260305-florajet",
@@ -16952,7 +18044,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260304-banque-alimentaire",
@@ -16960,7 +18059,7 @@
    "date": "2026-03-04",
    "dernier": "2026-03-04T12:00:00+00:00",
    "organisme": "Banque Alimentaire",
-   "secteur": "Banque et assurance",
+   "secteur": "Sport et associations",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -17013,7 +18112,7 @@
    "date": "2026-03-02",
    "dernier": "2026-03-02T12:00:00+00:00",
    "organisme": "Cloud Imperium Games",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -17114,7 +18213,7 @@
    "date": "2026-03-02",
    "dernier": "2026-03-02T12:00:00+00:00",
    "organisme": "Palais de la Porte Dorée",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -17140,7 +18239,7 @@
    "date": "2026-03-02",
    "dernier": "2026-03-02T12:00:00+00:00",
    "organisme": "Plateforme des Cours d’Adultes de Paris",
-   "secteur": "Numérique",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -17168,7 +18267,7 @@
    "date": "2026-03-02",
    "dernier": "2026-03-02T12:00:00+00:00",
    "organisme": "Tactis",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -17180,7 +18279,7 @@
    ],
    "attaquants": [
     {
-     "nom": "qilin",
+     "nom": "Qilin",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/qilin"
     }
@@ -17236,7 +18335,7 @@
    "date": "2026-03-01",
    "dernier": "2026-03-01T12:00:00+00:00",
    "organisme": "Ayomi",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -17249,7 +18348,14 @@
    "donnees": [
     "Nom et prénom",
     "Pièce d'identité"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260301-protection-civile",
@@ -17296,7 +18402,14 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 343734
+   "personnes": 343734,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260228-federation-francaise-de-rugby-a-xiii",
@@ -17317,7 +18430,14 @@
    "donnees": [
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260228-union-nationale-du-sport-scolaire",
@@ -17339,7 +18459,14 @@
     "Nom et prénom",
     "Date de naissance"
    ],
-   "personnes": 889000
+   "personnes": 889000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260227-cegedim",
@@ -17375,7 +18502,7 @@
    "date": "2026-02-27",
    "dernier": "2026-02-27T12:00:00+00:00",
    "organisme": "ESPCI",
-   "secteur": "Commerce",
+   "secteur": "Éducation",
    "statut": "Signalé",
    "articles": [
     {
@@ -17439,7 +18566,14 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 203179
+   "personnes": 203179,
+   "siege": {
+    "lieu": "Annecy",
+    "x": 77.0,
+    "y": 55.0,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20260227-westfield-club",
@@ -17447,7 +18581,7 @@
    "date": "2026-02-27",
    "dernier": "2026-02-27T12:00:00+00:00",
    "organisme": "Westfield club",
-   "secteur": "Sport et associations",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -17567,7 +18701,10 @@
      "date": "2026-02-24",
      "lu": 0
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 40000000
+   }
   },
   {
    "id": "20260224-organisme-pour-la-securite-de-l-aviation-civile",
@@ -17588,7 +18725,10 @@
    "donnees": [
     "Nom et prénom",
     "Pièce d'identité"
-   ]
+   ],
+   "volume": {
+    "go": 420.0
+   }
   },
   {
    "id": "20260223-mondial-relay",
@@ -17682,7 +18822,10 @@
     "Adresse postale",
     "Date de naissance",
     "Pièce d'identité"
-   ]
+   ],
+   "volume": {
+    "go": 40.0
+   }
   },
   {
    "id": "20260222-craftok",
@@ -17733,7 +18876,14 @@
      "url": "https://bonjourlafuite.eu.org/img/ffbad.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Ouen-sur-Seine",
+    "x": 51.1,
+    "y": 24.7,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20260222-on-air-fitness",
@@ -17751,7 +18901,7 @@
      "date": "2026-02-22"
     }
    ],
-   "via": "Resamania et MaSalleDeSport",
+   "via": "Resamania",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -17788,7 +18938,14 @@
     "Mot de passe",
     "Pièce d'identité"
    ],
-   "personnes": 11000000
+   "personnes": 11000000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260221-innovorder",
@@ -17796,7 +18953,7 @@
    "date": "2026-02-21",
    "dernier": "2026-02-21T12:00:00+00:00",
    "organisme": "Innovorder",
-   "secteur": "Commerce",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -17812,7 +18969,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260221-paypal",
@@ -17886,7 +19050,7 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "via": "EXALTO",
+   "via": "Exalto",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -17895,7 +19059,14 @@
      "url": "https://www.ffvrc.fr/medias/fichiers/ACTUALITES/com-20260220-donnees.pdf",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Juvisy-sur-Orge",
+    "x": 51.4,
+    "y": 27.0,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260220-keep-cool",
@@ -17940,7 +19111,7 @@
    ],
    "attaquants": [
     {
-     "nom": "clop",
+     "nom": "Cl0p",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
     }
@@ -18012,7 +19183,14 @@
    "donnees": [
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260218-direction-generale-des-finances-publiques",
@@ -18050,7 +19228,7 @@
    "date": "2026-02-18",
    "dernier": "2026-02-18T12:00:00+00:00",
    "organisme": "Espace CE",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -18067,7 +19245,14 @@
     "Adresse postale",
     "Date de naissance",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Brignais",
+    "x": 67.6,
+    "y": 57.7,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20260216-cnrs",
@@ -18153,7 +19338,14 @@
      "url": "https://bonjourlafuite.eu.org/img/grain-malice.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Angers",
+    "x": 31.7,
+    "y": 39.0,
+    "dep": "Maine-et-Loire",
+    "annuaire": true
+   }
   },
   {
    "id": "20260213-les-restos-du-coeur",
@@ -18233,7 +19425,7 @@
    "date": "2026-02-09",
    "dernier": "2026-02-09T12:00:00+00:00",
    "organisme": "Aïkan",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -18246,7 +19438,14 @@
    "donnees": [
     "Nom et prénom",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lattes",
+    "x": 62.0,
+    "y": 79.5,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20260209-commission-europeenne",
@@ -18322,7 +19521,10 @@
     "Date de naissance",
     "Pièce d'identité"
    ],
-   "personnes": 480000
+   "personnes": 480000,
+   "volume": {
+    "go": 92.0
+   }
   },
   {
    "id": "20260209-pharmashopi",
@@ -18370,7 +19572,7 @@
    "date": "2026-02-07",
    "dernier": "2026-02-07T12:00:00+00:00",
    "organisme": "Office Français de la Biodiversité",
-   "secteur": "Collectivité",
+   "secteur": "État",
    "statut": "Signalé",
    "articles": [
     {
@@ -18387,7 +19589,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Vincennes",
+    "x": 51.7,
+    "y": 25.3,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260206-autoforever",
@@ -18428,7 +19637,7 @@
    "date": "2026-02-06",
    "dernier": "2026-02-06T12:00:00+00:00",
    "organisme": "Cette Famille",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -18441,7 +19650,10 @@
    "donnees": [
     "E-mail",
     "Nom et prénom"
-   ]
+   ],
+   "volume": {
+    "go": 41.0
+   }
   },
   {
    "id": "20260206-federation-francaise-de-tennis-de-table",
@@ -18464,7 +19676,14 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "personnes": 2000000
+   "personnes": 2000000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260206-federation-francaise-de-voile",
@@ -18489,7 +19708,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260206-flickr",
@@ -18684,7 +19910,10 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "volume": {
+    "lignes": 796141
+   }
   },
   {
    "id": "20260205-protexia-france",
@@ -18692,7 +19921,7 @@
    "date": "2026-02-05",
    "dernier": "2026-02-05T12:00:00+00:00",
    "organisme": "Protexia France",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -18708,7 +19937,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Puteaux",
+    "x": 50.4,
+    "y": 24.9,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260205-substack",
@@ -18737,7 +19973,7 @@
    "date": "2026-02-04",
    "dernier": "2026-02-04T12:00:00+00:00",
    "organisme": "Loxam",
-   "secteur": "Commerce",
+   "secteur": "Industrie et services",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -18750,7 +19986,14 @@
    "donnees": [
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Caudan",
+    "x": 13.4,
+    "y": 34.4,
+    "dep": "Morbihan",
+    "annuaire": true
+   }
   },
   {
    "id": "20260131-inria",
@@ -18876,7 +20119,7 @@
    "date": "2026-01-29",
    "dernier": "2026-01-29T12:00:00+00:00",
    "organisme": "Réseau.site",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -18918,7 +20161,14 @@
     "Date de naissance",
     "Commandes et contrats"
    ],
-   "personnes": 900000
+   "personnes": 900000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260128-11-agences-immobilieres",
@@ -18944,7 +20194,10 @@
     "IBAN ou carte bancaire",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "volume": {
+    "go": 500.0
+   }
   },
   {
    "id": "20260128-centre-d-imagerie-medicale-de-puteaux",
@@ -19042,7 +20295,14 @@
      "url": "https://bonjourlafuite.eu.org/img/lovys.png",
      "date": "2026-01-28"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Denis",
+    "x": 51.2,
+    "y": 24.4,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20260128-lyleoo",
@@ -19050,7 +20310,7 @@
    "date": "2026-01-28",
    "dernier": "2026-01-28T12:00:00+00:00",
    "organisme": "Lyleoo",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19074,7 +20334,14 @@
      "source": "Bonjour la fuite",
      "url": "https://www.acuite.fr/actualite/profession/328405/lyleoo-victime-dune-cyberattaque-une-fuite-de-donnees-personnelles"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Vallauris",
+    "x": 84.6,
+    "y": 78.5,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20260128-o-tacos",
@@ -19104,7 +20371,7 @@
    "date": "2026-01-28",
    "dernier": "2026-01-28T12:00:00+00:00",
    "organisme": "Techni-Contact",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -19150,7 +20417,7 @@
    "date": "2026-01-28",
    "dernier": "2026-01-28T12:00:00+00:00",
    "organisme": "Wemind",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19175,7 +20442,14 @@
      "url": "https://bonjourlafuite.eu.org/img/wemind.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260125-federation-francaise-des-sports-pour-tous",
@@ -19321,7 +20595,7 @@
    "date": "2026-01-24",
    "dernier": "2026-01-24T12:00:00+00:00",
    "organisme": "Scoring Fit",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19381,7 +20655,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Noisy-le-Grand",
+    "x": 52.5,
+    "y": 25.3,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20260123-federation-francaise-de-chasse",
@@ -19425,7 +20706,14 @@
     "Nom et prénom",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Levallois-Perret",
+    "x": 50.8,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260123-federation-francaise-de-volley",
@@ -19518,7 +20806,14 @@
     "Adresse postale",
     "IBAN ou carte bancaire",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Clichy",
+    "x": 50.9,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260123-too-easy",
@@ -19561,7 +20856,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Issy-les-Moulineaux",
+    "x": 50.7,
+    "y": 25.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260123-waltio",
@@ -19582,7 +20884,14 @@
    ],
    "donnees": [
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Clermont-Ferrand",
+    "x": 56.1,
+    "y": 56.8,
+    "dep": "Puy-de-Dôme",
+    "annuaire": true
+   }
   },
   {
    "id": "20260121-ensam",
@@ -19617,7 +20926,7 @@
    "date": "2026-01-20",
    "dernier": "2026-01-20T12:00:00+00:00",
    "organisme": "ConseilJuridique.net",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19634,7 +20943,7 @@
    "date": "2026-01-20",
    "dernier": "2026-01-20T12:00:00+00:00",
    "organisme": "Delko",
-   "secteur": "Collectivité",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19657,7 +20966,7 @@
    "date": "2026-01-20",
    "dernier": "2026-01-20T12:00:00+00:00",
    "organisme": "France Éducation International",
-   "secteur": "Collectivité",
+   "secteur": "Éducation",
    "statut": "Signalé",
    "articles": [
     {
@@ -19681,7 +20990,14 @@
      "url": "https://www.france-education-international.fr/actualites/incident-sur-la-plateforme-gael-diplomes-delf-dalf",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Sèvres",
+    "x": 50.3,
+    "y": 25.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20260119-dce-conseil",
@@ -19699,7 +21015,10 @@
      "date": "2026-01-19",
      "lu": 0
     }
-   ]
+   ],
+   "volume": {
+    "go": 844.0
+   }
   },
   {
    "id": "20260119-info-jeunes-bourgogne-franche-comte",
@@ -19798,7 +21117,7 @@
    "date": "2026-01-16",
    "dernier": "2026-01-16T12:00:00+00:00",
    "organisme": "Store pas cher",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19821,7 +21140,7 @@
    "date": "2026-01-15",
    "dernier": "2026-01-15T12:00:00+00:00",
    "organisme": "Agro Paris Tech",
-   "secteur": "Commerce",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -19908,7 +21227,14 @@
     "Adresse postale",
     "Commandes et contrats"
    ],
-   "personnes": 4616
+   "personnes": 4616,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260115-service-public",
@@ -19981,11 +21307,14 @@
    ],
    "attaquants": [
     {
-     "nom": "akira",
+     "nom": "Akira",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "volume": {
+    "go": 66.0
+   }
   },
   {
    "id": "20260112-blackstore",
@@ -20008,7 +21337,14 @@
     "Téléphone",
     "Commandes et contrats"
    ],
-   "personnes": 101979
+   "personnes": 101979,
+   "siege": {
+    "lieu": "Longjumeau",
+    "x": 50.9,
+    "y": 26.9,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260112-federation-francaise-de-tennis",
@@ -20031,7 +21367,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20260112-instagram",
@@ -20157,7 +21500,14 @@
    "refs": [
     "20260115-relais_colis",
     "20260210-relais_colis"
-   ]
+   ],
+   "siege": {
+    "lieu": "Ivry-sur-Seine",
+    "x": 51.4,
+    "y": 25.6,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260108-casino-de-paris",
@@ -20192,7 +21542,7 @@
    "date": "2026-01-07",
    "dernier": "2026-01-07T12:00:00+00:00",
    "organisme": "Corse GSM",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20279,7 +21629,14 @@
     "Nom et prénom",
     "Date de naissance"
    ],
-   "personnes": 162263
+   "personnes": 162263,
+   "siege": {
+    "lieu": "Joinville-le-Pont",
+    "x": 52.0,
+    "y": 25.5,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20260107-federation-sportive-et-gymnique-du-travail",
@@ -20343,7 +21700,7 @@
    "date": "2026-01-07",
    "dernier": "2026-01-07T12:00:00+00:00",
    "organisme": "Philharmonie de Paris",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20582,7 +21939,7 @@
    "date": "2025-12-28",
    "dernier": "2025-12-28T12:00:00+00:00",
    "organisme": "Allegro Musique",
-   "secteur": "Autre",
+   "secteur": "Éducation",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20599,7 +21956,14 @@
     "Adresse postale",
     "Numéro de sécurité sociale"
    ],
-   "personnes": 161412
+   "personnes": 161412,
+   "siege": {
+    "lieu": "Clichy",
+    "x": 50.9,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20251228-batterie-de-portable",
@@ -20607,7 +21971,7 @@
    "date": "2025-12-28",
    "dernier": "2025-12-28T12:00:00+00:00",
    "organisme": "Batterie de Portable",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20631,7 +21995,7 @@
    "date": "2025-12-28",
    "dernier": "2025-12-28T12:00:00+00:00",
    "organisme": "Europages",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20663,7 +22027,10 @@
      "url": "https://bonjourlafuite.eu.org/img/ministere-agriculture.png",
      "date": "2025-12-28"
     }
-   ]
+   ],
+   "volume": {
+    "go": 60.0
+   }
   },
   {
    "id": "20251227-acrv",
@@ -20790,7 +22157,7 @@
    "date": "2025-12-27",
    "dernier": "2025-12-27T12:00:00+00:00",
    "organisme": "PayTrip",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -20807,7 +22174,14 @@
     "Adresse postale",
     "IBAN ou carte bancaire"
    ],
-   "personnes": 74877
+   "personnes": 74877,
+   "siege": {
+    "lieu": "Orléans",
+    "x": 48.2,
+    "y": 35.0,
+    "dep": "Loiret",
+    "annuaire": true
+   }
   },
   {
    "id": "20251226-commune-de-lens",
@@ -20939,7 +22313,14 @@
     "Nom et prénom",
     "Téléphone"
    ],
-   "personnes": 800000
+   "personnes": 800000,
+   "siege": {
+    "lieu": "Villeurbanne",
+    "x": 68.4,
+    "y": 56.8,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20251223-federation-francaise-de-natation",
@@ -20964,7 +22345,14 @@
     "Adresse postale",
     "Santé"
    ],
-   "personnes": 3000000
+   "personnes": 3000000,
+   "siege": {
+    "lieu": "Clichy",
+    "x": 50.9,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20251222-123-casting",
@@ -21012,7 +22400,17 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "personnes": 8000000
+   "personnes": 8000000,
+   "siege": {
+    "lieu": "Courbevoie",
+    "x": 50.6,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   },
+   "volume": {
+    "go": 5.76
+   }
   },
   {
    "id": "20251222-justice-fr",
@@ -21198,7 +22596,7 @@
    "date": "2025-12-16",
    "dernier": "2025-12-16T12:00:00+00:00",
    "organisme": "PornHub",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -21269,7 +22667,7 @@
    "date": "2025-12-12",
    "dernier": "2025-12-12T12:00:00+00:00",
    "organisme": "Euromatik",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -21286,7 +22684,14 @@
     "Adresse postale",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Chennevières-sur-Marne",
+    "x": 52.4,
+    "y": 25.8,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20251212-france-ventilation",
@@ -21294,7 +22699,7 @@
    "date": "2025-12-12",
    "dernier": "2025-12-12T12:00:00+00:00",
    "organisme": "France Ventilation",
-   "secteur": "Banque et assurance",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -21332,7 +22737,14 @@
     "Date de naissance",
     "Pièce d'identité"
    ],
-   "personnes": 1000000
+   "personnes": 1000000,
+   "siege": {
+    "lieu": "Montigny-le-Bretonneux",
+    "x": 49.0,
+    "y": 26.1,
+    "dep": "Yvelines",
+    "annuaire": true
+   }
   },
   {
    "id": "20251210-residence-du-parc-champdeniers-saint-denis",
@@ -21340,7 +22752,7 @@
    "date": "2025-12-10",
    "dernier": "2025-12-10T12:00:00+00:00",
    "organisme": "Résidence du Parc (Champdeniers-Saint-Denis)",
-   "secteur": "Autre",
+   "secteur": "Santé",
    "statut": "Revendiqué",
    "articles": [
     {
@@ -21481,7 +22893,14 @@
      "url": "https://bonjourlafuite.eu.org/img/ffhb.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Créteil",
+    "x": 51.9,
+    "y": 25.9,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20251205-schmidt",
@@ -21612,7 +23031,14 @@
      "url": "https://bonjourlafuite.eu.org/img/centrale-financement.jpg",
      "date": "2025-11-28"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20251127-federation-francaise-de-foot",
@@ -21796,7 +23222,14 @@
      "url": "https://bonjourlafuite.eu.org/img/clinique-millenaire.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montpellier",
+    "x": 61.8,
+    "y": 79.1,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20251125-federation-francaise-de-danse",
@@ -21902,7 +23335,14 @@
     "Nom et prénom",
     "Adresse postale"
    ],
-   "personnes": 294639
+   "personnes": 294639,
+   "siege": {
+    "lieu": "Levallois-Perret",
+    "x": 50.8,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20251124-aprs",
@@ -22099,7 +23539,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Marseille",
+    "x": 72.8,
+    "y": 81.6,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20251121-michelin",
@@ -22126,14 +23573,9 @@
    },
    "attaquants": [
     {
-     "nom": "clop",
+     "nom": "Cl0p",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
-    },
-    {
-     "nom": "Cl0p",
-     "source": "Bonjour la fuite",
-     "url": "https://botcrawl.com/michelin-data-breach/"
     }
    ],
    "methodes": [
@@ -22175,7 +23617,14 @@
     "Téléphone",
     "Adresse postale"
    ],
-   "personnes": 294075
+   "personnes": 294075,
+   "siege": {
+    "lieu": "Nieppe",
+    "x": 54.3,
+    "y": 6.2,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20251120-suzuki",
@@ -22199,7 +23648,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nice",
+    "x": 86.0,
+    "y": 77.2,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20251119-mairie-d-alfortville",
@@ -22276,7 +23732,14 @@
     "E-mail",
     "Nom et prénom",
     "Téléphone"
-   ]
+   ],
+   "siege": {
+    "lieu": "Chambéry",
+    "x": 75.7,
+    "y": 58.5,
+    "dep": "Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20251117-eurofiber",
@@ -22394,7 +23857,14 @@
      "url": "https://bonjourlafuite.eu.org/img/weda-1.jpg",
      "date": "2025-11-12"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Pérols",
+    "x": 62.4,
+    "y": 79.5,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20251111-federation-francaise-de-cardiologie",
@@ -22419,7 +23889,14 @@
     "Téléphone",
     "Adresse postale",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20251110-oui-heberg",
@@ -22427,7 +23904,7 @@
    "date": "2025-11-10",
    "dernier": "2025-11-10T12:00:00+00:00",
    "organisme": "Oui Heberg",
-   "secteur": "Commerce",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -22494,7 +23971,14 @@
      "url": "https://bonjourlafuite.eu.org/img/poltronesofa.jpg",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Asnières-sur-Seine",
+    "x": 50.7,
+    "y": 24.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20251023-federation-francaise-de-tir",
@@ -22528,14 +24012,21 @@
      "url": "https://www.fftir.org/communication-relative-a-un-incident-de-securite/",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20251022-agences-regionales-de-sante-de-l-ile-de-france-auvergne-rhone",
    "ref": "20251022-agences_regionales_de_sante_de_l_ile-de-france_auvergne_rhone-alpes_hauts-de-france_pays_de_la_loire_et_normandie",
    "date": "2025-10-22",
    "dernier": "2025-10-22T12:00:00+00:00",
-   "organisme": "Agences Régionales de Santé de l’Île-de-france, Auvergne, Rhône-Alpes, Hauts-de-France, Pa",
+   "organisme": "Agences régionales de santé (plusieurs régions)",
    "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
@@ -22576,7 +24067,14 @@
      "url": "https://www.pleinair.net/actualites/item/17199-pontarlier-cyberattaque-le-centre-hospitalier-intercommunal-de-haute-comte-contraint-de-couper-son-systeme-informatique",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Pontarlier",
+    "x": 78.1,
+    "y": 44.7,
+    "dep": "Doubs",
+    "annuaire": true
+   }
   },
   {
    "id": "20251015-mango",
@@ -22599,7 +24097,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20251014-agence-regionale-de-sante-des-hauts-de-france",
@@ -22625,7 +24130,14 @@
     "Adresse postale",
     "Date de naissance",
     "Numéro de sécurité sociale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Lille",
+    "x": 55.7,
+    "y": 6.9,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20251012-lycees-des-hauts-de-france",
@@ -22670,7 +24182,7 @@
    "date": "2025-10-04",
    "dernier": "2025-10-04T12:00:00+00:00",
    "organisme": "Discord",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -22776,7 +24288,14 @@
     "Nom et prénom",
     "Numéro de sécurité sociale",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Montpellier",
+    "x": 61.8,
+    "y": 79.1,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20250920-digital-charging-solutions",
@@ -22784,7 +24303,7 @@
    "date": "2025-09-20",
    "dernier": "2025-09-20T12:00:00+00:00",
    "organisme": "Digital Charging Solutions",
-   "secteur": "Autre",
+   "secteur": "Transport",
    "statut": "Confirmé",
    "articles": [
     {
@@ -22821,7 +24340,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20250918-clarins",
@@ -22965,7 +24491,10 @@
      "url": "https://status.francelink.net/rapport-dincident-cyberattaque-du-28-07-2025/",
      "technique": "T1486"
     }
-   ]
+   ],
+   "volume": {
+    "go": 20.0
+   }
   },
   {
    "id": "20250813-google",
@@ -22984,7 +24513,14 @@
      "lu": 0
     }
    ],
-   "personnes": 2250000
+   "personnes": 2250000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20250813-partner-immo",
@@ -23147,7 +24683,7 @@
    "date": "2025-07-26",
    "dernier": "2025-07-26T12:00:00+00:00",
    "organisme": "Centre d’études et de recherches sur les qualifications",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -23161,7 +24697,14 @@
     "Nom et prénom",
     "Téléphone"
    ],
-   "personnes": 210607
+   "personnes": 210607,
+   "siege": {
+    "lieu": "Marseille",
+    "x": 72.8,
+    "y": 81.6,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20250725-orange",
@@ -23250,11 +24793,21 @@
    ],
    "attaquants": [
     {
-     "nom": "dragonforce",
+     "nom": "DragonForce",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/dragonforce"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   },
+   "volume": {
+    "go": 290.0
+   }
   },
   {
    "id": "20250711-centre-national-de-la-fonction-publique-territoriale",
@@ -23340,7 +24893,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20250707-union-nationale-du-sport-scolaire",
@@ -23365,7 +24925,14 @@
     "Date de naissance",
     "Santé"
    ],
-   "personnes": 8000000
+   "personnes": 8000000,
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20250621-disneyland",
@@ -23389,7 +24956,10 @@
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/anubis"
     }
-   ]
+   ],
+   "volume": {
+    "go": 64.0
+   }
   },
   {
    "id": "20250621-hopital-prive-de-la-loire",
@@ -23415,6 +24985,13 @@
     "Numéro de sécurité sociale"
    ],
    "personnes": 530000,
+   "siege": {
+    "lieu": "Saint-Étienne",
+    "x": 65.1,
+    "y": 60.3,
+    "dep": "Loire",
+    "annuaire": true
+   },
    "sanction": {
     "date": "2026-07-21",
     "montant": 500000,
@@ -23455,7 +25032,7 @@
    "date": "2025-06-03",
    "dernier": "2025-06-03T12:00:00+00:00",
    "organisme": "Kaviari",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -23472,7 +25049,14 @@
     "Date de naissance",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20250526-autosur",
@@ -23534,7 +25118,7 @@
    "date": "2025-05-13",
    "dernier": "2025-05-13T12:00:00+00:00",
    "organisme": "Pulsy",
-   "secteur": "Collectivité",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -23635,7 +25219,7 @@
    "date": "2025-04-15",
    "dernier": "2025-04-15T12:00:00+00:00",
    "organisme": "Afflelou",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -23651,7 +25235,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Courbevoie",
+    "x": 50.6,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20250415-hertz",
@@ -23674,7 +25265,14 @@
     "Nom et prénom",
     "Date de naissance",
     "Pièce d'identité"
-   ]
+   ],
+   "siege": {
+    "lieu": "Montigny-le-Bretonneux",
+    "x": 49.0,
+    "y": 26.1,
+    "dep": "Yvelines",
+    "annuaire": true
+   }
   },
   {
    "id": "20250411-harvest",
@@ -23899,7 +25497,14 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 44000
+   "personnes": 44000,
+   "siege": {
+    "lieu": "Noisy-le-Grand",
+    "x": 52.5,
+    "y": 25.3,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20250320-intersport",
@@ -23974,7 +25579,7 @@
    "date": "2025-03-05",
    "dernier": "2025-03-05T12:00:00+00:00",
    "organisme": "UTwin",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -24192,7 +25797,7 @@
    "date": "2025-02-17",
    "dernier": "2025-02-17T12:00:00+00:00",
    "organisme": "Sport Découverte",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -24321,7 +25926,7 @@
    "date": "2025-02-06",
    "dernier": "2025-02-06T12:00:00+00:00",
    "organisme": "Espace-Recettes.fr Vorwerk",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -24364,7 +25969,14 @@
     "IBAN ou carte bancaire",
     "Numéro de sécurité sociale",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Pantin",
+    "x": 51.5,
+    "y": 24.8,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20250124-e-leclerc",
@@ -24394,14 +26006,20 @@
    }
   },
   {
-   "id": "20250124-federation-francaise-montagne-escalade",
-   "ref": "20250124-federation_francaise_montagne_escalade",
-   "date": "2025-01-24",
+   "id": "20250123-federation-francaise-de-la-montagne-et-de-l-escalade",
+   "ref": "20250123-federation_francaise_de_la_montagne_et_de_l_escalade",
+   "date": "2025-01-23",
    "dernier": "2025-01-24T12:00:00+00:00",
-   "organisme": "Fédération Française Montagne Escalade",
+   "organisme": "Fédération Française de la montagne et de l'escalade",
    "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
+    {
+     "titre": "Fédération Française de la montagne et de l'escalade : données touchées : nom, prénom, sexe, date de naissance, adresse postale…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/ffme.png",
+     "date": "2025-01-23"
+    },
     {
      "titre": "Fédération Française Montagne Escalade : données touchées : nom, prénom, adresse postale, adresse email, identifiant… (808 881 comptes)",
      "source": "Bonjour la fuite",
@@ -24416,30 +26034,12 @@
     "Adresse postale",
     "Date de naissance"
    ],
-   "personnes": 808881
-  },
-  {
-   "id": "20250123-federation-francaise-de-la-montagne-et-de-l-escalade",
-   "ref": "20250123-federation_francaise_de_la_montagne_et_de_l_escalade",
-   "date": "2025-01-23",
-   "dernier": "2025-01-23T12:00:00+00:00",
-   "organisme": "Fédération Française de la montagne et de l'escalade",
-   "secteur": "Sport et associations",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Fédération Française de la montagne et de l'escalade : données touchées : nom, prénom, sexe, date de naissance, adresse postale…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ffme.png",
-     "date": "2025-01-23"
-    }
+   "personnes": 808881,
+   "refs": [
+    "20250124-federation_francaise_montagne_escalade"
    ],
-   "donnees": [
-    "E-mail",
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale",
-    "Date de naissance"
+   "anciens": [
+    "20250124-federation-francaise-montagne-escalade"
    ]
   },
   {
@@ -24493,7 +26093,14 @@
      "date": "2025-01-14"
     }
    ],
-   "personnes": 64512
+   "personnes": 64512,
+   "siege": {
+    "lieu": "Latresne",
+    "x": 31.0,
+    "y": 66.6,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20250114-federation-francaise-de-roller-skateboard",
@@ -24574,11 +26181,21 @@
    ],
    "attaquants": [
     {
-     "nom": "dragonforce",
+     "nom": "DragonForce",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/dragonforce"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Forbach",
+    "x": 80.5,
+    "y": 21.0,
+    "dep": "Moselle",
+    "annuaire": true
+   },
+   "volume": {
+    "go": 82.0
+   }
   },
   {
    "id": "20241230-atos",
@@ -24599,14 +26216,9 @@
    ],
    "attaquants": [
     {
-     "nom": "spacebears",
+     "nom": "Space Bears",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/spacebears"
-    },
-    {
-     "nom": "Space Bears",
-     "source": "Bonjour la fuite",
-     "url": "https://next.ink/brief_article/le-groupe-de-rancongiciels-space-bears-affirme-avoir-compromis-la-securite-datos/"
     }
    ],
    "methodes": [
@@ -24908,7 +26520,7 @@
    "date": "2024-11-27",
    "dernier": "2024-11-27T12:00:00+00:00",
    "organisme": "Ze Camping",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -24925,7 +26537,14 @@
     "Date de naissance",
     "Mot de passe"
    ],
-   "personnes": 6000000
+   "personnes": 6000000,
+   "siege": {
+    "lieu": "Franconville",
+    "x": 50.4,
+    "y": 23.9,
+    "dep": "Val-d'Oise",
+    "annuaire": true
+   }
   },
   {
    "id": "20241126-jvs",
@@ -25000,7 +26619,14 @@
    "donnees": [
     "Nom et prénom",
     "IBAN ou carte bancaire"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20241122-companie-de-transport-strasbourgeoise",
@@ -25035,7 +26661,14 @@
      "date": "2024-11-21",
      "lu": 0
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20241119-auchan",
@@ -25169,7 +26802,14 @@
    "donnees": [
     "E-mail",
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Genis-les-Ollières",
+    "x": 67.4,
+    "y": 56.9,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20241113-molotov",
@@ -25384,7 +27024,14 @@
      "url": "https://www.numerama.com/cyberguerre/1817354-le-site-meilleurtaux-a-subi-une-cyberattaque-attention-aux-tentatives-de-phishing.html",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20240918-red-by-sfr",
@@ -25423,7 +27070,7 @@
    "date": "2024-09-13",
    "dernier": "2024-09-13T12:00:00+00:00",
    "organisme": "Assurance retraite",
-   "secteur": "Banque et assurance",
+   "secteur": "État",
    "statut": "Signalé",
    "articles": [
     {
@@ -25470,7 +27117,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20240910-cultura",
@@ -25485,7 +27139,8 @@
      "titre": "Cultura : données touchées : nom, prénom, adresse email, adresse postale, numéro de téléphone… (1,5 millions de personnes)",
      "source": "Bonjour la fuite",
      "url": "https://next.ink/149551/boulanger-cultura-diviamobilites-les-fuites-de-donnees-se-multiplient/",
-     "date": "2024-09-10"
+     "date": "2024-09-10",
+     "lu": 1
     },
     {
      "titre": "Cultura : 1 462 025 comptes recensés",
@@ -25613,7 +27268,7 @@
    "date": "2024-04-01",
    "dernier": "2024-04-01T12:00:00+00:00",
    "organisme": "Latex bio",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {

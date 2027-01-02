@@ -1,0 +1,1705 @@
+{
+ "version": 2,
+ "vu": "2027-01-01T19:10:44+00:00",
+ "liste": "2026-12-07",
+ "noms": {
+  "11 agences immobilières": null,
+  "123 Magnet": null,
+  "123 casting": null,
+  "1password": null,
+  "9gag": null,
+  "ACRV": null,
+  "ADMR": null,
+  "AFPPCD": null,
+  "AG2R": null,
+  "AG2R la Mondiale": null,
+  "AIDES": {
+   "nom": "AIDES",
+   "ville": "PANTIN",
+   "mail": "donneespersonnelles@aides.org"
+  },
+  "ANSSI": null,
+  "APRS": null,
+  "ASAF & AFPS": null,
+  "ASOS": null,
+  "Abo Online": null,
+  "Abo-Online": null,
+  "Académie de Créteil": null,
+  "Académie de Lyon": null,
+  "Accor": {
+   "nom": "ACCOR",
+   "ville": "ISSY LES MOULINEAUX",
+   "mail": "accorhotels.dpo@accor.com"
+  },
+  "Achat or et argent": null,
+  "Acrimed": null,
+  "Actis Location": {
+   "nom": "ACTIS LOCATION",
+   "ville": "SAINT-HERBLAIN",
+   "url": "https://www.actis-location.com/nous-contacter"
+  },
+  "Adecco": {
+   "nom": "ADECCO FRANCE",
+   "ville": "VILLEURBANNE",
+   "mail": "privacy@adeccogroup.com",
+   "url": "https://www.groupe-adecco.fr/formulaire-donnees-personnelles/"
+  },
+  "Aesio": null,
+  "Afflelou": {
+   "nom": "AFFLELOU",
+   "ville": "PARIS 8",
+   "mail": "dpocontact@afflelou.net"
+  },
+  "Agence Nationale de Traitement Automatisé des Infractions (ANTAI)": null,
+  "Agence Nationale de la Cohésion des Territoires (ANCT)": {
+   "nom": "AGENCE NATIONALE DE LA COHESION DES TERRITOIRES",
+   "ville": "PARIS",
+   "mail": "dpo@anct.gouv.fr"
+  },
+  "Agence Nationale des Fréquences": {
+   "nom": "AGENCE NATIONALE DES FREQUENCES",
+   "ville": "MAISONS-ALFORT",
+   "url": "https://www.anfr.fr/contact/protection-des-donnees-personnelles-rgpd"
+  },
+  "Agence Régionale de Santé": null,
+  "Agence Régionale de Santé des Hauts-de-France": null,
+  "Agence de Services et de Paiement": {
+   "nom": "AGENCE DE SERVICES ET DE PAIEMENT",
+   "ville": "LIMOGES",
+   "mail": "dpd@asp-public.fr"
+  },
+  "Agence du Service Civique": {
+   "nom": "AGENCE DU SERVICE CIVIQUE",
+   "ville": "PARIS",
+   "mail": "dpo.asc@service-civique.gouv.fr"
+  },
+  "Agence nationale pour la formation professionnelle (Afpa)": null,
+  "Agences Régionales de Santé de l’Île-de-france, Auvergne, Rhône-Alpes, Hauts-de-France, Pa": null,
+  "Agir pour l'environnement": {
+   "nom": "AGIR POUR L'ENVIRONNEMENT",
+   "ville": "PARIS 20",
+   "mail": "contact@agirpourlenvironnement.org",
+   "url": "https://www.agirpourlenvironnement.org/contact/"
+  },
+  "Agiris": null,
+  "Agro Paris Tech": null,
+  "Air France": null,
+  "Airsoft Entrepot": null,
+  "Akkodis": {
+   "nom": "AKKODIS FRANCE SAS",
+   "ville": "VILLEURBANNE",
+   "mail": "privacy@adeccogroup.com",
+   "url": "https://www.groupe-adecco.fr/formulaire-donnees-personnelles/"
+  },
+  "Alan": null,
+  "Alaxione": null,
+  "Alinto": {
+   "nom": "ALINTO",
+   "ville": "LYON 2EME",
+   "mail": "dpo@alinto.eu",
+   "url": "https://www.alinto.com/fr/contactez-les-experts-des-services-email/"
+  },
+  "Allegro Musique": {
+   "nom": "ALLEGRO MUSIQUE",
+   "ville": "CLICHY",
+   "mail": "dibbdpo@dibb.fr"
+  },
+  "Alliance Police Nationale": null,
+  "Allo Pneus": {
+   "nom": "ALLOPNEUS",
+   "ville": "AIX-EN-PROVENCE",
+   "mail": "dpo@allopneus.com"
+  },
+  "AlloBébé": null,
+  "Alltricks": null,
+  "Almerys, Viamedis": null,
+  "AlphaTango (Direction de la sécurité de l'aviation civile)": null,
+  "Alpine": null,
+  "Alptis": null,
+  "Alternatives Économiques": null,
+  "Altitude Infra": null,
+  "AlumnForce": null,
+  "Alumni IMT Nord Europe": null,
+  "Alumni INSA Lyon": {
+   "nom": "ALUMNI INSA LYON",
+   "ville": "VILLEURBANNE CEDEX",
+   "mail": "rgpd@alumni-insa-lyon.org"
+  },
+  "Alumni Université Côte d’Azur": null,
+  "Alumni université de Strasbourg": null,
+  "Ampli Mutuelle": null,
+  "Ankama": null,
+  "Ankama Shop": null,
+  "Antai, amendes.gouv.fr": null,
+  "Apivia": null,
+  "Appart'City": {
+   "nom": "APPART'CITY",
+   "ville": "MONTPELLIER",
+   "mail": "dpo@appartcity.com",
+   "url": "https://www.appartcity.com/fr/rgpd.html"
+  },
+  "Aqua Store": null,
+  "Aqua Technique": null,
+  "Armurerie Centrale": null,
+  "Armurerie Lavaux": null,
+  "Arntreal": null,
+  "Arsoé": null,
+  "Arsène Valentin": null,
+  "Arte VOD": null,
+  "Assemblée nationale": {
+   "nom": "ASSEMBLEE NATIONALE",
+   "ville": "PARIS",
+   "mail": "dpo@assemblee-nationale.fr"
+  },
+  "Association des Anciens Élèves du Prytanée National Militaire": null,
+  "Association des Maires de France": null,
+  "Assurance maladie": null,
+  "Assurance retraite": null,
+  "Assurimo": {
+   "nom": "ASSURIMO",
+   "ville": "LYON",
+   "mail": "dpo@assurimo.fr",
+   "url": "https://www.assurimo.fr/contactez-nous"
+  },
+  "Atida": null,
+  "Atol": {
+   "nom": "ATOL",
+   "ville": "ANTONY",
+   "mail": "dpo@opticiens-atol.com"
+  },
+  "Atos": {
+   "nom": "ATOS FRANCE",
+   "ville": "BEZONS",
+   "mail": "dpo-france@atos.net"
+  },
+  "Atout France": null,
+  "Au vieux campeur": null,
+  "Auchan": null,
+  "Auchan Optique": null,
+  "Audiophonics": null,
+  "AutoForever": null,
+  "Autoplanning": null,
+  "Autosur": null,
+  "Autosur & Diagnosur": null,
+  "Avatacar": null,
+  "Axeo Services": null,
+  "Ayomi": null,
+  "Aéroport de Nice": null,
+  "Aïkan": null,
+  "B2C Immobilier": null,
+  "BRED": null,
+  "Baby Vista": null,
+  "Backloggd": null,
+  "Banque Alimentaire": null,
+  "Banque Centrale du Luxembourg": null,
+  "Banque de France": null,
+  "Banque populaire": null,
+  "Basic Fit": null,
+  "Batterie de Portable": null,
+  "Bazar du Manga": null,
+  "Beam MP": null,
+  "Beauty Success": null,
+  "Belambra": null,
+  "Belledonne Chartreuse": null,
+  "Best Western": null,
+  "Bibliothèque Nationale de France": null,
+  "Bilov": null,
+  "Biopath Laboratoires": null,
+  "Birkenstock": null,
+  "Blackstore": null,
+  "Bleu": {
+   "nom": "BLEU",
+   "ville": "PUTEAUX",
+   "mail": "dpo@bleucloud.fr"
+  },
+  "Bloctel": null,
+  "Bonjour la fuite": null,
+  "Bonsoirs": null,
+  "Booking": null,
+  "Boulanger": null,
+  "Bourse Direct": {
+   "nom": "BOURSE DIRECT",
+   "ville": "PARIS",
+   "mail": "dpo@boursedirect.fr"
+  },
+  "Bouteilles et bocaux": null,
+  "Bouygues Telecom": {
+   "nom": "BOUYGUES TELECOM",
+   "ville": "MEUDON",
+   "mail": "dpo@bouyguestelecom.fr"
+  },
+  "BrandShelter": null,
+  "Bras immobilier": null,
+  "Brico Dépôt": {
+   "nom": "BRICO DEPOT",
+   "ville": "LONGPONT-SUR-ORGE",
+   "mail": "protectiondesdonnees@kingfisher.com"
+  },
+  "Brit Hotel": null,
+  "Buffalo Grill": null,
+  "Burda Style": null,
+  "Bureau Vallée": null,
+  "ByMyCar": null,
+  "Bébé9": null,
+  "CAMIEG": null,
+  "CDJapan": null,
+  "CEVA Logistics": null,
+  "CFDT": null,
+  "CHU de Bordeaux": null,
+  "CHU de Reims": null,
+  "CMTRA": null,
+  "CNRS": null,
+  "COS Méditerranée": {
+   "nom": "COS MEDITERRANEE",
+   "ville": "TOULON",
+   "mail": "contact@lex-avocats.eu"
+  },
+  "CROUS": null,
+  "CTS": null,
+  "Cabinet ophtalmologique des Jacobins": null,
+  "Caf": null,
+  "Caisse d'épargne": null,
+  "Caisse des dépôts et des consignations": {
+   "nom": "CAISSE DES DEPOTS ET CONSIGNATIONS",
+   "ville": "PARIS",
+   "mail": "dpo@caissedesdepots.fr"
+  },
+  "Camping Car Plus": null,
+  "Campus France": {
+   "nom": "CAMPUS FRANCE",
+   "ville": "PARIS",
+   "mail": "dpo@campusfrance.org"
+  },
+  "Canal+": {
+   "nom": "GROUPE CANAL+",
+   "ville": "ISSY-LES-MOULINEAUX",
+   "mail": "dpo@canal-plus.com"
+  },
+  "CapiFrance": null,
+  "Carrefour": {
+   "nom": "CARREFOUR FRANCE",
+   "ville": "MONDEVILLE",
+   "mail": "droitsdespersonnes@serviceclients-carrefour.com",
+   "url": "https://www.carrefour.fr/nous-contacter/rgpd/formulaire"
+  },
+  "Cartier": null,
+  "Carvivo": {
+   "nom": "CARVIVO",
+   "ville": "PARIS 17",
+   "mail": "vieprivee@carvivo.com",
+   "url": "https://carvivo.com/#formulaire"
+  },
+  "Casino de Paris": null,
+  "Cdiscount": {
+   "nom": "CDISCOUNT",
+   "ville": "BORDEAUX",
+   "mail": "informatique-et-libertes@cdiscount.com"
+  },
+  "Cegedim": {
+   "nom": "CEGEDIM",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "cnil@cegedim.fr"
+  },
+  "Celinni": null,
+  "Centrale Nantes": null,
+  "Centre Communal d’Action Sociale de Dunkerque": null,
+  "Centre National de Gestion": {
+   "nom": "CENTRE NATIONAL DE GESTION",
+   "ville": "ISSY-LES-MOULINEAUX",
+   "mail": "cng-dpo@sante.gouv.fr"
+  },
+  "Centre National de la Fonction Publique Territoriale": {
+   "nom": "CENTRE NATIONAL DE LA FONCTION PUBLIQUE TERRITORIALE",
+   "ville": "PARIS",
+   "mail": "donneespersonnelles@cnfpt.fr"
+  },
+  "Centre National des Œuvres Universitaires et Scolaires (CNOUS)": null,
+  "Centre des Monuments Nationaux": {
+   "nom": "CENTRE DES MONUMENTS NATIONAUX",
+   "ville": "PARIS",
+   "mail": "donneespersonnelles@monuments-nationaux.fr",
+   "url": "https://www.monuments-nationaux.fr/Contactez-nous"
+  },
+  "Centre d’imagerie médicale de Le-Port-Marly": null,
+  "Centre d’imagerie médicale de Puteaux": null,
+  "Centre d’études et de recherches sur les qualifications": {
+   "nom": "CENTRE D'ETUDES ET DE RECHERCHES SUR LES QUALIFICATIONS",
+   "ville": "MARSEILLE CEDEX 02",
+   "mail": "dpo@cereq.fr",
+   "url": "https://www.cereq.fr/le-cereq-contacts/contacter-le-cereq"
+  },
+  "Centre hospitalier intercommunal de Haute-Comté": {
+   "nom": "CENTRE HOSPITALIER INTERCOMMUNAL DE HAUTE-COMTE",
+   "ville": "PONTARLIER",
+   "mail": "dpo@chi-hc.fr"
+  },
+  "Centre public privé de Saint-Germain-en-Laye": null,
+  "Century 21": {
+   "nom": "CENTURY 21 FRANCE SA",
+   "ville": "LISSES",
+   "mail": "dpo@century21france.com",
+   "url": "https://www.century21.fr/contactez_nous"
+  },
+  "Cerballiance": null,
+  "Cercle du Marais": null,
+  "Cette Famille": null,
+  "Chambre de Commerce et de l’Industrie Nice Côte d’Azur": null,
+  "Chambres d’agriculture": {
+   "nom": "CHAMBRES D'AGRICULTURE FRANCE",
+   "ville": "PARIS",
+   "mail": "dpd@apca.chambagri.fr"
+  },
+  "Change Vivienne": {
+   "nom": "CHANGE VIVIENNE",
+   "ville": "PARIS",
+   "mail": "dpo@changevivienne.com"
+  },
+  "Chargemap": null,
+  "Charlie Hebdo": null,
+  "Chateau royal de Blois / Maison de la Magie": null,
+  "Choisir le service public": null,
+  "Chronopost": null,
+  "Ciel & espace": null,
+  "Clarens Automobiles": null,
+  "Clarins": {
+   "nom": "CLARINS",
+   "ville": "NEUILLY-SUR-SEINE",
+   "mail": "dpo@clarins.com"
+  },
+  "Clementine.fr": null,
+  "Clenet": null,
+  "Clermont Métropole": null,
+  "Click Outil": null,
+  "Climb Up": null,
+  "Clinique Bizet": null,
+  "Clinique du Millénaire": {
+   "nom": "CLINIQUE DU MILLENAIRE",
+   "ville": "MONTPELLIER",
+   "mail": "dpo@oc-sante.fr"
+  },
+  "Cloud Imperium Games": null,
+  "Club Med": null,
+  "Club Vet": {
+   "nom": "CLUB VET",
+   "ville": "PARIS",
+   "mail": "dpo@clubvet.fr"
+  },
+  "Club de nation 95": null,
+  "Code Rousseau": null,
+  "CodinGame": null,
+  "Cogitis": null,
+  "Colis Privé": null,
+  "CominGaïa": null,
+  "Commission Européenne": null,
+  "Commission de la carte d'identité des journalistes professionnels": null,
+  "Commission de la carte de presse": null,
+  "Commune de Bourg-Achard": null,
+  "Commune de Lens": {
+   "nom": "COMMUNE DE LENS",
+   "ville": "LENS CEDEX",
+   "mail": "dpomutu@cdg62.fr"
+  },
+  "Companie de Transport Strasbourgeoise": null,
+  "Conseil de l'Europe": null,
+  "ConseilJuridique.net": null,
+  "Contabo": null,
+  "Contrat d’intégration républicaine": null,
+  "Cookson-CLAL": null,
+  "Coopérative U": {
+   "nom": "COOPERATIVE U",
+   "ville": "RUNGIS",
+   "mail": "dpo_uenseigne@cooperative-u.fr"
+  },
+  "Coriolis": {
+   "nom": "CORIOLIS",
+   "ville": "PARIS",
+   "mail": "dpo@coriolis.fr"
+  },
+  "Corse GSM": null,
+  "Cotral Lab": null,
+  "Coucou Suzette": null,
+  "Coupon Network": null,
+  "Craftok": null,
+  "Croq' Vacances": null,
+  "Crosscall": {
+   "nom": "CROSSCALL",
+   "ville": "AIX-EN-PROVENCE",
+   "mail": "dpo@crosscall.com",
+   "url": "https://content.crosscall.com/gestion-des-donnees-personnelles/"
+  },
+  "Crunchyroll": null,
+  "Crystal": null,
+  "Cuisine Addict": null,
+  "Cuisinella": null,
+  "Cultura": null,
+  "Cyberhaven": null,
+  "Cybertek": {
+   "nom": "GROUPE CYBERTEK",
+   "ville": "BORDEAUX",
+   "mail": "rgpd@cybertek.fr"
+  },
+  "Cycle Tyres": null,
+  "Céram Décor": null,
+  "Côté Sushi": null,
+  "DCE Conseil": null,
+  "DINUM": null,
+  "Darjeeling": null,
+  "Darty": null,
+  "DayUse": null,
+  "Deboisec": null,
+  "Decathlon": {
+   "nom": "DECATHLON",
+   "ville": "VILLENEUVE-D'ASCQ",
+   "mail": "vosdonneespersonnelles@decathlon.com",
+   "url": "https://www.decathlon.fr/help/app/ask/cat_id/920"
+  },
+  "Decoset": null,
+  "Dedoles": null,
+  "Delamarche Immobilier": null,
+  "Delcampe": null,
+  "Delicity": null,
+  "Delko": null,
+  "Deloitte": null,
+  "Delubac": null,
+  "Devesset": null,
+  "Digit Re Group": null,
+  "Digital Charging Solutions": null,
+  "Diocèse 92": null,
+  "Dior": null,
+  "Direct Assurance": null,
+  "Direct Optic": null,
+  "Direction Générale de l’Aviation Civile": null,
+  "Direction Générale du Trésor": null,
+  "Direction générale de la cohésion sociale": null,
+  "Direction générale des finances publiques": null,
+  "Discord": null,
+  "Disneyland": null,
+  "Distinxion": null,
+  "DiviaMobilités": null,
+  "Domifa": null,
+  "Décoclim": null,
+  "Département de la Seine-Saint-Denis": {
+   "nom": "DEPARTEMENT DE LA SEINE SAINT DENIS",
+   "ville": "BOBIGNY",
+   "mail": "dpd@seinesaintdenis.fr"
+  },
+  "E.Leclerc": null,
+  "EDF DPIH": null,
+  "ENAC": null,
+  "ENI": null,
+  "ENS Paris-Saclay": null,
+  "ENSAI Network": null,
+  "ENSAM": null,
+  "ESPCI": null,
+  "Easy Cash": null,
+  "Easy Lounge": null,
+  "EasyCash": null,
+  "EasyPara": null,
+  "Easypara": null,
+  "Eau Cœur d'Essonne": null,
+  "Eaux de l'Est": null,
+  "Ecofone": null,
+  "EduConnect": null,
+  "Effy": null,
+  "Eklo": null,
+  "Ekobutiks": null,
+  "Electro Dépôt": {
+   "nom": "ELECTRO DEPOT FRANCE",
+   "ville": "FACHES-THUMESNIL",
+   "mail": "dpo@electrodepot.fr"
+  },
+  "Emma": null,
+  "Enercoop": {
+   "nom": "ENERCOOP",
+   "ville": "PARIS 19",
+   "mail": "donnees.personnelles@enercoop.org"
+  },
+  "Engie": {
+   "nom": "ENGIE",
+   "ville": "LA GARENNE-COLOMBES",
+   "mail": "dpo@engie.com"
+  },
+  "Enseignement Catholique": null,
+  "Entoria": {
+   "nom": "ENTORIA",
+   "ville": "LEVALLOIS-PERRET",
+   "mail": "dpo@entoria.fr"
+  },
+  "Entre Bièvre et Rhône": {
+   "nom": "ENTRE BIEVRE ET RHONE",
+   "ville": "SAINT MAURICE L'EXIL",
+   "mail": "contact.dpd@entre-bievreetrhone.fr"
+  },
+  "Espace CE": null,
+  "Espace Produits Bio": null,
+  "Espace-Recettes.fr Vorwerk": null,
+  "Espaces Atypiques": null,
+  "Eurail": null,
+  "Eurexpo Lyon": null,
+  "EuroNature": null,
+  "Eurofiber": {
+   "nom": "EUROFIBER FRANCE",
+   "ville": "ISSY-LES-MOULINEAUX",
+   "mail": "dpo-fr@eurofiber.com"
+  },
+  "Euroguitar": null,
+  "Euromatik": null,
+  "Europa (Commission Européenne)": null,
+  "Europages": null,
+  "Eve Online": null,
+  "FFCK et Sports de Pagaie": null,
+  "FIP Syndic": null,
+  "Factuali (VosFactures.fr)": null,
+  "Family Wall": null,
+  "Fishipedia": null,
+  "Fitness Park": null,
+  "FitnessBoutique": null,
+  "Flandre Opale Habitat": null,
+  "Flickr": null,
+  "Floa": null,
+  "Florajet": null,
+  "Folliot": null,
+  "Force Ouvrière": null,
+  "Fortigate": null,
+  "Fossier": null,
+  "Framework": null,
+  "France Casse": null,
+  "France Link Interactive": null,
+  "France Titre / ANTS": null,
+  "France Titres (ANTS)": null,
+  "France Travail": {
+   "nom": "FRANCE TRAVAIL",
+   "ville": "PARIS",
+   "mail": "contact-dpd@pole-emploi.fr"
+  },
+  "France VAE": null,
+  "France Ventilation": null,
+  "France Éducation International": {
+   "nom": "FRANCE EDUCATION INTERNATIONAL",
+   "ville": "SEVRES",
+   "mail": "dpd@france-education-international.fr"
+  },
+  "Free": null,
+  "Free Mobile": null,
+  "Frichti": null,
+  "Frères Toque": null,
+  "Fulli": null,
+  "FundingBox": null,
+  "Fédération Française Montagne Escalade": null,
+  "Fédération Française d'Aéronautique": {
+   "nom": "FEDERATION FRANCAISE AERONAUTIQUE",
+   "ville": "PARIS",
+   "mail": "contact@ff-aero.fr",
+   "url": "https://www.ffa-aero.fr"
+  },
+  "Fédération Française d'Aïkido, Aïkibudo et Associées": null,
+  "Fédération Française de Badminton": {
+   "nom": "FEDERATION FRANCAISE DE BADMINTON",
+   "ville": "SAINT-OUEN-SUR-SEINE",
+   "mail": "dpo@datavigiprotection.fr",
+   "url": "https://www.datavigiprotection.fr"
+  },
+  "Fédération Française de Basketball": {
+   "nom": "FEDERATION FRANCAISE DE BASKET BALL",
+   "ville": "PARIS",
+   "mail": "mesdonneesffbb@ffbb.com",
+   "url": "http://www.ffbb.com/ffbb/droits/demande"
+  },
+  "Fédération Française de Cardiologie": {
+   "nom": "FEDERATION FRANCAISE DE CARDIOLOGIE",
+   "ville": "PARIS",
+   "mail": "dpo@fedecardio.org"
+  },
+  "Fédération Française de Chasse": null,
+  "Fédération Française de Cyclisme": null,
+  "Fédération Française de Danse": null,
+  "Fédération Française de Foot": null,
+  "Fédération Française de Force": null,
+  "Fédération Française de Golf": {
+   "nom": "FEDERATION FRANCAISE DE GOLF",
+   "ville": "LEVALLOIS-PERRET",
+   "mail": "dpo@ffgolf.org"
+  },
+  "Fédération Française de Gym": null,
+  "Fédération Française de Handball": {
+   "nom": "FEDERATION FRANCAISE DE HANDBALL",
+   "ville": "CRETEIL",
+   "mail": "dpo@datavigiprotection.fr"
+  },
+  "Fédération Française de Kick Boxing": null,
+  "Fédération Française de Montagne Escalade": null,
+  "Fédération Française de Natation": null,
+  "Fédération Française de Randonnée Pédestre": null,
+  "Fédération Française de Roller Skateboard": null,
+  "Fédération Française de Rugby": {
+   "nom": "FEDERATION FRANCAISE RUGBY",
+   "ville": "MARCOUSSIS",
+   "mail": "protection.donnees@ffr.fr",
+   "url": "https://www.ffr.fr/"
+  },
+  "Fédération Française de Rugby à XIII": null,
+  "Fédération Française de Ski": null,
+  "Fédération Française de Spéléologie": null,
+  "Fédération Française de Tennis": {
+   "nom": "FEDERATION FRANCAISE DE TENNIS",
+   "ville": "PARIS",
+   "mail": "dpo@fft.fr",
+   "url": "https://tenup.fft.fr/contact?sujet=divers"
+  },
+  "Fédération Française de Tennis de Table": {
+   "nom": "FEDERATION FRANCAISE DE TENNIS DE TABLE",
+   "ville": "PARIS",
+   "mail": "delegue.rgpd@fftt.org",
+   "url": "https://www.fftt.com/"
+  },
+  "Fédération Française de Tir": {
+   "nom": "FEDERATION FRANCAISE DE TIR",
+   "ville": "PARIS",
+   "mail": "cil@helios-conseils.com"
+  },
+  "Fédération Française de Twirling Bâton": null,
+  "Fédération Française de Voile": {
+   "nom": "FEDERATION FRANCAISE DE VOILE",
+   "ville": "PARIS",
+   "mail": "dpo@ffvoile.fr",
+   "url": "https://www.ffvoile.fr/ffv/web/contact.asp"
+  },
+  "Fédération Française de Voitures Radio-Commandées": null,
+  "Fédération Française de Vol Libre": null,
+  "Fédération Française de Volley": null,
+  "Fédération Française de la montagne et de l'escalade": null,
+  "Fédération Française de squash": null,
+  "Fédération Française de tir à l'arc": null,
+  "Fédération Française des Sapeurs-Pompiers": null,
+  "Fédération Française des Sports pour tous": {
+   "nom": "FEDERATION FRANCAISE SPORTS POUR TOUS",
+   "ville": "NOISY-LE-GRAND",
+   "mail": "dpo@sportspourtous.org"
+  },
+  "Fédération Française du Sport Automobile (FFSA)": null,
+  "Fédération Française d’Athlétisme": null,
+  "Fédération Française d’Escrime": null,
+  "Fédération Française d’ULM": null,
+  "Fédération Française d’Équitation": {
+   "nom": "FEDERATION FRANCAISE D EQUITATION",
+   "ville": "LAMOTTE-BEUVRON",
+   "mail": "rgpd@ffe.com"
+  },
+  "Fédération Française d’Études et de Sports Sous-Marins": null,
+  "Fédération Sportive de la Police Nationale": null,
+  "Fédération Sportive et Culturelle de France": null,
+  "Fédération Sportive et Gymnique du Travail": null,
+  "Fédération française de pétanque et de jeu provençal (FFPJP)": null,
+  "GDQuest": null,
+  "GEODIS - Groupe SNCF": null,
+  "GL Events": {
+   "nom": "GL EVENTS",
+   "ville": "LYON",
+   "mail": "dpo@gl-events.com"
+  },
+  "GRIM": null,
+  "Galeries Lafayette": null,
+  "Garanka": null,
+  "Gedimat": null,
+  "Generali": {
+   "nom": "GENERALI FRANCE",
+   "ville": "PARIS",
+   "mail": "droitdacces@generali.fr"
+  },
+  "Gesbac": null,
+  "Gironde Numérique": null,
+  "Gites de France Haute-Savoie": null,
+  "Gnosis Pay": null,
+  "Go Sport": {
+   "nom": "GROUPE GO SPORT",
+   "ville": "SASSENAGE",
+   "mail": "dpo@go-sport.fr"
+  },
+  "Go Tronic": null,
+  "Gold Union": null,
+  "Goodvest": null,
+  "Google": {
+   "nom": "GOOGLE FRANCE",
+   "ville": "PARIS",
+   "mail": "dpo-google@google.com",
+   "url": "https://support.google.com/policies/contact/general_privacy_form"
+  },
+  "Grain de Malice": null,
+  "Grand Froid": null,
+  "Grand Paris Grand Est": {
+   "nom": "GRAND PARIS GRAND EST",
+   "ville": "NOISY-LE-GRAND",
+   "mail": "dpo@grandparisgrandest.fr",
+   "url": "https://www.grandparisgrandest.fr/fr/donnees-personnelles"
+  },
+  "Grand hôtel Abbatiale Bénobet": null,
+  "Grande Loge De France (GLDF)": null,
+  "Gravières": null,
+  "GreenGo": {
+   "nom": "GREENGO",
+   "ville": "SAINT-OUEN-SUR-SEINE",
+   "mail": "dpo@greengo.voyage"
+  },
+  "Grist": null,
+  "Groupe 5àSec": null,
+  "Guiot de Bourg": null,
+  "Guy Demarle": null,
+  "Gîtes de France": null,
+  "Haix": null,
+  "Harvest": {
+   "nom": "HARVEST FRANCE",
+   "ville": "PARIS 8",
+   "mail": "dpo@harvest.fr"
+  },
+  "Heelys": null,
+  "HelloWork": {
+   "nom": "HELLOWORK",
+   "ville": "RENNES",
+   "mail": "dpo@hellowork.com"
+  },
+  "Hertz": null,
+  "Hespéride": null,
+  "Hey": null,
+  "Heymondo": null,
+  "Hippopotamus": null,
+  "Homair": null,
+  "Huttopia": {
+   "nom": "HUTTOPIA",
+   "ville": "SAINT-GENIS-LES-OLLIERES",
+   "mail": "donnees.personnelles@huttopia.com",
+   "url": "https://europe.huttopia.com/contact/"
+  },
+  "HyperSupers - TDAH France": null,
+  "Hôpital privé de la Loire": {
+   "nom": "HOPITAL PRIVE DE LA LOIRE",
+   "ville": "SAINT-ETIENNE",
+   "mail": "dpo@ramsaygds.fr"
+  },
+  "Hôtel 37 Lodge (Courbevoie, Paris La Défense)": null,
+  "Hôtel Diva Opéra": null,
+  "Hôtel Grand Tétras": null,
+  "Hôtel Le Quartier Bercy Square": null,
+  "Hôtel Pashmina": null,
+  "Hôtel littéraire Gustave Flaubert": null,
+  "Hôtels": null,
+  "I-CAD": null,
+  "I-Cad": null,
+  "IAE Grenoble": null,
+  "IAdvize": {
+   "nom": "IADVIZE",
+   "ville": "NANTES",
+   "url": "https://www.iadvize.com/fr/politique-de-confidentialite"
+  },
+  "IDMerit": null,
+  "IMT Nord Europe": {
+   "nom": "IMT Nord Europe",
+   "ville": "VILLENEUVE D'ASCQ",
+   "mail": "dpo@imt-nord-europe.fr",
+   "url": "https://imt-nord-europe.fr/contact/"
+  },
+  "INRIA": null,
+  "INSEE": null,
+  "IOburo": null,
+  "IRP Auto": {
+   "nom": "IRP AUTO",
+   "ville": "PARIS 16",
+   "mail": "dpd@irpauto.fr"
+  },
+  "Icade Promotion": null,
+  "Ikea": null,
+  "Imagerie des 3 Rivières": {
+   "nom": "IMAGERIE DES 3 RIVIERES",
+   "ville": "MONTAUBAN CEDEX",
+   "mail": "dpo@radiologie-i3r-montauban.com"
+  },
+  "ImmoJeune": null,
+  "Imo Direct": null,
+  "IndieGala": null,
+  "Indigo": null,
+  "Info Jeunes Bourgogne Franche-Comté": null,
+  "Infomaniak": null,
+  "Innovorder": null,
+  "Inovie": null,
+  "Inovie Labosud": {
+   "nom": "INOVIE LABOSUD",
+   "ville": "MONTPELLIER",
+   "mail": "contactdpo@inovie.fr"
+  },
+  "Instagram": null,
+  "Institut National du Cancer": {
+   "nom": "INSTITUT NATIONAL DU CANCER",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "dpo@institutcancer.fr"
+  },
+  "Institut Polytechnique de Paris": {
+   "nom": "INSTITUT POLYTECHNIQUE DE PARIS",
+   "ville": "PALAISEAU",
+   "mail": "gdpr@ip-paris.fr"
+  },
+  "Institut Supérieur de Formation de l’Enseignement catholique (IFSEC)": null,
+  "Institut de recherche pour le développement": {
+   "nom": "INSTITUT DE RECHERCHE POUR LE DEVELOPPEMENT",
+   "ville": "MARSEILLE",
+   "mail": "dpd@ird.fr",
+   "url": "https://www.ird.fr/donnees-personnelles"
+  },
+  "Interflora": {
+   "nom": "INTERFLORA FRANCE",
+   "ville": "LYON",
+   "url": "https://www.interflora.fr"
+  },
+  "Intermarché": null,
+  "Interrail": null,
+  "Interservices": null,
+  "Intersport": null,
+  "Intériale": null,
+  "Ipsos": null,
+  "Itch.io": null,
+  "Itelis": null,
+  "Ixina France": null,
+  "JCDecaux": {
+   "nom": "JCDECAUX FRANCE",
+   "ville": "NEUILLY-SUR-SEINE",
+   "mail": "dpo_f@jcdecaux.com"
+  },
+  "JVS": null,
+  "Jeu Jouet": null,
+  "Jeunes sapeurs-pompiers de Suippes": null,
+  "Jimmy Fairly": null,
+  "Jules Verne": null,
+  "Justice.fr": null,
+  "KDDI France": {
+   "nom": "KDDI FRANCE",
+   "ville": "PARIS 11",
+   "mail": "dpo-kfr@fr.kddi.eu"
+  },
+  "KFC": null,
+  "Kaviari": {
+   "nom": "KAVIARI SAS",
+   "ville": "PARIS",
+   "mail": "dpo@kaviari.fr"
+  },
+  "Keep Cool": null,
+  "Keepcool": null,
+  "Kiabi": null,
+  "King Jouet": null,
+  "Kiosque famille de la ville de Roubaix": null,
+  "Kodekloud": null,
+  "KparK": {
+   "nom": "KPARK",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "mesdonnees@kpark.fr"
+  },
+  "Krys": null,
+  "Kubii": {
+   "nom": "KUBII",
+   "ville": "DARDILLY",
+   "url": "https://www.kubii.fr/nous-contacter"
+  },
+  "L'Encéphale Online": null,
+  "L'Humanité": null,
+  "L'Union Sportive de Sartrouville": null,
+  "LCommerce": {
+   "nom": "LCOMMERCE",
+   "ville": "IVRY-SUR-SEINE",
+   "mail": "dpo@e.leclerc"
+  },
+  "LDLC": {
+   "nom": "GROUPE LDLC",
+   "ville": "LIMONEST",
+   "mail": "dpo@groupe-ldlc.com"
+  },
+  "LMDE": null,
+  "LWS": null,
+  "La Bonne App": null,
+  "La Carte Avantage Jeune": null,
+  "La Centrale du Financement": {
+   "nom": "LA CENTRALE DE FINANCEMENT (LCF)",
+   "ville": "PARIS",
+   "mail": "dpo@lacentraledefinancement.fr"
+  },
+  "La Clusaz": null,
+  "La Compagnie des Sens": null,
+  "La Déferlante": null,
+  "La France Insoumise": null,
+  "La Licra": null,
+  "La Maison des Travaux": null,
+  "La Mine Bleue": null,
+  "La Mutuelle Familiale": {
+   "nom": "MUTUELLE FAMILIALE",
+   "ville": "PARIS",
+   "mail": "donneespersonnelles@mutuelle-familiale.fr"
+  },
+  "La Nef": null,
+  "La Pizza de Nico": null,
+  "La Poste": {
+   "nom": "LA POSTE",
+   "ville": "PARIS",
+   "mail": "dpo.groupelaposte@laposte.fr"
+  },
+  "La Quiberonnaise": null,
+  "La Revue Dessinée": null,
+  "La Rochelle": {
+   "nom": "COMMUNE DE LA ROCHELLE",
+   "ville": "LA ROCHELLE",
+   "mail": "dpd@ville-larochelle.fr"
+  },
+  "La boutique du volet": null,
+  "La fabrique à filets": null,
+  "La france du nord au sud (Maeva)": {
+   "nom": "LA FRANCE DU NORD AU SUD",
+   "ville": "PARIS",
+   "mail": "data.privacy@groupepvcp.com",
+   "url": "https://contactariane.com/"
+  },
+  "La halle du sommeil": null,
+  "LaSanté.net": null,
+  "Laforêt": null,
+  "Lambin": null,
+  "Largo": {
+   "nom": "LARGO",
+   "ville": "SAINTE-LUCE-SUR-LOIRE",
+   "mail": "dpo@largo.fr",
+   "url": "https://www.largo.fr/nous-contacter"
+  },
+  "Latex bio": null,
+  "Latroupe": null,
+  "Le Cyclo": null,
+  "Le Permis Libre": null,
+  "Le Petit Vapoteur": null,
+  "Le Point": null,
+  "Le Slip Français": null,
+  "Ledger": {
+   "nom": "LEDGER",
+   "ville": "PARIS 2",
+   "mail": "privacy@ledger.fr"
+  },
+  "LegalStart": null,
+  "Lendahand": null,
+  "Leo Care": {
+   "nom": "LEOCARE",
+   "ville": "PARIS",
+   "mail": "rgpd@leocare.fr"
+  },
+  "Leroy Merlin": {
+   "nom": "LEROY MERLIN FRANCE",
+   "ville": "LEZENNES",
+   "mail": "dpo@leroymerlin.fr",
+   "url": "https://www.leroymerlin.fr/contact.html"
+  },
+  "Les Champs Libres": null,
+  "Les Jours": null,
+  "Les Restos du Cœur": null,
+  "Les Saisies": null,
+  "Libertic": null,
+  "Lilagora": null,
+  "Linvosges": {
+   "nom": "LINVOSGES",
+   "ville": "GERARDMER",
+   "mail": "dpo@linvosges.com",
+   "url": "https://www.linvosges.com/fr/nous-contacter/"
+  },
+  "Linxo": {
+   "nom": "LINXO",
+   "ville": "AIX-EN-PROVENCE",
+   "mail": "dpo@linxo.com"
+  },
+  "Lire Demain": null,
+  "Lisi": null,
+  "LiveTrail": null,
+  "LocService": null,
+  "LodgeIn": null,
+  "Lojii (Neoteem)": null,
+  "Louis Vuitton": null,
+  "Louvre Hotels Group": {
+   "nom": "LOUVRE HOTELS GROUP",
+   "ville": "PUTEAUX",
+   "mail": "dpo@groupedulouvre.com"
+  },
+  "Love and vibes": null,
+  "Lovys": null,
+  "Loxam": null,
+  "Luanti": null,
+  "Luminaire.fr": null,
+  "Lycées des Hauts-de-France": null,
+  "Lyleoo": {
+   "nom": "LYLEOO",
+   "ville": "VALLAURIS",
+   "mail": "dpo@lyleoo.com",
+   "url": "https://www.lyleoo.com/"
+  },
+  "L’Atrium Event": null,
+  "L’Essor de la Gendarmerie": null,
+  "MAIF & BPCE": null,
+  "MBA mutuelle": {
+   "nom": "M.B.A MUTUELLE",
+   "ville": "SAINT-JACQUES-DE-LA-LANDE",
+   "mail": "dpo@mbamutuelle.com",
+   "url": "https://www.mbamutuelle.com/contact/contact-particuliers/"
+  },
+  "MDPH 92": null,
+  "MGEL": null,
+  "MSI": null,
+  "MSP Givors Presqu’Île": null,
+  "MSP du Pré Vicinal": null,
+  "MYM": null,
+  "Ma Gestion Locative": null,
+  "MaCompta.fr": {
+   "nom": "MACOMPTA.FR",
+   "ville": "LAGORD",
+   "mail": "dpo@macompta.fr"
+  },
+  "Macadam": null,
+  "Macif": {
+   "nom": "MACIF",
+   "ville": "NIORT",
+   "mail": "dpo@macif.fr",
+   "url": "https://www.macif.fr/assurance/particuliers/donnees-personnelles/gestion-des-donnees-personnelles"
+  },
+  "Made in Bébé": null,
+  "Made in Design": null,
+  "Madécostore": null,
+  "Maeva": null,
+  "Magasins U": null,
+  "Magnolia": null,
+  "Maileva": {
+   "nom": "MAILEVA",
+   "ville": "IVRY-SUR-SEINE",
+   "mail": "dpo.groupelaposte@laposte.fr"
+  },
+  "Mairie de Bourges": {
+   "nom": "COMMUNE DE BOURGES",
+   "ville": "BOURGES",
+   "mail": "dpo@agglo-bourgesplus.fr"
+  },
+  "Mairie de Brest": {
+   "nom": "COMMUNE DE BREST",
+   "ville": "BREST",
+   "mail": "delegue.protectiondesdonnees@brest-metropole.fr"
+  },
+  "Mairie de Chatou": {
+   "nom": "COMMUNE DE CHATOU",
+   "ville": "CHATOU",
+   "mail": "dpd@cigversailles.fr"
+  },
+  "Mairie de La Ciotat": {
+   "nom": "COMMUNE DE LA CIOTAT",
+   "ville": "LA CIOTAT",
+   "mail": "dpo@mairie-laciotat.fr",
+   "url": "https://www.laciotat.com/contact-mairie"
+  },
+  "Mairie de Mazamet": {
+   "nom": "COMMUNE DE MAZAMET",
+   "ville": "MAZAMET",
+   "mail": "dpo@castres-mazamet.com"
+  },
+  "Mairie de Paris": {
+   "nom": "VILLE DE PARIS",
+   "ville": "PARIS 04",
+   "mail": "dpd.paris@paris.fr"
+  },
+  "Mairie de Quimper": {
+   "nom": "COMMUNE DE QUIMPER",
+   "ville": "QUIMPER",
+   "mail": "dpo@quimper.bzh"
+  },
+  "Mairie de Saint-Aubin d’Aubigné": {
+   "nom": "COMMUNE DE SAINT AUBIN D AUBIGNE",
+   "ville": "SAINT AUBIN D'AUBIGNE",
+   "mail": "dpd@cdg35.fr"
+  },
+  "Mairie d’Alfortville": {
+   "nom": "COMMUNE D ALFORTVILLE",
+   "ville": "ALFORTVILLE",
+   "mail": "dpo@mairie-alfortville.fr"
+  },
+  "Maison Thiriet": null,
+  "Malakoff Humanis": null,
+  "Mango": null,
+  "Mano Mano": null,
+  "Match Group (Hinge, Match, OKCupid)": null,
+  "Max Outil": null,
+  "McDonald's France": null,
+  "Mediboard": null,
+  "Meet5": null,
+  "Meilleurtaux": {
+   "nom": "MEILLEURTAUX",
+   "ville": "PARIS",
+   "mail": "dpo-groupe-meilleurtaux@meilleurtaux.com",
+   "url": "https://www.meilleurtaux.com/a-propos-de-meilleurtaux/contactez-nous.html"
+  },
+  "MesVaccins.net": null,
+  "Michelin": null,
+  "Millet": null,
+  "Miléade": null,
+  "Mingat": null,
+  "Ministère de l'Intérieur": null,
+  "Ministère de l’Agriculture et de l’Alimentation": null,
+  "Ministère des Sports": null,
+  "Ministère des Sports, de la Jeunesse et de la Vie associative": {
+   "nom": "MINISTERE DES SPORTS, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE",
+   "ville": "PARIS",
+   "mail": "dpd@education.gouv.fr"
+  },
+  "Mistertemp' group (MisterTemp', Aquila RH, Lynx RH, Vitalis Médical)": null,
+  "Mistral AI": null,
+  "Molotov": null,
+  "MonClub": null,
+  "Mondial Relay": null,
+  "Monlogicielmedical.com": null,
+  "Monoprix": null,
+  "Mont-Blanc Natural Resort": null,
+  "Montbell": null,
+  "Moulin Roty": null,
+  "Movida": null,
+  "Mr.Bricolage": {
+   "nom": "MR.BRICOLAGE",
+   "ville": "LA CHAPELLE-SAINT-MESMIN",
+   "mail": "dpo@mrbricolage.fr"
+  },
+  "Murano": null,
+  "Murfy": null,
+  "Musée des Arts et Métier": null,
+  "Musée océanographique de Monaco": null,
+  "Mutuelle Entrain": {
+   "nom": "MUTUELLE ENTRAIN",
+   "ville": "MARSEILLE",
+   "mail": "dpd@mutuelle-entrain.fr"
+  },
+  "Mutuelle Générale de Prévoyance": {
+   "nom": "MUTUELLE GENERALE DE PREVOYANCE",
+   "ville": "ANNECY",
+   "mail": "dpo@mutuelles-entis.fr",
+   "url": "https://www.groupeentismutuelles.fr/"
+  },
+  "Mutuelle LMP": null,
+  "Mutuelle des motards": null,
+  "My Piscine": null,
+  "MyVariations": null,
+  "Médecin Direct": null,
+  "Médiathèque Numérique du Conseil Départemental de la Haute-Garonne": null,
+  "Médoucine": null,
+  "Métropole Marseille-Provence": null,
+  "Métropole de Bordeaux": null,
+  "Métropole de Saint-Étienne": null,
+  "Nalo": {
+   "nom": "NALO",
+   "ville": "PARIS",
+   "mail": "dpo@nalo.fr"
+  },
+  "Nantes Métropole (Naonantes)": null,
+  "Naolib": null,
+  "Native Instruments": null,
+  "NaturaBuy": {
+   "nom": "NATURABUY",
+   "ville": "PARIS",
+   "mail": "dpo@naturabuy.fr",
+   "url": "https://www.naturabuy.fr/contact.html"
+  },
+  "Nature et découvertes": {
+   "nom": "NATURE ET DECOUVERTES SA",
+   "ville": "VERSAILLES",
+   "mail": "dpo@nature-et-decouvertes.com"
+  },
+  "Neoness": null,
+  "Nephael.com & ChloeSanchez.com": null,
+  "Nestlé": null,
+  "Nexity": {
+   "nom": "NEXITY",
+   "ville": "SAINT-OUEN-SUR-SEINE",
+   "mail": "informatique-libertes@nexity.fr",
+   "url": "https://app.witik.io/fr/form/nexity/exercice-des-droits-rgpd"
+  },
+  "Ninkasi": null,
+  "NocoDB": null,
+  "Norauto": {
+   "nom": "NORAUTO FRANCE",
+   "ville": "VILLENEUVE-D'ASCQ",
+   "mail": "dpo@norauto.fr"
+  },
+  "Nord Chauffage Services": null,
+  "Nord Emploi": null,
+  "Norisko": null,
+  "Notion": null,
+  "Nouvelle Lune": null,
+  "Novencia": null,
+  "Nudie Jeans": null,
+  "Nuxe": null,
+  "Néméa": null,
+  "O'Tacos": null,
+  "Océania Hôtels": null,
+  "Office Français de la Biodiversité": {
+   "nom": "OFFICE FRANCAIS DE LA BIODIVERSITE",
+   "ville": "VINCENNES",
+   "mail": "dpd@ofb.gouv.fr"
+  },
+  "Office Français de l’Immigration et de l’intégration": {
+   "nom": "OFFICE FRANCAIS DE L'IMMIGRATION ET DE L'INTEGRATION",
+   "ville": "PARIS",
+   "mail": "dpo@ofii.fr"
+  },
+  "Office de tourisme de l'Auxerrois": null,
+  "Oh my cream": null,
+  "Olympique Lyonnais": null,
+  "Olympique de Marseille": null,
+  "On Air Fitness": null,
+  "On That Ass": null,
+  "Once for all": null,
+  "Oney Trust": {
+   "nom": "ONEYTRUST",
+   "ville": "CROIX",
+   "mail": "dpo@oneytrust.com"
+  },
+  "OpQuast": null,
+  "Optic 2000": null,
+  "Or en cash": null,
+  "Oracle Cloud": null,
+  "Orange": {
+   "nom": "ORANGE",
+   "ville": "ISSY-LES-MOULINEAUX",
+   "mail": "group-dpo.donnees-personnelles@orange.com"
+  },
+  "Ordre de Malte": null,
+  "Organisme pour la Sécurité de l’Aviation Civile": null,
+  "Orkyn": null,
+  "Ornikar": null,
+  "Orpi": {
+   "nom": "ORPI FRANCE",
+   "ville": "CLICHY",
+   "mail": "privacy@orpi.com"
+  },
+  "Otterbox": null,
+  "Oui Heberg": null,
+  "O’tacos": null,
+  "Pagès": null,
+  "Pajemploi": null,
+  "Palais de la Porte Dorée": null,
+  "Pandora": null,
+  "Panorama Banques": null,
+  "Parashop": null,
+  "Parcoursup": null,
+  "Parti Communiste Français": null,
+  "Partner Immo": null,
+  "Paru Vendu": null,
+  "Pass Pass": null,
+  "Passage du désir": null,
+  "Patagonia": null,
+  "PayTrip": null,
+  "Paymium": {
+   "nom": "PAYMIUM",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "dpo@paymium.com",
+   "url": "https://paymium-public-files.s3.fr-par.scw.cloud/politiques/politique_de_confidentialite.pdf"
+  },
+  "Paypal": null,
+  "Penninghen": null,
+  "PharmaShopi": null,
+  "Philharmonie de Paris": null,
+  "Picard": null,
+  "Pierre Hermé": null,
+  "Pierre et Vacances Center Parcs": null,
+  "Pixmania": null,
+  "Place des salariés": null,
+  "Plateforme des Cours d’Adultes de Paris": null,
+  "Playbac Presse": null,
+  "Plex": null,
+  "Plombier.in": null,
+  "Plurélya": {
+   "nom": "PLURELYA",
+   "ville": "LILLE CEDEX",
+   "mail": "rgpd@plurelya.fr"
+  },
+  "Point Vision": null,
+  "Police Nationale": null,
+  "Poltronesofa": null,
+  "PornHub": null,
+  "Poulpiquet immobilier": null,
+  "Pour la science": null,
+  "Pourquoi Docteur": null,
+  "Prelys Courtage": null,
+  "Primotexto": null,
+  "Printerpix": null,
+  "Pronote": null,
+  "Protection Civile": null,
+  "Protexia France": null,
+  "ProxiServe": {
+   "nom": "PROXISERVE",
+   "ville": "LEVALLOIS-PERRET",
+   "mail": "dpo@dipeeo.com"
+  },
+  "Pulsy": null,
+  "Qare": {
+   "nom": "QARE",
+   "ville": "PARIS",
+   "mail": "dpo@qare.io"
+  },
+  "Qonto": {
+   "nom": "QONTO",
+   "ville": "PARIS",
+   "mail": "dpo@qonto.com"
+  },
+  "Quad Lock": null,
+  "Quick": null,
+  "RED by SFR": null,
+  "RESE": null,
+  "Rassemblement National": null,
+  "ReMarkable": null,
+  "Red by SFR": null,
+  "Relais Colis": null,
+  "Renault": {
+   "nom": "RENAULT SAS",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "url": "https://www.renault.fr/vos-droits.html"
+  },
+  "Reporterre": null,
+  "Resamania": null,
+  "Resana": null,
+  "Revolut": null,
+  "Rituals": null,
+  "Rolex": null,
+  "Rolland & Girot immobilier": null,
+  "Rue du commerce": null,
+  "Régie Janin": null,
+  "Région Hauts-de-France": {
+   "nom": "REGION HAUTS-DE-FRANCE",
+   "ville": "LILLE",
+   "mail": "dpd@hautsdefrance.fr",
+   "url": "https://www.hautsdefrance.fr/informatique-et-libertes-contact/"
+  },
+  "Région Occitanie": {
+   "nom": "REGION OCCITANIE",
+   "ville": "TOULOUSE",
+   "mail": "dpd@laregion.fr",
+   "url": "https://www.laregion.fr"
+  },
+  "Réglo Mobile": null,
+  "Répar'stores": null,
+  "Réseau.site": null,
+  "Réserve Civique": null,
+  "Résidence du Parc (Champdeniers-Saint-Denis)": null,
+  "Réussir Agra": null,
+  "SFR": null,
+  "SNCF Optim’Services": {
+   "nom": "SNCF OPTIM'SERVICES",
+   "ville": "SAINT-DENIS",
+   "mail": "dpo-optimservices@sncf.fr"
+  },
+  "SNIPES": null,
+  "SOS Oxygène": {
+   "nom": "SOS OXYGENE",
+   "ville": "NICE",
+   "mail": "dpo.sosoxygene@anaxia-conseil.fr",
+   "url": "https://www.anaxia-conseil.fr/contact.php"
+  },
+  "Saint Agrève": {
+   "nom": "COMMUNE DE SAINT AGREVE",
+   "ville": "SAINT-AGREVE",
+   "mail": "rgpd@numerian.fr"
+  },
+  "Saint André en Vivarais": null,
+  "Saint Barthelemy de Vals": {
+   "nom": "COMMUNE DE SAINT BARTHELEMY DE VALS",
+   "ville": "SAINT-BARTHELEMY-DE-VALS",
+   "mail": "referents-rgpd@inforoutes.fr",
+   "url": "https://www.inforoutes.fr/contact"
+  },
+  "Saint Bauzile": null,
+  "Saint Laurent les Bains": null,
+  "SamBoat": null,
+  "Sanergi IEG": null,
+  "Sanofi": {
+   "nom": "SANOFI",
+   "ville": "PARIS 8",
+   "mail": "privacy-office-global@sanofi.com"
+  },
+  "Santé au travail de Cornouaille": null,
+  "Santé publique France": null,
+  "Savoir Faire & Découverte": null,
+  "Scalingo": {
+   "nom": "SCALINGO",
+   "ville": "STRASBOURG",
+   "mail": "dpo@scalingo.com"
+  },
+  "Schmidt": null,
+  "Sciences Po": null,
+  "Scoring Fit": null,
+  "Scouts guides de France": null,
+  "Screwfix": {
+   "nom": "SCREWFIX",
+   "ville": "TEMPLEMARS",
+   "mail": "protectiondesdonnees@kingfisher.com"
+  },
+  "Scribd": null,
+  "Seazon": null,
+  "Secours Islamique France (SIF)": null,
+  "Securitest": null,
+  "Semval": null,
+  "Sensilab": null,
+  "Sephora": {
+   "nom": "SEPHORA",
+   "ville": "NEUILLY-SUR-SEINE",
+   "mail": "dpo@sephora.fr"
+  },
+  "Septeo": {
+   "nom": "SEPTEO",
+   "ville": "LATTES",
+   "mail": "dpo@dipeeo.com"
+  },
+  "Server Part Deals": null,
+  "Service Départemental d'Incendie et de Secours de la Vienne": null,
+  "Service Public": null,
+  "Service de Santé au Travail en Région Nantaise": null,
+  "Service de consultation du plan cadastral": null,
+  "Simone Pérèle": null,
+  "Simulassur": null,
+  "Skello": {
+   "nom": "SKELLO",
+   "ville": "PARIS",
+   "mail": "privacy@skello.io"
+  },
+  "Skolae": null,
+  "Smartbox": null,
+  "Snexi": {
+   "nom": "SNEXI",
+   "ville": "TOURS",
+   "mail": "rgpd@citya.com",
+   "url": "https://www.citya.com/"
+  },
+  "Snowleader": null,
+  "Socialter": null,
+  "Société des eaux de l’est": null,
+  "Socram Banque": {
+   "nom": "SOCRAM BANQUE",
+   "ville": "NIORT",
+   "mail": "dpo@socrambanque.fr"
+  },
+  "Sofinco": null,
+  "Softway Medical": {
+   "nom": "SOFTWAY MEDICAL",
+   "ville": "MEYREUIL",
+   "mail": "rgpd@softwaymedical.fr"
+  },
+  "Solimut": null,
+  "Solly Azar": {
+   "nom": "GROUPE SOLLY AZAR",
+   "ville": "PARIS",
+   "mail": "dpo@sollyazar.com"
+  },
+  "Solutions30": null,
+  "Son-Vidéo.com": null,
+  "Sorbonne Université": {
+   "nom": "SORBONNE UNIVERSITE",
+   "ville": "PARIS",
+   "mail": "dpd@sorbonne-universite.fr"
+  },
+  "Sostrene Grene": null,
+  "Soulet": null,
+  "SoundCloud": null,
+  "Speedo": null,
+  "Spiko": null,
+  "Sport 2000": {
+   "nom": "SPORT 2000 FRANCE",
+   "ville": "EGLY",
+   "mail": "contact@sport2000.fr"
+  },
+  "Sport Découverte": null,
+  "Stars Music": null,
+  "Steam": null,
+  "Stellantis": null,
+  "Store pas cher": null,
+  "Substack": null,
+  "Suez": {
+   "nom": "SUEZ",
+   "ville": "PUTEAUX",
+   "mail": "privacy@suez.com",
+   "url": "https://www.suez.com/fr/exercice-des-droits-sur-les-donnees-personnelles"
+  },
+  "Sumeria": null,
+  "Sumsub": null,
+  "Sushi Shop": null,
+  "Suzuki": {
+   "nom": "SUZUKI FRANCE",
+   "ville": "TRAPPES",
+   "mail": "protectiondesdonnees@suzuki.fr",
+   "url": "https://www.suzuki.fr/donnees-personnelles"
+  },
+  "Swedish Fit": null,
+  "Syadem": {
+   "nom": "SYADEM",
+   "ville": "BORDEAUX",
+   "mail": "dpo@syadem.fr"
+  },
+  "Syma Mobile": null,
+  "Synbird": null,
+  "Synlab France": null,
+  "Système U": null,
+  "Système d’Information sur les Armes": null,
+  "TPG": null,
+  "TRMNL": null,
+  "Tactis": null,
+  "Tailleur Auto": null,
+  "Techni-Contact": null,
+  "Technology & Strategy": {
+   "nom": "TECHNOLOGY & STRATEGY GROUPE",
+   "ville": "SCHILTIGHEIM",
+   "mail": "dpo@technologyandstrategy.com"
+  },
+  "Telecoop": null,
+  "Thierry immobilier": null,
+  "Thule": null,
+  "Ticketmaster": null,
+  "Tim Hôtel le Louvre": null,
+  "Tisseo": null,
+  "Todoist": null,
+  "Too Easy": {
+   "nom": "TOOEASY",
+   "ville": "VALENCE",
+   "mail": "dpo@tooeasy.fr",
+   "url": "https://www.tooeasy.fr/contact-agence-web.html"
+  },
+  "Top Achat": null,
+  "Topo": null,
+  "Total Énergies": null,
+  "Toulouse MEETT": null,
+  "TrainMe": {
+   "nom": "TRAINME",
+   "ville": "SAINT-MANDE",
+   "url": "https://trainme.co"
+  },
+  "Trenitalia": {
+   "nom": "TRENITALIA FRANCE",
+   "ville": "PARIS",
+   "mail": "dpo@trenitalia.fr"
+  },
+  "Trescal": null,
+  "Trezor": null,
+  "Tsume Art": null,
+  "Tudigo": null,
+  "Twimmo": null,
+  "UFOLEP": null,
+  "UGSEL": null,
+  "UPPA Alumni": null,
+  "URSSAF": null,
+  "UTwin": null,
+  "Ultra Premium Direct": null,
+  "Umanens": null,
+  "Under Armour": null,
+  "Union Nationale du Sport Scolaire": null,
+  "UnisCité": null,
+  "Université de Lille": null,
+  "VINCI Autoroutes": null,
+  "Valorissimo": null,
+  "Vaucluse Provence Attractivité": null,
+  "VeryChic": null,
+  "Vestiaire Collective": {
+   "nom": "VESTIAIRE COLLECTIVE",
+   "ville": "PARIS",
+   "mail": "legal@vestiairecollective.com"
+  },
+  "Via Santé": null,
+  "Ville de Gravelines": {
+   "nom": "COMMUNE DE GRAVELINES",
+   "ville": "GRAVELINES",
+   "mail": "dpo@ville-gravelines.fr"
+  },
+  "Ville de Lyon": {
+   "nom": "COMMUNE DE LYON",
+   "ville": "LYON",
+   "url": "https://www.lyon.fr/plus-dinfos/mentions-legales"
+  },
+  "Ville de Paris": {
+   "nom": "VILLE DE PARIS",
+   "ville": "PARIS 04",
+   "mail": "dpd.paris@paris.fr"
+  },
+  "Ville de Rochefort": {
+   "nom": "COMMUNE DE ROCHEFORT",
+   "ville": "ROCHEFORT",
+   "mail": "dpd-mutualise@soluris.fr"
+  },
+  "Ville de Roubaix": {
+   "nom": "COMMUNE DE ROUBAIX",
+   "ville": "ROUBAIX",
+   "mail": "dpd-mutualises@lillemetropole.fr"
+  },
+  "Ville de Versailles": {
+   "nom": "COMMUNE DE VERSAILLES",
+   "ville": "VERSAILLES",
+   "mail": "correspondant.cnil@versailles.fr"
+  },
+  "Ville de Yerres": {
+   "nom": "COMMUNE DE YERRES",
+   "ville": "YERRES",
+   "mail": "dpd@cigversailles.fr"
+  },
+  "Ville d’Orléans": {
+   "nom": "COMMUNE D'ORLEANS",
+   "ville": "ORLEANS",
+   "mail": "dpo@orleans-metropole.fr"
+  },
+  "Virtual Regatta": {
+   "nom": "VIRTUAL REGATTA",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "contact@virtualregatta.com",
+   "url": "https://virtualregatta.zendesk.com/hc/requests/new"
+  },
+  "VitalAire": null,
+  "Vitalis Médical": null,
+  "Vivaticket": null,
+  "Vivinter": null,
+  "Volkswagen": null,
+  "Voyage Privé": null,
+  "Vélo Grimpe": null,
+  "Véto Avenue": null,
+  "W3C": null,
+  "Wakanim": null,
+  "Waltio": {
+   "nom": "WALTIO",
+   "ville": "CLERMONT-FERRAND",
+   "mail": "legal@waltio.co"
+  },
+  "WayToMe": null,
+  "Wazari": {
+   "nom": "WAZARI",
+   "ville": "BOULOGNE-BILLANCOURT",
+   "mail": "client@wazari.fr",
+   "url": "https://www.wazari.fr/#contact"
+  },
+  "Weda": {
+   "nom": "WEDA",
+   "ville": "MONTPELLIER",
+   "mail": "dpo-weda@mon-dpo-externe.com"
+  },
+  "Wemind": null,
+  "West Pharmaceutical": null,
+  "Westfield club": null,
+  "XEFI Grand Lyon": null,
+  "Xpollens": {
+   "nom": "XPOLLENS",
+   "ville": "PARIS",
+   "mail": "dpo@xpollens.com"
+  },
+  "Y8": null,
+  "Yazio": null,
+  "Ymed": null,
+  "You Vape": null,
+  "Ze Camping": null,
+  "Zephir": null,
+  "ZeroTier": null,
+  "Zurflüh-Feller": null,
+  "alwaysdata": null,
+  "Éclaireuses et Éclaireurs de France": null,
+  "École 42": null,
+  "École Nationale de la Sécurité": null,
+  "École Nationale de la statistique et de l’analyse de l’information": null,
+  "École de Navigation Française (ENF Paris)": null,
+  "École de management de Grenoble": null,
+  "Éducation Nationale": null,
+  "Électro Dépôt": {
+   "nom": "ELECTRO DEPOT FRANCE",
+   "ville": "FACHES-THUMESNIL",
+   "mail": "dpo@electrodepot.fr"
+  },
+  "Étoffe": null
+ }
+}

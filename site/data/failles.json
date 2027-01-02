@@ -1,6 +1,6 @@
 {
- "lecture_kev": "2027-01-01T10:30:18+00:00",
- "lecture_epss": "2027-01-01",
+ "lecture_kev": "2027-01-01T22:43:13+00:00",
+ "lecture_epss": "2027-01-02",
  "failles": [
   {
    "cve": "CVE-2026-160777",
@@ -13,7 +13,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-12-28",
-   "epss": 1.4
+   "epss": 8.5
   },
   {
    "cve": "CVE-2026-94182",
@@ -78,7 +78,7 @@
    "cvss": "3.1",
    "lu": "2027-01-01",
    "publiee": "2026-12-17",
-   "epss": 2.2
+   "epss": 4.5
   },
   {
    "cve": "CVE-2026-13403",
@@ -91,7 +91,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-12-14",
-   "epss": 1.7
+   "epss": 3.2
   },
   {
    "cve": "CVE-2026-107105",
@@ -206,7 +206,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-12-23",
-   "epss": 9.4
+   "epss": 10.9
   },
   {
    "cve": "CVE-2026-156442",
@@ -960,7 +960,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-07-13",
-   "epss": 64.3
+   "epss": 66.3
   },
   {
    "cve": "CVE-2026-125160",
@@ -2039,7 +2039,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-09-27",
-   "epss": 83.1
+   "epss": 84.1
   },
   {
    "cve": "CVE-2026-87902",
@@ -2117,7 +2117,7 @@
    "cvss": "4.0",
    "lu": "2027-01-01",
    "publiee": "2026-09-22",
-   "epss": 64.6
+   "epss": 66.6
   },
   {
    "cve": "CVE-2026-93952",
@@ -3478,7 +3478,7 @@
    "ajout": "2026-06-09",
    "genre": "Données mal contrôlées",
    "rancon": false,
-   "epss": 25.3,
+   "epss": 25.7,
    "score": 7.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -3595,7 +3595,7 @@
    "ajout": "2026-05-29",
    "genre": null,
    "rancon": true,
-   "epss": 96.4,
+   "epss": 97.0,
    "score": 7.8,
    "cvss": "4.0",
    "lu": "2027-01-01",
@@ -3842,7 +3842,7 @@
    "ajout": "2026-05-06",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 41.5,
+   "epss": 42.0,
    "score": 9.3,
    "cvss": "4.0",
    "lu": "2027-01-01",
@@ -5298,7 +5298,7 @@
    "ajout": "2025-12-15",
    "genre": "Secret écrit dans le code",
    "rancon": false,
-   "epss": 56.2,
+   "epss": 57.8,
    "score": 7.1,
    "cvss": "4.0",
    "lu": "2027-01-01",
@@ -5753,7 +5753,7 @@
    "ajout": "2025-10-15",
    "genre": null,
    "rancon": false,
-   "epss": 84.5,
+   "epss": 84.2,
    "score": 10.0,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -6286,7 +6286,7 @@
    "ajout": "2025-08-18",
    "genre": "Injection de commandes",
    "rancon": false,
-   "epss": 32.9,
+   "epss": 33.7,
    "score": 9.4,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -6351,7 +6351,7 @@
    "ajout": "2025-08-12",
    "genre": null,
    "rancon": false,
-   "epss": 43.8,
+   "epss": 44.9,
    "score": 8.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -6676,7 +6676,7 @@
    "ajout": "2025-06-25",
    "genre": "Connexion contournée",
    "rancon": false,
-   "epss": 60.5,
+   "epss": 60.3,
    "score": 10.0,
    "cvss": "4.0",
    "lu": "2027-01-01",
@@ -8535,7 +8535,7 @@
    "ajout": "2024-12-04",
    "genre": null,
    "rancon": true,
-   "epss": 94.0,
+   "epss": 94.7,
    "score": 10.0,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -8587,7 +8587,7 @@
    "ajout": "2024-11-25",
    "genre": "Connexion contournée",
    "rancon": true,
-   "epss": 68.1,
+   "epss": 67.9,
    "score": 9.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -11707,7 +11707,7 @@
    "ajout": "2023-08-21",
    "genre": "Désérialisation",
    "rancon": false,
-   "epss": 33.4,
+   "epss": 34.5,
    "score": 9.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -12396,7 +12396,7 @@
    "ajout": "2023-05-12",
    "genre": "Droits mal vérifiés",
    "rancon": false,
-   "epss": 21.9,
+   "epss": 22.3,
    "score": 7.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -13254,7 +13254,7 @@
    "ajout": "2022-12-14",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 8.5,
+   "epss": 8.6,
    "score": 8.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -19286,7 +19286,7 @@
    "ajout": "2022-03-03",
    "genre": null,
    "rancon": true,
-   "epss": 98.5,
+   "epss": 98.6,
    "score": 9.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -21665,7 +21665,7 @@
    "ajout": "2021-11-03",
    "genre": "Erreur de mémoire",
    "rancon": true,
-   "epss": 81.7,
+   "epss": 81.8,
    "score": 8.8,
    "cvss": "3.1",
    "lu": "2027-01-01",
@@ -22991,7 +22991,7 @@
    "ajout": "2021-11-03",
    "genre": "Erreur de mémoire",
    "rancon": false,
-   "epss": 24.2,
+   "epss": 24.4,
    "score": 7.8,
    "cvss": "3.1",
    "lu": "2027-01-01",

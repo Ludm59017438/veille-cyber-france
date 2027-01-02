@@ -1,11 +1,215 @@
 {
  "incidents": [
   {
+   "id": "sellsy-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T20:45:00+00:00",
+   "organisme": "Sellsy",
+   "secteur": "Numérique",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Sellsy : Sellsy victime d’une cyberattaque : des données bancaires exposées, la plateforme fermée jusqu’au 4 janvier",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "siege": {
+    "lieu": "La Rochelle",
+    "x": 27.1,
+    "y": 52.3,
+    "dep": "Charente-Maritime",
+    "annuaire": true
+   }
+  },
+  {
+   "id": "ministere-du-logement-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T19:48:37+00:00",
+   "organisme": "Ministère du Logement",
+   "secteur": "État",
+   "statut": "Revendiqué",
+   "articles": [
+    {
+     "titre": "Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Ministère de la Ville et du Logement (DGALN) : Ministère du Logement : le pirate présumé du cadastre revendique une fuite massive de données",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Un pirate affirme avoir volé 1,45 milliard de données liées au ministère du Logement",
+     "source": "Gladiacteur",
+     "url": "https://gladiacteur.com/un-pirate-affirme-avoir-vole-1-45-milliard-de-donnees-liees-au-ministere-du/",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "attaquants": [
+    {
+     "nom": "0xRuby",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+    }
+   ],
+   "personnes": 13300000,
+   "anciens": [
+    "ministere-de-la-ville-et-du-logement-dgaln-2027-01-01"
+   ],
+   "volume": {
+    "lignes": 1450000000
+   }
+  },
+  {
+   "id": "accor-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:30:00+00:00",
+   "organisme": "Accor",
+   "secteur": "Commerce",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Accor : Cyberattaque chez Accor, les pirates ont accédé aux réservations et aux informations de paiement de clients",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ]
+  },
+  {
+   "id": "vinci-autoroutes-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:15:00+00:00",
+   "organisme": "VINCI Autoroutes",
+   "secteur": "Transport",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "VINCI Autoroutes : Cyberattaque chez VINCI Autoroutes, les coordonnées bancaires de ses fournisseurs potentiellement compromises",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "via": "Basware",
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "technique": "T1190"
+    },
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+     "technique": "T1199"
+    }
+   ]
+  },
+  {
+   "id": "michelin-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T17:03:00+00:00",
+   "organisme": "Michelin",
+   "secteur": "Industrie et services",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Michelin : Michelin confirme une cyberattaque détectée dès le 27 décembre Michelin commence l'année 2027 sous tension",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma",
+     "date": "2027-01-01",
+     "lu": 1
+    },
+    {
+     "titre": "Michelin victime d’une cyberattaque : le géant français du pneumatique alerte ses clients sur de possibles perturbations de ses services",
+     "source": "Midi Libre",
+     "url": "https://www.midilibre.fr/2027/01/01/michelin-victime-dune-cyberattaque-le-geant-francais-du-pneumatique-alerte-ses-clients-sur-de-possibles-perturbations-de-ses-services-13727473.php",
+     "date": "2027-01-01",
+     "lu": 0
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Rançongiciel",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
+     "technique": "T1486"
+    }
+   ],
+   "siege": {
+    "lieu": "Clermont-Ferrand",
+    "x": 56.1,
+    "y": 56.8,
+    "dep": "Puy-de-Dôme"
+   }
+  },
+  {
+   "id": "clementine-fr-2027-01-01",
+   "date": "2027-01-01",
+   "dernier": "2027-01-01T15:00:32+00:00",
+   "organisme": "Clementine.fr",
+   "secteur": "Autre",
+   "statut": "Signalé",
+   "articles": [
+    {
+     "titre": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ]
+  },
+  {
    "id": "skello-2027-01-01",
    "date": "2027-01-01",
    "dernier": "2027-01-01T13:19:00+00:00",
    "organisme": "Skello",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -14,34 +218,33 @@
      "url": "https://frenchbreaches.com/alertes/skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h",
      "date": "2027-01-01",
      "lu": 1
-    }
-   ]
-  },
-  {
-   "id": "eaux-de-l-est-2027-01-01",
-   "date": "2027-01-01",
-   "dernier": "2027-01-01T13:08:00+00:00",
-   "organisme": "Eaux de l'Est",
-   "secteur": "Numérique",
-   "statut": "Confirmé",
-   "articles": [
+    },
     {
-     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
-     "date": "2027-01-01",
-     "lu": 1
+     "titre": "Skello : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/skello.jpg",
+     "date": "2026-12-28"
     }
    ],
-   "via": "Suez",
-   "methodes": [
-    {
-     "nom": "Prestataire piraté",
-     "pirate": false,
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
-     "technique": "T1199"
-    }
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   },
+   "refs": [
+    "20270101_skello"
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "IBAN ou carte bancaire",
+    "Mot de passe",
+    "Numéro de sécurité sociale",
+    "Commandes et contrats"
    ]
   },
   {
@@ -64,23 +267,6 @@
    "x": 51.2,
    "y": 25.2,
    "dep": "Paris"
-  },
-  {
-   "id": "zapier-revele-une-cyberattaque-qui-a-dure-pres-de-2027-01-01",
-   "date": "2027-01-01",
-   "dernier": "2027-01-01T12:43:39+00:00",
-   "organisme": null,
-   "secteur": "Autre",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Zapier révèle une cyberattaque qui a duré près de quatre mois",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/",
-     "date": "2027-01-01",
-     "lu": 0
-    }
-   ]
   },
   {
    "id": "jcdecaux-2027-01-01",
@@ -143,7 +329,47 @@
     "x": 72.8,
     "y": 81.6,
     "dep": "Bouches-du-Rhône"
+   },
+   "volume": {
+    "lignes": 1700000
    }
+  },
+  {
+   "id": "20270101-societe-des-eaux-de-l-est",
+   "ref": "20270101_societe_des_eaux_de_l_est",
+   "date": "2026-12-31",
+   "dernier": "2027-01-01T13:08:00+00:00",
+   "organisme": "Société des eaux de l’est",
+   "secteur": "Industrie et services",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Société des eaux de l’est : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/societe-eaux-est.png",
+     "date": "2026-12-31"
+    },
+    {
+     "titre": "Eaux de l'Est : Cyberattaque en Moselle, la Société des Eaux de l’Est suspend ses services en ligne et alerte ses abonnés",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+     "technique": "T1199"
+    }
+   ],
+   "via": "Suez",
+   "anciens": [
+    "eaux-de-l-est-2027-01-01"
+   ]
   },
   {
    "id": "banque-populaire-2026-12-31",
@@ -166,6 +392,12 @@
      "url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m",
      "date": "2027-01-01",
      "lu": 1
+    },
+    {
+     "titre": "Banque populaire : données touchées : Raison sociale, IBAN",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/banque-populaire.jpeg",
+     "date": "2026-12-25"
     }
    ],
    "siege": {
@@ -183,6 +415,12 @@
      "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
      "technique": "T1199"
     }
+   ],
+   "refs": [
+    "20270101_banque_populaire"
+   ],
+   "donnees": [
+    "IBAN ou carte bancaire"
    ]
   },
   {
@@ -241,6 +479,13 @@
      "url": "https://www.clubic.com/actualite-646414-france-titres-ants-piratage-permis-carte-grise-passeport-sites-fermes-trois-jours.html",
      "date": "2027-01-01",
      "lu": 1
+    },
+    {
+     "titre": "France Titres (ANTS) : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "siege": {
@@ -278,7 +523,13 @@
      "source": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
     }
-   ]
+   ],
+   "refs": [
+    "20270101_ants"
+   ],
+   "volume": {
+    "lignes": 120000000
+   }
   },
   {
    "id": "mairie-de-bourges-2026-12-31",
@@ -388,6 +639,13 @@
      "url": "https://www.midilibre.fr/2026/12/31/parcoursup-vise-par-un-vol-de-donnees-les-identifiants-dune-soixantaine-dadministrateurs-et-contributeurs-exposes-13726374.php",
      "date": "2026-12-31",
      "lu": 0
+    },
+    {
+     "titre": "Parcoursup : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "date": "2026-12-31",
+     "lu": 1
     }
    ],
    "attaquants": [
@@ -396,41 +654,13 @@
      "source": "Next",
      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
     }
-   ]
-  },
-  {
-   "id": "fitness-park-2026-12-31",
-   "date": "2026-12-31",
-   "dernier": "2026-12-31T16:40:45+00:00",
-   "organisme": "Fitness Park",
-   "secteur": "Sport et associations",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
-     "date": "2026-12-31",
-     "lu": 1
-    },
-    {
-     "titre": "Fitness Park : Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
-     "date": "2026-12-31",
-     "lu": 1
-    }
    ],
-   "via": "Resamania",
-   "methodes": [
-    {
-     "nom": "Prestataire piraté",
-     "pirate": false,
-     "source": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
-     "technique": "T1199"
-    }
-   ]
+   "refs": [
+    "20270101_parcoursup"
+   ],
+   "volume": {
+    "lignes": 2000000
+   }
   },
   {
    "id": "jeunes-sapeurs-pompiers-de-suippes-2026-12-31",
@@ -514,6 +744,12 @@
      "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
      "date": "2026-12-31",
      "lu": 1
+    },
+    {
+     "titre": "Galeries Lafayette : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/galeries-lafayette.png",
+     "date": "2026-12-29"
     }
    ],
    "siege": {
@@ -521,7 +757,17 @@
     "x": 51.2,
     "y": 25.2,
     "dep": "Paris"
-   }
+   },
+   "refs": [
+    "20270101_galeries_lafayette"
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Commandes et contrats"
+   ]
   },
   {
    "id": "ixina-france-2026-12-31",
@@ -594,7 +840,7 @@
    ],
    "via": "Neoteem",
    "donnees": [
-    "Adresse postale"
+    "E-mail"
    ],
    "refs": [
     "20261231_regie_janin"
@@ -723,7 +969,11 @@
      "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
      "technique": "T1491.002"
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 35000000,
+    "go": 1.69
+   }
   },
   {
    "id": "ville-de-rochefort-2026-12-30",
@@ -794,12 +1044,26 @@
      "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
      "date": "2026-12-30",
      "lu": 1
+    },
+    {
+     "titre": "Ville de Paris : données touchées : Nom, prénom, Numéro de téléphone, Identifiant technique (6 400 utilisateurs)",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/ville-paris.png",
+     "date": "2026-12-30"
     }
    ],
    "lieu": "Paris",
    "x": 51.2,
    "y": 25.2,
-   "dep": "Paris"
+   "dep": "Paris",
+   "refs": [
+    "20270101_ville_de_paris"
+   ],
+   "donnees": [
+    "Nom et prénom",
+    "Téléphone"
+   ],
+   "personnes": 6400
   },
   {
    "id": "interflora-2026-12-30",
@@ -1361,7 +1625,8 @@
      "titre": "Oney Trust : Cyberattaque : un spécialiste français de la lutte contre la fraude confirme le vol de milliers de transactions",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     },
     {
      "titre": "Oney Trust : données touchées : Identitées, Coordonnées, Information de commande, Résultat de l’analyse… (10 000 à 46 000 transactions)",
@@ -1378,22 +1643,6 @@
    ],
    "refs": [
     "20261229_oney_trust"
-   ]
-  },
-  {
-   "id": "abo-online-2026-12-29",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T12:57:00+00:00",
-   "organisme": "Abo-Online",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Abo-Online : Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance",
-     "source": "FrenchBreaches",
-     "url": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
-     "date": "2026-12-29"
-    }
    ]
   },
   {
@@ -1442,6 +1691,12 @@
      "source": "Bonjour la fuite",
      "url": "https://bonjourlafuite.eu.org/img/canal+.png",
      "date": "2026-12-29"
+    },
+    {
+     "titre": "Canal+ : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/canal+-2.png",
+     "date": "2026-12-31"
     }
    ],
    "donnees": [
@@ -1465,6 +1720,9 @@
      "url": "https://bonjourlafuite.eu.org/img/canal+.png",
      "technique": "T1199"
     }
+   ],
+   "refs": [
+    "20270101_canal"
    ]
   },
   {
@@ -1521,7 +1779,7 @@
    "date": "2026-12-29",
    "dernier": "2026-12-29T12:00:00+00:00",
    "organisme": "Latroupe",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -1536,24 +1794,6 @@
     "Nom et prénom",
     "Téléphone",
     "Commandes et contrats"
-   ]
-  },
-  {
-   "id": "20261229-service-de-consultation-du-plan-cadastral",
-   "ref": "20261229_service_de_consultation_du_plan_cadastral",
-   "date": "2026-12-29",
-   "dernier": "2026-12-29T12:00:00+00:00",
-   "organisme": "Service de consultation du plan cadastral",
-   "secteur": "État",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Service de consultation du plan cadastral : données touchées : Données cadastrales",
-     "source": "Bonjour la fuite",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html",
-     "date": "2026-12-29",
-     "lu": 1
-    }
    ]
   },
   {
@@ -1600,8 +1840,63 @@
      "titre": "Grande Loge De France (GLDF) : Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "lu": 1
     }
+   ]
+  },
+  {
+   "id": "fitness-park-2026-12-31",
+   "date": "2026-12-28",
+   "dernier": "2026-12-31T16:40:45+00:00",
+   "organisme": "Fitness Park",
+   "secteur": "Sport et associations",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Fitness Park : Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
+     "date": "2026-12-31",
+     "lu": 1
+    },
+    {
+     "titre": "Fitness Park : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/fitness-park.png",
+     "date": "2026-12-28"
+    }
+   ],
+   "via": "Resamania",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+     "technique": "T1199"
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance",
+    "Commandes et contrats"
+   ],
+   "refs": [
+    "20270101_fitness_park"
+   ],
+   "anciens": [
+    "20270101-fitness-park"
    ]
   },
   {
@@ -1616,7 +1911,15 @@
      "titre": "Cadastre (DGFiP) : Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français et aux données des propriétaires",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 0
+    },
+    {
+     "titre": "Service de consultation du plan cadastral : données touchées : Données cadastrales",
+     "source": "Bonjour la fuite",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html",
+     "date": "2026-12-29",
+     "lu": 1
     }
    ],
    "siege": {
@@ -1624,7 +1927,13 @@
     "x": 51.2,
     "y": 25.2,
     "dep": "Paris"
-   }
+   },
+   "refs": [
+    "20261229_service_de_consultation_du_plan_cadastral"
+   ],
+   "anciens": [
+    "20261229-service-de-consultation-du-plan-cadastral"
+   ]
   },
   {
    "id": "campus-france-2026-12-28",
@@ -1638,7 +1947,8 @@
      "titre": "Campus France : Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     },
     {
      "titre": "France Alumni victime d’un vol de données personnelles",
@@ -1670,7 +1980,17 @@
      "titre": "Magnolia : Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
+    }
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
+     "technique": "T1190"
     }
    ]
   },
@@ -1686,7 +2006,8 @@
      "titre": "XEFI Grand Lyon : Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "lieu": "Lyon",
@@ -1713,7 +2034,8 @@
      "titre": "Lojii (Neoteem) : Cyberattaque dans l'immobilier : des adresses e-mail dérobées et de fausses demandes de paiement de loyers signalées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "via": "Neoteem",
@@ -1733,13 +2055,14 @@
    "dernier": "2026-12-28T15:41:00+00:00",
    "organisme": "GEODIS - Groupe SNCF",
    "secteur": "Transport",
-   "statut": "Signalé",
+   "statut": "Confirmé",
    "articles": [
     {
      "titre": "GEODIS - Groupe SNCF : Cyberattaque : des données de GEODIS dérobées chez son prestataire Basware",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     }
    ],
    "via": "Basware",
@@ -1794,7 +2117,8 @@
      "titre": "L'Union Sportive de Sartrouville : Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "lu": 1
     },
     {
      "titre": "Union sportive de Sartrouville : données touchées : Nom, prénom, Adresse email, Numéro de téléphone, Date de naissance",
@@ -1955,13 +2279,17 @@
      "titre": "Ville de Yerres : Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "lieu": "Yerres",
    "x": 52.1,
    "y": 26.6,
-   "dep": "Essonne"
+   "dep": "Essonne",
+   "volume": {
+    "lignes": 273000
+   }
   },
   {
    "id": "deboisec-2026-12-27",
@@ -1975,7 +2303,8 @@
      "titre": "Deboisec : Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "via": "Arobases",
@@ -2008,7 +2337,8 @@
      "titre": "CMTRA : Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/cmtra-piratage-fuite-donnees-1779-mots-de-passe-my656jqxyrht8auzjwk",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ]
   },
@@ -2024,7 +2354,8 @@
      "titre": "Twimmo : Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
    ],
    "siege": {
@@ -2033,6 +2364,9 @@
     "y": 78.4,
     "dep": "Alpes-Maritimes",
     "annuaire": true
+   },
+   "volume": {
+    "lignes": 1200000
    }
   },
   {
@@ -2047,9 +2381,13 @@
      "titre": "Savoir Faire & Découverte : Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/savoir-faire-decouverte-piratage-50000-donnees-mots-de-passe-my644cq2r33ovivx5q",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 50000
+   }
   },
   {
    "id": "sephora-2026-12-27",
@@ -2071,7 +2409,8 @@
      "titre": "Sephora : Cyberattaque : Sephora alerte ses clients français après une fuite de données personnelles",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a",
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "lu": 1
     },
     {
      "titre": "Séphora : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -2109,11 +2448,19 @@
      "titre": "Novencia : Cyberattaque : Novencia confirme une compromission de données personnelles",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     }
    ],
    "via": "Maileva",
    "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
+     "technique": "T1190"
+    },
     {
      "nom": "Prestataire piraté",
      "pirate": false,
@@ -2141,7 +2488,8 @@
      "titre": "Technology & Strategy : Cyberattaque : des données personnelles et des courriers du groupe Technology & Strategy exposés",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     }
    ],
    "via": "Maileva",
@@ -2174,7 +2522,8 @@
      "titre": "Mr.Bricolage : Cyberattaque chez un prestataire de Mr.Bricolage : quelles données de vos achats ont été exposées",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "lu": 1
     },
     {
      "titre": "Mr Bricolage : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -2290,7 +2639,14 @@
      "titre": "SUEZ : Cyberattaque chez SUEZ : 29 portails web perturbés, votre commune est-elle concernée",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "lu": 1
+    },
+    {
+     "titre": "Suez : fuite de données",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/suez-2.png",
+     "date": "2026-12-31"
     }
    ],
    "siege": {
@@ -2299,7 +2655,10 @@
     "y": 24.9,
     "dep": "Hauts-de-Seine",
     "annuaire": true
-   }
+   },
+   "refs": [
+    "20270101_suez"
+   ]
   },
   {
    "id": "mairie-de-la-ciotat-2026-12-25",
@@ -2321,7 +2680,10 @@
    "lieu": "La Ciotat",
    "x": 74.4,
    "y": 83.2,
-   "dep": "Bouches-du-Rhône"
+   "dep": "Bouches-du-Rhône",
+   "volume": {
+    "go": 11.0
+   }
   },
   {
    "id": "20261226-hotel-grand-tetras",
@@ -2353,7 +2715,7 @@
    "date": "2026-12-25",
    "dernier": "2026-12-25T12:00:00+00:00",
    "organisme": "L’Essor de la Gendarmerie",
-   "secteur": "État",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2437,6 +2799,13 @@
      "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
      "date": "2026-12-30",
      "lu": 1
+    },
+    {
+     "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
+     "source": "Bonjour la fuite",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+     "date": "2026-12-24",
+     "lu": 0
     }
    ],
    "attaquants": [
@@ -2445,7 +2814,16 @@
      "source": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
     }
-   ]
+   ],
+   "refs": [
+    "20261226_antai"
+   ],
+   "anciens": [
+    "20261226-antai"
+   ],
+   "volume": {
+    "lignes": 2700000
+   }
   },
   {
    "id": "ville-de-lyon-2026-12-24",
@@ -2558,7 +2936,7 @@
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Ankama Shop",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2582,7 +2960,7 @@
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Heymondo",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2599,37 +2977,12 @@
    ]
   },
   {
-   "id": "20261226-antai",
-   "ref": "20261226_antai",
-   "date": "2026-12-24",
-   "dernier": "2026-12-24T12:00:00+00:00",
-   "organisme": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI)",
-   "secteur": "État",
-   "statut": "Revendiqué",
-   "articles": [
-    {
-     "titre": "Agence Nationale de Traitement Automatisé des Infractions (ANTAI) : fuite de données (2.7 millions d’amendes)",
-     "source": "Bonjour la fuite",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-     "date": "2026-12-24",
-     "lu": 0
-    }
-   ],
-   "siege": {
-    "lieu": "Rennes",
-    "x": 24.6,
-    "y": 32.1,
-    "dep": "Ille-et-Vilaine",
-    "annuaire": true
-   }
-  },
-  {
    "id": "20261229-simulassur",
    "ref": "20261229_simulassur",
    "date": "2026-12-24",
    "dernier": "2026-12-24T12:00:00+00:00",
    "organisme": "Simulassur",
-   "secteur": "Éducation",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -2844,7 +3197,7 @@
    "date": "2026-12-23",
    "dernier": "2026-12-23T12:00:00+00:00",
    "organisme": "Ikea",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3005,27 +3358,25 @@
    ]
   },
   {
-   "id": "commission-de-la-carte-de-presse-2026-12-22",
-   "date": "2026-12-22",
-   "dernier": "2026-12-22T16:12:45+00:00",
-   "organisme": "Commission de la carte de presse",
-   "secteur": "Médias",
-   "statut": "Signalé",
+   "id": "20270101-my-little-box",
+   "ref": "20270101_my_little_box",
+   "date": "2026-12-23",
+   "dernier": "2026-12-23T12:00:00+00:00",
+   "organisme": "My Little Box",
+   "secteur": "Autre",
+   "statut": "Confirmé",
    "articles": [
     {
-     "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
-     "source": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
-     "date": "2026-12-22",
-     "lu": 0
+     "titre": "My Little Box : données touchées : Adresse email, Mot de passe chiffré (🤷)",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/my-little-box.png",
+     "date": "2026-12-23"
     }
    ],
-   "siege": {
-    "lieu": "Paris",
-    "x": 51.2,
-    "y": 25.2,
-    "dep": "Paris"
-   }
+   "donnees": [
+    "E-mail",
+    "Mot de passe"
+   ]
   },
   {
    "id": "renault-2026-12-22",
@@ -3040,7 +3391,8 @@
      "titre": "Renault : Coordonnées et plaques d'immatriculation exposées chez un prestataire.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x",
-     "date": "2026-12-22"
+     "date": "2026-12-22",
+     "lu": 1
     }
    ],
    "siege": {
@@ -3186,7 +3538,7 @@
    "date": "2026-12-22",
    "dernier": "2026-12-22T12:00:00+00:00",
    "organisme": "On That Ass",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3246,12 +3598,88 @@
    ]
   },
   {
+   "id": "20270101-alumni-imt-nord-europe",
+   "ref": "20270101_alumni_imt_nord_europe",
+   "date": "2026-12-21",
+   "dernier": "2027-01-01T13:23:00+00:00",
+   "organisme": "Alumni IMT Nord Europe",
+   "secteur": "Éducation",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Alumni IMT Nord Europe : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/imt.png",
+     "date": "2026-12-21"
+    },
+    {
+     "titre": "IMT Nord Europe : IMT Nord Europe, des données personnelles d'anciens élèves potentiellement dérobées L'association des anciens élèves de l'école d'ingénieurs IMT Nord…",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/imt-nord-europe-alumni-donnees-personnelles-prestataire-cnil-myd0x65w79793ol2tqd",
+     "date": "2027-01-01",
+     "lu": 1
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance"
+   ],
+   "anciens": [
+    "imt-nord-europe-2027-01-01"
+   ]
+  },
+  {
+   "id": "commission-de-la-carte-de-presse-2026-12-22",
+   "date": "2026-12-21",
+   "dernier": "2026-12-22T16:12:45+00:00",
+   "organisme": "Commission de la carte de presse",
+   "secteur": "Médias",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
+     "source": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
+     "date": "2026-12-22",
+     "lu": 0
+    },
+    {
+     "titre": "Commission de la carte d'identité des journalistes professionnels : données touchées : Noms, prénoms, noms d'usage, pseudonymes, Photos, Dates et lieux de naissance, Nationalité…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/ccijp.png",
+     "date": "2026-12-21"
+    }
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris"
+   },
+   "donnees": [
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "Date de naissance",
+    "Pièce d'identité"
+   ],
+   "refs": [
+    "20261222_commission_de_la_carte_d_identite_des_journalistes_professionnels"
+   ],
+   "anciens": [
+    "20261222-commission-de-la-carte-d-identite-des-journalistes-profession"
+   ]
+  },
+  {
    "id": "20261221-alphatango-dsac",
    "ref": "20261221_alphatango_dsac",
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "AlphaTango (Direction de la sécurité de l'aviation civile)",
-   "secteur": "Autre",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3275,7 +3703,7 @@
    "date": "2026-12-21",
    "dernier": "2026-12-21T12:00:00+00:00",
    "organisme": "Alternatives Économiques",
-   "secteur": "Sport et associations",
+   "secteur": "Médias",
    "statut": "Confirmé",
    "articles": [
     {
@@ -3491,30 +3919,6 @@
    ]
   },
   {
-   "id": "20261222-commission-de-la-carte-d-identite-des-journalistes-profession",
-   "ref": "20261222_commission_de_la_carte_d_identite_des_journalistes_professionnels",
-   "date": "2026-12-21",
-   "dernier": "2026-12-21T12:00:00+00:00",
-   "organisme": "Commission de la carte d'identité des journalistes professionnels",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Commission de la carte d'identité des journalistes professionnels : données touchées : Noms, prénoms, noms d'usage, pseudonymes, Photos, Dates et lieux de naissance, Nationalité…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/ccijp.png",
-     "date": "2026-12-21"
-    }
-   ],
-   "donnees": [
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale",
-    "Date de naissance",
-    "Pièce d'identité"
-   ]
-  },
-  {
    "id": "20261222-trmnl",
    "ref": "20261222_trmnl",
    "date": "2026-12-21",
@@ -3672,6 +4076,36 @@
     "E-mail",
     "Nom et prénom",
     "Mot de passe"
+   ]
+  },
+  {
+   "id": "20270101-l-atrium-event",
+   "ref": "20270101_l_atrium_event",
+   "date": "2026-12-21",
+   "dernier": "2026-12-21T12:00:00+00:00",
+   "organisme": "L’Atrium Event",
+   "secteur": "Autre",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "L’Atrium Event : données touchées : Adresse email",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/atrium-event.png",
+     "date": "2026-12-21"
+    }
+   ],
+   "donnees": [
+    "E-mail"
+   ],
+   "via": "Neoteem",
+   "methodes": [
+    {
+     "nom": "Prestataire piraté",
+     "pirate": false,
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/atrium-event.png",
+     "technique": "T1199"
+    }
    ]
   },
   {
@@ -4023,7 +4457,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "alwaysdata",
-   "secteur": "Industrie et services",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "resume": "Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
    "articles": [
@@ -4031,7 +4465,8 @@
      "titre": "alwaysdata : Un pirate a eu accès aux données hébergées pendant plus de 30 heures.",
      "source": "FrenchBreaches",
      "url": "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
-     "date": "2026-12-18"
+     "date": "2026-12-18",
+     "lu": 1
     },
     {
      "titre": "alwaysdata : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
@@ -4056,6 +4491,15 @@
    },
    "refs": [
     "20261218_alwaysdata"
+   ],
+   "methodes": [
+    {
+     "nom": "Faille logicielle",
+     "pirate": false,
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
+     "technique": "T1190"
+    }
    ]
   },
   {
@@ -4325,7 +4769,7 @@
    "date": "2026-12-18",
    "dernier": "2026-12-18T12:00:00+00:00",
    "organisme": "Club Med",
-   "secteur": "Sport et associations",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -4491,7 +4935,7 @@
    "date": "2026-12-17",
    "dernier": "2026-12-17T12:00:00+00:00",
    "organisme": "Domifa",
-   "secteur": "Collectivité",
+   "secteur": "État",
    "statut": "Confirmé",
    "articles": [
     {
@@ -5708,7 +6152,7 @@
    "date": "2026-12-11",
    "dernier": "2026-12-11T12:00:00+00:00",
    "organisme": "Haix",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6006,7 +6450,7 @@
    "date": "2026-12-10",
    "dernier": "2026-12-10T12:00:00+00:00",
    "organisme": "Quad Lock",
-   "secteur": "Numérique",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6328,7 +6772,7 @@
    "date": "2026-12-07",
    "dernier": "2026-12-07T12:00:00+00:00",
    "organisme": "Montbell",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6349,7 +6793,7 @@
    "date": "2026-12-06",
    "dernier": "2026-12-06T12:00:00+00:00",
    "organisme": "Avatacar",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6412,7 +6856,7 @@
    "date": "2026-12-05",
    "dernier": "2026-12-05T12:00:00+00:00",
    "organisme": "Eve Online",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6497,7 +6941,10 @@
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/scarlettgroup"
     }
-   ]
+   ],
+   "volume": {
+    "go": 30.0
+   }
   },
   {
    "id": "gironde-numerique-2026-12-04",
@@ -6532,7 +6979,10 @@
    ],
    "refs": [
     "20261204_gironde_numerique"
-   ]
+   ],
+   "volume": {
+    "go": 1700.0
+   }
   },
   {
    "id": "20261204-coupon-network",
@@ -6540,7 +6990,7 @@
    "date": "2026-12-04",
    "dernier": "2026-12-04T12:00:00+00:00",
    "organisme": "Coupon Network",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6587,7 +7037,7 @@
    "date": "2026-12-04",
    "dernier": "2026-12-04T12:00:00+00:00",
    "organisme": "Yazio",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -6651,7 +7101,14 @@
      "lu": 1
     }
    ],
-   "personnes": 433490
+   "personnes": 433490,
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20261209-lendahand",
@@ -6832,7 +7289,14 @@
      "url": "https://bonjourlafuite.eu.org/img/devesset.png",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Devesset",
+    "x": 65.27,
+    "y": 63.98,
+    "dep": "Ardèche",
+    "annuaire": true
+   }
   },
   {
    "id": "20261201-eurexpo-lyon",
@@ -6931,7 +7395,14 @@
      "url": "https://bonjourlafuite.eu.org/img/pourquoi-docteur.png",
      "technique": "T1486"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Nanterre",
+    "x": 50.2,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261201-saint-agreve",
@@ -7157,7 +7628,14 @@
      "url": "https://bonjourlafuite.eu.org/img/sncf-optim-services.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Denis",
+    "x": 51.2,
+    "y": 24.4,
+    "dep": "Seine-Saint-Denis",
+    "annuaire": true
+   }
   },
   {
    "id": "20261219-la-clusaz",
@@ -7191,7 +7669,14 @@
      "url": "https://bonjourlafuite.eu.org/img/la-clusaz.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "La Clusaz",
+    "x": 79.1,
+    "y": 54.9,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20261222-les-saisies",
@@ -7259,7 +7744,14 @@
      "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montrouge",
+    "x": 50.9,
+    "y": 25.6,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-direct-optic",
@@ -7314,7 +7806,14 @@
     "IBAN ou carte bancaire",
     "Numéro de sécurité sociale",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Levallois-Perret",
+    "x": 50.8,
+    "y": 24.8,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-institut-national-du-cancer",
@@ -7322,7 +7821,7 @@
    "date": "2026-11-30",
    "dernier": "2026-11-30T12:00:00+00:00",
    "organisme": "Institut National du Cancer",
-   "secteur": "Éducation",
+   "secteur": "Santé",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7336,7 +7835,14 @@
     "E-mail",
     "Nom et prénom",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Boulogne-Billancourt",
+    "x": 50.5,
+    "y": 25.4,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261130-kubii",
@@ -7362,7 +7868,14 @@
     "Date de naissance",
     "Mot de passe",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Dardilly",
+    "x": 67.6,
+    "y": 56.4,
+    "dep": "Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261202-macompta-fr",
@@ -7379,7 +7892,14 @@
      "url": "https://bonjourlafuite.eu.org/img/macompta.jpeg",
      "date": "2026-11-30"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lagord",
+    "x": 27.1,
+    "y": 52.0,
+    "dep": "Charente-Maritime",
+    "annuaire": true
+   }
   },
   {
    "id": "20261204-naolib",
@@ -7458,7 +7978,14 @@
     "Téléphone",
     "Adresse postale",
     "Numéro de sécurité sociale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Nice",
+    "x": 86.0,
+    "y": 77.2,
+    "dep": "Alpes-Maritimes",
+    "annuaire": true
+   }
   },
   {
    "id": "20261203-murano",
@@ -7509,7 +8036,7 @@
    "date": "2026-11-28",
    "dernier": "2026-11-28T12:00:00+00:00",
    "organisme": "CominGaïa",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7523,7 +8050,14 @@
     "Nom et prénom",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Maussane-les-Alpilles",
+    "x": 68.4,
+    "y": 77.8,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261216-bebe9",
@@ -7556,7 +8090,7 @@
    "date": "2026-11-27",
    "dernier": "2026-11-27T12:00:00+00:00",
    "organisme": "Change Vivienne",
-   "secteur": "Autre",
+   "secteur": "Banque et assurance",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7572,7 +8106,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-electro-depot",
@@ -7679,7 +8220,14 @@
     "Adresse postale",
     "Date de naissance",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261210-olympique-lyonnais",
@@ -7820,7 +8368,7 @@
    "date": "2026-11-24",
    "dernier": "2026-11-24T12:00:00+00:00",
    "organisme": "Go Tronic",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7836,7 +8384,14 @@
     "Téléphone",
     "Adresse postale",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Blagny",
+    "x": 69.4,
+    "y": 17.1,
+    "dep": "Ardennes",
+    "annuaire": true
+   }
   },
   {
    "id": "20261124-locservice",
@@ -7941,7 +8496,7 @@
    "date": "2026-11-22",
    "dernier": "2026-11-22T12:00:00+00:00",
    "organisme": "Septeo",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -7950,7 +8505,14 @@
      "url": "https://bonjourlafuite.eu.org/img/septeo.png",
      "date": "2026-11-22"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lattes",
+    "x": 62.0,
+    "y": 79.5,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20261120-seazon",
@@ -7958,7 +8520,7 @@
    "date": "2026-11-20",
    "dernier": "2026-11-20T12:00:00+00:00",
    "organisme": "Seazon",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8000,7 +8562,7 @@
    "date": "2026-11-20",
    "dernier": "2026-11-20T12:00:00+00:00",
    "organisme": "Pagès",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8105,7 +8667,14 @@
      "url": "https://bonjourlafuite.eu.org/img/snowleader.png",
      "date": "2026-11-18"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Epagny Metz-Tessy",
+    "x": 76.7,
+    "y": 54.7,
+    "dep": "Haute-Savoie",
+    "annuaire": true
+   }
   },
   {
    "id": "20261117-contabo",
@@ -8123,7 +8692,14 @@
      "date": "2026-11-17",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lauterbourg",
+    "x": 89.0,
+    "y": 22.7,
+    "dep": "Bas-Rhin",
+    "annuaire": true
+   }
   },
   {
    "id": "20261116-ipsos",
@@ -8149,7 +8725,7 @@
    },
    "attaquants": [
     {
-     "nom": "qilin",
+     "nom": "Qilin",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/qilin"
     }
@@ -8161,7 +8737,7 @@
    "date": "2026-11-16",
    "dernier": "2026-11-16T12:00:00+00:00",
    "organisme": "La fabrique à filets",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8373,7 +8949,7 @@
    "date": "2026-11-14",
    "dernier": "2026-11-14T12:00:00+00:00",
    "organisme": "Securitest",
-   "secteur": "Sport et associations",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8396,7 +8972,7 @@
    "date": "2026-11-13",
    "dernier": "2026-11-13T12:00:00+00:00",
    "organisme": "CDJapan",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -8421,7 +8997,7 @@
    "date": "2026-11-13",
    "dernier": "2026-11-13T12:00:00+00:00",
    "organisme": "Entre Bièvre et Rhône",
-   "secteur": "Sport et associations",
+   "secteur": "Collectivité",
    "statut": "Signalé",
    "articles": [
     {
@@ -8488,7 +9064,14 @@
      "url": "https://bonjourlafuite.eu.org/img/2026-11-12-i3r.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Montauban",
+    "x": 43.9,
+    "y": 74.9,
+    "dep": "Tarn-et-Garonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261112-macif",
@@ -8561,7 +9144,7 @@
    "date": "2026-11-12",
    "dernier": "2026-11-12T12:00:00+00:00",
    "organisme": "Ninkasi",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8577,7 +9160,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bergues",
+    "x": 51.8,
+    "y": 3.5,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261111-effy",
@@ -8704,7 +9294,14 @@
    "donnees": [
     "E-mail",
     "Mot de passe"
-   ]
+   ],
+   "siege": {
+    "lieu": "Mireval",
+    "x": 61.3,
+    "y": 80.1,
+    "dep": "Hérault",
+    "annuaire": true
+   }
   },
   {
    "id": "20261110-bricodepot",
@@ -8712,7 +9309,7 @@
    "date": "2026-11-10",
    "dernier": "2026-11-10T12:00:00+00:00",
    "organisme": "Brico Dépôt",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Signalé",
    "articles": [
     {
@@ -8738,7 +9335,14 @@
      "url": "https://ewatchers.org/info/2026-11-10-brico-depot-les-factures-du-service-de-location-de-vehicules-derobees-276",
      "technique": "T1190"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Longpont-sur-Orge",
+    "x": 50.8,
+    "y": 27.4,
+    "dep": "Essonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261110-grim",
@@ -8812,7 +9416,14 @@
     "Adresse postale",
     "Pièce d'identité",
     "Santé"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261117-nord-chauffage-services",
@@ -8820,7 +9431,7 @@
    "date": "2026-11-09",
    "dernier": "2026-11-09T12:00:00+00:00",
    "organisme": "Nord Chauffage Services",
-   "secteur": "Autre",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8835,7 +9446,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Wambrechies",
+    "x": 55.6,
+    "y": 6.4,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261124-tsume-art",
@@ -8843,7 +9461,7 @@
    "date": "2026-11-09",
    "dernier": "2026-11-09T12:00:00+00:00",
    "organisme": "Tsume Art",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -8941,7 +9559,14 @@
      "date": "2026-11-08",
      "lu": 1
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Fuveau",
+    "x": 73.9,
+    "y": 80.3,
+    "dep": "Bouches-du-Rhône",
+    "annuaire": true
+   }
   },
   {
    "id": "20261118-chargemap",
@@ -9189,7 +9814,7 @@
    "date": "2026-11-05",
    "dernier": "2026-11-05T12:00:00+00:00",
    "organisme": "Grand Paris Grand Est",
-   "secteur": "Sport et associations",
+   "secteur": "Collectivité",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9199,15 +9824,12 @@
      "date": "2026-11-05"
     }
    ],
-   "lieu": "Paris",
-   "x": 51.2,
-   "y": 25.2,
    "donnees": [
     "E-mail",
     "Téléphone"
    ],
    "via": "SEPUR",
-   "dep": "Paris",
+   "dep": "Seine-Saint-Denis",
    "methodes": [
     {
      "nom": "Prestataire piraté",
@@ -9216,7 +9838,10 @@
      "url": "https://bonjourlafuite.eu.org/img/grand-paris-grand-est.png",
      "technique": "T1199"
     }
-   ]
+   ],
+   "lieu": "Noisy-le-Grand",
+   "x": 52.5,
+   "y": 25.3
   },
   {
    "id": "20261124-direction-generale-de-l-aviation-civile",
@@ -9271,7 +9896,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261107-smartbox",
@@ -9320,7 +9952,7 @@
    "date": "2026-11-03",
    "dernier": "2026-11-03T12:00:00+00:00",
    "organisme": "Flandre Opale Habitat",
-   "secteur": "Sport et associations",
+   "secteur": "Immobilier",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9439,7 +10071,7 @@
    "date": "2026-10-30",
    "dernier": "2026-10-30T12:00:00+00:00",
    "organisme": "La halle du sommeil",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9591,7 +10223,7 @@
    "date": "2026-10-24",
    "dernier": "2026-10-24T12:00:00+00:00",
    "organisme": "Alliance Police Nationale",
-   "secteur": "État",
+   "secteur": "Sport et associations",
    "statut": "Signalé",
    "articles": [
     {
@@ -9625,7 +10257,14 @@
     "Téléphone",
     "Adresse postale",
     "Commandes et contrats"
-   ]
+   ],
+   "siege": {
+    "lieu": "La Garenne-Colombes",
+    "x": 50.5,
+    "y": 24.7,
+    "dep": "Hauts-de-Seine",
+    "annuaire": true
+   }
   },
   {
    "id": "20261023-la-compagnie-des-sens",
@@ -9719,7 +10358,14 @@
    "donnees": [
     "Nom et prénom",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261022-printerpix",
@@ -9751,7 +10397,7 @@
    "date": "2026-10-22",
    "dernier": "2026-10-22T12:00:00+00:00",
    "organisme": "Luanti",
-   "secteur": "Sport et associations",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -9792,7 +10438,10 @@
      "date": "2026-10-21",
      "lu": 1
     }
-   ]
+   ],
+   "volume": {
+    "lignes": 10000000
+   }
   },
   {
    "id": "20261023-i-cad",
@@ -9800,7 +10449,7 @@
    "date": "2026-10-21",
    "dernier": "2026-10-21T12:00:00+00:00",
    "organisme": "I-CAD",
-   "secteur": "Éducation",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9821,7 +10470,7 @@
    "date": "2026-10-20",
    "dernier": "2026-10-20T12:00:00+00:00",
    "organisme": "Love and vibes",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9876,7 +10525,14 @@
    ],
    "donnees": [
     "Nom et prénom"
-   ]
+   ],
+   "siege": {
+    "lieu": "Paris",
+    "x": 51.2,
+    "y": 25.2,
+    "dep": "Paris",
+    "annuaire": true
+   }
   },
   {
    "id": "20261017-diocese-92",
@@ -9924,7 +10580,7 @@
    "date": "2026-10-16",
    "dernier": "2026-10-16T12:00:00+00:00",
    "organisme": "Y8",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9938,6 +10594,43 @@
     "Nom et prénom",
     "Date de naissance",
     "Mot de passe"
+   ]
+  },
+  {
+   "id": "abo-online-2026-12-29",
+   "date": "2026-10-15",
+   "dernier": "2026-12-29T12:57:00+00:00",
+   "organisme": "Abo-Online",
+   "secteur": "Médias",
+   "statut": "Confirmé",
+   "articles": [
+    {
+     "titre": "Abo-Online : Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance",
+     "source": "FrenchBreaches",
+     "url": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
+     "date": "2026-12-29",
+     "lu": 1
+    },
+    {
+     "titre": "Abo Online : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
+     "source": "Bonjour la fuite",
+     "url": "https://bonjourlafuite.eu.org/img/abo-online.png",
+     "date": "2026-10-15"
+    }
+   ],
+   "donnees": [
+    "E-mail",
+    "Nom et prénom",
+    "Téléphone",
+    "Adresse postale",
+    "IBAN ou carte bancaire",
+    "Commandes et contrats"
+   ],
+   "refs": [
+    "20261229_abo_online"
+   ],
+   "anciens": [
+    "20261229-abo-online"
    ]
   },
   {
@@ -9978,7 +10671,7 @@
    "date": "2026-10-15",
    "dernier": "2026-10-15T12:00:00+00:00",
    "organisme": "Thule",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -9991,31 +10684,6 @@
    "donnees": [
     "E-mail",
     "Nom et prénom",
-    "Commandes et contrats"
-   ]
-  },
-  {
-   "id": "20261229-abo-online",
-   "ref": "20261229_abo_online",
-   "date": "2026-10-15",
-   "dernier": "2026-10-15T12:00:00+00:00",
-   "organisme": "Abo Online",
-   "secteur": "Médias",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Abo Online : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/abo-online.png",
-     "date": "2026-10-15"
-    }
-   ],
-   "donnees": [
-    "E-mail",
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale",
-    "IBAN ou carte bancaire",
     "Commandes et contrats"
    ]
   },
@@ -10068,7 +10736,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "ASOS",
-   "secteur": "Éducation",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10088,7 +10756,7 @@
    "date": "2026-10-09",
    "dernier": "2026-10-09T12:00:00+00:00",
    "organisme": "Distinxion",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10276,7 +10944,14 @@
     "Téléphone",
     "Adresse postale",
     "Date de naissance"
-   ]
+   ],
+   "siege": {
+    "lieu": "Voiron",
+    "x": 73.4,
+    "y": 60.7,
+    "dep": "Isère",
+    "annuaire": true
+   }
   },
   {
    "id": "20261008-trainme",
@@ -10284,7 +10959,7 @@
    "date": "2026-10-08",
    "dernier": "2026-10-08T12:00:00+00:00",
    "organisme": "TrainMe",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10305,11 +10980,18 @@
    ],
    "attaquants": [
     {
-     "nom": "direwolf",
+     "nom": "Dire Wolf",
      "source": "Ransomware.live",
      "url": "https://www.ransomware.live/group/direwolf"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Saint-Mandé",
+    "x": 51.6,
+    "y": 25.4,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261007-cnam",
@@ -10364,7 +11046,7 @@
    "date": "2026-10-07",
    "dernier": "2026-10-07T12:00:00+00:00",
    "organisme": "Swedish Fit",
-   "secteur": "Autre",
+   "secteur": "Sport et associations",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10404,7 +11086,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Bordeaux",
+    "x": 30.4,
+    "y": 66.0,
+    "dep": "Gironde",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-hesperide",
@@ -10427,7 +11116,14 @@
     "Nom et prénom",
     "Téléphone",
     "Adresse postale"
-   ]
+   ],
+   "siege": {
+    "lieu": "Agen",
+    "x": 38.7,
+    "y": 72.9,
+    "dep": "Lot-et-Garonne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-maileva",
@@ -10435,7 +11131,7 @@
    "date": "2026-10-06",
    "dernier": "2026-10-06T12:00:00+00:00",
    "organisme": "Maileva",
-   "secteur": "Autre",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10461,7 +11157,14 @@
      "url": "https://ewatchers.org/info/2026-11-18-maileva-les-coordonnees-de-22-millions-de-personnes-et-39-millions-de-courriers-qui-leur-etaient-envoyes-compromis-279",
      "technique": "T1190"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Ivry-sur-Seine",
+    "x": 51.4,
+    "y": 25.6,
+    "dep": "Val-de-Marne",
+    "annuaire": true
+   }
   },
   {
    "id": "20261006-mgel",
@@ -10546,7 +11249,14 @@
      "url": "https://bonjourlafuite.eu.org/img/hauts-de-france.jpg",
      "technique": "T1199"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lille",
+    "x": 55.7,
+    "y": 6.9,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261002-rue-du-commerce",
@@ -10642,7 +11352,7 @@
    "date": "2026-10-01",
    "dernier": "2026-10-01T12:00:00+00:00",
    "organisme": "IndieGala",
-   "secteur": "Banque et assurance",
+   "secteur": "Numérique",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10730,7 +11440,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "Cookson-CLAL",
-   "secteur": "Banque et assurance",
+   "secteur": "Industrie et services",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10795,7 +11505,7 @@
    "date": "2026-09-30",
    "dernier": "2026-09-30T12:00:00+00:00",
    "organisme": "Scribd",
-   "secteur": "Éducation",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -10813,7 +11523,7 @@
    "date": "2026-09-29",
    "dernier": "2026-09-29T12:00:00+00:00",
    "organisme": "Aqua Store",
-   "secteur": "Autre",
+   "secteur": "Commerce",
    "statut": "Confirmé",
    "articles": [
     {
@@ -10847,7 +11557,7 @@
    "date": "2026-09-28",
    "dernier": "2026-09-28T12:00:00+00:00",
    "organisme": "Factuali (VosFactures.fr)",
-   "secteur": "Banque et assurance",
+   "secteur": "Numérique",
    "statut": "Signalé",
    "articles": [
     {
@@ -10888,7 +11598,14 @@
      "url": "https://bonjourlafuite.eu.org/img/plurelya.png",
      "date": "2026-09-28"
     }
-   ]
+   ],
+   "siege": {
+    "lieu": "Lille",
+    "x": 55.7,
+    "y": 6.9,
+    "dep": "Nord",
+    "annuaire": true
+   }
   },
   {
    "id": "20261217-cabinet-ophtalmologique-des-jacobins",
@@ -11031,50 +11748,6 @@
      "url": "https://bonjourlafuite.eu.org/img/legalstart.jpg",
      "technique": "T1199"
     }
-   ]
-  },
-  {
-   "id": "20260928-agence-nationale-pour-la-formation-professionnelle",
-   "ref": "20260928-agence_nationale_pour_la_formation_professionnelle",
-   "date": "2026-09-23",
-   "dernier": "2026-09-23T12:00:00+00:00",
-   "organisme": "Agence nationale pour la formation professionnelle (Afpa)",
-   "secteur": "Éducation",
-   "statut": "Signalé",
-   "articles": [
-    {
-     "titre": "Agence nationale pour la formation professionnelle (Afpa) : données touchées : Données d'identité, Données de contact",
-     "source": "Bonjour la fuite",
-     "url": "https://ewatchers.org/info/2026-09-23-afpa-les-donnees-des-personnes-ayant-beneficie-d-un-hebergement-pendant-leur-formation-compromises-259",
-     "date": "2026-09-23",
-     "lu": 1
-    }
-   ],
-   "donnees": [
-    "Nom et prénom"
-   ]
-  },
-  {
-   "id": "20261002-century-21",
-   "ref": "20261002_century_21",
-   "date": "2026-09-23",
-   "dernier": "2026-09-23T12:00:00+00:00",
-   "organisme": "Century 21",
-   "secteur": "Immobilier",
-   "statut": "Confirmé",
-   "articles": [
-    {
-     "titre": "Century 21 : données touchées : Nom, prénom, Adresse postale, Adresse email, Numéro de téléphone…",
-     "source": "Bonjour la fuite",
-     "url": "https://bonjourlafuite.eu.org/img/century21.webp",
-     "date": "2026-09-23"
-    }
-   ],
-   "donnees": [
-    "E-mail",
-    "Nom et prénom",
-    "Téléphone",
-    "Adresse postale"
    ]
   }
  ]

@@ -1,6 +1,76 @@
 {
  "articles": [
   {
+   "titre": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+   "url": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+   "source": "IT-Connect",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T22:13:44+00:00"
+  },
+  {
+   "titre": "Le patron de l’IA de Microsoft prédit une cyberattaque sur les infrastructures en 2027",
+   "url": "https://gladiacteur.com/le-patron-de-l-ia-de-microsoft-predit-une-cyberattaque-sur-les-infrastructures/",
+   "source": "Gladiacteur",
+   "rubrique": "International",
+   "date": "2027-01-01T20:08:41+00:00"
+  },
+  {
+   "titre": "Michelin touché à son tour par une cyberattaque, une partie de ses systèmes informatiques affectée",
+   "url": "https://www.nicematin.com/economie/michelin-touche-a-son-tour-par-une-cyberattaque-une-partie-de-ses-systemes-informatiques-affectee-10784633",
+   "source": "Nice-Matin",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T18:07:03+00:00"
+  },
+  {
+   "titre": "Des pirates volent des données liées aux fournisseurs de VINCI Autoroutes en France",
+   "url": "https://gladiacteur.com/des-pirates-volent-des-donnees-liees-aux-fournisseurs-de-vinci-autoroutes-en/",
+   "source": "Gladiacteur",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T17:19:01+00:00"
+  },
+  {
+   "titre": "Le groupe promet de tout \"mettre en oeuvre pour limiter les conséquences\": Michelin fait face à un \"incident de cybersécurité\" depuis le début de semaine",
+   "url": "https://www.bfmtv.com/tech/le-groupe-promet-de-tout-mettre-en-oeuvre-pour-limiter-les-consequences-michelin-fait-face-a-un-incident-de-cybersecurite-depuis-le-debut-de-semaine_AD-202701010302.html",
+   "source": "BFM Tech",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T17:15:45+00:00"
+  },
+  {
+   "titre": "Cyberattaque : le groupe Michelin touché par une attaque qui perturbe ses systèmes informatiques",
+   "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-le-groupe-michelin-touche-par-une-attaque-qui-perturbe-ses-systemes-informatiques-32081597.php",
+   "source": "Sud Ouest",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T17:07:31+00:00"
+  },
+  {
+   "titre": "L’État américain de Virginie décrète l’urgence face aux cyberattaques",
+   "url": "https://gladiacteur.com/l-etat-americain-de-virginie-decrete-l-urgence-face-aux-cyberattaques/",
+   "source": "Gladiacteur",
+   "rubrique": "International",
+   "date": "2027-01-01T16:39:36+00:00"
+  },
+  {
+   "titre": "La billetterie Kalidea est victime d’une fuite de données personnelles",
+   "url": "https://gladiacteur.com/la-billetterie-kalidea-est-victime-d-une-fuite-de-donnees-personnelles/",
+   "source": "Gladiacteur",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T15:39:19+00:00"
+  },
+  {
+   "titre": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+   "url": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+   "source": "IT-Connect",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T15:32:00+00:00"
+  },
+  {
+   "titre": "Par précaution, l'accès aux comptes en ligne est coupé dans plusieurs banques italiennes jusqu'au 4 janvier après une cyberattaque à Noël",
+   "url": "https://www.clubic.com/actualite-646429-banques-italiennes-comptes-en-ligne-coupes-precaution-cyberattaque.html",
+   "source": "Clubic",
+   "rubrique": "International",
+   "date": "2027-01-01T15:00:00+00:00"
+  },
+  {
    "titre": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
@@ -72,8 +142,15 @@
   },
   {
    "titre": "Internet. Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
-   "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-   "source": "Le Progrès",
+   "url": "https://www.estrepublicain.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "L'Est républicain",
+   "rubrique": "Actualité",
+   "date": "2027-01-01T08:15:00+00:00"
+  },
+  {
+   "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
+   "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+   "source": "DNA",
    "rubrique": "Actualité",
    "date": "2027-01-01T08:15:00+00:00"
   },

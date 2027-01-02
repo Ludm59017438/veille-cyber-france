@@ -15,7 +15,7 @@
    "2026-06": 1442
   },
   "fichier": "https://static.data.gouv.fr/resources/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel/20261006-164938/opencnil-violationsdcpnotifiees-20260630.csv",
-  "verifie": "2027-01-01",
+  "verifie": "2027-01-02",
   "version": 10,
   "colonnes": [
    "Date de réception de la notification",
@@ -155,9 +155,9 @@
  },
  "rancongiciels": {
   "annee": 2027,
-  "total_annee": 1,
-  "total_90j": 89,
-  "total_30j": 56,
+  "total_annee": 2,
+  "total_90j": 90,
+  "total_30j": 57,
   "groupes_90j": [
    {
     "nom": "Alduin",
@@ -314,6 +314,128 @@
     "techniques": []
    }
   ],
+  "groupes_an": [
+   {
+    "nom": "qilin",
+    "n": 49
+   },
+   {
+    "nom": "thegentlemen",
+    "n": 43
+   },
+   {
+    "nom": "Alduin",
+    "n": 34
+   },
+   {
+    "nom": "lockbit5",
+    "n": 9
+   },
+   {
+    "nom": "krybit",
+    "n": 9
+   },
+   {
+    "nom": "nightspire",
+    "n": 9
+   },
+   {
+    "nom": "coinbasecartel",
+    "n": 8
+   },
+   {
+    "nom": "akira",
+    "n": 7
+   },
+   {
+    "nom": "N0n",
+    "n": 6
+   },
+   {
+    "nom": "lamashtu",
+    "n": 6
+   },
+   {
+    "nom": "dragonforce",
+    "n": 6
+   },
+   {
+    "nom": "ZaWoo",
+    "n": 6
+   },
+   {
+    "nom": "anubis",
+    "n": 5
+   },
+   {
+    "nom": "medusalocker",
+    "n": 5
+   },
+   {
+    "nom": "bravox",
+    "n": 5
+   },
+   {
+    "nom": "lapsus$",
+    "n": 5
+   },
+   {
+    "nom": "incransom",
+    "n": 4
+   },
+   {
+    "nom": "Panzer",
+    "n": 4
+   },
+   {
+    "nom": "kairos",
+    "n": 4
+   },
+   {
+    "nom": "nova",
+    "n": 4
+   },
+   {
+    "nom": "Majinahanashi",
+    "n": 3
+   },
+   {
+    "nom": "everest",
+    "n": 3
+   },
+   {
+    "nom": "ALP-001",
+    "n": 3
+   },
+   {
+    "nom": "clop",
+    "n": 3
+   },
+   {
+    "nom": "lynx",
+    "n": 3
+   },
+   {
+    "nom": "Vexy Ransomware",
+    "n": 2
+   },
+   {
+    "nom": "rhysida",
+    "n": 2
+   },
+   {
+    "nom": "Booba Project",
+    "n": 2
+   },
+   {
+    "nom": "Scarlettgroup",
+    "n": 2
+   },
+   {
+    "nom": "HYFLOCK",
+    "n": 2
+   }
+  ],
   "secteurs_90j": [
    {
     "nom": "Technology",
@@ -336,8 +458,8 @@
     "n": 10
    },
    {
-    "nom": "Healthcare",
-    "n": 6
+    "nom": "Government & Defense",
+    "n": 7
    }
   ],
   "semaines": [
@@ -391,17 +513,13 @@
    },
    {
     "lundi": "2026-12-28",
-    "n": 4
+    "n": 5
    }
   ],
-  "maj": "2027-01-01T12:22:35+00:00"
+  "maj": "2027-01-01T23:43:11+00:00"
  },
  "attaques_web": {
   "jours": {
-   "2026-10-03": {
-    "part": 1.347,
-    "rang": 8
-   },
    "2026-10-04": {
     "part": 1.294,
     "rang": 10
@@ -757,20 +875,24 @@
    "2026-12-31": {
     "part": 1.228,
     "rang": 9
+   },
+   "2027-01-01": {
+    "part": 1.297,
+    "rang": 11
    }
   },
-  "maj": "2027-01-01T08:38:05+00:00"
+  "maj": "2027-01-02T00:13:15+00:00"
  },
  "fuites": {
-  "maj": "2027-01-01T09:07:48+00:00",
-  "fiches": 920,
+  "maj": "2027-01-01T21:13:14+00:00",
+  "fiches": 934,
   "illisibles": 0,
   "mois": {
    "2024-09": 6,
    "2024-10": 3,
    "2024-11": 13,
    "2024-12": 15,
-   "2025-01": 8,
+   "2025-01": 7,
    "2025-02": 12,
    "2025-03": 12,
    "2025-04": 7,
@@ -793,48 +915,48 @@
    "2026-09": 40,
    "2026-10": 52,
    "2026-11": 82,
-   "2026-12": 189,
-   "2027-01": 0
+   "2026-12": 200,
+   "2027-01": 1
   },
-  "total": 899,
-  "sur_un_an": 703,
-  "avec_donnees": 617,
+  "total": 910,
+  "sur_un_an": 715,
+  "avec_donnees": 625,
   "types": [
    {
     "nom": "Nom et prénom",
-    "n": 552
+    "n": 557
    },
    {
     "nom": "E-mail",
-    "n": 452
+    "n": 459
    },
    {
     "nom": "Téléphone",
-    "n": 382
+    "n": 387
    },
    {
     "nom": "Adresse postale",
-    "n": 340
+    "n": 343
    },
    {
     "nom": "Commandes et contrats",
-    "n": 191
+    "n": 194
    },
    {
     "nom": "Date de naissance",
-    "n": 186
+    "n": 188
    },
    {
     "nom": "Mot de passe",
-    "n": 79
+    "n": 81
    },
    {
     "nom": "IBAN ou carte bancaire",
-    "n": 73
+    "n": 75
    },
    {
     "nom": "Numéro de sécurité sociale",
-    "n": 45
+    "n": 46
    },
    {
     "nom": "Pièce d'identité",
@@ -871,6 +993,14 @@
     "url": "https://bonjourlafuite.eu.org/img/easycash-1.jpg"
    },
    {
+    "nom": "Ministère du Logement",
+    "n": 13300000,
+    "date": "2027-01-01",
+    "statut": "Revendiqué",
+    "id": "ministere-du-logement-2027-01-01",
+    "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+   },
+   {
     "nom": "Fédération Française d’Athlétisme",
     "n": 11000000,
     "date": "2026-02-21",
@@ -901,37 +1031,29 @@
     "statut": "Signalé",
     "id": "20260112-instagram",
     "url": "https://www.01net.com/actualites/fuite-donnees-instagram-informations-17-millions-utilisateurs-volees.html"
-   },
-   {
-    "nom": "Atol",
-    "n": 5900000,
-    "date": "2026-05-22",
-    "statut": "Confirmé",
-    "id": "20260522-atol",
-    "url": "https://www.cyberattaque.org/atol-mon-opticien-59-millions-de-clients-exposes-dans-une-fuite-massive-de-donnees/"
    }
   ],
   "version": 2
  },
  "methodes": {
-  "incidents": 759,
-  "avec": 173,
-  "articles_lus": 212,
+  "incidents": 763,
+  "avec": 178,
+  "articles_lus": 249,
   "methodes": [
    {
     "nom": "Prestataire piraté",
-    "n": 149,
+    "n": 151,
     "technique": "T1199"
    },
    {
-    "nom": "Rançongiciel",
-    "n": 12,
-    "technique": "T1486"
+    "nom": "Faille logicielle",
+    "n": 13,
+    "technique": "T1190"
    },
    {
-    "nom": "Faille logicielle",
-    "n": 9,
-    "technique": "T1190"
+    "nom": "Rançongiciel",
+    "n": 13,
+    "technique": "T1486"
    },
    {
     "nom": "Identifiants volés",
@@ -966,7 +1088,7 @@
     "cvss": "4.0",
     "lu": "2027-01-01",
     "publiee": "2026-12-28",
-    "epss": 1.4
+    "epss": 8.5
    },
    {
     "cve": "CVE-2026-94182",
@@ -1031,7 +1153,7 @@
     "cvss": "3.1",
     "lu": "2027-01-01",
     "publiee": "2026-12-17",
-    "epss": 2.2
+    "epss": 4.5
    },
    {
     "cve": "CVE-2026-13403",
@@ -1044,7 +1166,7 @@
     "cvss": "4.0",
     "lu": "2027-01-01",
     "publiee": "2026-12-14",
-    "epss": 1.7
+    "epss": 3.2
    },
    {
     "cve": "CVE-2026-107105",
@@ -1189,180 +1311,598 @@
   ]
  },
  "hibp": {
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-02"
  },
  "attaquants": [
   {
-   "nom": "0xRuby",
-   "n": 4,
-   "victimes": [
-    {
-     "nom": "France Titres (ANTS)",
-     "date": "2026-12-31"
-    },
-    {
-     "nom": "Mairie de Bourges",
-     "date": "2026-12-31"
-    },
-    {
-     "nom": "Parcoursup",
-     "date": "2026-12-31"
-    },
-    {
-     "nom": "Assemblée nationale",
-     "date": "2026-12-30"
-    }
-   ],
-   "source": "Cyberattaque.org",
-   "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
-  },
-  {
-   "nom": "Alduin",
-   "n": 3,
-   "victimes": [
-    {
-     "nom": "Plombier.in",
-     "date": "2026-12-29"
-    },
-    {
-     "nom": "Climb Up",
-     "date": "2026-10-15"
-    },
-    {
-     "nom": "Association des Maires de France",
-     "date": "2026-09-08"
-    }
-   ],
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/alduin"
-  },
-  {
-   "nom": "qilin",
-   "n": 2,
+   "cle": "qilin",
+   "nom": "Qilin",
+   "fiche": true,
+   "n": 49,
+   "dernier": "2026-11-16",
+   "registre": 2,
    "victimes": [
     {
      "nom": "Ipsos",
-     "date": "2026-11-16"
+     "date": "2026-11-16",
+     "id": "20261116-ipsos"
     },
     {
      "nom": "Tactis",
-     "date": "2026-03-02"
+     "date": "2026-03-02",
+     "id": "20260302-tactis"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/qilin"
+   "url": "https://www.ransomware.live/group/qilin",
+   "revendiquees": 49
   },
   {
-   "nom": "akira",
-   "n": 2,
+   "cle": "thegentlemen",
+   "nom": "The Gentlemen",
+   "fiche": true,
+   "n": 43,
+   "dernier": "2026-06-08",
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Au vieux campeur",
+     "date": "2026-06-08",
+     "id": "20260608-au-vieux-campeur"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/thegentlemen",
+   "revendiquees": 43
+  },
+  {
+   "cle": "alduin",
+   "nom": "Alduin",
+   "fiche": true,
+   "n": 34,
+   "dernier": "2026-12-29",
+   "registre": 3,
+   "victimes": [
+    {
+     "nom": "Plombier.in",
+     "date": "2026-12-29",
+     "id": "plombier-in-2026-12-29"
+    },
+    {
+     "nom": "Climb Up",
+     "date": "2026-10-15",
+     "id": "20261015-climb-up"
+    },
+    {
+     "nom": "Association des Maires de France",
+     "date": "2026-09-08",
+     "id": "20260908-association-des-maires-de-france"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/alduin",
+   "revendiquees": 34
+  },
+  {
+   "cle": "krybit",
+   "nom": "krybit",
+   "fiche": false,
+   "n": 9,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/krybit",
+   "revendiquees": 9
+  },
+  {
+   "cle": "lockbit",
+   "nom": "LockBit",
+   "fiche": false,
+   "n": 9,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/lockbit5",
+   "revendiquees": 9
+  },
+  {
+   "cle": "nightspire",
+   "nom": "nightspire",
+   "fiche": false,
+   "n": 9,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/nightspire",
+   "revendiquees": 9
+  },
+  {
+   "cle": "coinbasecartel",
+   "nom": "coinbasecartel",
+   "fiche": false,
+   "n": 8,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/coinbasecartel",
+   "revendiquees": 8
+  },
+  {
+   "cle": "akira",
+   "nom": "Akira",
+   "fiche": true,
+   "n": 7,
+   "dernier": "2026-03-18",
+   "go": 66.0,
+   "registre": 2,
    "victimes": [
     {
      "nom": "Mingat",
-     "date": "2026-03-18"
+     "date": "2026-03-18",
+     "id": "20260318-mingat"
     },
     {
      "nom": "Zurflüh-Feller",
-     "date": "2026-01-13"
+     "date": "2026-01-13",
+     "id": "20260113-zurfluh-feller"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/akira"
+   "url": "https://www.ransomware.live/group/akira",
+   "revendiquees": 7
   },
   {
-   "nom": "Blackledger",
-   "n": 1,
+   "cle": "dragonforce",
+   "nom": "DragonForce",
+   "fiche": true,
+   "n": 6,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/dragonforce",
+   "revendiquees": 6
+  },
+  {
+   "cle": "lamashtu",
+   "nom": "lamashtu",
+   "fiche": false,
+   "n": 6,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/lamashtu",
+   "revendiquees": 6
+  },
+  {
+   "cle": "n0n",
+   "nom": "N0n",
+   "fiche": false,
+   "n": 6,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/n0n",
+   "revendiquees": 6
+  },
+  {
+   "cle": "zawoo",
+   "nom": "ZaWoo",
+   "fiche": false,
+   "n": 6,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/zawoo",
+   "revendiquees": 6
+  },
+  {
+   "cle": "0xruby",
+   "nom": "0xRuby",
+   "fiche": true,
+   "n": 5,
+   "dernier": "2027-01-01",
+   "personnes": 13300000,
+   "lignes": 1607000000,
+   "go": 1.7,
+   "registre": 5,
    "victimes": [
     {
-     "nom": "CEVA Logistics",
-     "date": "2027-01-01"
+     "nom": "Ministère du Logement",
+     "date": "2027-01-01",
+     "id": "ministere-du-logement-2027-01-01"
+    },
+    {
+     "nom": "France Titres (ANTS)",
+     "date": "2026-12-31",
+     "id": "france-titres-ants-2026-12-31"
+    },
+    {
+     "nom": "Mairie de Bourges",
+     "date": "2026-12-31",
+     "id": "mairie-de-bourges-2026-12-31"
+    },
+    {
+     "nom": "Parcoursup",
+     "date": "2026-12-31",
+     "id": "parcoursup-2026-12-31"
+    },
+    {
+     "nom": "Assemblée nationale",
+     "date": "2026-12-30",
+     "id": "assemblee-nationale-2026-12-30"
+    }
+   ],
+   "source": "Cyberattaque.org",
+   "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+  },
+  {
+   "cle": "anubis",
+   "nom": "anubis",
+   "fiche": true,
+   "n": 5,
+   "dernier": "2026-08-08",
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Prelys Courtage",
+     "date": "2026-08-08",
+     "id": "20260808-prelys-courtage"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/blackledger"
+   "url": "https://www.ransomware.live/group/anubis",
+   "revendiquees": 5
   },
   {
-   "nom": "Red John",
-   "n": 1,
+   "cle": "bravox",
+   "nom": "bravox",
+   "fiche": false,
+   "n": 5,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/bravox",
+   "revendiquees": 5
+  },
+  {
+   "cle": "lapsus",
+   "nom": "Lapsus$",
+   "fiche": true,
+   "n": 5,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/lapsus%24",
+   "revendiquees": 5
+  },
+  {
+   "cle": "medusalocker",
+   "nom": "medusalocker",
+   "fiche": false,
+   "n": 5,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/medusalocker",
+   "revendiquees": 5
+  },
+  {
+   "cle": "incransom",
+   "nom": "INC Ransom",
+   "fiche": false,
+   "n": 4,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/incransom",
+   "revendiquees": 4
+  },
+  {
+   "cle": "kairos",
+   "nom": "kairos",
+   "fiche": false,
+   "n": 4,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/kairos",
+   "revendiquees": 4
+  },
+  {
+   "cle": "nova",
+   "nom": "nova",
+   "fiche": false,
+   "n": 4,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/nova",
+   "revendiquees": 4
+  },
+  {
+   "cle": "panzer",
+   "nom": "Panzer",
+   "fiche": false,
+   "n": 4,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/panzer",
+   "revendiquees": 4
+  },
+  {
+   "cle": "alp001",
+   "nom": "ALP-001",
+   "fiche": false,
+   "n": 3,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/alp-001",
+   "revendiquees": 3
+  },
+  {
+   "cle": "clop",
+   "nom": "Cl0p",
+   "fiche": true,
+   "n": 3,
+   "dernier": "2026-02-19",
+   "registre": 1,
    "victimes": [
     {
-     "nom": "Sanofi",
-     "date": "2026-12-30"
+     "nom": "CFDT",
+     "date": "2026-02-19",
+     "id": "20260219-cfdt"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/red%20john"
+   "url": "https://www.ransomware.live/group/clop",
+   "revendiquees": 3
   },
   {
-   "nom": "Wasp",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "XEFI Grand Lyon",
-     "date": "2026-12-28"
-    }
-   ],
+   "cle": "everest",
+   "nom": "everest",
+   "fiche": true,
+   "n": 3,
+   "registre": 0,
+   "victimes": [],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/wasp"
+   "url": "https://www.ransomware.live/group/everest",
+   "revendiquees": 3
   },
   {
-   "nom": "Angel_Batista",
-   "n": 1,
-   "victimes": [
-    {
-     "nom": "Antai, amendes.gouv.fr",
-     "date": "2026-12-24"
-    }
-   ],
-   "source": "Le Monde Informatique",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+   "cle": "lynx",
+   "nom": "lynx",
+   "fiche": false,
+   "n": 3,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/lynx",
+   "revendiquees": 3
   },
   {
+   "cle": "majinahanashi",
+   "nom": "Majinahanashi",
+   "fiche": false,
+   "n": 3,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/majinahanashi",
+   "revendiquees": 3
+  },
+  {
+   "cle": "scarlettgroup",
    "nom": "Scarlettgroup",
-   "n": 1,
+   "fiche": true,
+   "n": 2,
+   "dernier": "2026-12-04",
+   "personnes": 4000000,
+   "go": 30.0,
+   "registre": 1,
    "victimes": [
     {
      "nom": "CHU de Bordeaux",
-     "date": "2026-12-04"
+     "date": "2026-12-04",
+     "id": "chu-de-bordeaux-2026-12-04"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/scarlettgroup"
+   "url": "https://www.ransomware.live/group/scarlettgroup",
+   "revendiquees": 2
   },
   {
+   "cle": "boobaproject",
    "nom": "Booba Project",
-   "n": 1,
+   "fiche": true,
+   "n": 2,
+   "dernier": "2026-12-03",
+   "registre": 1,
    "victimes": [
     {
      "nom": "RESE",
-     "date": "2026-12-03"
+     "date": "2026-12-03",
+     "id": "20261216-rese"
     }
    ],
    "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/group/booba%20project"
+   "url": "https://www.ransomware.live/group/booba%20project",
+   "revendiquees": 2
   },
   {
-   "nom": "4me1",
+   "cle": "hyflock",
+   "nom": "HYFLOCK",
+   "fiche": false,
+   "n": 2,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/hyflock",
+   "revendiquees": 2
+  },
+  {
+   "cle": "rhysida",
+   "nom": "Rhysida",
+   "fiche": false,
+   "n": 2,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/rhysida",
+   "revendiquees": 2
+  },
+  {
+   "cle": "vexyransomware",
+   "nom": "Vexy Ransomware",
+   "fiche": false,
+   "n": 2,
+   "registre": 0,
+   "victimes": [],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/vexy%20ransomware",
+   "revendiquees": 2
+  },
+  {
+   "cle": "shinyhunters",
+   "nom": "ShinyHunters",
+   "fiche": true,
    "n": 1,
+   "dernier": "2026-03-24",
+   "personnes": 1195684,
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Crunchyroll",
+     "date": "2026-03-24",
+     "id": "20260324-crunchyroll"
+    }
+   ],
+   "source": "Bonjour la fuite",
+   "url": "https://www.tomsguide.fr/piratage-de-crunchyroll-des-cartes-bancaires-de-clients-seraient-compromises/"
+  },
+  {
+   "cle": "dumpsec",
+   "nom": "Dumpsec",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2026-01-28",
+   "personnes": 900000,
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Lyleoo",
+     "date": "2026-01-28",
+     "id": "20260128-lyleoo"
+    }
+   ],
+   "source": "Bonjour la fuite",
+   "url": "https://www.acuite.fr/actualite/profession/328405/lyleoo-victime-dune-cyberattaque-une-fuite-de-donnees-personnelles"
+  },
+  {
+   "cle": "4me1",
+   "nom": "4me1",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2026-11-24",
+   "personnes": 163646,
+   "registre": 1,
    "victimes": [
     {
      "nom": "Decathlon",
-     "date": "2026-11-24"
+     "date": "2026-11-24",
+     "id": "20261124-decathlon"
     }
    ],
    "source": "Bonjour la fuite",
    "url": "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/"
   },
   {
-   "nom": "direwolf",
+   "cle": "angelbatista",
+   "nom": "Angel_Batista",
+   "fiche": true,
    "n": 1,
+   "dernier": "2026-12-24",
+   "lignes": 2700000,
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Antai, amendes.gouv.fr",
+     "date": "2026-12-24",
+     "id": "antai-amendes-gouv-fr-2026-12-24"
+    }
+   ],
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+  },
+  {
+   "cle": "blackledger",
+   "nom": "Blackledger",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2027-01-01",
+   "lignes": 1700000,
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "CEVA Logistics",
+     "date": "2027-01-01",
+     "id": "ceva-logistics-2027-01-01"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/blackledger"
+  },
+  {
+   "cle": "direwolf",
+   "nom": "Dire Wolf",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2026-10-08",
+   "registre": 1,
    "victimes": [
     {
      "nom": "TrainMe",
-     "date": "2026-10-08"
+     "date": "2026-10-08",
+     "id": "20261008-trainme"
     }
    ],
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/group/direwolf"
+  },
+  {
+   "cle": "redjohn",
+   "nom": "Red John",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2026-12-30",
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "Sanofi",
+     "date": "2026-12-30",
+     "id": "sanofi-2026-12-30"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/red%20john"
+  },
+  {
+   "cle": "wasp",
+   "nom": "Wasp",
+   "fiche": true,
+   "n": 1,
+   "dernier": "2026-12-28",
+   "registre": 1,
+   "victimes": [
+    {
+     "nom": "XEFI Grand Lyon",
+     "date": "2026-12-28",
+     "id": "xefi-grand-lyon-2026-12-28"
+    }
+   ],
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/wasp"
   }
  ],
  "sanctions": [
@@ -1429,5 +1969,9 @@
    "pages": []
   }
  ],
- "pannes": {}
+ "pannes": {},
+ "attaquants_connus": {
+  "avec": 25,
+  "incidents": 763
+ }
 }
